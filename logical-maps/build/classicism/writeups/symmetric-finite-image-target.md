@@ -2,7 +2,7 @@
 
 At the lower object Tame Rigidity and Rigid Comprehension fail. At both objects Boolean Completeness, Strong Actuality, Weak Rigid Comprehension and Inextensible Comprehension hold, truths are ND-necessary, and every self-atom of every relational type is strong.
 
-Cian Dorr introduced the two-object construction and proved the original comprehension separation in *Boolean Completeness does not imply Rigid Comprehension*, Definition 39 and Propositions 40–41. GPT-6 Astra, prompted by Cian Dorr, gave the singleton-individuals version of the separation on 11 October 2026. OpenAI Codex (GPT-6), prompted by Daniel Kodsi, restricted the target monoid and proved the necessary self-atom bridge on 27 November 2026. Two other GPT-6 researchers independently reviewed the change and its consequences. [Original model](../index.html#model/symmetric-two-object-unpinned)
+Cian Dorr introduced the two-object construction and proved the original comprehension separation in *Boolean Completeness does not imply Rigid Comprehension*, Definition 39 and Propositions 40–41. GPT-6 Astra, prompted by Cian Dorr, gave the singleton-individuals version of the separation on 11 October 2026. OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, restricted the target monoid and proved the necessary self-atom bridge on 27 November 2026. Two other GPT-6 researchers independently reviewed the change and its consequences. [Original model](../index.html#model/symmetric-two-object-unpinned)
 
 ## Objects and arrows
 

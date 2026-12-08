@@ -1,6 +1,6 @@
 # Invariant traces before symmetric surjections [Σ true atom]
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; checked by Two independent OpenAI Codex (GPT-6) reviews, 27 November 2026.</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026; checked by Two independent OpenAI Codex (GPT-6) reviews, 27 November 2026.</p>
 
 ## Package
 
@@ -49,25 +49,25 @@ Interpretation of Σ, fixed for this record: one designated relational constant 
 
 The source has a true identity-only atom and arbitrary actual extensions. At the old object every truth with pin P has the guard that the coefficient is injective on P and the word is empty. Any arrow that can reach this guard already agrees with a permutation on P and has empty word, so it satisfies the truth. The old component also has necessary coextension Transversal by the support-intersection argument. The source and its entire old cone therefore satisfy both principles.
 
-*Write-up: [fixed-traces-before-symmetric-surjections](fixed-traces-before-symmetric-surjections.html). Address: `fixed-traces-before-symmetric-surjections-sigma-true-atom#old-cone-necessity-and-transversal`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [fixed-traces-before-symmetric-surjections](fixed-traces-before-symmetric-surjections.html). Address: `fixed-traces-before-symmetric-surjections-sigma-true-atom#old-cone-necessity-and-transversal`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □Boolean Completeness, Atomicity, Well-Ordering, Truths are ND-necessary. Fails □Actuality, BF (type t), Self-Atomicity (type t).
 
 Permuting a pin disjointly away gives a second pin of the same fixed entity. Surjections interpolate both prescriptions, so a fixed old profile is precisely a word-indexed list of invariant tuple sets. These admit all unions. The root algebra is the product with a free current power set and is atomic, with word-and-orbit atoms in its old factor. Its current-only true atom witnesses ND-necessity, and actual extensions admit well-orders. The old point is atomless. No self-atom can lie below a nonzero old-only proposition, since such a self-atom would be instantiated at an atomless old point. A tester for invariant old propositions excludes a noninvariant collision test.
 
-*Write-up: [fixed-traces-before-symmetric-surjections](fixed-traces-before-symmetric-surjections.html). Address: `fixed-traces-before-symmetric-surjections-sigma-true-atom#complete-algebras`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [fixed-traces-before-symmetric-surjections](fixed-traces-before-symmetric-surjections.html). Address: `fixed-traces-before-symmetric-surjections-sigma-true-atom#complete-algebras`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Holds Rigid Comprehension, □Tame Rigidity, □Rigid Power, □Weakly Rigid Power. Fails Rigid Rigidity, Weakly Rigid Weak Rigidity.
 
 Each tuple projected from the root remains fixed and depends only on the word. Its arbitrary image sets give an admitted rigid relation. Weak rigidity forces exactly those images. Every weakly rigid or rigid future subrelation of a root bound lifts using the preimage of its extension inside that bound; the old component supplies both hereditary powers. The old haecceity of a noninvariant proposition is rigid and fails the tester for invariant entities which necessarily accepts all root inputs.
 
-*Write-up: [fixed-traces-before-symmetric-surjections](fixed-traces-before-symmetric-surjections.html). Address: `fixed-traces-before-symmetric-surjections-sigma-true-atom#rigid-images`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [fixed-traces-before-symmetric-surjections](fixed-traces-before-symmetric-surjections.html). Address: `fixed-traces-before-symmetric-surjections-sigma-true-atom#rigid-images`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Holds Mathematical Possibilism.
 
 Singleton individuals bound the ordinal benchmark by finitely many thresholds. Free actual extensions make every countably infinite subset power-closed, so only finite carriers are revised-small. A suitable finite union of word atoms supplies every finite Boolean interval.
 
-*Write-up: [fixed-traces-before-symmetric-surjections](fixed-traces-before-symmetric-surjections.html). Address: `fixed-traces-before-symmetric-surjections-sigma-true-atom#mathematical-possibilism`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [fixed-traces-before-symmetric-surjections](fixed-traces-before-symmetric-surjections.html). Address: `fixed-traces-before-symmetric-surjections-sigma-true-atom#mathematical-possibilism`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Fails Axiom of Infinity (type e), Infinity Schema (type e), Possible Infinity (type e).
 
@@ -101,7 +101,7 @@ No Contingency (signature Σ) fails, since the Σ-sentence $\forall\bar x\, .\,c
 ## Sources
 
 - **Symmetric surjection products** — GPT-6 Astra at Daniel Kodsi's direction, 22 October 2026, extending Cian Dorr's symmetric all-surjections model. Claude Opus 5.5 checked and presented the symmetric surjection products on 28 October.
-- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026, the entrance restricted to invariant traces, its external joins and power lifting.
+- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026, the entrance restricted to invariant traces, its external joins and power lifting.
 
 <p class='cert'>Record: <code>topics/classicism/models/fixed-traces-before-symmetric-surjections.yaml</code></p>
 

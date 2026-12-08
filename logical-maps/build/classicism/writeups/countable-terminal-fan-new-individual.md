@@ -1,6 +1,6 @@
 # Countable full terminal fan with a new individual
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Two additional GPT-6 research agents independently reviewed the ordinal and typed Barcan arguments..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by Two additional GPT-6 research agents independently reviewed the ordinal and typed Barcan arguments..</p>
 
 ## Package
 
@@ -46,13 +46,13 @@ Metatheory, fixed for this record: the axiom of choice is used freely, as in ord
 
 At the ordinal type take the root entities given by an extensional order/field table over the singleton and one common extensional table on the two individuals at each terminal. There are only finitely many such entities. Zero and successor preserve the tables by their local well-order and restriction tests. A rigid family of them is the finite union of the haecceities of its actual members by persistence and weak inextensibility, so its limit uses the same finite list of tables at every terminal. The ordinal benchmark is finite. Every infinite carrier therefore contains a countably infinite power-closed subset above the benchmark: all smaller subsets and their powers are finite and all required graphs are actual extensions. Every revised-small algebra is finite. For an algebra with $k$ atoms choose $k$ arrows. Their powerset is the interval below the proposition selecting these arrows.
 
-*Address: `countable-terminal-fan-new-individual#mathematical-possibilism`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Address: `countable-terminal-fan-new-individual#mathematical-possibilism`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds □BF (relational types). Fails BF.
 
 Each terminal relation is the image of a root relation, by prescribing its extension at that particular terminal. At terminal identities Barcan is automatic. At $e$, a root tester with full actual extension and just the image individual at every terminal necessarily holds of each current individual; the second individual fails it at each entrance.
 
-*Address: `countable-terminal-fan-new-individual#different-barcan-sorts`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Address: `countable-terminal-fan-new-individual#different-barcan-sorts`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds Arithmetic Necessitism.
 
@@ -76,7 +76,7 @@ In a full action model the actual-world proposition $\{1\}$ is in the domain at 
 
 A uniform finite bound on the reachable individual domains bounds the inexact ordinal carrier by finitely many ordered-field thresholds. With full actual extensions, every infinite complete Boolean algebra has a countably infinite power-closed subset larger than that benchmark. Therefore every small algebra is finite. Infinitely many scalar propositions in a full action model require infinitely many outgoing arrows, and the powerset of any finite selection of these addresses is a principal interval representing the corresponding finite algebra.
 
-*Write-up: [mathematical-possibilism-in-full-action-models](mathematical-possibilism-in-full-action-models.html). General argument `arguments/forcing-possibilism-full-bounded-individuals`. It requires that The model is a full action model: an action model (Classicism, Appendix D) that is full at every object. Here: An action model, full at every object (Classicism, §3.5, p. 59; Appendix D). It requires that There is a natural number $n$ such that every object reachable from the evaluation point has at most $n$ individuals. Here: The two sizes of individual domain are one and two. It requires that There are infinitely many propositions at the evaluation world. Here: Any subset of the countably many entrance arrows gives a root proposition. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [mathematical-possibilism-in-full-action-models](mathematical-possibilism-in-full-action-models.html). General argument `arguments/forcing-possibilism-full-bounded-individuals`. It requires that The model is a full action model: an action model (Classicism, Appendix D) that is full at every object. Here: An action model, full at every object (Classicism, §3.5, p. 59; Appendix D). It requires that There is a natural number $n$ such that every object reachable from the evaluation point has at most $n$ individuals. Here: The two sizes of individual domain are one and two. It requires that There are infinitely many propositions at the evaluation world. Here: Any subset of the countably many entrance arrows gives a root proposition. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □Atomicity.
 
@@ -175,7 +175,7 @@ For an equivalence relation at the evaluation point, a transversal of its extens
 
 ## Sources
 
-- **Codex via Kodsi, 26 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, countable terminal fan, 26 November 2026.
+- **Codex via Kodsi, 26 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, countable terminal fan, 26 November 2026.
 - **Two-object chain** — The map's full two-object chain with a new individual and the bounded-individual ordinal test.
 
 <p class='cert'>Record: <code>topics/classicism/models/countable-terminal-fan-new-individual.yaml</code></p>

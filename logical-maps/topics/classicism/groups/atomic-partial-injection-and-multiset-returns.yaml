@@ -15,7 +15,7 @@ about: >-
   [[bounded-partial-injections]] and [[finite-multisets-free-words]]), copies of the bounded
   partial-injection stage with two permutation stages, full transformation monoids, or the integer stages
   of [[symmetric-integer-paired-stages]]; and the number of returns from the first stage, one or two. The
-  construction was introduced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, in November 2026.
+  construction was introduced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, in November 2026.
 definition: >-
   A [[roots-and-entrances|root]] $r$ has an [[roots-and-entrances|entrance]] $h_b$ to each
   [[core-and-stages|stage]] $b$ and a [[loops-and-returns|split return]] $j_b$ from it, with $j_bh_b=1_r$. Every
@@ -115,7 +115,7 @@ arguments:
 - id: accessible-even-tags
   when: {stages: atomic-multiset}
   fails: [necessary-boolean-completeness-t, necessary-countable-boolean-completeness-r]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: free
   writeup: atomic-partial-injection-and-multiset-returns
@@ -127,7 +127,7 @@ arguments:
 - id: atomic-at-every-type
   when: {stages: atomic-multiset}
   holds: [necessary-atomicity-r]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: atomic-partial-injection-and-multiset-returns
@@ -138,7 +138,7 @@ arguments:
 - id: arithmetic-and-analysis
   when: {stages: atomic-multiset}
   holds: [second-order-analytic-necessitism, arithmetic-necessitism, necessary-axiom-of-infinity-t]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: atomic-partial-injection-and-multiset-returns
@@ -150,7 +150,7 @@ arguments:
 - id: unique-returns
   when: {stages: atomic-multiset, returns: one}
   holds: [necessary-self-atoms-are-strong-atoms-r]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: atomic-partial-injection-and-multiset-returns
@@ -162,7 +162,7 @@ arguments:
   when: {stages: atomic-multiset, point: root}
   holds: [functional-choice-r, forcing-possibilism, boolean-completeness-r, well-ordering-r, rigid-comprehension-r, tame-rigidity-r, rigid-power-r, weakly-rigid-power-r]
   fails: [necessary-transversal-r, necessary-transversal-choice-r, necessary-relational-choice-r, necessary-rigid-power-r, necessary-weakly-rigid-power-r, necessary-actuality, atoms-are-self-atoms-t, truths-are-nd-necessary]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: atomic-partial-injection-and-multiset-returns
@@ -177,7 +177,7 @@ arguments:
 - id: source-strong-actuality
   when: {stages: atomic-multiset, point: root, returns: one}
   holds: [strong-actuality]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: free
   writeup: atomic-partial-injection-and-multiset-returns
@@ -185,7 +185,7 @@ arguments:
 - id: source-split-true-atom
   when: {stages: atomic-multiset, point: root, returns: two}
   fails: [strong-actuality, self-atoms-are-strong-atoms-t]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: free
   writeup: atomic-partial-injection-and-multiset-returns
@@ -193,7 +193,7 @@ arguments:
 - id: ordinary-site-obstructions
   when: {stages: atomic-multiset, point: site}
   fails: [actuality, transversal-r, transversal-choice-r, relational-choice-r, weakly-rigid-power-r, rigid-power-r, countable-boolean-completeness-r, boolean-completeness-t]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: atomic-partial-injection-and-multiset-returns
@@ -206,7 +206,7 @@ arguments:
 - id: site-small-atomless-algebra
   when: {stages: atomic-multiset, point: site}
   fails: [forcing-possibilism]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: dedekind-finite-small-algebras-at-bounded-partial-injections
@@ -217,7 +217,7 @@ arguments:
 - id: source-two-hat-guard
   when: {stages: atomic-multiset, point: root}
   holds: [truth-implies-two-hat-necessity]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: free
   writeup: class-embeddings-and-two-hat-necessity-at-return-sites
@@ -226,7 +226,7 @@ arguments:
 - id: ordinary-units-and-qualitative-truth
   when: {stages: atomic-multiset, coefficients: arbitrary}
   fails: [necessary-truth-implies-two-hat-necessity]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: free
   writeup: class-embeddings-and-two-hat-necessity-at-return-sites
@@ -235,7 +235,7 @@ arguments:
 - id: class-embedding-guards
   when: {stages: atomic-multiset, coefficients: classes}
   holds: [necessary-truth-implies-two-hat-necessity]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: class-embeddings-and-two-hat-necessity-at-return-sites
@@ -244,7 +244,7 @@ arguments:
 - id: original-site-pair-test
   when: {stages: atomic-multiset, coefficients: arbitrary, point: site}
   fails: [truth-implies-two-hat-necessity]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: free
   writeup: class-embeddings-and-two-hat-necessity-at-return-sites
@@ -252,7 +252,7 @@ arguments:
 - id: site-guards-constrain-the-pin
   when: {stages: atomic-multiset, coefficients: classes, point: site}
   holds: [truths-are-nd-necessary]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: class-embeddings-and-two-hat-necessity-at-return-sites

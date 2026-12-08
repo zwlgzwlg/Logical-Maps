@@ -1,6 +1,6 @@
 # A partial-injection and multiset site with a return
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Independent OpenAI Codex (GPT-6) researchers checked the atomic partial-injection profiles, multiset subbound obstruction and Dedekind-finite Boolean algebra..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by Independent OpenAI Codex (GPT-6) researchers checked the atomic partial-injection profiles, multiset subbound obstruction and Dedekind-finite Boolean algebra..</p>
 
 ## Package
 
@@ -35,55 +35,55 @@ A [[roots-and-entrances|root]] $r$ has an [[roots-and-entrances|entrance]] $h_b$
 
 Every evaluation point reaches the first site. The exact even finite tags at its empty word and zero multiset are counted by the represented standard numeral graph. A join would distinguish even from odd finite tags at the empty partial map above any finite cutoff. The witness uses only ordinary addresses and works with either number of returns.
 
-*Write-up: [atomic-partial-injection-and-multiset-returns](atomic-partial-injection-and-multiset-returns.html). From the group *Split-return roots over stages*, shared argument `atomic-partial-injection-and-multiset-returns#accessible-even-tags`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [atomic-partial-injection-and-multiset-returns](atomic-partial-injection-and-multiset-returns.html). From the group *Split-return roots over stages*, shared argument `atomic-partial-injection-and-multiset-returns#accessible-even-tags`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □Atomicity.
 
 A finite partial injection saturating its tag isolates the orbit of a chosen occupied arrow and tuple. The multiset is isolated by its finite support and total degree. The reset factors have independent root atoms.
 
-*Write-up: [atomic-partial-injection-and-multiset-returns](atomic-partial-injection-and-multiset-returns.html). From the group *Split-return roots over stages*, shared argument `atomic-partial-injection-and-multiset-returns#atomic-at-every-type`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [atomic-partial-injection-and-multiset-returns](atomic-partial-injection-and-multiset-returns.html). From the group *Split-return roots over stages*, shared argument `atomic-partial-injection-and-multiset-returns#atomic-at-every-type`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Second-Order Analytic Necessitism, Arithmetic Necessitism, □Axiom of Infinity (type t).
 
 Continuum many relational labels remain distinct across the entire category by their root coordinates on the countably many sites. Relations on the labels and the power families have exact-image profiles. The standard Frege numeral cut is invariant at every point.
 
-*Write-up: [atomic-partial-injection-and-multiset-returns](atomic-partial-injection-and-multiset-returns.html). From the group *Split-return roots over stages*, shared argument `atomic-partial-injection-and-multiset-returns#arithmetic-and-analysis`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [atomic-partial-injection-and-multiset-returns](atomic-partial-injection-and-multiset-returns.html). From the group *Split-return roots over stages*, shared argument `atomic-partial-injection-and-multiset-returns#arithmetic-and-analysis`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □Self-atoms are strong atoms.
 
 Any ordinary instantiation at a site splits on two finite tags. A self-atom can therefore live only on a unique root tuple or on its single return copy. All transports of either are atoms or bottom.
 
-*Write-up: [atomic-partial-injection-and-multiset-returns](atomic-partial-injection-and-multiset-returns.html). From the group *Split-return roots over stages*, shared argument `atomic-partial-injection-and-multiset-returns#unique-returns`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [atomic-partial-injection-and-multiset-returns](atomic-partial-injection-and-multiset-returns.html). From the group *Split-return roots over stages*, shared argument `atomic-partial-injection-and-multiset-returns#unique-returns`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails Actuality, Transversal, Transversal Choice, Relational Choice, Weakly Rigid Power, Rigid Power, Countable Boolean Completeness, Boolean Completeness (type t).
 
 The bounded partial injections obstruct class selectors, classmate choice and coextension representatives. Every currently true scalar splits at finite tags. The even tags give a countable family with no join. Grafting an uncountably indexed family of words onto distinct multiset addresses obstructs both powers of an explicitly rigid bound.
 
-*Write-up: [atomic-partial-injection-and-multiset-returns](atomic-partial-injection-and-multiset-returns.html). From the group *Split-return roots over stages*, shared argument `atomic-partial-injection-and-multiset-returns#ordinary-site-obstructions`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [atomic-partial-injection-and-multiset-returns](atomic-partial-injection-and-multiset-returns.html). From the group *Split-return roots over stages*, shared argument `atomic-partial-injection-and-multiset-returns#ordinary-site-obstructions`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails Mathematical Possibilism.
 
 The finite-coordinate clopen algebra on the auxiliary sites is internally complete and Dedekind finite. It is therefore revised-small, but the scalar algebra is atomic and cannot supply its interval.
 
-*Write-up: [dedekind-finite-small-algebras-at-bounded-partial-injections](dedekind-finite-small-algebras-at-bounded-partial-injections.html). From the group *Split-return roots over stages*, shared argument `atomic-partial-injection-and-multiset-returns#site-small-atomless-algebra`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [dedekind-finite-small-algebras-at-bounded-partial-injections](dedekind-finite-small-algebras-at-bounded-partial-injections.html). From the group *Split-return roots over stages*, shared argument `atomic-partial-injection-and-multiset-returns#site-small-atomless-algebra`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails □Truths are two-hat necessary.
 
 At a site, membership of the live images of a chosen pair in the same class holds currently and can fail under an invertible ordinary permutation. At that unit every true original guard is distinctness-possibly true, since its inverse returns to the identity and the unit can then be replayed.
 
-*Write-up: [class-embeddings-and-two-hat-necessity-at-return-sites](class-embeddings-and-two-hat-necessity-at-return-sites.html). From the group *Split-return roots over stages*, shared argument `atomic-partial-injection-and-multiset-returns#ordinary-units-and-qualitative-truth`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [class-embeddings-and-two-hat-necessity-at-return-sites](class-embeddings-and-two-hat-necessity-at-return-sites.html). From the group *Split-return roots over stages*, shared argument `atomic-partial-injection-and-multiset-returns#ordinary-units-and-qualitative-truth`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails Truths are two-hat necessary.
 
 At this site a unit can separate the classes of the images of a pair. Its inverse and its replay keep every true guard distinctness-possibly true there.
 
-*Write-up: [class-embeddings-and-two-hat-necessity-at-return-sites](class-embeddings-and-two-hat-necessity-at-return-sites.html). From the group *Split-return roots over stages*, shared argument `atomic-partial-injection-and-multiset-returns#original-site-pair-test`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [class-embeddings-and-two-hat-necessity-at-return-sites](class-embeddings-and-two-hat-necessity-at-return-sites.html). From the group *Split-return roots over stages*, shared argument `atomic-partial-injection-and-multiset-returns#original-site-pair-test`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 
 ## Sources
 
 - **Partial injections and multiset words with split returns** — The map's bounded partial-injection and finite-multiset profile models and Functional Choice over supported stages.
-- **Codex via Kodsi 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, assembly with separate multiset and partial-injection supports, 27 November 2026.
+- **Codex via Kodsi 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, assembly with separate multiset and partial-injection supports, 27 November 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/atomic-partial-multiset-site-with-return.yaml</code></p>
 

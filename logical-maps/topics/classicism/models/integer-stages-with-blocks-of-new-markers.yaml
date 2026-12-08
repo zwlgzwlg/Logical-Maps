@@ -2,15 +2,15 @@ id: integer-stages-with-blocks-of-new-markers
 name: Integer stages introducing a full block of markers
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
   checked_by:
   - Two independent OpenAI Codex (GPT-6) reviews of the support-omission tests, common pins, both sides of the Rigid Power separation and Logical Necessity, 27 November 2026
   date: '2026-11-27'
   lean: stated
 sources:
 - The paired integer-stage word assignment and the single-new-individual test at the injective integer stages.
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, the full fresh block, the common-pin theorem and its rigidity consequence, 27 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, the full fresh block, the common-pin theorem and its rigidity consequence, 27 November 2026.
 source_names:
 - Integer stages and marked individuals
 - Codex via Kodsi, 27 Nov

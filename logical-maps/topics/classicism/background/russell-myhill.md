@@ -40,7 +40,7 @@ $R_Q$ itself, which is true of it. For many terms $Q$, one find specific closed 
 
 ::: definition {#separation-property}
 title: the separation property
-credit: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026 (in the unary proof); named by Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, 28 November 2026
+credit: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026 (in the unary proof); named by Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, 28 November 2026
 ---
 Let $T$ extend Classicism and let $Q$ be a closed term of type $(t\to t)\to t$ in its language.
 $Q$ has the *separation property for $T$* if for every closed term $G$ of type $t\to t$ in the
@@ -182,7 +182,7 @@ Status: a paper proof, not yet independently read or formalized. An earlier vers
 construction, with a pair of recorders below each old no-return world where $A$ is false, was
 checked by brute force on 46 small finite models with full propositional domains; the present
 version has not been. The map's Lean proofs of the inconsistency of Strong Possibility use an earlier term
-of the same kind, of type $e\to((e\to t)\to t)\to e\to t$, with an individual parameter (OpenAI Codex (GPT-6), prompted by
+of the same kind, of type $e\to((e\to t)\to t)\to e\to t$, with an individual parameter (OpenAI Codex (GPT-6.2 Astra), prompted by
 Daniel Kodsi, 27 November 2026). The same argument applies to any theory whose
 models are closed under the construction of the proof; the write-up's last section gives
 the general statement.

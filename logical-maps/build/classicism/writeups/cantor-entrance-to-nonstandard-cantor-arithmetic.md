@@ -50,7 +50,7 @@ There is a direct obstruction to Weakly Inextensible Comprehension. Let $p_i$ ha
 
 Finally the scalar algebra lacks even a countable join. In the first Cantor coordinate take the disjoint clopen sets of sequences whose first one is in position $2i$, with bottom old coordinate. Their indicated family and an injection into the standard Frege numerals are actual extensions. An upper bound is true near the all-zero sequence, as it is clopen and meets every neighborhood there in a required cylinder. It can be reduced by deleting one sufficiently late odd-position first-one cylinder. Thus the family has no least upper bound.
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Two further GPT-6 research agents independently checked the two Cantor sectors, the internally supported tester and the lift of an arbitrary rigid subrelation.
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026. Two further GPT-6 research agents independently checked the two Cantor sectors, the internally supported tester and the lift of an arbitrary rigid subrelation.
 
 ## Paper references
 

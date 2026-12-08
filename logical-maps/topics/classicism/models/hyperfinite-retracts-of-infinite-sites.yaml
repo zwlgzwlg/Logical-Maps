@@ -2,14 +2,14 @@ id: hyperfinite-retracts-of-infinite-sites
 name: Hyperfinite roots with split returns from infinite objects
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
   checked_by:
   - Two other GPT-6 researchers independently checked the action category, full typed selectors and infinity verdicts, 27 November 2026.
   date: '2026-11-27'
   lean: none
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, full split actions at finite roots and their ultraproduct, 27 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, full split actions at finite roots and their ultraproduct, 27 November 2026.
 source_names:
 - Codex via Kodsi, 27 Nov
 references:

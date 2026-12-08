@@ -1,6 +1,6 @@
 # Maximalism and revised Mathematical Possibilism without Actuality
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.
 
 ## The root
 

@@ -2,14 +2,14 @@ id: reduced-power-retraction
 name: Reduced-power retraction
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   checked_by:
   - Two additional OpenAI Codex (GPT-6) agents independently reviewed the model and its verdicts.
   date: '2026-11-26'
   lean: none
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, reduced-power retraction, 26 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, reduced-power retraction, 26 November 2026.
 - The map's full two-object retraction and iterated-ultrafilter-front constructions.
 source_names:
 - Codex via Kodsi, 26 Nov

@@ -284,7 +284,7 @@ on each final-letter sector. For each pure matrix and ordered list of
 variable types use the same realizing tuple across all choices of matching
 names; each constant then uses only countably many witness pins.
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, constructed the symmetric
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, constructed the symmetric
 variation on 26 November 2026, adapting the two models cited above.
 
 ## Second-Order Analytic Necessitism at every type

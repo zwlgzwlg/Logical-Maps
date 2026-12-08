@@ -2,16 +2,16 @@ id: pinned-interpretations-over-the-periodic-integer-entrance
 name: Pinned interpretation arrows over the periodic integer entrance
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
   checked_by:
   - A second OpenAI Codex (GPT-6) agent, prompted by Daniel Kodsi, independently checked the finite-pin witness, the finite-orbit countertester at individual-property type, and the scalar transports on 27 November 2026.
   date: '2026-11-27'
   lean: stated
 sources:
 - Cian Dorr's finitely pinned interpretation root, 19 October 2026.
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, periodic integer entrance and its Barcan witnesses, 27 November 2026.
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, selection of the periodic integer entrance as the sole component of the interpretation root, 27 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, periodic integer entrance and its Barcan witnesses, 27 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, selection of the periodic integer entrance as the sole component of the interpretation root, 27 November 2026.
 source_names:
 - Dorr 19 Oct
 - Periodic integer entrance

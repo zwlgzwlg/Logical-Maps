@@ -2,7 +2,7 @@ id: integer-stages
 name: Translation-homogeneous integer stages
 # Formed 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr) by merging the groups paired-integer-stages
 # and integer-stages-with-new-markers (both built 1 December 2026 by Claude Opus 5.5, prompted by Cian Dorr,
-# from models recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26–27 November 2026) and adding the
+# from models recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26–27 November 2026) and adding the
 # standalone models integer-stages-with-compressible-coordinates and integer-stages-with-decreasing-subgroups.
 # What the members share is the method: integer-indexed stages that differ from one to the next at a single
 # coordinate, with the simultaneous translation of stage and coordinate labels as an automorphism, so that a
@@ -247,7 +247,7 @@ arguments:
   when: {coordinates: doublets-and-singletons, sigma: [glued-name, glued-signature]}
   holds: [logical-necessity-r]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi; merged from the members' texts by Claude Opus 5.5,
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; merged from the members' texts by Claude Opus 5.5,
     prompted by Cian Dorr, 1 December 2026
   date: '2026-11-26'
   writeup: integer-stages-paired-individuals-glued-constants
@@ -266,7 +266,7 @@ arguments:
   when: {coordinates: doublets-and-singletons}
   fails: [five-implies-two-hat-necessity, two-hat-implies-nd-necessity]
   choice: free
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi; merged from the members' texts by Claude Opus 5.5,
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; merged from the members' texts by Claude Opus 5.5,
     prompted by Cian Dorr, 1 December 2026
   date: '2026-11-26'
   writeup: integer-stages-paired-individuals-glued-constants

@@ -2,14 +2,14 @@ id: closed-cohen-forcing-with-free-words
 name: 'Homogeneous forcing with free words: countable partial functions from ω₁ to 2'
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
   checked_by:
   - Two further GPT-6 researchers independently checked the forced profiles, signature witnesses and rigid direct images.
   date: '2026-11-27'
   lean: none
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, homogeneous forcing with free words, 27 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, homogeneous forcing with free words, 27 November 2026.
 - Neil Barton and Zachary Goodsell, Continuum Contingency, sections 5.8 and 5.9.
 source_names:
 - Codex via Kodsi, 27 Nov

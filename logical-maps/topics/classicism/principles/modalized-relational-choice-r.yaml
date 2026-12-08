@@ -31,7 +31,7 @@ changes:
   minor: true
   summary: Notes say that the principle implies its necessitation (GPT-6 Astra, prompted by Daniel Kodsi).
 - date: '2026-11-26'
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   summary: Replaced the obsolete open question by its recorded countermodels.
   minor: true
 variants:

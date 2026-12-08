@@ -1,6 +1,6 @@
 # Fixed or collapsed pairs: glued proposition name [Σ top]
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Independently reviewed by a second OpenAI Codex (GPT-6) agent prompted by Daniel Kodsi..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by Independently reviewed by a second OpenAI Codex (GPT-6) agent prompted by Daniel Kodsi..</p>
 
 ## Package
 
@@ -37,25 +37,25 @@ The objects are [[core-and-stages|stages]] indexed by the integers. At stage $n$
 
 The two singleton tests, the loop guard fixing a truth's pin with its partners, countable unions of pins, target-chosen well-orders, the fresh-pair splitting and the integer-stage Barcan lift of [[fixed-or- collapsed-pairs]] concern only the pure typed structure; translation of stages and coordinate labels gives pure homogeneity. The pure verdicts below are those of the source or consequences of its recorded verdicts over C. They transfer by the pure term induction in the group definition.
 
-*Address: `fixed-or-collapsed-pairs-sigma-top#pure-reduct`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi; consolidated by Claude Opus 5.5, prompted by Cian Dorr, 1 December 2026, 2026-11-26.*
+*Address: `fixed-or-collapsed-pairs-sigma-top#pure-reduct`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; consolidated by Claude Opus 5.5, prompted by Cian Dorr, 1 December 2026, 2026-11-26.*
 
 ### Holds □Truths are 5-necessary.
 
 The original two singleton tests still separate the adjacent operators. Their conjunction says the target is the present stage and is 5-necessary. A loop guard fixes the support of a given truth together with its partners. If the guard is ND-possible at an endomorphism, no tested pair collapsed, so each is fixed. Moving a tested singleton would force a return to collapse its image pair and fail the test fixing both mates. Thus the endomorphism fixes the pin and the truth holds there. Its conditional on the stage predicate is two-hat and hence 5-necessary. K now gives 5-necessity of each truth at every stage.
 
-*Write-up: [fixed-or-collapsed-pairs](fixed-or-collapsed-pairs.html). Address: `fixed-or-collapsed-pairs-sigma-top#five-necessity-of-truth`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [fixed-or-collapsed-pairs](fixed-or-collapsed-pairs.html). Address: `fixed-or-collapsed-pairs-sigma-top#five-necessity-of-truth`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds □Countable Boolean Completeness, Modal Well-Ordering, □Axiom of Infinity (type e), □Atomlessness.
 
 Actual extensions are unrestricted, countable unions preserve countable pins, and well-orders can be chosen by target. The individual domains are uncountable. A test of the image of one member of a pair outside the pin splits any nonzero proposition; alternative arrows may collapse that pair to either of two points.
 
-*Write-up: [fixed-or-collapsed-pairs](fixed-or-collapsed-pairs.html). Address: `fixed-or-collapsed-pairs-sigma-top#countable-completeness`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [fixed-or-collapsed-pairs](fixed-or-collapsed-pairs.html). Address: `fixed-or-collapsed-pairs-sigma-top#countable-completeness`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds □BF. Fails Boolean Completeness (type t).
 
 The integer-stage Barcan lift changes a tester's arrow only off its pin and can cover any countable target pin by collapsing fresh pairs to its members. The uncountable family without a join likewise needs only the freedom to collapse two distinct source pairs to prescribed targets.
 
-*Write-up: [fixed-or-collapsed-pairs](fixed-or-collapsed-pairs.html). Address: `fixed-or-collapsed-pairs-sigma-top#ordinary-barcan`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [fixed-or-collapsed-pairs](fixed-or-collapsed-pairs.html). Address: `fixed-or-collapsed-pairs-sigma-top#ordinary-barcan`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Fails 5-necessities are two-hat necessary, Two-hat necessities are ND-necessary.
 
@@ -63,13 +63,13 @@ The proposition that coordinate 1 still lacks a singleton fails after the inclus
 The proposition that coordinate 0 has a singleton is two-hat necessary. A loop test can demand that the singleton be fixed; at a target lacking it, test both members of the pair containing its image, which a return to the singleton must collapse. Distinctness-preserving necessity fails: send the singleton to a fresh pair outside any given pin and collapse that pair on return. The composite fixes the given pin. Translation repeats both separations at every stage.
 The same returns are available in each setting. Fix-or-collapse coefficients may send a singleton anywhere in its coordinate and collapse a pair. With truncations, tail maps moving the new singleton to a sufficiently late pair and collapsing the tail back are nonexpansive and fix the two countable pins on return. With zero arrows, give both stage propositions and the pin-omission tester full extensions on the zero arrows; an ordinary empty-word guard can only be recovered by ordinary composition, and the 5-Barcan theorem applies to the universal pin-omission tester as an equality of whole proposition entities. With equivariance the pin-omission property is equivariant, a possible return is required to be injective on the original pin and its partners, and the reverse test asks for distinct images of the singleton's replacement doublet.
 
-*Write-up: [integer-stages-paired-individuals-glued-constants](integer-stages-paired-individuals-glued-constants.html). From the group *Translation-homogeneous integer stages*, shared argument `integer-stages#modal-separations`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi; merged from the members' texts by Claude Opus 5.5, prompted by Cian Dorr, 1 December 2026, 2026-11-26.*
+*Write-up: [integer-stages-paired-individuals-glued-constants](integer-stages-paired-individuals-glued-constants.html). From the group *Translation-homogeneous integer stages*, shared argument `integer-stages#modal-separations`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; merged from the members' texts by Claude Opus 5.5, prompted by Cian Dorr, 1 December 2026, 2026-11-26.*
 
 ### Fails Weakly Inextensible Comprehension.
 
 Give one proposition per ordinary pair a different nonempty-word profile and make its empty-word test ask whether the coefficient fixes the selected seat of that pair. A predicate representing this whole current family repeats its extension at an endomorphism collapsing a pair off its pin. The tester deleting that pair's proposition on empty-word endomorphisms moving its seat still necessarily accepts every old family member, by the distinct word profiles and the selected seat's truth bit. It misses the repeated member, so no such predicate is weakly inextensible.
 
-*Write-up: [weak-inextensibility-at-the-paired-stages](weak-inextensibility-at-the-paired-stages.html). General argument `arguments/no-weakly-inextensible-coextension`. It requires that The pure action model, including its admitted profiles at every type, is isomorphic to one of [[integer-stages-paired-individuals-glued-constants]], [[fixed-or-collapsed-pairs]] or [[paired-stages-with-zero-arrows]]. Ordinary arrows have free words and their extensions have countable pins in the paired coordinates. In the zero-arrow construction those coordinates are external, the individual domain is a singleton and the zero extensions are unrestricted. Here: Each ordinary pair is fixed pointwise or collapsed, and all profiles with a countable pin are admitted. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [weak-inextensibility-at-the-paired-stages](weak-inextensibility-at-the-paired-stages.html). General argument `arguments/no-weakly-inextensible-coextension`. It requires that The pure action model, including its admitted profiles at every type, is isomorphic to one of [[integer-stages-paired-individuals-glued-constants]], [[fixed-or-collapsed-pairs]] or [[paired-stages-with-zero-arrows]]. Ordinary arrows have free words and their extensions have countable pins in the paired coordinates. In the zero-arrow construction those coordinates are external, the individual domain is a singleton and the zero extensions are unrestricted. Here: Each ordinary pair is fixed pointwise or collapsed, and all profiles with a countable pin are admitted. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds No Contingency (signature Σ), B for sentences of Σ.
 
@@ -91,12 +91,12 @@ Let $c\in\Sigma$ have relational type $\tau$, so $c=\top_\tau$ necessarily. Witn
 
 A weakly rigid relation has the union of the images of its current members over arrows agreeing on any enlarged countable pin. Enlarge the source pin to include the source copies of intermediate ordinary pairs meeting the next tester's pin or the image of the enlarged source pin. Pairs required to stay fixed can now stay fixed through both factors. Fresh intermediate pairs implement the prescribed values on the remaining member support. Thus any tester necessarily covering an intermediate extension also covers every later extension. Zeros, when present, have exact current images by their isolated addresses.
 
-*Write-up: [tame-rigidity-at-the-paired-stages](tame-rigidity-at-the-paired-stages.html). General argument `arguments/tame-rigidity-by-countable-factorization`. It requires that The pure action model, including its admitted profiles at every type, is isomorphic to one of [[integer-stages-paired-individuals-glued-constants]], [[fixed-or-collapsed-pairs]] or [[paired-stages-with-zero-arrows]]. Ordinary arrows have free words and their extensions have countable pins in the paired coordinates. In the zero-arrow construction those coordinates are external, the individual domain is a singleton and the zero extensions are unrestricted. Here: Each ordinary pair is fixed pointwise or collapsed, and all profiles with a countable pin are admitted. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [tame-rigidity-at-the-paired-stages](tame-rigidity-at-the-paired-stages.html). General argument `arguments/tame-rigidity-by-countable-factorization`. It requires that The pure action model, including its admitted profiles at every type, is isomorphic to one of [[integer-stages-paired-individuals-glued-constants]], [[fixed-or-collapsed-pairs]] or [[paired-stages-with-zero-arrows]]. Ordinary arrows have free words and their extensions have countable pins in the paired coordinates. In the zero-arrow construction those coordinates are external, the individual domain is a singleton and the zero extensions are unrestricted. Here: Each ordinary pair is fixed pointwise or collapsed, and all profiles with a countable pin are admitted. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 
 ## Sources
 
-- **Kodsi and Codex, 26 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, fixed-or-collapsed pair restriction, 26 November 2026.
+- **Kodsi and Codex, 26 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, fixed-or-collapsed pair restriction, 26 November 2026.
 - **Dorr and Fable, 14 Oct** — Cian Dorr and Claude Fable 5.1 (Anthropic), paired-individuals necessity separation, 14 October 2026.
 - **Symmetric integer stages** — Integer stages of paired individuals with glued constants, for the symmetric family and last-letter gluing.
 

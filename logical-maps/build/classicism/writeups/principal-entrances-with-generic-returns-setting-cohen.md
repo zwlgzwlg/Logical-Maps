@@ -1,6 +1,6 @@
 # Principal entrance with generic returns [a sequence and Cohen forcing]
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Two independent GPT-6 researchers checked the deterministic entrances, generic returns and finite inextensible bound. A further GPT-6 researcher checked the singleton ordinal and representation calculation..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by Two independent GPT-6 researchers checked the deterministic entrances, generic returns and finite inextensible bound. A further GPT-6 researcher checked the singleton ordinal and representation calculation..</p>
 
 ## Package
 
@@ -46,31 +46,31 @@ Two kinds of [[core-and-stages|stage]] alternate: [[roots-and-entrances|roots]],
 
 Coordinatewise unions give all local joins. Entrance tags distinguish the inputs of a ground selector. For an actual extension E, the relation with extensions at the entrances the images of E is weakly rigid. Every full excursion beginning at a root is elementary on old root parameters or returns them identically. At an ordinary site a tester can omit a moving tuple at the low return while necessarily accepting each present tuple with a constant return tag. Hence every inextensible root relation has internally finite extension. The finite-bound lemma supplies Rigid Power, but an infinite weakly rigid relation fails to be rigid. An ordinary site has scalars with nonconstant returns outside the entrance image.
 
-*Write-up: [principal-entrances-with-generic-returns](principal-entrances-with-generic-returns.html). From the group *Principal entrances with ultrapower returns*, shared argument `principal-entrances#complete-choice-root`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [principal-entrances-with-generic-returns](principal-entrances-with-generic-returns.html). From the group *Principal entrances with ultrapower returns*, shared argument `principal-entrances#complete-choice-root`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Self-atoms are atoms, □Truths are two-hat necessary, Necessity of Arithmetic. Fails Strong Actuality, Self-Atomicity (type t), Self-atoms are strong atoms (type t), □Self-atoms are atoms (type t), □Atomicity (type t), □Countable Boolean Completeness, Two-hat necessities are ND-necessary, Arithmetic Necessitism, Analytic Necessitism.
 
 Every root self-atom is a current-only singleton. Its nonzero constant germ splits at an ordinary site. A scalar confined to one entrance is an atom yet splits where instantiated. Low germs split on infinite subsets, and the scalar family indexed by the blocks of a partition of the naturals has no join modulo finite differences. The current root bit guards two-hat necessity because a current-only site guard cannot recur after departure. The infinite numerical carrier and the number part of any real structure cannot be rigid. Elementary paths and forcing preserve arithmetic.
 
-*Write-up: [principal-entrances-with-generic-returns](principal-entrances-with-generic-returns.html). From the group *Principal entrances with ultrapower returns*, shared argument `principal-entrances#atoms-and-scope`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [principal-entrances-with-generic-returns](principal-entrances-with-generic-returns.html). From the group *Principal entrances with ultrapower returns*, shared argument `principal-entrances#atoms-and-scope`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Mathematical Possibilism, □Axiom of Infinity (type t), Independence (signature Σ). Fails Potential Infinity (type e), Possibly Witnessed Possibility.
 
 Singleton individuals bound the ordinal benchmark by finitely many tables. Current graphs supply a countably infinite power-closed subset of every infinite carrier. All small algebras are therefore finite, and each occurs below a finite union of ordinary entrance atoms. The named address moves under a pure symmetry and is never bottom.
 
-*Write-up: [principal-entrances-with-generic-returns](principal-entrances-with-generic-returns.html). From the group *Principal entrances with ultrapower returns*, shared argument `principal-entrances#sequence-of-entrances`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [principal-entrances-with-generic-returns](principal-entrances-with-generic-returns.html). From the group *Principal entrances with ultrapower returns*, shared argument `principal-entrances#sequence-of-entrances`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails Non-contingency of the Continuum Hypothesis, Necessity of Analysis, Atomicity (type t).
 
 The Cohen coordinate gives an atomless scalar interval. Both the ground and the generic extension have real structures at t. The ground satisfies CH and every real is constructible. The extension has at least the second uncountable cardinal many distinct Cohen reals.
 
-*Write-up: [principal-entrances-with-generic-returns](principal-entrances-with-generic-returns.html). From the group *Principal entrances with ultrapower returns*, shared argument `principal-entrances#forcing-excursion`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [principal-entrances-with-generic-returns](principal-entrances-with-generic-returns.html). From the group *Principal entrances with ultrapower returns*, shared argument `principal-entrances#forcing-excursion`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 
 ## Sources
 
-- **Mixed-ideal retraction and Cohen returns** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, the mixed-ideal retraction and the Cohen return construction, 27 November 2026.
-- **Codex via Kodsi** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, substituting isolated principal entrances to obtain local Boolean Completeness and Weak Rigid Comprehension with failure of Tame Rigidity.
+- **Mixed-ideal retraction and Cohen returns** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, the mixed-ideal retraction and the Cohen return construction, 27 November 2026.
+- **Codex via Kodsi** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, substituting isolated principal entrances to obtain local Boolean Completeness and Weak Rigid Comprehension with failure of Tame Rigidity.
 
 <p class='cert'>Record: <code>topics/classicism/models/principal-entrances-with-generic-returns.yaml</code></p>
 

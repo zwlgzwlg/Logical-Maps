@@ -172,7 +172,7 @@ arguments:
   date: '2026-10-20'
   withdrawn:
     date: '2026-11-26'
-    by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+    by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
     reason: >-
       The admitted root property $X=\lambda x\, .\,x=d$ necessarily holds of $d$, the sole actual
       member of $Y$. At an exit $\langle V,a\rangle$ to a two-individual object, $X$ picks out
@@ -189,7 +189,7 @@ arguments:
     being complete for C. So $Y$ is weakly rigid but not rigid.
 - id: two-world-cell
   fails: [atoms-are-self-atoms-t]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   choice: free
   writeup: coalesced-definable-root

@@ -1,6 +1,6 @@
 # Full Boolean-valued model: one atom and the countably closed collapse of the continuum [in ZFC]
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Two further OpenAI Codex (GPT-6) agents independently reviewed rigid real structures, both Boolean completeness verdicts and the forcing argument..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by Two further OpenAI Codex (GPT-6) agents independently reviewed rigid real structures, both Boolean completeness verdicts and the forcing argument..</p>
 
 ## Package
 
@@ -41,7 +41,7 @@ Universe, fixed for this record: the construction is carried out in an arbitrary
 
 A ground antichain supplies distinct labels for the numbers and all ground reals at every relational type by constant lifts. Their crisp characteristic functions and graphs are rigid. Countable closure prevents new sets of numbers, so this is a necessary real number structure. The individual type is too small.
 
-*Write-up: [boolean-valued-collapse-without-new-reals](boolean-valued-collapse-without-new-reals.html). Address: `boolean-valued-collapse-without-new-reals-universe-zfc#no-new-reals`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [boolean-valued-collapse-without-new-reals](boolean-valued-collapse-without-new-reals.html). Address: `boolean-valued-collapse-without-new-reals-universe-zfc#no-new-reals`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 *Revised 2026-12-01 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr:* Its last sentence, on CH, is now the argument ch-changed, which applies only over a ground where CH fails; this argument applies in every universe, countable closure not depending on CH.
 
@@ -49,13 +49,13 @@ A ground antichain supplies distinct labels for the numbers and all ground reals
 
 Every forcing-countable family is a ground family because the forcing adds no countable sequences of ground elements and the internal numbers lie in the standard numeral orbit. Its ground pointwise bounds work. For the uncountable antichain indexed by omega-one, any ground meet for complements selected by the generic subset of omega-one would recover that subset in the ground model.
 
-*Write-up: [boolean-valued-collapse-without-new-reals](boolean-valued-collapse-without-new-reals.html). Address: `boolean-valued-collapse-without-new-reals-universe-zfc#countable-and-uncountable-meets`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [boolean-valued-collapse-without-new-reals](boolean-valued-collapse-without-new-reals.html). Address: `boolean-valued-collapse-without-new-reals-universe-zfc#countable-and-uncountable-meets`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds Functional Choice, Rigid Comprehension, □Intensional Choice, Modal Well-Ordering, □ND, □BF, Strong Actuality. Fails Atomicity (type t), Mathematical Possibilism, Infinity Schema (type e).
 
 Crisp characteristic functions rigidify the designated extensions. Full function domains admit choice at the designated atom. Ground well-orders persist and disjoint refinements select Boolean singletons. Ground identity and constant domains give boxed ND and Barcan. The atomless factor has no nonzero finite interval, and the other factor has just one atom. No four-element interval exists.
 
-*Write-up: [boolean-valued-collapse-without-new-reals](boolean-valued-collapse-without-new-reals.html). Address: `boolean-valued-collapse-without-new-reals-universe-zfc#rigid-coextensions-and-choice`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [boolean-valued-collapse-without-new-reals](boolean-valued-collapse-without-new-reals.html). Address: `boolean-valued-collapse-without-new-reals-universe-zfc#rigid-coextensions-and-choice`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds □Axiom of Infinity (type t).
 
@@ -90,7 +90,7 @@ Let $c\in\Sigma$ have relational type $\tau$, so $c=\top_\tau$ necessarily. Witn
 
 - **Bacon, Boolean-valued model** — Andrew Bacon, Could the truths of mathematics have been different?, online appendix §B.2, full Boolean-valued semantics.
 - **Barton and Goodsell, Theorem 20** — Neil Barton and Zachary Goodsell, Continuum Contingency, Theorem 20, for the continuum collapse.
-- **Kodsi and Codex, 26 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, the no-new-reals specialization, its rigid real structures and the missing uncountable meet, 26 November 2026.
+- **Kodsi and Codex, 26 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, the no-new-reals specialization, its rigid real structures and the missing uncountable meet, 26 November 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/boolean-valued-collapse-without-new-reals.yaml</code></p>
 

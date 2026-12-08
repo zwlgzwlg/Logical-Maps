@@ -1,6 +1,6 @@
 # Pinned interpretation arrows over the periodic integer entrance
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; checked by A second OpenAI Codex (GPT-6) agent, prompted by Daniel Kodsi, independently checked the finite-pin witness, the finite-orbit countertester at individual-property type, and the scalar transports on 27 November 2026..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026; checked by A second OpenAI Codex (GPT-6) agent, prompted by Daniel Kodsi, independently checked the finite-pin witness, the finite-orbit countertester at individual-property type, and the scalar transports on 27 November 2026..</p>
 
 ## Package
 
@@ -32,7 +32,7 @@ The root individuals are the expanded signature's individual names. A relational
 
 The fresh-name witness gives every local Barcan instance at the new root. The old scalar entrance projects a pair of bits onto its terminal bit. Every transported individual property there has finite translation orbit, while the terminal admits the singleton of the integer zero. The finite-orbit tester at the old source refutes relational Barcan. The current-only scalar witnesses Strong Actuality at the new and old roots, and top does so at the terminal.
 
-*Write-up: [pinned-interpretations-and-barcan](pinned-interpretations-and-barcan.html). Address: `pinned-interpretations-over-the-periodic-integer-entrance#barcan-scopes`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [pinned-interpretations-and-barcan](pinned-interpretations-and-barcan.html). Address: `pinned-interpretations-over-the-periodic-integer-entrance#barcan-scopes`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Holds Relational Choice.
 
@@ -62,8 +62,8 @@ For a true $p$, $a\le p$, since $a$ entails every truth. Take $q:=a$ in the defi
 ## Sources
 
 - **Dorr 19 Oct** — Cian Dorr's finitely pinned interpretation root, 19 October 2026.
-- **Periodic integer entrance** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, periodic integer entrance and its Barcan witnesses, 27 November 2026.
-- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, selection of the periodic integer entrance as the sole component of the interpretation root, 27 November 2026.
+- **Periodic integer entrance** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, periodic integer entrance and its Barcan witnesses, 27 November 2026.
+- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, selection of the periodic integer entrance as the sole component of the interpretation root, 27 November 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/pinned-interpretations-over-the-periodic-integer-entrance.yaml</code></p>
 

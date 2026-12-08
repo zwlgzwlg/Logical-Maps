@@ -2,14 +2,14 @@ id: fixed-or-collapsed-pairs
 name: "Fixed or collapsed pairs: glued proposition name"
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   checked_by:
   - Independently reviewed by a second OpenAI Codex (GPT-6) agent prompted by Daniel Kodsi.
   date: '2026-11-26'
   lean: stated
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, fixed-or-collapsed pair restriction, 26 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, fixed-or-collapsed pair restriction, 26 November 2026.
 - Cian Dorr and Claude Fable 5.1 (Anthropic), paired-individuals necessity separation, 14 October 2026.
 - Integer stages of paired individuals with glued constants, for the symmetric family and last-letter gluing.
 source_names:
@@ -40,7 +40,7 @@ purpose: >-
 # singleton tests are now the group's shared arguments logical-necessity and modal-separations.
 meets:
   pure-reduct-top-recorded: >-
-    Recorded as fixed-or-collapsed-pairs-top by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.
+    Recorded as fixed-or-collapsed-pairs-top by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.
   integer-stages-with-countably-pinned-pair-profiles: >-
     Each ordinary pair is fixed pointwise or collapsed, and all profiles with a countable pin are admitted.
 arguments:
@@ -52,7 +52,7 @@ arguments:
   when: {sigma: top}
   holds: [no-pure-contingency-r]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi; consolidated by Claude Opus 5.5, prompted by Cian Dorr, 1 December 2026
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; consolidated by Claude Opus 5.5, prompted by Cian Dorr, 1 December 2026
   date: '2026-11-26'
   text: >-
     The two singleton tests, the loop guard fixing a truth's pin with its partners, countable unions of pins,

@@ -134,13 +134,13 @@ Extensionality at $t$ fails at the root (Theorem 4.4(c)) and holds at every clou
 
 The atomless factor has a countable disjoint family of nonzero elements, whose joins give at least continuum many root propositions. All actual extensions on their identity classes are available at the root. At type $t$ these present the usual numbers, reals, successor and membership, giving an actual real number structure. At every cloud point propositions are internally limited to top and bottom (Remark 4.6(iv)), so no real number structure of this type exists there. Hence none is necessarily a real number structure. This refutes both principles.
 
-*Write-up: [modalized-cloud-analysis](modalized-cloud-analysis.html). From the group *Modalized domains on possibility frames*, shared argument `modalized-atomless-cloud#analytic-necessitism-finite-cloud-propositions`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, independently checked by a second GPT-6 agent, 2026-11-26.*
+*Write-up: [modalized-cloud-analysis](modalized-cloud-analysis.html). From the group *Modalized domains on possibility frames*, shared argument `modalized-atomless-cloud#analytic-necessitism-finite-cloud-propositions`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, independently checked by a second GPT-6 agent, 2026-11-26.*
 
 ### Fails Necessity of Analysis.
 
 The Cohen algebra occurs as a factor (in the lottery it has size below the strong limit $\mu$). The parameter-free analytical sentence that every real is constructible holds at the isolated root built in $L$. The Cohen factor forces a nonconstructible real. At type $et$ there is a real number structure at the root and a forced one in that factor, so neither necessity disjunct holds. In an arbitrary ground universe the verdict depends on its analytical theory.
 
-*Write-up: [modalized-cloud-analysis](modalized-cloud-analysis.html). From the group *Modalized domains on possibility frames*, shared argument `modalized-atomless-cloud#necessity-of-analysis-constructible`. It requires that The family contains the Cohen algebra $\mathrm{RO}(\mathrm{Fn}(\omega,2))$. Here: Its one factor is the Cohen algebra. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, independently checked by a second GPT-6 agent, 2026-11-26.*
+*Write-up: [modalized-cloud-analysis](modalized-cloud-analysis.html). From the group *Modalized domains on possibility frames*, shared argument `modalized-atomless-cloud#necessity-of-analysis-constructible`. It requires that The family contains the Cohen algebra $\mathrm{RO}(\mathrm{Fn}(\omega,2))$. Here: Its one factor is the Cohen algebra. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, independently checked by a second GPT-6 agent, 2026-11-26.*
 
 *Revised 2026-12-01 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr:* Merged from the members' own arguments of the same id, whose texts differed only in their first sentence ("Its one factor is the Cohen algebra." for modalized-cohen-cloud; "The Cohen algebra has size below the strong limit $\mu$ and occurs as a factor." for modalized-lottery-cloud).
 

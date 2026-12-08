@@ -2,16 +2,16 @@ id: iterated-ultrafilter-fronts-top
 name: Iterated ultrafilter fronts with a top proposition name
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026, reinterpretation of the source
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026, reinterpretation of the source
     model
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
   checked_by:
   - Independent OpenAI Codex review of signature substitution, preservation of pure schemata and their side
     conditions, 26 November 2026
   date: '2026-11-26'
   lean: stated
 sources:
-- Underlying construction and pure verdicts in [[iterated-ultrafilter-fronts]]. OpenAI Codex (GPT-6), prompted
+- Underlying construction and pure verdicts in [[iterated-ultrafilter-fronts]]. OpenAI Codex (GPT-6.2 Astra), prompted
   by Daniel Kodsi, 26 November 2026.
 - Signature substitution uses Cian Dorr’s sigma-top-npc argument.
 source_names:
@@ -42,7 +42,7 @@ arguments:
 - id: small-atomless-algebra-at-the-root
   fails: [forcing-possibilism]
   choice: free
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: countable-bases-and-mathematical-possibilism
   text: >-

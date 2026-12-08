@@ -34,4 +34,4 @@ At every root word full current tests give exactly the standard numerals. The fu
 
 For the failure of both powers in the mixed version, use the constant individual arrays on $W$ with values $(n,b(n),c_+,c_-)$ from the [correlated-subrelations argument](stone-terminals-infinite-individuals.html). Give the bound at each word and exit its exact image. At the isolated ordinary and nonstandard exits marked by the empty word, the identical two co-singleton tests force incompatible images of a purported weakly rigid subrelation. The tester omitting that subrelation's desired sink value at the isolated ordinary exit is admitted, as in the identity construction.
 
-Construction by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, independently reviewed by further GPT-6 agents, 26 November 2026.
+Construction by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, independently reviewed by further GPT-6 agents, 26 November 2026.

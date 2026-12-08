@@ -111,7 +111,7 @@ The Descriptive Sum Lemma goes through at a doubled root provided $J$ is false a
 ## Lean verification
 
 The map's Lean proof follows the same plan with an earlier term in place of $Q$: the unary
-diagonal of type $e\to((e\to t)\to t)\to e\to t$, found by OpenAI Codex (GPT-6), prompted by Daniel
+diagonal of type $e\to((e\to t)\to t)\to e\to t$, found by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel
 Kodsi, whose separation property is read off a layer of upper worlds in which two individuals
 are distinct and below which they merge. The guards are the same, realized at the root with one
 copy of each name and at the doubled-names root. [Permanence and reflection](../lean/Classicism/StrongPossibility/Permanent.lean) · [First licence](../lean/Classicism/StrongPossibility/UnaryUniformPositive.lean) · [Second licence](../lean/Classicism/StrongPossibility/UnaryUniformNegative.lean) · [Diagonal reading](../lean/Classicism/StrongPossibility/UnarySeparation.lean) · [Uniform signature theorem](../lean/Classicism/StrongPossibility/UnaryArbitrarySignature.lean)
@@ -129,7 +129,7 @@ was consistent (p. 42). Cian Dorr conjectured on 22 November 2026 that it is inc
 signature. Cian Dorr and Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, proved it on
 21–22 November for signatures with a constant one of whose argument types itself takes an
 argument of a type other than $e$, using a closed term injective on closed terms. Zachary Goodsell
-recorded the pure case as a conjecture on 26 November. OpenAI Codex (GPT-6), prompted by Daniel
+recorded the pure case as a conjecture on 26 November. OpenAI Codex (GPT-6.2 Astra), prompted by Daniel
 Kodsi, proved both on 27 November: first with a six-place diagonal, and then with the unary
 diagonal, the guard lemma, and descriptive coalesced sums with doubled names, all formalized in
 Lean. On 28 November Claude Fable 5.2, prompted by Cian Dorr, isolated the separation property,

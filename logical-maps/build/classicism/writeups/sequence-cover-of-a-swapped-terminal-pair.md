@@ -1,6 +1,6 @@
 # Sequence cover of a swapped terminal pair
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Independent OpenAI Codex researchers checked the old atom, root density and modal scopes..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by Independent OpenAI Codex researchers checked the old atom, root density and modal scopes..</p>
 
 ## Package
 
@@ -28,18 +28,18 @@ The old model has an object $u$ with one individual and an entrance $h$ landing 
 
 The two swapped individuals form one orbit and hence an old source atom, which splits at the terminal. The scalar bits stay strong. Current and isolated tuple singletons supply strong atoms densely at the new root. Every possible witness for a root predicate at the limit also occurs at an isolated coordinate where it lifts.
 
-*Write-up: [sequence-covers-of-a-pair-and-a-fork](sequence-covers-of-a-pair-and-a-fork.html). Address: `sequence-cover-of-a-swapped-terminal-pair#atom-scopes`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [sequence-covers-of-a-pair-and-a-fork](sequence-covers-of-a-pair-and-a-fork.html). Address: `sequence-cover-of-a-swapped-terminal-pair#atom-scopes`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails Mathematical Possibilism.
 
 Changing one component in the sequence of terminal individuals gives arbitrarily large finite root fields. Arbitrary actual extensions present the small regular-open algebra of Cantor space, whereas each nonzero scalar interval has an atom.
 
-*Write-up: [countable-bases-and-mathematical-possibilism](countable-bases-and-mathematical-possibilism.html). Address: `sequence-cover-of-a-swapped-terminal-pair#ordinal-benchmark-and-scalar-intervals`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [countable-bases-and-mathematical-possibilism](countable-bases-and-mathematical-possibilism.html). Address: `sequence-cover-of-a-swapped-terminal-pair#ordinal-benchmark-and-scalar-intervals`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 
 ## Sources
 
-- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, sequence cover, 27 November 2026.
+- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, sequence cover, 27 November 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/sequence-cover-of-a-swapped-terminal-pair.yaml</code></p>
 

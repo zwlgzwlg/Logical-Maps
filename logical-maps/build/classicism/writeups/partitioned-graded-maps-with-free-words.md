@@ -32,7 +32,7 @@ A constant-extension external well-order of each type remains a well-order at ev
 
 Finally, the infinite current individual carrier and all current graphs give a revised-small complete presentation of $\mathrm{RO}(2^\omega)$. In the scalar algebra every external countable meet is literal intersection of extensions, since the union of countably many pins is a pin. In any nonempty scalar interval, evaluation at a point of its top gives a countably complete ultrafilter. A countably complete ultrafilter on $\mathrm{RO}(2^\omega)$ would select a nested binary prefix at each finite length. These clopens have regular-open meet zero, contradicting countable completeness. Thus the required small algebra is absent from every scalar interval. [Smallness of the Cantor regular-open algebra](choiceless-ordinal-obstruction-to-mathematical-possibilism.html)
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.
 
 ## The same coefficients with one individual
 

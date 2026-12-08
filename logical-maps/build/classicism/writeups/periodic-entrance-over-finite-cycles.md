@@ -1,6 +1,6 @@
 # A periodic entrance over shared finite cycles
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by An independent OpenAI Codex (GPT-6) researcher checked the shared-domain variant, the regular orbit of the zero-residue selector and the represented analytical powers..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by An independent OpenAI Codex (GPT-6) researcher checked the shared-domain variant, the regular orbit of the zero-residue selector and the represented analytical powers..</p>
 
 ## Package
 
@@ -41,18 +41,18 @@ There are two objects $r$ and $s$, with an [[roots-and-entrances|entrance]] $h:r
 
 Both extensions have finite orbit. Every nonsingleton orbit splits under a smaller finite-index subgroup, so the atoms remain strong. The subset choosing the zero element of every terminal cycle has an infinite orbit. That orbit admits no self-atom, and the subset itself is a new rigid subproperty of the transported universal individual property. Families have periodic unions and exact image extensions give rigid comprehension.
 
-*Write-up: [periodic-integer-entrance](periodic-integer-entrance.html). Address: `periodic-entrance-over-finite-cycles#periodic-extensions`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [periodic-integer-entrance](periodic-integer-entrance.html). Address: `periodic-entrance-over-finite-cycles#periodic-extensions`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □Axiom of Infinity (type e), Second-Order Analytic Necessitism, Arithmetic Necessitism, Necessity of Arithmetic. Fails Mathematical Possibilism.
 
 Unions of whole cycles give continuum many distinct fixed labels, which pass up the relational types. Their source copies project to the corresponding labels and every relation on them has exact rigid extensions. These provide an ordinary continuum with all its represented powers. Both countable individual domains are infinite and their current Frege numbers are standard. The finite scalar algebra still omits a small finite Boolean algebra.
 
-*Write-up: [periodic-integer-entrance](periodic-integer-entrance.html). Address: `periodic-entrance-over-finite-cycles#fixed-labels`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [periodic-integer-entrance](periodic-integer-entrance.html). Address: `periodic-entrance-over-finite-cycles#fixed-labels`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 
 ## Sources
 
-- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, the periodic action on finite cycles of unbounded orders, 27 November 2026.
+- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, the periodic action on finite cycles of unbounded orders, 27 November 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/periodic-entrance-over-finite-cycles.yaml</code></p>
 

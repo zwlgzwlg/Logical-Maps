@@ -46,6 +46,6 @@ notes: >-
   $n$ individuals are infinitely many, and no world has infinitely many individuals.
 changes:
 - date: '2026-11-26'
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   summary: >-
     The new hyperfinite entrance shows why the completeness premise cannot be replaced by necessary Boolean Completeness at type $t$.

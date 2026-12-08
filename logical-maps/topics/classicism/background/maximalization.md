@@ -202,7 +202,7 @@ New results obtained in November 2026 establish that many of these theories are 
 
 ::: theorem {#maximalized-classicism-inconsistent-results}
 title: the known inconsistencies
-credit: "Separation argument and parameter-free term, Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, 28 November 2026; Strong Possibility argument, OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026"
+credit: "Separation argument and parameter-free term, Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, 28 November 2026; Strong Possibility argument, OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026"
 ---
 1. For every signature $\Sigma$, the closure of $\operatorname{Max}(C(\Sigma))$ under the
    Completeness rule is inconsistent. So $\operatorname{Max}(C(\Sigma))$ has no explicit model,

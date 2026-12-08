@@ -5,14 +5,14 @@ conclusion: infinity-t
 status: proved
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
   checked_by:
   - Two other OpenAI Codex (GPT-6) agents, prompted by Daniel Kodsi, independently checked the external rank induction and the counting inference, 26 November 2026.
   date: '2026-11-26'
   lean: stated
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, proof by ordinary finite iteration of opposite-color possibility tests in the accompanying write-up, 26 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, proof by ordinary finite iteration of opposite-color possibility tests in the accompanying write-up, 26 November 2026.
 source_names:
 - Kodsi and Codex, 26 Nov
 references:

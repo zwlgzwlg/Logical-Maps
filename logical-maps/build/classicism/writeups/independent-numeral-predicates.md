@@ -1,6 +1,6 @@
 # An independent relation preserving a model's pure theory
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.
 
 Let $M$ be a C-model. Suppose that for one of $\sigma=e,t$ the standard Frege numerals $0_\sigma,S_\sigma0_\sigma,\ldots$ are pairwise distinct entities at the evaluation point. There is a model with exactly the same complete pure theory and one nonlogical relational constant $c$ in which Independence holds and Witnessed Possibility fails. If $M$ satisfies pure B, the new model satisfies signature B. If $M$ satisfies No Pure Contingency, it satisfies No Contingency for the signature and Modal Freedom.
 

@@ -9,7 +9,7 @@ certificate:
   source_id: misc
   produced_by: Zachary Goodsell proposed the pure conjecture and ranked it gold on 26 November 2026.
     It is the pure counterpart of Cian Dorr's signature conjecture of 22 November 2026.
-    OpenAI Codex (GPT-6), prompted by Daniel Kodsi, supplied the full proof on 27 November 2026.
+    OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, supplied the full proof on 27 November 2026.
   recorded_by: Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell, 26 November 2026
   checked_by:
   - Independent OpenAI Codex (GPT-6) researchers, prompted by Daniel Kodsi, checked the typed
@@ -24,7 +24,7 @@ sources:
   partial proof in its write-up, by Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, 21–22 November 2026.
 - Andrew Bacon and Cian Dorr, Classicism, draft of 16 May 2023, §2.6, p. 42, where the consistency of Strong
   Possibility is left open.
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026, the six-place Russell–Myhill construction and the two incompatible pure instances.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026, the six-place Russell–Myhill construction and the two incompatible pure instances.
   The unary proof uses singleton and twin fibres to recover each tester's argument.
 source_names:
 - Goodsell 26 Nov
@@ -61,9 +61,9 @@ changes:
     to origin).
   minor: true
 - date: '2026-11-27'
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   summary: Recorded the full inconsistency proof using a closed pure six-place test and
     two individually Maximalist-compatible sentences.
 - date: '2026-11-27'
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   summary: Gave a uniform unary proof using a distinction that can become permanent and a pair that merges on every exit.

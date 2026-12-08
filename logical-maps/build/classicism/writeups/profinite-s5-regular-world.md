@@ -1,6 +1,6 @@
 # Profinite S5 Boolean algebras at a regular world
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, two independent reviews of the model and its verdicts.</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, two independent reviews of the model and its verdicts.</p>
 
 ## Package
 
@@ -40,49 +40,49 @@ Worlds consist of countably many fixed points, one regular group orbit, and the 
 
 Every world sees the free-orbit world. There the countable first-one cylinder family in regular-point has no least upper bound among the supported clopens.
 
-*Write-up: [profinite-s5-boolean-algebras](profinite-s5-boolean-algebras.html). From the group *Action models supported under an external group*, shared argument `externally-supported-action-models#accessible-even-cylinders`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [profinite-s5-boolean-algebras](profinite-s5-boolean-algebras.html). From the group *Action models supported under an external group*, shared argument `externally-supported-action-models#accessible-even-cylinders`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □ND.
 
 Domains are common to all worlds. An entity is its whole profile, and every arrow transports it identically. Consequently both identity and distinctness persist.
 
-*Write-up: [profinite-s5-boolean-algebras](profinite-s5-boolean-algebras.html). From the group *Action models supported under an external group*, shared argument `externally-supported-action-models#extensional-identity`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [profinite-s5-boolean-algebras](profinite-s5-boolean-algebras.html). From the group *Action models supported under an external group*, shared argument `externally-supported-action-models#extensional-identity`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds Mathematical Possibilism.
 
 At a fixed world a small algebra has finite fixed subalgebras for each sufficiently small open subgroup. Otherwise a countably infinite pointwise fixed subset is power-closed above the finite ordinal benchmark. Such a Boolean algebra is countable externally. Its Stone space in the model gives exactly its clopens as supported propositions below the designated fiber. The equivariant Stone graph is represented. At the regular world full current graphs already make every small algebra finite.
 
-*Write-up: [profinite-s5-boolean-algebras](profinite-s5-boolean-algebras.html). From the group *Action models supported under an external group*, shared argument `externally-supported-action-models#small-algebras`. It requires that The worlds are countably many fixed points, one regular orbit of the Cantor group, and the induced Stone spaces of the countable algebras specified in the write-up profinite-s5-boolean-algebras. Here: The worlds are the fixed points, the regular orbit and the Stone spaces. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [profinite-s5-boolean-algebras](profinite-s5-boolean-algebras.html). From the group *Action models supported under an external group*, shared argument `externally-supported-action-models#small-algebras`. It requires that The worlds are countably many fixed points, one regular orbit of the Cantor group, and the induced Stone spaces of the countable algebras specified in the write-up profinite-s5-boolean-algebras. Here: The worlds are the fixed points, the regular orbit and the Stone spaces. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Fails Atomicity (type t), □Actuality.
 
 Propositions below the regular orbit form the clopen algebra of the Cantor group. Any nonempty clopen there splits on a fresh bit. At its identity every true proposition contains a clopen neighbourhood of the identity and misses the condition for a true atom.
 
-*Write-up: [profinite-s5-boolean-algebras](profinite-s5-boolean-algebras.html). From the group *Action models supported under an external group*, shared argument `externally-supported-action-models#no-atoms-on-regular-orbit`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [profinite-s5-boolean-algebras](profinite-s5-boolean-algebras.html). From the group *Action models supported under an external group*, shared argument `externally-supported-action-models#no-atoms-on-regular-orbit`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds Second-Order Analytic Necessitism.
 
 At every relational type the profiles supported on arbitrary subsets of the fixed worlds give a continuum of individually fixed codes. The ordinary natural numbers and the sets of natural numbers on those codes give a rigid real number structure everywhere. All constant relations on code tuples and their family are globally fixed and rigid, giving represented powers of every finite arity. At individual type no real number structure is possible.
 
-*Write-up: [profinite-s5-boolean-algebras](profinite-s5-boolean-algebras.html). From the group *Action models supported under an external group*, shared argument `externally-supported-action-models#fixed-code-continuum`. It requires that The worlds are countably many fixed points, one regular orbit of the Cantor group, and the induced Stone spaces of the countable algebras specified in the write-up profinite-s5-boolean-algebras. Here: The worlds are the fixed points, the regular orbit and the Stone spaces. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [profinite-s5-boolean-algebras](profinite-s5-boolean-algebras.html). From the group *Action models supported under an external group*, shared argument `externally-supported-action-models#fixed-code-continuum`. It requires that The worlds are countably many fixed points, one regular orbit of the Cantor group, and the induced Stone spaces of the countable algebras specified in the write-up profinite-s5-boolean-algebras. Here: The worlds are the fixed points, the regular orbit and the Stone spaces. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Fails Intensional Choice, □Relational Choice, □Transversal Choice.
 
 At the nth fixed world ask for one of the two propositions testing bit n on the regular orbit. A single finite-prefix support cannot make all these choices. At a fixed world the same pairs obstruct both a choice relation with distinct fixed inputs and a transversal of the equivalence relation with these paired classes.
 
-*Write-up: [profinite-s5-boolean-algebras](profinite-s5-boolean-algebras.html). From the group *Action models supported under an external group*, shared argument `externally-supported-action-models#necessary-choice-failures`. It requires that The worlds are countably many fixed points, one regular orbit of the Cantor group, and the induced Stone spaces of the countable algebras specified in the write-up profinite-s5-boolean-algebras. Here: The worlds are the fixed points, the regular orbit and the Stone spaces. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [profinite-s5-boolean-algebras](profinite-s5-boolean-algebras.html). From the group *Action models supported under an external group*, shared argument `externally-supported-action-models#necessary-choice-failures`. It requires that The worlds are countably many fixed points, one regular orbit of the Cantor group, and the induced Stone spaces of the countable algebras specified in the write-up profinite-s5-boolean-algebras. Here: The worlds are the fixed points, the regular orbit and the Stone spaces. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds Well-Ordering. Fails Actuality, Boolean Completeness (type t), Countable Boolean Completeness.
 
 Transport an arbitrary chosen actual extension along the free group orbit, taking the extension empty elsewhere. This admits every current well-order and every counting graph. The cylinders with first 1 at an even position have no least clopen upper bound.
 
-*Write-up: [profinite-s5-boolean-algebras](profinite-s5-boolean-algebras.html). From the group *Action models supported under an external group*, shared argument `externally-supported-action-models#regular-point`. It requires that The evaluation world is the identity of the regular orbit. Here: The evaluation world is the identity of the regular orbit. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [profinite-s5-boolean-algebras](profinite-s5-boolean-algebras.html). From the group *Action models supported under an external group*, shared argument `externally-supported-action-models#regular-point`. It requires that The evaluation world is the identity of the regular orbit. Here: The evaluation world is the identity of the regular orbit. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds □Transversal.
 
 For each actual extension at a world take its least sufficient finite-prefix support relative to the world stabilizer. Extend its extension equivariantly over the corresponding orbit and take empty extensions elsewhere. The construction commutes with the entire world stabilizer. Its range is therefore an admitted actual extension selecting exactly one representative per coextension class.
 
-*Write-up: [profinite-s5-boolean-algebras](profinite-s5-boolean-algebras.html). From the group *Action models supported under an external group*, shared argument `externally-supported-action-models#equivariant-coextension-representatives`. It requires that The worlds are countably many fixed points, one regular orbit of the Cantor group, and the induced Stone spaces of the countable algebras specified in the write-up profinite-s5-boolean-algebras. Here: The worlds are the fixed points, the regular orbit and the Stone spaces. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [profinite-s5-boolean-algebras](profinite-s5-boolean-algebras.html). From the group *Action models supported under an external group*, shared argument `externally-supported-action-models#equivariant-coextension-representatives`. It requires that The worlds are countably many fixed points, one regular orbit of the Cantor group, and the induced Stone spaces of the countable algebras specified in the write-up profinite-s5-boolean-algebras. Here: The worlds are the fixed points, the regular orbit and the Stone spaces. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Fails Witnessed Possibility, Separated Structure, Independence (signature Σ), Maximalism (signature Σ).
 
@@ -95,7 +95,7 @@ Let $c\in\Sigma$ have relational type $\tau$, so $c=\top_\tau$ necessarily. Witn
 
 ## Sources
 
-- **Kodsi and Codex, 26 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, profinite S5 Henkin models, 26 November 2026.
+- **Kodsi and Codex, 26 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, profinite S5 Henkin models, 26 November 2026.
 - **Stone 1936** — M. H. Stone, The theory of representations for Boolean algebras, Transactions of the American Mathematical Society 40 (1936), 37–111.
 
 <p class='cert'>Record: <code>topics/classicism/models/profinite-s5-regular-world.yaml</code></p>

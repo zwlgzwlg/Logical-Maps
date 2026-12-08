@@ -63,7 +63,7 @@ Any two objects are isomorphic, by the unique arrow between them, and composing 
 
 An infinite Dedekind-finite set of reals yields an atomless complete Boolean algebra of finite-coordinate cylinders whose carrier is Dedekind-finite and hence revised-small. As long as there are infinitely many arrows, their finite cardinality classes code all reals at a fixed type. The cylinder algebra thus has a typed presentation. Every nonzero scalar interval is a powerset with atoms.
 
-*Write-up: [mathematical-possibilism-in-full-action-models](mathematical-possibilism-in-full-action-models.html). From the group *Full action models*, shared argument `full-action-models#cohen-basic-small-cylinder-algebra`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [mathematical-possibilism-in-full-action-models](mathematical-possibilism-in-full-action-models.html). From the group *Full action models*, shared argument `full-action-models#cohen-basic-small-cylinder-algebra`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Analytic Necessitism, Second-Order Analytic Necessitism.
 

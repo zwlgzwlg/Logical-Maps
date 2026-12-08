@@ -2,14 +2,14 @@ id: iterated-ultrafilter-fronts
 name: Iterated ultrafilters on well-founded fronts
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
   checked_by:
-  - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, two independent reviews of the model and its local verdicts, 26 November 2026
+  - OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, two independent reviews of the model and its local verdicts, 26 November 2026
   date: '2026-11-26'
   lean: none
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, construction using iterated ultrafilters and variable-depth refinement, 26 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, construction using iterated ultrafilters and variable-depth refinement, 26 November 2026.
 - The map's free-word gluing for the signature interpretation; the map's formulation of the canonical Frege numbers and their weak inextensibility.
 source_names:
 - Codex via Kodsi, 26 Nov
@@ -145,7 +145,7 @@ arguments:
 - id: small-atomless-algebra-at-the-root
   fails: [forcing-possibilism]
   choice: free
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: countable-bases-and-mathematical-possibilism
   text: >-

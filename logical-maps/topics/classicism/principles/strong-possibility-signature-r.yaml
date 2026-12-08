@@ -42,7 +42,7 @@ changes:
     sentence $\Psi$ of that proof: $\Psi$ is consistent with Max(C), holding at the root of
     coalesced-definable-root, but Max(C(Σ)) refutes it.
 - date: '2026-11-27'
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   summary: Linked the proof of inconsistency and its two pure instances.
 - date: '2026-11-30'
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr

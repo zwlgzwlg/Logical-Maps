@@ -1,6 +1,6 @@
 # Pure models with one independent relation [Full Boolean-valued model: one atom and the Cohen algebra, with infinitely many individuals [built in L]]
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by A second OpenAI Codex (GPT-6) agent, prompted by Daniel Kodsi, independently checked the distinct numeral haecceities, finite avoidance and the modal substitution argument..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by A second OpenAI Codex (GPT-6) agent, prompted by Daniel Kodsi, independently checked the distinct numeral haecceities, finite avoidance and the modal substitution argument..</p>
 
 ## Package
 
@@ -26,30 +26,30 @@ Use [[full-boolean-valued-atom-and-cohen-real]], in its built in L setting. Use 
 
 In the numerical variants every finite list of closed pure terms excludes at most finitely many distinct numeral haecceities. Compactness supplies a necessarily nonempty predicate unequal to every such term. In the two finite entrance variants the named haecceity has unequal transports along arrows with the same old target, whereas every closed pure term has equal transports. The bottom predicate witnesses emptiness at the starting point and the named predicate cannot be empty.
 
-*Write-up: [independent-numeral-predicates](independent-numeral-predicates.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#independent-nonempty`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [independent-numeral-predicates](independent-numeral-predicates.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#independent-nonempty`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds B for sentences of Σ.
 
 Every finite approximation interprets the new constant by a closed pure numeral haecceity. Replacing the constant by that term gives a pure instance of the source schema. Compactness preserves all requested signature instances together with Independence.
 
-*Write-up: [independent-numeral-predicates](independent-numeral-predicates.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#pure-term-signature-b-r`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [independent-numeral-predicates](independent-numeral-predicates.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#pure-term-signature-b-r`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds BF, Functional Choice, Non-contingency of the Continuum Hypothesis. Fails □Countable Boolean Completeness, Necessity of Analysis.
 
 The designated point of [[full-boolean-valued-atom-and-cohen-real]] in its built in L setting has these pure verdicts. The construction preserves its complete pure theory.
 
-*Write-up: [independent-numeral-predicates](independent-numeral-predicates.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#reduct-full-boolean-valued-atom-and-cohen-real-universe-constructible`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [independent-numeral-predicates](independent-numeral-predicates.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#reduct-full-boolean-valued-atom-and-cohen-real-universe-constructible`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails Mathematical Possibilism.
 
 The indicated reduct has a fixed finite bound on its number of scalar atoms. In the Boolean-valued examples the second Boolean factor is atomless. The four-proposition entrance, the fixed one-point entrance to qualitative links and the old-and-new-individuals example have finite scalar carriers. In the three remaining symmetric cases all nonpermutation cylinders split. A finite upper bound on the number of scalar atoms is a single pure sentence, and is preserved by the expansion. Small finite Boolean algebras require arbitrarily many scalar atoms for Mathematical Possibilism.
 
-*Write-up: [finite-scalar-atoms-exclude-mathematical-possibilism](finite-scalar-atoms-exclude-mathematical-possibilism.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#finite-atoms-in-the-pure-reduct`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [finite-scalar-atoms-exclude-mathematical-possibilism](finite-scalar-atoms-exclude-mathematical-possibilism.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#finite-atoms-in-the-pure-reduct`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 
 ## Sources
 
-- **Codex via Kodsi 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, construction preserving the complete pure theory with an independent relational constant, 26–27 November 2026.
+- **Codex via Kodsi 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, construction preserving the complete pure theory with an independent relational constant, 26–27 November 2026.
 - **Classicism map model records** — The original models and their selected settings are identified in each variant.
 
 <p class='cert'>Record: <code>topics/classicism/models/independent-numeral-predicates.yaml</code></p>

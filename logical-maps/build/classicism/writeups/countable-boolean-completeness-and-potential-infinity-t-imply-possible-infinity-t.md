@@ -21,7 +21,7 @@ The premise is used only to make $\mathbb N_t$ weakly inextensible, so that the 
 
 ## Revisions
 
-- **2026-11-26** (OpenAI Codex (GPT-6), prompted by Daniel Kodsi) — The new hyperfinite entrance shows why the completeness premise cannot be replaced by necessary Boolean Completeness at type $t$.
+- **2026-11-26** (OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi) — The new hyperfinite entrance shows why the completeness premise cannot be replaced by necessary Boolean Completeness at type $t$.
 
 ## Sources
 

@@ -32,4 +32,4 @@ For a true \(p\) at \(V\) choose a finite block-closed pin \(N\) containing \(\s
 
 For the strict comparison let \(T\) hold exactly at the arrows ending at \(V\). Given any true guard at \(V\), take an ordinary doublet outside its pin and use \(h:V\to W\) that sends \(\star\) to one of its sites and fixes ordinary sites. A return collapsing that doublet onto \(\star\) fixes the pin in the composite, so the guard is possible at \(h\). Since \(T\) is false there, \(\Box_d T\) fails. Finally, the entrance \(V\to W\) reaches a point where the true \(P\) fails \(\Box_hP\). Hence the necessitation of Truths are two-hat necessary is false at either object.
 
-The block maps and the modal tests originate in the paired-site work of 29 October 2026. OpenAI Codex (GPT-6), prompted by Daniel Kodsi, established the one-coordinate comparison on 27 November 2026.
+The block maps and the modal tests originate in the paired-site work of 29 October 2026. OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, established the one-coordinate comparison on 27 November 2026.

@@ -16,4 +16,4 @@ For a zero $h$ one already has $F_h=h[E]$. Given a rigid $X\le hF$ with actual e
 
 This proves weak inextensibility for the property of being a rigid subrelation of $F$. Its membership persists because rigidity and necessary inclusion persist. Tame Rigidity upgrades it to rigidity, and identifies weakly rigid subrelations with rigid subrelations at every stage. Both power principles follow at every stage.
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.

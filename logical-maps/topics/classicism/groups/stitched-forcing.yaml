@@ -169,7 +169,7 @@ arguments:
   - necessary-self-atoms-are-strong-atoms-r
   - necessary-atoms-are-self-atoms-t
   - necessary-atoms-are-strong-atoms-t
-  by: Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 25 October 2026; corrected by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
+  by: Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 25 October 2026; corrected by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
   date: '2026-10-25'
   choice: free
   writeup: stitched-forcing-generic-orbits
@@ -181,7 +181,7 @@ arguments:
     four root truth profiles also give strongness of all propositional atoms.
   revisions:
   - date: '2026-11-26'
-    by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, independent mathematical reviews by two further GPT-6 agents
+    by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, independent mathematical reviews by two further GPT-6 agents
     note: >-
       The 25 October argument also asserted that all higher-type root atoms
       transport to atoms or bottom. It assumed that an atom of the algebra of
@@ -192,7 +192,7 @@ arguments:
   when: {stitch: canonical}
   requires: [generic-orbit-multiplicity]
   fails: [atoms-are-self-atoms-r, atoms-are-strong-atoms-r]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   choice: uses
   writeup: stitched-forcing-generic-orbits
@@ -215,7 +215,7 @@ arguments:
     by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
     note: >-
       The second paragraph is the text of the argument indistinguishable-generics of
-      stitched-countably-closed-collapse (OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November
+      stitched-countably-closed-collapse (OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November
       2026), with the same verdicts, merged here when that model joined the group.
 - id: rigid-comprehension
   when: {stitch: canonical}

@@ -1,6 +1,6 @@
 # Free words over Stone terminals with three copies of a hierarchy over a model of ¬Con(T), T fixing the ambient CH
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, two independent mathematical reviews of the fixed-CH construction and the guarded real-structure argument.</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, two independent mathematical reviews of the fixed-CH construction and the guarded real-structure argument.</p>
 
 ## Package
 
@@ -46,73 +46,73 @@ The free-word version of [[stone-terminals-fixed-ch]].
 
 Take the inductive test of ordinal codes with extension-invariant current application and constant ordinary terminal value. A homogeneous tester for the terminal values of a rigid family's current members keeps its limit inside the test. The bound on codes is independent of the Stone factor. Every revised-small complete algebra then has size below the cut and is represented by its own principal interval.
 
-*Write-up: [stone-terminals-infinite-individuals](stone-terminals-infinite-individuals.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#represent-small-algebras`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminals-infinite-individuals](stone-terminals-infinite-individuals.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#represent-small-algebras`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds □Boolean Completeness (type t). Fails Countable Boolean Completeness.
 
 The root proposition algebra is a Boolean product of complete algebras and each terminal is classical. At individual-property type take the countable family whose nth member is the singleton of n at its own isolated Stone point and empty elsewhere. A join would take infinitely many distinct terminal values. Compactness gives every section finite range.
 
-*Write-up: [stone-terminals-infinite-individuals](stone-terminals-infinite-individuals.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#completeness`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminals-infinite-individuals](stone-terminals-infinite-individuals.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#completeness`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds □Axiom of Infinity (type e), Axiom of Infinity (type t), □BF. Fails □Potential Infinity (type t).
 
 Full current tests give just the external standard Frege numerals at the root. Every terminal satisfies its internal individual infinity assertion. The root proposition carrier is infinite. At an ordinary terminal the third Frege numeral counts nothing, even possibly, since the terminal has just two propositions. Constant ordinary sections, independent isolated coordinates and the projections on individuals give surjectivity at every type.
 
-*Write-up: [stone-terminals-infinite-individuals](stone-terminals-infinite-individuals.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#individual-infinity`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminals-infinite-individuals](stone-terminals-infinite-individuals.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#individual-infinity`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds Modal Well-Ordering.
 
 Choose a current well-order, one constant well-order for all ordinary terminals, and an internal well-order from each isolated component. Together they necessarily well-order the type.
 
-*Write-up: [stone-terminals-infinite-individuals](stone-terminals-infinite-individuals.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#well-orders`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminals-infinite-individuals](stone-terminals-infinite-individuals.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#well-orders`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds □Tame Rigidity, □Inextensible Comprehension.
 
 Use the prescribed actual extension and bottom at every other coordinate for an inextensible coextension. Word extensions of a weakly rigid relation are exact images of its actual extension. Copying a tester into a suffix extends the weak inextensibility argument to every word. All other targets have only their identity arrow.
 
-*Write-up: [stone-terminals-infinite-individuals](stone-terminals-infinite-individuals.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#rigidity-at-terminals`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminals-infinite-individuals](stone-terminals-infinite-individuals.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#rigidity-at-terminals`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds □Strong Actuality, □Atoms are strong atoms. Fails Atomicity (type t), Self-atoms are atoms (type t).
 
 Every atom is a singleton in one coordinate. An atomic section must live on a single isolated Stone point since clopens separate points. Its transports are atoms or bottom. The isolated identity is a true strong atom. The proposition supporting the regular-open Cantor factor is a self-atom with no atom below it.
 
-*Write-up: [stone-terminals-infinite-individuals](stone-terminals-infinite-individuals.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#atomic-profiles`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminals-infinite-individuals](stone-terminals-infinite-individuals.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#atomic-profiles`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Fails Analytic Necessitism, Second-Order Analytic Necessitism.
 
 The powerset-of-naturals factor provides a continuum of root propositions, and all current relations for a real number structure are available. No ordinary terminal has three distinct propositions.
 
-*Write-up: [stone-terminals-infinite-individuals](stone-terminals-infinite-individuals.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#no-necessary-continuum-on-propositions`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminals-infinite-individuals](stone-terminals-infinite-individuals.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#no-necessary-continuum-on-propositions`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds □Rigid Rigidity, □Weakly Rigid Weak Rigidity.
 
 For each relation at a terminal, lift its argument tuples while fixing every other independent component. The root relation with these current tuples and their exact terminal images is rigid. Every terminal relation therefore has a rigid lift, giving rigidity of the rigidity predicate. All terminal relations are weakly rigid as well, and root weak rigidity implies rigidity.
 
-*Write-up: [stone-terminals-infinite-individuals](stone-terminals-infinite-individuals.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#lifting-rigid-relations`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminals-infinite-individuals](stone-terminals-infinite-individuals.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#lifting-rigid-relations`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Fails Weakly Rigid Power, Rigid Power.
 
 At infinitely many isolated terminals interchange a different pair of labels. The family of all labels has constant image and forms a rigid bound. Its even labels at a further isolated terminal determine all the current members of any weakly rigid lift below the bound. Their forced images at the swap terminals take infinitely many different values, violating compactness.
 
-*Write-up: [stone-terminals-infinite-individuals](stone-terminals-infinite-individuals.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#isolated-terminal-swaps`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminals-infinite-individuals](stone-terminals-infinite-individuals.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#isolated-terminal-swaps`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds □Truths are ND-necessary. Fails B for pure sentences.
 
 The proposition true only at the identity word cannot return to truth after any nonidentity arrow. It witnesses ND-necessity for each truth at a root, and every terminal is classical. A pure sentence asserting the existence of a contingent truth holds at the root and is impossible at an ordinary terminal.
 
-*Write-up: [stone-terminals-witnessed-possibility](stone-terminals-witnessed-possibility.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#identity-guard`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminals-witnessed-possibility](stone-terminals-witnessed-possibility.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#identity-guard`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds Possibly Witnessed Possibility.
 
 Each possibly witnessed matrix and tuple of distinct constants gets its own last letter. Copy a root witness into a suffix, or install a terminal witness at that letter's entrance into the relevant component. The ordinary section for any terminal prescription can be constant. All assignments are disjoint.
 
-*Write-up: [stone-terminals-witnessed-possibility](stone-terminals-witnessed-possibility.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#witnesses-in-the-signature`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminals-witnessed-possibility](stone-terminals-witnessed-possibility.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#witnesses-in-the-signature`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds Non-contingency of the Continuum Hypothesis. Fails Necessity of Arithmetic, Arithmetic Necessitism, Necessity of Analysis.
 
 The ordinary and isolated terminals agree about CH at every real structure and disagree on Con(T) at the Peano numbers and at their internal reals. Each root has full actual extensions, so its real structures also have the ambient CH sign. An isolated terminal's new nonstandard Frege number can be omitted alone by the tester from the mixed case.
 
-*Write-up: [fixed-ch-and-disagreeing-arithmetic](fixed-ch-and-disagreeing-arithmetic.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#fixed-ch-and-disagreeing-arithmetic`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [fixed-ch-and-disagreeing-arithmetic](fixed-ch-and-disagreeing-arithmetic.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#fixed-ch-and-disagreeing-arithmetic`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 
 ## Notes
@@ -121,7 +121,7 @@ The word-extension ordinal bound, the lifting of rigid relations at words, and t
 
 ## Sources
 
-- **Kodsi and Codex, 26 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, infinite-individual variant of the homogeneous Stone-terminal model, 26 November 2026.
+- **Kodsi and Codex, 26 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, infinite-individual variant of the homogeneous Stone-terminal model, 26 November 2026.
 - **Dorr coalesced sums** — Cian Dorr's coalesced constructions with classical Henkin components.
 
 <p class='cert'>Record: <code>topics/classicism/models/stone-words-fixed-ch.yaml</code></p>

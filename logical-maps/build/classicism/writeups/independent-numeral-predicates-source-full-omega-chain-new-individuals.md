@@ -1,6 +1,6 @@
 # Pure models with one independent relation [Full action model: ω-chain, one new individual at each step]
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by A second OpenAI Codex (GPT-6) agent, prompted by Daniel Kodsi, independently checked the distinct numeral haecceities, finite avoidance and the modal substitution argument..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by A second OpenAI Codex (GPT-6) agent, prompted by Daniel Kodsi, independently checked the distinct numeral haecceities, finite avoidance and the modal substitution argument..</p>
 
 ## Package
 
@@ -23,24 +23,24 @@ Use [[full-omega-chain-new-individuals]]. Use Frege numerals counted at $t$, dis
 
 In the numerical variants every finite list of closed pure terms excludes at most finitely many distinct numeral haecceities. Compactness supplies a necessarily nonempty predicate unequal to every such term. In the two finite entrance variants the named haecceity has unequal transports along arrows with the same old target, whereas every closed pure term has equal transports. The bottom predicate witnesses emptiness at the starting point and the named predicate cannot be empty.
 
-*Write-up: [independent-numeral-predicates](independent-numeral-predicates.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#independent-nonempty`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [independent-numeral-predicates](independent-numeral-predicates.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#independent-nonempty`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □Potential Infinity (type e). Fails Infinity Schema (type e), Possible Infinity (type e).
 
 The designated point of [[full-omega-chain-new-individuals]] has these pure verdicts. The construction preserves its complete pure theory.
 
-*Write-up: [independent-numeral-predicates](independent-numeral-predicates.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#reduct-full-omega-chain-new-individuals`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [independent-numeral-predicates](independent-numeral-predicates.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#reduct-full-omega-chain-new-individuals`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails Mathematical Possibilism.
 
 Each source sees finite individual fields of every standard size and has full current coding. In the finite-pin cases there is a countably based observation in every nonzero scalar interval. In the full action models and the iterated fronts each such interval contains an atom. A presented small Cantor regular-open algebra witnesses the failure; this pure instance persists in the expansion.
 
-*Write-up: [countable-bases-and-mathematical-possibilism](countable-bases-and-mathematical-possibilism.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#ordinal-benchmark-sources-obstructing-possibilism`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [countable-bases-and-mathematical-possibilism](countable-bases-and-mathematical-possibilism.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#ordinal-benchmark-sources-obstructing-possibilism`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 
 ## Sources
 
-- **Codex via Kodsi 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, construction preserving the complete pure theory with an independent relational constant, 26–27 November 2026.
+- **Codex via Kodsi 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, construction preserving the complete pure theory with an independent relational constant, 26–27 November 2026.
 - **Classicism map model records** — The original models and their selected settings are identified in each variant.
 
 <p class='cert'>Record: <code>topics/classicism/models/independent-numeral-predicates.yaml</code></p>

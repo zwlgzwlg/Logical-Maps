@@ -1,6 +1,6 @@
 # Principal entrance with one ultrafilter return [a sequence and Cohen forcing]
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Independently examined by GPT-6 researchers for the single low ultrapower, stagewise Gallin representatives, hereditary self-atom behavior, the omitted countable joins and finite principal representations..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by Independently examined by GPT-6 researchers for the single low ultrapower, stagewise Gallin representatives, hereditary self-atom behavior, the omitted countable joins and finite principal representations..</p>
 
 ## Package
 
@@ -49,36 +49,36 @@ Two kinds of [[core-and-stages|stage]] alternate: [[roots-and-entrances|roots]],
 
 Root selections extend along the injective entrances. Coordinatewise unions give joins. Prescribing the exact high images of a given extension yields weak rigidity. For Gallin use instead the pullback of its elementary image along the unique low return, and the literal return at a forcing site. An internally infinite extension at the root produces a moving low tuple that defeats hereditary inextensibility. A diagonal extension at an ordinary site has no weakly rigid coextension because its forced low extension would consist of exactly the constant members of an infinite ground list.
 
-*Write-up: [principal-entrances-with-an-ultrafilter-return](principal-entrances-with-an-ultrafilter-return.html). From the group *Principal entrances with ultrapower returns*, shared argument `principal-entrances#root-comprehension-and-choice`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [principal-entrances-with-an-ultrafilter-return](principal-entrances-with-an-ultrafilter-return.html). From the group *Principal entrances with ultrapower returns*, shared argument `principal-entrances#root-comprehension-and-choice`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □Rigid Power. Fails Rigid Rigidity, Weakly Rigid Weak Rigidity.
 
 A rigid site bound sends its actual extension onto its low extension, by the tester excluding a single surplus tuple at the unique returned root. Each rigid subbound there lifts by pulling its actual extension back inside the site bound and taking that subbound as its return. Root Rigid Power then covers the site power at all later arrows. At the initial root the missing entrance image of a scalar yields a rigid site haecceity outside the image of every weakly rigid root relation, because their entrance tuples are all ground images.
 
-*Write-up: [principal-entrances-with-an-ultrafilter-return](principal-entrances-with-an-ultrafilter-return.html). From the group *Principal entrances with ultrapower returns*, shared argument `principal-entrances#unique-return-powers`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [principal-entrances-with-an-ultrafilter-return](principal-entrances-with-an-ultrafilter-return.html). From the group *Principal entrances with ultrapower returns*, shared argument `principal-entrances#unique-return-powers`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □Strong Actuality, □Self-atoms are strong atoms, □Truths are two-hat necessary, Necessity of Arithmetic. Fails Atoms are self-atoms (type t), Self-Atomicity (type t), □Countable Boolean Completeness, Two-hat necessities are ND-necessary, Arithmetic Necessitism, Analytic Necessitism.
 
 Every root self-atom is a current-only singleton. Its image at a site has only the atomic return, and repeated complete excursions preserve the singleton. A site self-atom is either a current-only singleton or the return of a strong root atom. The actual current bit is strong at each stage. A scalar confined to one entrance is atomic and splits where instantiated. At an ordinary site the countably indexed sequence of diagonal low atoms has no join, since every upper bound contains a further nonconstant-index atom. Root numerical extensions and the number part of every real structure at a suitable infinite sort cannot be rigid.
 
-*Write-up: [principal-entrances-with-an-ultrafilter-return](principal-entrances-with-an-ultrafilter-return.html). From the group *Principal entrances with ultrapower returns*, shared argument `principal-entrances#hereditary-self-atoms`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [principal-entrances-with-an-ultrafilter-return](principal-entrances-with-an-ultrafilter-return.html). From the group *Principal entrances with ultrapower returns*, shared argument `principal-entrances#hereditary-self-atoms`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Mathematical Possibilism, □Axiom of Infinity (type t), Independence (signature Σ). Fails Potential Infinity (type e), Possibly Witnessed Possibility, □Boolean Completeness (type t).
 
 Singleton individuals bound the inexact ordinals by finitely many uniform extensional tables. Every infinite carrier has a countably infinite power-closed subset, and every finite Boolean algebra is represented on ordinary entrance atoms. Their constant copies at a site give every finite interval there as well. The countably indexed family with no join can be taken at the scalar sort. The named entrance atom moves under a permutation of ordinary sites and remains nonbottom through every excursion.
 
-*Write-up: [principal-entrances-with-an-ultrafilter-return](principal-entrances-with-an-ultrafilter-return.html). From the group *Principal entrances with ultrapower returns*, shared argument `principal-entrances#sequence-possibilism`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [principal-entrances-with-an-ultrafilter-return](principal-entrances-with-an-ultrafilter-return.html). From the group *Principal entrances with ultrapower returns*, shared argument `principal-entrances#sequence-possibilism`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails Non-contingency of the Continuum Hypothesis, Necessity of Analysis, Atomicity (type t).
 
 The forcing coordinate contains an atomless scalar interval. The ground and forcing site disagree on CH and on the analytical assertion that every real is constructible. Both have real structures at the scalar sort.
 
-*Write-up: [principal-entrances-with-an-ultrafilter-return](principal-entrances-with-an-ultrafilter-return.html). From the group *Principal entrances with ultrapower returns*, shared argument `principal-entrances#cohen-analysis`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [principal-entrances-with-an-ultrafilter-return](principal-entrances-with-an-ultrafilter-return.html). From the group *Principal entrances with ultrapower returns*, shared argument `principal-entrances#cohen-analysis`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 
 ## Sources
 
-- **Codex via Kodsi** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, the principal-entrance construction and its single-ultrafilter specialization, 27 November 2026.
+- **Codex via Kodsi** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, the principal-entrance construction and its single-ultrafilter specialization, 27 November 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/principal-entrances-with-an-ultrafilter-return.yaml</code></p>
 

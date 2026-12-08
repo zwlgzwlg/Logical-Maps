@@ -2,14 +2,14 @@ id: three-object-diagonal-ultrapower
 name: Three-object chain into a diagonal ultrapower
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
   checked_by:
-  - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, independent review of the local Boolean Completeness and failure of Arithmetic Necessitism arguments, 26 November 2026
+  - OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, independent review of the local Boolean Completeness and failure of Arithmetic Necessitism arguments, 26 November 2026
   date: '2026-11-26'
   lean: none
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, the three-object action model and verification of local Boolean Completeness with failure of Arithmetic Necessitism, 26 November 2026, in the accompanying write-up.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, the three-object action model and verification of local Boolean Completeness with failure of Arithmetic Necessitism, 26 November 2026, in the accompanying write-up.
 source_names:
 - Codex via Kodsi, 26 Nov
 references:
@@ -90,7 +90,7 @@ arguments:
 - id: isolated-root-witness-and-rigidity
   holds: [necessary-rigid-power-r, weak-rigid-comprehension-r, necessary-inextensible-comprehension-r, modal-well-ordering-r]
   fails: [witnessed-possibility-r, tame-rigidity-r, analytic-necessitism]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: witnessed-possibility-before-diagonal-ultrapowers

@@ -30,7 +30,7 @@ Countably many $d_n$ preserve the [finite ordinal calculation and the continuum 
 
 At every relational type the independent $d_n$ extensions give continuum many root labels. The returns keep them distinct, and all ordinary arrows between targets preserve their corresponding labels. Every set of tuples of these labels has the rigid relation containing precisely the corresponding tuples at each object. The same construction applies a type higher to any family of such relations. Place the ordinary naturals, their powerset, successor and membership on disjoint labels. Every target property induces an ordinary subset of the labelled numbers, and the labelled family includes its real representative. For each arity take the rigid family of all displayed relations on tuples of numbers and reals. Each target predicate's restriction is represented. The singleton individual type cannot carry a real structure. This gives Second-Order Analytic Necessitism.
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. The split-return construction and its original accessible power witness are due to the coordinating research team. Independent GPT-6 researchers checked the necessary rigid coextensions and the two local-to-necessary separations in this specialization.
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026. The split-return construction and its original accessible power witness are due to the coordinating research team. Independent GPT-6 researchers checked the necessary rigid coextensions and the two local-to-necessary separations in this specialization.
 
 ## Paper references
 

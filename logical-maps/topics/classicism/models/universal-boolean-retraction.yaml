@@ -2,14 +2,14 @@ id: universal-boolean-retraction
 name: Reduced-power retraction with universal Boolean factor
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   checked_by:
   - Two additional GPT-6 agents independently reviewed the quotient representation, ordinal estimate and countable-factor arguments.
   date: '2026-11-26'
   lean: none
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, universal Boolean factor in a reduced-power retraction, 26 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, universal Boolean factor in a reduced-power retraction, 26 November 2026.
 - Roman Sikorski, homomorphism extension theorem, Annales de la Société Polonaise de Mathématique 21 (1948), 332–335.
 source_names:
 - Codex via Kodsi, 26 Nov

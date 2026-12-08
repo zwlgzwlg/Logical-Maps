@@ -1,6 +1,6 @@
 # Finite-rank partial class embeddings with a glued name [countable pins and exact tags; top name]
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Independent GPT-6 researchers checked the modal guards, rank saturation, countable-pin joins, choice and the two Boolean representation arguments..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by Independent GPT-6 researchers checked the modal guards, rank saturation, countable-pin joins, choice and the two Boolean representation arguments..</p>
 
 ## Package
 
@@ -34,37 +34,37 @@ Restricts the coefficients of [[bounded-partial-injections-logical-necessity]] t
 
 The guard keeps every pinned site live with empty word and sufficient tag. Any partial embedding meeting these requirements agrees on the pin with a class automorphism. A current truth is therefore ND-necessary. A partial identity erasing the second of two pins precludes a transversal for properties representing fresh classes. The independent word coordinate supplies persistent real labels and exact representatives of all their powers.
 
-*Write-up: [partial-embeddings-of-infinite-classes](partial-embeddings-of-infinite-classes.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#class-guards`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [partial-embeddings-of-infinite-classes](partial-embeddings-of-infinite-classes.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#class-guards`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □Countable Boolean Completeness.
 
 Countably many pins have a common pin and an arbitrary countable union of whole extensions still meets the word and tag restrictions.
 
-*Write-up: [partial-embeddings-of-infinite-classes](partial-embeddings-of-infinite-classes.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#countable-unions`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [partial-embeddings-of-infinite-classes](partial-embeddings-of-infinite-classes.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#countable-unions`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails Potential Infinity (type e).
 
 Exactly one individual exists at every stage.
 
-*Write-up: [partial-embeddings-of-infinite-classes](partial-embeddings-of-infinite-classes.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#singleton-individuals`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [partial-embeddings-of-infinite-classes](partial-embeddings-of-infinite-classes.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#singleton-individuals`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Mathematical Possibilism. Fails Atomicity (type t), Boolean Completeness (type t).
 
 The zero-tag atoms supply all finite Boolean intervals, and singletons bound the ordinal benchmark. A scalar requiring infinitely many live inputs has no atom below it. The tag-one atoms labelled by one class have no least upper bound.
 
-*Write-up: [partial-embeddings-of-infinite-classes](partial-embeddings-of-infinite-classes.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#exact-tag`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [partial-embeddings-of-infinite-classes](partial-embeddings-of-infinite-classes.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#exact-tag`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds No Contingency (signature Σ).
 
 Every arrow fixes the top name in this one-object model.
 
-*Write-up: [partial-embeddings-of-infinite-classes](partial-embeddings-of-infinite-classes.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#signature-invariance`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [partial-embeddings-of-infinite-classes](partial-embeddings-of-infinite-classes.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#signature-invariance`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 
 ## Sources
 
 - **Dorr's class-pattern argument** — Cian Dorr, the class-pattern guard in the symmetric model with class-reflecting surjections, 16 October 2026.
-- **Codex via Kodsi** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, partial injections on equivalence classes and their modal comparisons, 27 November 2026.
+- **Codex via Kodsi** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, partial injections on equivalence classes and their modal comparisons, 27 November 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/partial-embeddings-of-infinite-classes.yaml</code></p>
 

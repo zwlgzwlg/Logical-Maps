@@ -1,6 +1,6 @@
 # Cardinal-ideal retraction with a Cohen forcing excursion
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Two further GPT-6 researchers independently checked the missing countable join, the analytical sentence, and the two CH signs..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by Two further GPT-6 researchers independently checked the missing countable join, the analytical sentence, and the two CH signs..</p>
 
 ## Package
 
@@ -39,30 +39,30 @@ Start with the transitive collapse of a countable elementary substructure of a s
 
 Ground selectors extend to both entrances by their return tags. Weakly rigid bounds at a root have size at most the ground continuum and have exact images. At a forcing site the return of a weakly rigid bound is itself weakly rigid. The high entrance produces a rigid subproperty that no ground power test can lift.
 
-*Write-up: [cohen-returns-and-countable-joins](cohen-returns-and-countable-joins.html). From the group *Reduced-power retractions*, shared argument `reduced-power-retractions#selection-and-rigid-bounds`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [cohen-returns-and-countable-joins](cohen-returns-and-countable-joins.html). From the group *Reduced-power retractions*, shared argument `reduced-power-retractions#selection-and-rigid-bounds`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Countable Boolean Completeness, Arithmetic Necessitism, Necessity of Arithmetic, □Axiom of Infinity (type e), □Axiom of Infinity (type t). Fails □Countable Boolean Completeness, Boolean Completeness (type t), Analytic Necessitism, Necessity of Analysis.
 
 Root joins of internally countable families are coordinatewise. At the forcing site a Cohen real picks from an old disjoint sequence. Its join in the return coordinate would recover that real in the ground. All numbers remain standard. Every real is constructible in the ground, and the same analytical sentence is false at the forcing site. A rigid real structure from the ground also misses the new subset of its number labels.
 
-*Write-up: [cohen-returns-and-countable-joins](cohen-returns-and-countable-joins.html). From the group *Reduced-power retractions*, shared argument `reduced-power-retractions#new-real-and-missing-join`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [cohen-returns-and-countable-joins](cohen-returns-and-countable-joins.html). From the group *Reduced-power retractions*, shared argument `reduced-power-retractions#new-real-and-missing-join`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □Atoms are strong atoms, □Self-atoms are strong atoms, □Strong Actuality. Fails Atomicity (type t), Self-Atomicity (type t).
 
 The forcing algebra and high quotient are atomless. Root atoms are current singletons. A site atom is a current singleton or supported on an atom of the return coordinate. The same computation gives necessary strength of self-atoms.
 
-*Write-up: [cohen-returns-and-countable-joins](cohen-returns-and-countable-joins.html). From the group *Reduced-power retractions*, shared argument `reduced-power-retractions#atoms`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [cohen-returns-and-countable-joins](cohen-returns-and-countable-joins.html). From the group *Reduced-power retractions*, shared argument `reduced-power-retractions#atoms`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Non-contingency of the Continuum Hypothesis.
 
 Every ground satisfies CH, as does its extension by one Cohen real. Actual real structures compute that sign from the full internal extensions.
 
-*Write-up: [cohen-returns-and-countable-joins](cohen-returns-and-countable-joins.html). From the group *Reduced-power retractions*, shared argument `reduced-power-retractions#continuum-fixed`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [cohen-returns-and-countable-joins](cohen-returns-and-countable-joins.html). From the group *Reduced-power retractions*, shared argument `reduced-power-retractions#continuum-fixed`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 
 ## Sources
 
-- **Codex via Kodsi** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.
+- **Codex via Kodsi** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.
 - **Cardinal-ideal retraction** — The cardinal-ideal retraction with a continuum-collapse return.
 
 <p class='cert'>Record: <code>topics/classicism/models/cardinal-ideal-retraction-with-cohen-returns.yaml</code></p>

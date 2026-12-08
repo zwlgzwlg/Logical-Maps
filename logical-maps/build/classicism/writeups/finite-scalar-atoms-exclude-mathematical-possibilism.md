@@ -26,4 +26,4 @@ The following counts concern the designated object. All the scalar sectors used 
 
 In an independent-numeral expansion the sentence asserting a specified finite bound on the number of scalar atoms remains true because the complete pure theory at the point is preserved. The finite obstruction therefore transfers to the indicated source settings. [Independent expansions](independent-numeral-predicates.html)
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Two OpenAI Codex researchers independently checked the internal finite coding argument. The named arrow constructions and their original splitting arguments are due to the authors identified in the respective model records.
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026. Two OpenAI Codex researchers independently checked the internal finite coding argument. The named arrow constructions and their original splitting arguments are due to the authors identified in the respective model records.

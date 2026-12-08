@@ -1,6 +1,6 @@
 # Old individuals with one new individual at the upper point [one individual]
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; checked by Two independent OpenAI Codex (GPT-6) reviews of the joins, typed ordering and inherited inextensibility obstruction, 27 November 2026.</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026; checked by Two independent OpenAI Codex (GPT-6) reviews of the joins, typed ordering and inherited inextensibility obstruction, 27 November 2026.</p>
 
 ## Package
 
@@ -61,7 +61,7 @@ Let $c\in\Sigma$ have relational type $\tau$, so $c=\top_\tau$ necessarily. Witn
 
 - **Dorr and Claude, 6 Oct** — The symmetric old-and-new model of Claude Fable 5.1 at Cian Dorr's direction, 6 October 2026, with the corrected inextensibility argument by Claude Opus 5.5.
 - **Astra via Kodsi, 22 Oct** — GPT-6 Astra, prompted by Daniel Kodsi, 22 October 2026, the Boolean Completeness argument at the unmarked point.
-- **Codex via Kodsi, 26–27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, single-new-individual upper objects of the marked entrance construction, 26 November, and their Boolean Completeness at both points, 27 November 2026.
+- **Codex via Kodsi, 26–27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, single-new-individual upper objects of the marked entrance construction, 26 November, and their Boolean Completeness at both points, 27 November 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/one-new-individual-upper-point.yaml</code></p>
 

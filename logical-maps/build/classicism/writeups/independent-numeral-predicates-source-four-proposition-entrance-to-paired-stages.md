@@ -1,6 +1,6 @@
 # Pure models with one independent relation [Four-proposition entrance to the paired integer stages]
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by A second OpenAI Codex (GPT-6) agent, prompted by Daniel Kodsi, independently checked the distinct numeral haecceities, finite avoidance and the modal substitution argument..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by A second OpenAI Codex (GPT-6) agent, prompted by Daniel Kodsi, independently checked the distinct numeral haecceities, finite avoidance and the modal substitution argument..</p>
 
 ## Package
 
@@ -22,24 +22,24 @@ Use [[four-proposition-entrance-to-paired-stages]]. Use Frege numerals counted a
 
 In the numerical variants every finite list of closed pure terms excludes at most finitely many distinct numeral haecceities. Compactness supplies a necessarily nonempty predicate unequal to every such term. In the two finite entrance variants the named haecceity has unequal transports along arrows with the same old target, whereas every closed pure term has equal transports. The bottom predicate witnesses emptiness at the starting point and the named predicate cannot be empty.
 
-*Write-up: [independent-numeral-predicates](independent-numeral-predicates.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#independent-nonempty`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [independent-numeral-predicates](independent-numeral-predicates.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#independent-nonempty`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Atomicity (type t). Fails □5-necessities are two-hat necessary.
 
 The designated point of [[four-proposition-entrance-to-paired-stages]] has these pure verdicts. The construction preserves its complete pure theory.
 
-*Write-up: [independent-numeral-predicates](independent-numeral-predicates.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#reduct-four-proposition-entrance-to-paired-stages`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [independent-numeral-predicates](independent-numeral-predicates.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#reduct-four-proposition-entrance-to-paired-stages`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails Mathematical Possibilism.
 
 The indicated reduct has a fixed finite bound on its number of scalar atoms. In the Boolean-valued examples the second Boolean factor is atomless. The four-proposition entrance, the fixed one-point entrance to qualitative links and the old-and-new-individuals example have finite scalar carriers. In the three remaining symmetric cases all nonpermutation cylinders split. A finite upper bound on the number of scalar atoms is a single pure sentence, and is preserved by the expansion. Small finite Boolean algebras require arbitrarily many scalar atoms for Mathematical Possibilism.
 
-*Write-up: [finite-scalar-atoms-exclude-mathematical-possibilism](finite-scalar-atoms-exclude-mathematical-possibilism.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#finite-atoms-in-the-pure-reduct`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [finite-scalar-atoms-exclude-mathematical-possibilism](finite-scalar-atoms-exclude-mathematical-possibilism.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#finite-atoms-in-the-pure-reduct`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 
 ## Sources
 
-- **Codex via Kodsi 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, construction preserving the complete pure theory with an independent relational constant, 26–27 November 2026.
+- **Codex via Kodsi 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, construction preserving the complete pure theory with an independent relational constant, 26–27 November 2026.
 - **Classicism map model records** — The original models and their selected settings are identified in each variant.
 
 <p class='cert'>Record: <code>topics/classicism/models/independent-numeral-predicates.yaml</code></p>

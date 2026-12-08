@@ -3,12 +3,12 @@ name: Root over the Stone terminals of a complete atomless algebra
 certificate:
   source_id: misc
   produced_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 3 December 2026, as the basic case of the
-    Stone-terminal constructions of OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26–27 November 2026
+    Stone-terminal constructions of OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26–27 November 2026
   recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 3 December 2026
   date: '2026-12-03'
   lean: none
 sources:
-- The Stone-terminal constructions of OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26–27 November 2026,
+- The Stone-terminal constructions of OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26–27 November 2026,
   in particular [[stonean-finite-terminals]], whose arguments are adapted here.
 - Andrew Bacon, Could the truths of mathematics have been different?, online appendix §B.2, for the
   algebra $\mathbf 2\times A$ evaluated at its atom $(1,0_A)$.
@@ -69,7 +69,7 @@ arguments:
 - id: rigid-coextensions
   holds: [necessary-rigid-comprehension-r, necessary-tame-rigidity-r, necessary-rigid-rigidity-r, necessary-weakly-rigid-weak-rigidity-r]
   choice: free
-  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, adapting the argument of OpenAI Codex (GPT-6),
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, adapting the argument of OpenAI Codex (GPT-6.2 Astra),
     prompted by Daniel Kodsi, for stonean-finite-terminals
   date: '2026-12-03'
   writeup: stonean-finite-terminals
@@ -83,7 +83,7 @@ arguments:
 - id: finite-terminal-powers
   holds: [necessary-rigid-power-r, necessary-weakly-rigid-power-r]
   choice: free
-  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, adapting the argument of OpenAI Codex (GPT-6),
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, adapting the argument of OpenAI Codex (GPT-6.2 Astra),
     prompted by Daniel Kodsi, for stonean-finite-terminals
   date: '2026-12-03'
   writeup: stonean-finite-terminals
@@ -97,7 +97,7 @@ arguments:
   holds: [necessary-atoms-are-strong-atoms-r, necessary-self-atomicity-r, necessary-strong-actuality]
   fails: [atomicity-t, self-atoms-are-atoms-t]
   choice: free
-  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, adapting the argument of OpenAI Codex (GPT-6),
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, adapting the argument of OpenAI Codex (GPT-6.2 Astra),
     prompted by Daniel Kodsi, for stonean-finite-terminals
   date: '2026-12-03'
   writeup: stonean-finite-terminals
@@ -112,7 +112,7 @@ arguments:
   holds: [necessary-boolean-completeness-r, modal-well-ordering-r, necessary-barcan-r, necessary-truths-are-nd-necessary]
   fails: [pure-b-r, gallin-extensional-comprehension-r]
   choice: uses
-  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, adapting the argument of OpenAI Codex (GPT-6),
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, adapting the argument of OpenAI Codex (GPT-6.2 Astra),
     prompted by Daniel Kodsi, for stonean-finite-terminals
   date: '2026-12-03'
   writeup: stonean-finite-terminals
@@ -129,7 +129,7 @@ arguments:
   holds: [necessity-of-arithmetic, necessity-of-second-order-analysis, axiom-of-infinity-t]
   fails: [analytic-necessitism, necessary-potential-infinity-t, potential-infinity-e, infinity-e]
   choice: uses
-  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, adapting the argument of OpenAI Codex (GPT-6),
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, adapting the argument of OpenAI Codex (GPT-6.2 Astra),
     prompted by Daniel Kodsi, for stonean-finite-terminals
   date: '2026-12-03'
   writeup: stonean-finite-terminals

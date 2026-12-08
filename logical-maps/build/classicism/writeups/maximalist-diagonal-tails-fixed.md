@@ -1,6 +1,6 @@
 # Diagonal-tail core with absorbing entrances, evaluated at the fixed point
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Additional GPT-6 researchers independently checked the choice obstructions, componentwise semantics and representation of small Boolean algebras..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by Additional GPT-6 researchers independently checked the choice obstructions, componentwise semantics and representation of small Boolean algebras..</p>
 
 ## Package
 
@@ -22,24 +22,24 @@ The [[core-and-stages|core]] consists of Cantor space with the diagonal tail act
 
 The old projection is the identity on individuals and preserves the value of every name. Eligible individual assignments remain eligible at the old point. Any old possibility makes the new proposition nonbottom.
 
-*Write-up: [diagonal-tails-with-maximalist-exits](diagonal-tails-with-maximalist-exits.html). From the group *Diagonal-tail cores with absorbing entrances*, shared argument `diagonal-tails-with-maximalist-exits#signature-witnesses`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [diagonal-tails-with-maximalist-exits](diagonal-tails-with-maximalist-exits.html). From the group *Diagonal-tail cores with absorbing entrances*, shared argument `diagonal-tails-with-maximalist-exits#signature-witnesses`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Mathematical Possibilism, Strong Actuality.
 
 The ordinal benchmark is fixed by the group and bounded independently of the terminal algebra. Its members have uniform extensional core tables and finite Boolean-polynomial terminal tables. Testers control both tables for limits of rigid families. Any sufficiently large smooth algebra contains a large pointwise-fixed power-closed subset. Each remaining internally complete algebra is a factor on one coset of the universal product, and its interval graph is supported. The isolated core singleton is a true strong atom.
 
-*Write-up: [diagonal-tails-with-maximalist-exits](diagonal-tails-with-maximalist-exits.html). From the group *Diagonal-tail cores with absorbing entrances*, shared argument `diagonal-tails-with-maximalist-exits#small-algebra-intervals`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [diagonal-tails-with-maximalist-exits](diagonal-tails-with-maximalist-exits.html). From the group *Diagonal-tail cores with absorbing entrances*, shared argument `diagonal-tails-with-maximalist-exits#small-algebra-intervals`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails Relational Choice, Transversal Choice.
 
 Pair every Cantor clopen with its relative complement, setting the old and Boolean coordinates to bottom. A fresh bit flip interchanges the two halves of one pair and fixes its canonical input property. A supported current selector or transversal cannot distinguish its members.
 
-*Write-up: [diagonal-tails-with-maximalist-exits](diagonal-tails-with-maximalist-exits.html). From the group *Diagonal-tail cores with absorbing entrances*, shared argument `diagonal-tails-with-maximalist-exits#fixed-pair-selection`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [diagonal-tails-with-maximalist-exits](diagonal-tails-with-maximalist-exits.html). From the group *Diagonal-tail cores with absorbing entrances*, shared argument `diagonal-tails-with-maximalist-exits#fixed-pair-selection`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 
 ## Sources
 
-- **Kodsi and Codex, 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, supported diagonal-tail core with Maximalist and Boolean-valued exits.
+- **Kodsi and Codex, 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, supported diagonal-tail core with Maximalist and Boolean-valued exits.
 - **Astra via Dorr, 30 Oct** — GPT-6 Astra (OpenAI), prompted by Cian Dorr, on supported diagonal tail permutations, 30 October 2026.
 - **Dorr, Oct 2026** — Cian Dorr, signature-definable Maximalist point, October 2026.
 

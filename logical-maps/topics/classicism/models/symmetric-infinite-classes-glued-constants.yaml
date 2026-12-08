@@ -2,16 +2,16 @@ id: symmetric-infinite-classes-glued-constants
 name: Symmetric surjections of infinite classes with glued constants
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
   checked_by:
-  - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, two independent reviews of the coextension counterexample, 26 November 2026
+  - OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, two independent reviews of the coextension counterexample, 26 November 2026
   date: '2026-11-26'
   lean: none
 sources:
 - Cian Dorr's rich individual structure construction, 27 September 2026; the equivalence classes selected by Claude Opus 5.5 (Anthropic) in the symmetric-infinite-classes model.
 - GPT-6 Astra (OpenAI), symmetric surjection products with free-word gluing, 22 October 2026; independently checked and written up for the map by Claude Opus 5.5 (Anthropic).
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, combined the constructions and supplied the two-pin argument for infinite supports on 26 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, combined the constructions and supplied the two-pin argument for infinite supports on 26 November 2026.
 source_names:
 - Dorr 27 Sep
 - Symmetric surjection products
@@ -78,7 +78,7 @@ arguments:
   id: modal-comparison-on-permutation-units
   holds: [necessary-five-implies-nd-necessity]
   fails: [truth-implies-five-necessity]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: partial-embeddings-of-infinite-classes

@@ -146,7 +146,7 @@ Given $X$ pinned down by $N$, let $Y_{(k,s)}:=X_{(k,s)}$ if $k=1_K$ and $s$ is i
 
 Two pointwise supports for an actual extension have an intersection which still supports it, by extending permutations on spare blocks. Take the union of the images of the extension by all automorphisms agreeing with the coefficient on some support, using the identity monoid coordinate and the current target. Intersecting supports shows that each support pins this representative. Its assignment is equivariant and its current extension recovers the extension. The family of these representatives is thus an invariant actual extension selecting one entity per coextension class.
 
-*Write-up: [transversals-from-intersecting-supports](transversals-from-intersecting-supports.html). From the group *Symmetric ideally-full models*, shared argument `symmetric-ideally-full#kappa-canonical-transversal`. It requires that Every permutation of $U$ is a symmetry. Here: Every permutation of $U$ is a symmetry. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [transversals-from-intersecting-supports](transversals-from-intersecting-supports.html). From the group *Symmetric ideally-full models*, shared argument `symmetric-ideally-full#kappa-canonical-transversal`. It requires that Every permutation of $U$ is a symmetry. Here: Every permutation of $U$ is a symmetry. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Analytic Necessitism.
 

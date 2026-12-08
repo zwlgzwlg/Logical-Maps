@@ -2,15 +2,15 @@ id: coalesced-definable-root-unary-signature
 name: 'Signature-definable root with one individual name and infinitely many unary predicates'
 certificate:
   source_id: misc
-  produced_by: Cian Dorr with GPT-6 Astra and Claude Fable 5.2, prompted by Cian Dorr (signature-definable root), and OpenAI Codex (GPT-6), prompted by Daniel Kodsi (Rigid Power).
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  produced_by: Cian Dorr with GPT-6 Astra and Claude Fable 5.2, prompted by Cian Dorr (signature-definable root), and OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi (Rigid Power).
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   checked_by:
   - Independent OpenAI Codex (GPT-6) researchers, prompted by Daniel Kodsi, checked descriptor separation, finiteness and lifting of rigid subrelations for this signature.
   date: '2026-11-28'
   lean: none
 sources:
 - The construction and the infinite-signature Barcan argument in coalesced-definable-root-signature, by Cian Dorr with GPT-6 Astra and Claude Fable 5.2, prompted by Cian Dorr.
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, Rigid Power at the signature-definable root, independently reviewed November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, Rigid Power at the signature-definable root, independently reviewed November 2026.
 source_names:
 - Dorr, Astra and Fable
 - Codex via Kodsi, Nov 2026
@@ -53,7 +53,7 @@ arguments:
     Mathematical Possibilism for the same root.
 - id: rigid-power-from-finite-descriptors
   holds: [rigid-power-r]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-28'
   choice: uses
   writeup: coalesced-definable-root-unary-signature

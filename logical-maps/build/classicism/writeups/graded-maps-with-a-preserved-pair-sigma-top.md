@@ -1,6 +1,6 @@
 # Graded maps preserving an individual pair [Σ top]
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026; checked by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, two independent reviews of the construction and its local verdicts, 26 November 2026.</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026; checked by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, two independent reviews of the construction and its local verdicts, 26 November 2026.</p>
 
 ## Package
 
@@ -39,49 +39,49 @@ A variant of [[graded-maps-free-words-glued-constants]]: grade-zero maps preserv
 
 Give κ⁺ propositions distinct nonempty-word labels. On grade-zero empty-word arrows let each test whether its own private site stays fixed. For any alleged weakly inextensible coextension of their current family, move a private site outside its pin. Its extension still contains that whole proposition, while an admitted tester omits it there and necessarily accepts every old family member. Countable scalar intersections and full current coding with infinite individuals also exclude the revised-small Cantor regular-open algebra.
 
-*Write-up: [graded-maps-with-a-preserved-pair](graded-maps-with-a-preserved-pair.html). Address: `graded-maps-with-a-preserved-pair-sigma-top#inextensibility-with-moving-word-labels`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [graded-maps-with-a-preserved-pair](graded-maps-with-a-preserved-pair.html). Address: `graded-maps-with-a-preserved-pair-sigma-top#inextensibility-with-moving-word-labels`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails Tame Rigidity.
 
 Take the individual property with full grade-zero extensions and extension $B$ at every positive arrow. It is weakly persistent. A tester covering all its old members necessarily must contain every required target: change the image of one fresh input outside its pin and $B$. After a positive arrow its transport is the constant extension at $B$ property. The tester with extensions $g[B]$ covers both current members necessarily, but misses one at a collapse of $B$. Thus the transport fails weak inextensibility.
 
-*Write-up: [graded-maps-with-a-preserved-pair](graded-maps-with-a-preserved-pair.html). Address: `graded-maps-with-a-preserved-pair-sigma-top#tame-rigidity`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.*
+*Write-up: [graded-maps-with-a-preserved-pair](graded-maps-with-a-preserved-pair.html). Address: `graded-maps-with-a-preserved-pair-sigma-top#tame-rigidity`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.*
 
 ### Holds □Countable Boolean Completeness. Fails Boolean Completeness (type t).
 
 An admitted actual extension of standard numeral values bounds the numbers. Any countable family is externally countable, so the union of its pins supports its rowwise join. A family of grade-zero cylinders indexed by $\kappa^+$ distinct values on one fixed input can test a different fresh input in each fiber. A supremum would require a pin containing all these tested inputs.
 
-*Write-up: [graded-maps-with-a-preserved-pair](graded-maps-with-a-preserved-pair.html). Address: `graded-maps-with-a-preserved-pair-sigma-top#countable-completeness`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.*
+*Write-up: [graded-maps-with-a-preserved-pair](graded-maps-with-a-preserved-pair.html). Address: `graded-maps-with-a-preserved-pair-sigma-top#countable-completeness`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.*
 
 ### Fails BF (type t), BF.
 
 All positive arrows send every old individual into $B$ and every old proposition to a $B$-pinned proposition. A tester imposing the corresponding condition only at positive grades admits every old argument necessarily but omits a target.
 
-*Write-up: [graded-maps-with-a-preserved-pair](graded-maps-with-a-preserved-pair.html). Address: `graded-maps-with-a-preserved-pair-sigma-top#ordinary-barcan`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.*
+*Write-up: [graded-maps-with-a-preserved-pair](graded-maps-with-a-preserved-pair.html). Address: `graded-maps-with-a-preserved-pair-sigma-top#ordinary-barcan`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.*
 
 ### Holds □Atomlessness.
 
 A fresh input outside the pin and $B$ can be sent to either member of the pair at any grade. This splits a nonempty proposition at its witnessing grade and word.
 
-*Write-up: [graded-maps-with-a-preserved-pair](graded-maps-with-a-preserved-pair.html). Address: `graded-maps-with-a-preserved-pair-sigma-top#atomlessness`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.*
+*Write-up: [graded-maps-with-a-preserved-pair](graded-maps-with-a-preserved-pair.html). Address: `graded-maps-with-a-preserved-pair-sigma-top#atomlessness`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.*
 
 ### Holds □Axiom of Infinity (type e), □Axiom of Infinity (type t). Fails Analytic Necessitism, Second-Order Analytic Necessitism.
 
 The individual and proposition domains are infinite and their standard numeral cuts are admitted. The individual sort has room for a current ordinary real number structure, but a positive constant map can identify any two distinct individuals, precluding its rigid number sort with necessarily distinct members.
 
-*Write-up: [graded-maps-with-a-preserved-pair](graded-maps-with-a-preserved-pair.html). Address: `graded-maps-with-a-preserved-pair-sigma-top#infinite-domains`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.*
+*Write-up: [graded-maps-with-a-preserved-pair](graded-maps-with-a-preserved-pair.html). Address: `graded-maps-with-a-preserved-pair-sigma-top#infinite-domains`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.*
 
 ### Holds □Countable Boolean Completeness.
 
 The external set of standard numeral values at any base type is an admitted current inductive extension, with constant extensions and the empty pin. All current internal numbers therefore belong to this at most countable set. A countable family's nonempty, pairwise disjoint numerical fibers then show that it is externally at most countable. Its rowwise union is admitted by taking the union of a countable choice of pins (still of size at most $\kappa$, countable in the two-colour model, or below $\lambda$ for truncations), and it is the least upper bound, entailment being inclusion at each arrow. The argument holds at the sole object, so necessarily.
 
-*From the group *Pinned coefficients with free words*, shared argument `pinned-coefficients-with-free-words#countable-joins`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*From the group *Pinned coefficients with free words*, shared argument `pinned-coefficients-with-free-words#countable-joins`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds Modal Well-Ordering.
 
 Constant extensions of an external well-order of a type, with the empty pin, form a single relation that well-orders the type at every arrow.
 
-*From the group *Pinned coefficients with free words*, shared argument `pinned-coefficients-with-free-words#constant-extension-well-orders`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*From the group *Pinned coefficients with free words*, shared argument `pinned-coefficients-with-free-words#constant-extension-well-orders`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds No Pure Contingency.
 
@@ -110,7 +110,7 @@ Each constant of Σ denotes what the closed pure term $\top_\tau$ of its type de
 
 ## Sources
 
-- **Codex via Kodsi, 26 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026, preserving a pair at grade zero and sending all individuals into it at positive grades.
+- **Codex via Kodsi, 26 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026, preserving a pair at grade zero and sending all individuals into it at positive grades.
 - **Graded maps and free-word gluing** — The map's graded-maps-free-words-glued-constants and symmetric-surjection-products constructions for bounded pins and last-letter gluing.
 
 <p class='cert'>Record: <code>topics/classicism/models/graded-maps-with-a-preserved-pair.yaml</code></p>

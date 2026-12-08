@@ -28,7 +28,7 @@ references:
 # Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the group widened from Definition
 # E.2 to the general method of adding a root in front of old models, whose entities are an actual extension
 # with (possibly restricted) old values. It absorbed the groups isolated-entrances-to-existing-components
-# (three members, OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026) and
+# (three members, OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026) and
 # restricted-entrances (two members, GPT-6 Astra's entrance models, grouped 29 October 2026), whose
 # files were deleted, and the standalone models singleton-free-words-with-definable-exits,
 # separate-exits-for-pure-and-named-witnesses, split-returns-over-definable-exits and
@@ -68,7 +68,7 @@ about: >-
 # Dorr's Appendix E, then the fullest roots over chosen components, the finitely pinned interpretation
 # and substitution roots, and the definable roots. descriptor-entrance-to-two-returns,
 # four-proposition-entrance-to-paired-stages and coalesced-analytic-agreement-disagreeing-arithmetic
-# (OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26–27 November 2026) joined on the same day.
+# (OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26–27 November 2026) joined on the same day.
 # Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the single-entrance roots follow
 # the fullest roots over chosen components, then the roots with restricted entrances into one model;
 # the free-word roots over definable entrances follow coalesced-definable-root, from which they are
@@ -873,7 +873,7 @@ arguments:
   when: {component: [finite-s5-ultraproduct, countable-s5-ultraproduct, choiceless-s5]}
   holds: [necessary-weakly-rigid-power-r]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: isolated-entrances-to-existing-components
   text: >-
@@ -886,7 +886,7 @@ arguments:
 - id: isolated-root
   when: {root-arrows: single-entrance}
   holds: [strong-actuality, well-ordering-r, truths-are-nd-necessary, inextensible-comprehension-r]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: isolated-entrances-to-existing-components
@@ -898,7 +898,7 @@ arguments:
   when: {sigma: operator-name}
   holds: [independence-signature-r]
   fails: [possibly-witnessed-possibility-r]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: isolated-entrances-to-existing-components
@@ -908,7 +908,7 @@ arguments:
   when: {component: truncated-pairs}
   holds: [forcing-possibilism, modalized-relational-choice-r, necessary-atomicity-t, necessary-axiom-of-infinity-t, necessary-truth-implies-five-necessity, necessary-well-ordering-r]
   fails: [necessary-boolean-completeness-t, necessary-five-implies-two-hat-necessity]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: isolated-entrances-to-existing-components
@@ -918,7 +918,7 @@ arguments:
   when: {component: partial-injections}
   holds: [necessary-atomicity-r, necessary-axiom-of-infinity-e, necessary-axiom-of-infinity-t]
   fails: [necessary-boolean-completeness-t, necessary-countable-boolean-completeness-r, necessary-relational-choice-r, necessary-transversal-r]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: isolated-entrances-to-existing-components
@@ -928,7 +928,7 @@ arguments:
   when: {component: partial-class-isomorphisms}
   holds: [forcing-possibilism, necessary-barcan-r, necessary-inextensible-comprehension-r, necessary-truths-are-nd-necessary]
   fails: [necessary-relational-choice-r, necessary-transversal-r]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: isolated-entrances-to-existing-components
@@ -938,7 +938,7 @@ arguments:
   when: {component: finite-s5-ultraproduct}
   holds: [arithmetic-necessitism, axiom-of-infinity-e, axiom-of-infinity-t, modalized-relational-choice-r, necessary-barcan-r, necessary-self-atoms-are-strong-atoms-t, necessary-strong-atomicity-t, necessity-of-second-order-analysis]
   fails: [analytic-necessitism, necessary-potential-infinity-e, necessary-potential-infinity-t, necessary-truth-implies-five-necessity]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: isolated-entrances-to-existing-components
@@ -948,7 +948,7 @@ arguments:
   when: {component: countable-s5-ultraproduct}
   holds: [axiom-of-infinity-e, modalized-relational-choice-r, necessary-axiom-of-infinity-t, necessary-barcan-r, necessary-self-atoms-are-strong-atoms-t, necessary-strong-atomicity-t]
   fails: [necessary-potential-infinity-e, necessary-truth-implies-five-necessity]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: isolated-entrances-to-existing-components
@@ -958,7 +958,7 @@ arguments:
   when: {component: choiceless-s5}
   holds: [necessary-axiom-of-infinity-t, necessary-barcan-r, necessary-self-atoms-are-strong-atoms-t, necessary-strong-atomicity-t]
   fails: [necessary-intensional-choice-r, necessary-potential-infinity-e, necessary-relational-choice-r, necessary-truth-implies-five-necessity]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: isolated-entrances-to-existing-components
@@ -968,7 +968,7 @@ arguments:
   when: {component: integer-pairs-catalogue}
   holds: [forcing-possibilism, necessary-barcan-r, necessary-inextensible-comprehension-r, necessary-transversal-r, necessary-truth-implies-five-necessity]
   fails: [necessary-five-implies-two-hat-necessity, necessary-relational-choice-r, self-atoms-are-atoms-t]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: isolated-entrances-to-existing-components
@@ -978,7 +978,7 @@ arguments:
   when: {component: qualitative-links-catalogue}
   holds: [forcing-possibilism, necessary-barcan-r, necessary-strong-actuality, necessary-truths-are-nd-necessary]
   fails: [atomicity-r, necessary-intensional-choice-r, necessary-relational-choice-r, necessary-rigid-power-r, necessary-tame-rigidity-r]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: isolated-entrances-to-existing-components
@@ -988,7 +988,7 @@ arguments:
   when: {component: three-point-catalogue}
   holds: [forcing-possibilism, necessary-barcan-t, necessary-strong-actuality, necessary-truths-are-nd-necessary, necessary-well-ordering-r]
   fails: [atomicity-t, atoms-are-self-atoms-r, necessary-potential-infinity-e, necessary-potential-infinity-t]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: isolated-entrances-to-existing-components
@@ -1000,7 +1000,7 @@ arguments:
   when: {component: integer-pairs}
   holds: [strong-actuality, truths-are-nd-necessary, necessary-barcan-r, necessary-truth-implies-five-necessity, necessary-axiom-of-infinity-e, well-ordering-r, inextensible-comprehension-r]
   fails: [necessary-actuality, necessary-five-implies-two-hat-necessity, necessary-two-hat-implies-nd-necessity]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: isolated-entrances-and-modal-necessities
@@ -1017,7 +1017,7 @@ arguments:
   when: {component: integer-pairs}
   fails: [forcing-possibilism]
   choice: free
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: finite-scalar-atoms-exclude-mathematical-possibilism
   text: >-
@@ -1028,7 +1028,7 @@ arguments:
   when: {component: integer-pairs}
   holds: [necessary-countable-boolean-completeness-r]
   fails: [boolean-completeness-t]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: scalar-joins-before-symmetric-paired-stages
@@ -1040,7 +1040,7 @@ arguments:
   when: {component: truncation-words}
   holds: [strong-actuality, necessary-atomicity-r, necessary-truths-are-nd-necessary]
   fails: [necessary-actuality]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: free
   writeup: isolated-entrances-and-modal-necessities
@@ -1055,7 +1055,7 @@ arguments:
   when: {component: truncation-words}
   holds: [necessary-countable-boolean-completeness-r, forcing-possibilism, modal-well-ordering-r, inextensible-comprehension-r]
   fails: [boolean-completeness-t]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: isolated-entrances-and-modal-necessities
@@ -1071,7 +1071,7 @@ arguments:
   when: {component: truncation-words}
   holds: [necessary-tame-rigidity-r, necessary-weakly-rigid-power-r, necessary-rigid-power-r]
   fails: [rigid-comprehension-r]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: free
   writeup: isolated-entrances-and-modal-necessities

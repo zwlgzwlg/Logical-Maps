@@ -1,6 +1,6 @@
 # Isolated entrance to truncated paired stages
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by An independent GPT-6 researcher checked both directions of the atom transfer and the Barcan and comprehension arguments..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by An independent GPT-6 researcher checked both directions of the atom transfer and the Barcan and comprehension arguments..</p>
 
 ## Package
 
@@ -39,26 +39,26 @@ A root relation has an arbitrary actual extension and one freely chosen whole va
 
 The identity-only truth is a true strong atom and guards the ND-necessity of each present truth. Every current well-order is available. A relation with all exit values bottom is inextensible.
 
-*Write-up: [isolated-entrances-to-existing-components](isolated-entrances-to-existing-components.html). From the group *Coalesced sums*, shared argument `coalesced-sums#isolated-root`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [isolated-entrances-to-existing-components](isolated-entrances-to-existing-components.html). From the group *Coalesced sums*, shared argument `coalesced-sums#isolated-root`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Independence (signature Σ). Fails Possibly Witnessed Possibility.
 
 The new name is independent and is never top, while the pure matrix asking for top has a witness.
 
-*Write-up: [isolated-entrances-to-existing-components](isolated-entrances-to-existing-components.html). From the group *Coalesced sums*, shared argument `coalesced-sums#isolated-root-operator-name`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [isolated-entrances-to-existing-components](isolated-entrances-to-existing-components.html). From the group *Coalesced sums*, shared argument `coalesced-sums#isolated-root-operator-name`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Mathematical Possibilism, Modalized Relational Choice, □Atomicity (type t), □Axiom of Infinity (type t), □Truths are 5-necessary, □Well-Ordering. Fails □Boolean Completeness (type t), □5-necessities are two-hat necessary.
 
 The old cone has necessary Atomicity and witnesses a failure of the comparison of 5-necessity with two-hat necessity. The singleton individuals and infinitely many old scalar atoms give the finite-interval proof of Mathematical Possibilism.
 
-*Write-up: [isolated-entrances-to-existing-components](isolated-entrances-to-existing-components.html). From the group *Coalesced sums*, shared argument `coalesced-sums#truncated-pairs-component`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [isolated-entrances-to-existing-components](isolated-entrances-to-existing-components.html). From the group *Coalesced sums*, shared argument `coalesced-sums#truncated-pairs-component`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 
 ## Sources
 
 - **Original component records** — The original component constructions, linked with each setting.
 - **Coalesced sums and Stone catalogue** — The isolated entrance, coalesced models of Bacon and Dorr, and the Stone-terminal catalogue.
-- **Codex via Kodsi 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, combined source and local transfers, 27 November 2026.
+- **Codex via Kodsi 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, combined source and local transfers, 27 November 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/isolated-entrance-to-truncated-pairs.yaml</code></p>
 

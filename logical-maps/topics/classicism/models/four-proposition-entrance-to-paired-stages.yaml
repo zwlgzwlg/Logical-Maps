@@ -2,14 +2,14 @@ id: four-proposition-entrance-to-paired-stages
 name: Closed-term entrance to the paired integer stages
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
   checked_by:
   - Two other OpenAI Codex (GPT-6) agents, prompted by Daniel Kodsi, independently checked the descriptor domain, homogeneity and modal verdicts, 26 November 2026.
   date: '2026-11-26'
   lean: stated
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, descriptor-restricted entrance to the homogeneous paired stages, 26 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, descriptor-restricted entrance to the homogeneous paired stages, 26 November 2026.
 - Cian Dorr's coalesced definable root construction and paired-individuals separation form the basis for the two parts of this model.
 source_names:
 - Kodsi and Codex, 26 Nov

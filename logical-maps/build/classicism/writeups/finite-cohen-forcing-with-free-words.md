@@ -1,6 +1,6 @@
 # Homogeneous forcing with free words: finite partial functions from ω to 2
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; checked by Two further GPT-6 researchers independently checked the forced profiles, signature witnesses and rigid direct images..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026; checked by Two further GPT-6 researchers independently checked the forced profiles, signature witnesses and rigid direct images..</p>
 
 ## Package
 
@@ -31,13 +31,13 @@ The finite-condition version of [[closed-cohen-forcing-with-free-words]].
 
 Homogeneity and absorption of finite products preserve pure truth. Disjoint word cylinders realize the named witnesses. Direct images of actual extensions give rigid representatives, pointwise unions give joins, and forcing names lift whole profiles through each entrance. Each word admits a name for a well-order. The identity-only scalar is a true strong atom.
 
-*Write-up: [homogeneous-forcing-with-free-words](homogeneous-forcing-with-free-words.html). From the group *Homogeneous forcing with free words*, shared argument `homogeneous-forcing-with-free-words#signature-and-rigid-relations`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [homogeneous-forcing-with-free-words](homogeneous-forcing-with-free-words.html). From the group *Homogeneous forcing with free words*, shared argument `homogeneous-forcing-with-free-words#signature-and-rigid-relations`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails Rigid Power, Weakly Rigid Power, Infinity Schema (type e).
 
 A new subset of separated labels also gives a rigid subrelation outside the exact image of the old family of all rigid subrelations. The individual carrier always has one member.
 
-*Write-up: [homogeneous-forcing-with-free-words](homogeneous-forcing-with-free-words.html). From the group *Homogeneous forcing with free words*, shared argument `homogeneous-forcing-with-free-words#rigid-power-and-singleton`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [homogeneous-forcing-with-free-words](homogeneous-forcing-with-free-words.html). From the group *Homogeneous forcing with free words*, shared argument `homogeneous-forcing-with-free-words#rigid-power-and-singleton`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 *Revised 2026-12-01 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr:* The common last two sentences of the members' arguments continuum-and-power, with the verdicts they support; the rest of each is closed-continuum or finite-continuum.
 
@@ -45,14 +45,14 @@ A new subset of separated labels also gives a rigid subrelation outside the exac
 
 The canonical arithmetic instance follows from [[necessary-rigid-comprehension-implies-arithmetic-necessitism]]. At the next generic site the new real defines a subset of the transported numbers absent from every old real. All rigid carrier and membership extensions are exact images, so no proposed rigid continuum is necessarily real.
 
-*Write-up: [homogeneous-forcing-with-free-words](homogeneous-forcing-with-free-words.html). From the group *Homogeneous forcing with free words*, shared argument `homogeneous-forcing-with-free-words#finite-continuum`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [homogeneous-forcing-with-free-words](homogeneous-forcing-with-free-words.html). From the group *Homogeneous forcing with free words*, shared argument `homogeneous-forcing-with-free-words#finite-continuum`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 *Revised 2026-12-01 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr:* The first part of finite-cohen-forcing-with-free-words's argument continuum-and-power.
 
 
 ## Sources
 
-- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, homogeneous forcing with free words, 27 November 2026.
+- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, homogeneous forcing with free words, 27 November 2026.
 - **Continuum Contingency** — Neil Barton and Zachary Goodsell, Continuum Contingency, sections 5.8 and 5.9.
 
 <p class='cert'>Record: <code>topics/classicism/models/finite-cohen-forcing-with-free-words.yaml</code></p>

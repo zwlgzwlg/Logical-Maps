@@ -133,7 +133,7 @@ The numeral $\operatorname{Suc}_e\operatorname{Suc}_e\mathbf{0}_e$, a finite car
 
 In a closed sentence of the signature replace every constant of type $\tau$ by the closed pure term $\top_\tau$. Its denotation at every arrow is the denotation of the resulting pure sentence. The pure B instance for the replacement gives the signature B instance for the original sentence.
 
-*General argument `arguments/sigma-top-pure-b`. It requires that Every constant of Σ is relational, and each denotes the top element of its type. Here: This is the interpretation. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*General argument `arguments/sigma-top-pure-b`. It requires that Every constant of Σ is relational, and each denotes the top element of its type. Here: This is the interpretation. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Fails Witnessed Possibility, Separated Structure, Independence (signature Σ), Maximalism (signature Σ).
 

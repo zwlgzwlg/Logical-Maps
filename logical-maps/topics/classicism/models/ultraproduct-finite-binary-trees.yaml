@@ -2,14 +2,14 @@ id: ultraproduct-finite-binary-trees
 name: 'Henkin ultraproduct of finite binary trees with named witnesses'
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
   checked_by:
   - Two other OpenAI Codex (GPT-6) agents, prompted by Daniel Kodsi, independently reviewed the finite-fragment construction and its infinity verdicts, 26 November 2026.
   date: '2026-11-26'
   lean: none
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, finite binary subtrees realizing the signature witnesses under a Henkin ultraproduct, 26 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, finite binary subtrees realizing the signature witnesses under a Henkin ultraproduct, 26 November 2026.
 - The map's ultraproduct-finite-full-s5 model supplies the earlier Henkin ultraproduct separation of the Infinity Schema from the Axiom of Infinity.
 source_names:
 - Kodsi and Codex, 26 Nov
@@ -113,7 +113,7 @@ arguments:
     entire proposition domain. This gives a fixed type-$tt$ failure in every factor.
 - id: finite-peano-carriers
   holds: [second-order-analytic-necessitism]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by two other GPT-6 agents
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by two other GPT-6 agents
   date: '2026-11-27'
   choice: free
   writeup: ultraproduct-finite-binary-trees
@@ -125,7 +125,7 @@ arguments:
 - id: singleton-guards-and-leaf-pairs
   holds: [necessary-truths-are-nd-necessary]
   fails: [self-atoms-are-atoms-t, pure-b-r]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by two other GPT-6 agents
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by two other GPT-6 agents
   date: '2026-11-27'
   choice: free
   writeup: ultraproduct-finite-binary-trees

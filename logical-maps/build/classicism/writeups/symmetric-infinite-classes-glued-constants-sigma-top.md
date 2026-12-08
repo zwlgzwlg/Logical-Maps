@@ -1,6 +1,6 @@
 # Symmetric surjections of infinite classes with glued constants [Σ top]
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026; checked by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, two independent reviews of the coextension counterexample, 26 November 2026.</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026; checked by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, two independent reviews of the coextension counterexample, 26 November 2026.</p>
 
 ## Package
 
@@ -56,43 +56,43 @@ Interpretation of Σ, fixed for this record: every constant of Σ is relational,
 
 Quantifying over the entire subgroup of permutation units gives an admitted S5 operator. The guard requiring a live injective restriction to the pin, the empty word and, when present, a sufficiently high tag ensures agreement on the pin with a permutation. This makes every 5-necessity ND-necessary. An invertible change of the class pattern of two outputs refutes 5-necessity of their original pattern.
 
-*Write-up: [partial-embeddings-of-infinite-classes](partial-embeddings-of-infinite-classes.html). Address: `symmetric-infinite-classes-glued-constants-sigma-top#modal-comparison-on-permutation-units`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [partial-embeddings-of-infinite-classes](partial-embeddings-of-infinite-classes.html). Address: `symmetric-infinite-classes-glued-constants-sigma-top#modal-comparison-on-permutation-units`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails Transversal.
 
 A classifier with pin $P$ would uniquely select a property $Y$ with actual extension a class $C$ disjoint from $P$. Every automorphism fixing $P$ and preserving $C$ fixes $Y$. Use within-class transpositions to move a pin $T$ of $Y$ off itself outside $P$. The two pins intersect in another pin, since compatible small partial maps combine and extend to surjections. Thus $P$ pins $Y$, while a class swap fixing $P$ moves $C$.
 
-*Write-up: [symmetric-infinite-classes-glued-constants](symmetric-infinite-classes-glued-constants.html). Address: `symmetric-infinite-classes-glued-constants-sigma-top#transversal`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.*
+*Write-up: [symmetric-infinite-classes-glued-constants](symmetric-infinite-classes-glued-constants.html). Address: `symmetric-infinite-classes-glued-constants-sigma-top#transversal`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.*
 
 ### Holds □BF.
 
 Each surjection lifts every target pin by distinct preimages. Word transport is onto by extending any profile on its suffix and using empty extensions elsewhere.
 
-*Write-up: [symmetric-infinite-classes-glued-constants](symmetric-infinite-classes-glued-constants.html). Address: `symmetric-infinite-classes-glued-constants-sigma-top#ordinary-barcan`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.*
+*Write-up: [symmetric-infinite-classes-glued-constants](symmetric-infinite-classes-glued-constants.html). Address: `symmetric-infinite-classes-glued-constants-sigma-top#ordinary-barcan`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.*
 
 ### Holds □Boolean Completeness.
 
 The union of family members over arrows of the same word agreeing on the family pin is its join. To compare with any upper bound, within-class permutations fixing the family pin move a member's remaining pin off the upper bound's pin.
 
-*Write-up: [symmetric-infinite-classes-glued-constants](symmetric-infinite-classes-glued-constants.html). Address: `symmetric-infinite-classes-glued-constants-sigma-top#boolean-completeness-within-classes`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.*
+*Write-up: [symmetric-infinite-classes-glued-constants](symmetric-infinite-classes-glued-constants.html). Address: `symmetric-infinite-classes-glued-constants-sigma-top#boolean-completeness-within-classes`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.*
 
 ### Holds □Tame Rigidity, □Rigid Power, □Weakly Rigid Power.
 
 The exact-image and power lifting arguments of symmetric-surjection-products §§6–7 use arbitrary surjections as arrows. Their union-of-images hulls are symmetric for the class-automorphism group. Every weakly rigid relation is its direct-image profile and every future rigid subrelation can be lifted at an arrow agreeing on the tester's pin.
 
-*Write-up: [symmetric-infinite-classes-glued-constants](symmetric-infinite-classes-glued-constants.html). Address: `symmetric-infinite-classes-glued-constants-sigma-top#rigid-powers`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.*
+*Write-up: [symmetric-infinite-classes-glued-constants](symmetric-infinite-classes-glued-constants.html). Address: `symmetric-infinite-classes-glued-constants-sigma-top#rigid-powers`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.*
 
 ### Holds □Atomlessness, □Axiom of Infinity (type e), □Axiom of Infinity (type t).
 
 Split any nonempty support cylinder by whether two fresh individuals are identified. The invariant empty-pinned predicate of standard numerals bounds all internal numbers. Both individual and proposition domains are infinite.
 
-*Write-up: [symmetric-infinite-classes-glued-constants](symmetric-infinite-classes-glued-constants.html). Address: `symmetric-infinite-classes-glued-constants-sigma-top#atomless-infinite`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.*
+*Write-up: [symmetric-infinite-classes-glued-constants](symmetric-infinite-classes-glued-constants.html). Address: `symmetric-infinite-classes-glued-constants-sigma-top#atomless-infinite`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.*
 
 ### Fails Relational Choice, Intensional Choice.
 
 A within-class transposition away from a selector's pin exchanges the two possible answers on a two-member individual property. For Intensional Choice, a surjection collapsing the pin and a parameter $a$ to one point leaves no invariant singleton subrow of the transported property of differing from $a$.
 
-*Write-up: [symmetric-infinite-classes-glued-constants](symmetric-infinite-classes-glued-constants.html). Address: `symmetric-infinite-classes-glued-constants-sigma-top#choices`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.*
+*Write-up: [symmetric-infinite-classes-glued-constants](symmetric-infinite-classes-glued-constants.html). Address: `symmetric-infinite-classes-glued-constants-sigma-top#choices`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.*
 
 ### Holds Atomlessness.
 
@@ -229,7 +229,7 @@ The type-e failure concerns representatives for coextension classes of propertie
 
 - **Dorr 27 Sep** — Cian Dorr's rich individual structure construction, 27 September 2026; the equivalence classes selected by Claude Opus 5.5 (Anthropic) in the symmetric-infinite-classes model.
 - **Symmetric surjection products** — GPT-6 Astra (OpenAI), symmetric surjection products with free-word gluing, 22 October 2026; independently checked and written up for the map by Claude Opus 5.5 (Anthropic).
-- **Codex via Kodsi, 26 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, combined the constructions and supplied the two-pin argument for infinite supports on 26 November 2026.
+- **Codex via Kodsi, 26 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, combined the constructions and supplied the two-pin argument for infinite supports on 26 November 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/symmetric-infinite-classes-glued-constants.yaml</code></p>
 

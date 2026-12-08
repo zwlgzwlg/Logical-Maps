@@ -2,8 +2,8 @@ id: stone-terminal-bounded-catalogue
 name: Stone terminals over the bounded Boolean algebra catalogue
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   checked_by:
   - Two independent OpenAI Codex (GPT-6) agents reviewed the ordinal guard, order graph and signature scope.
   date: '2026-11-27'
@@ -11,7 +11,7 @@ certificate:
   lean_ref: Classicism.Meta.Coalesced.StoneFan.CatalogueModel.certificate
   lean_scope: own
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, bounded catalogue construction and native Lean proof, 27 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, bounded catalogue construction and native Lean proof, 27 November 2026.
 - Andrew Bacon's revised Mathematical Possibilism and the PR 28 finite-power cardinal formulation.
 source_names:
 - Kodsi and Codex, 27 Nov

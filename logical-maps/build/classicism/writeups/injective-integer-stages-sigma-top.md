@@ -1,6 +1,6 @@
 # Integer stages with injective old-and-new coordinates [Σ top]
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; checked by Two independent OpenAI Codex (GPT-6) reviews of the joins, strong atoms, gluing and comprehension counterexamples, 27 November 2026.</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026; checked by Two independent OpenAI Codex (GPT-6) reviews of the joins, strong atoms, gluing and comprehension counterexamples, 27 November 2026.</p>
 
 ## Package
 
@@ -41,49 +41,49 @@ The objects are [[core-and-stages|stages]] indexed by the integers. Here $\kappa
 
 Simultaneous translation of stages and coordinate labels identifies the pure structures at every point. All the listed verdicts concern pure formulas on their unchanged domains and arrow actions. In particular the onto-range representatives still lift rigid subrelations, while admitting one new marker refutes inextensibility and Tame Rigidity.
 
-*Address: `injective-integer-stages-sigma-top#pure-reduct`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Address: `injective-integer-stages-sigma-top#pure-reduct`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □Strong Actuality, □Boolean Completeness.
 
 All countably many source markers fit into one pin. Each arrow kind, word and target is a scalar atom; the kind preserving every current marker becomes one return kind or bottom. For each kind choose a representative bijective onto each local permitted range. Conjugating symmetries along it preserves the source markers, so unions of representative extensions of any current family have one common pin and give its least upper bound.
 
-*Write-up: [injective-integer-stages](injective-integer-stages.html). Address: `injective-integer-stages-sigma-top#modal-and-boolean`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [injective-integer-stages](injective-integer-stages.html). Address: `injective-integer-stages-sigma-top#modal-and-boolean`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Fails Inextensible Comprehension, Tame Rigidity, BF (type t), Relational Choice.
 
 At the coordinate about to gain a marker, ordinary individuals form a weakly rigid predicate. Any possible ordinary member can be realized without changing a tester's pin. At the next stage the new point is missing. On a return its image lies in the extension, breaking weak inextensibility there. The same return defeats every inextensible coextension of the original coordinate. Roots cannot lift the proposition testing preservation of that new marker. A fresh transposition prevents selection from pairs of individuals.
 
-*Write-up: [injective-integer-stages](injective-integer-stages.html). Address: `injective-integer-stages-sigma-top#comprehension-and-tameness`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [injective-integer-stages](injective-integer-stages.html). Address: `injective-integer-stages-sigma-top#comprehension-and-tameness`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Holds □Axiom of Infinity (type e), □Axiom of Infinity (type t), Arithmetic Necessitism, Necessity of Arithmetic.
 
 The standard numeral denotations give an admitted inductive extension at each target and type. Each stage has infinite individual and proposition carriers. At Peano types the arithmetic is standard, with exactly the images of the same necessarily distinct numerals under the necessary Peano guard.
 
-*Write-up: [injective-integer-stages](injective-integer-stages.html). Address: `injective-integer-stages-sigma-top#arithmetic`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [injective-integer-stages](injective-integer-stages.html). Address: `injective-integer-stages-sigma-top#arithmetic`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Holds □Atomicity, □Transversal, □Intensional Choice.
 
 Each positive extension can be restricted to one orbit of a tuple and its marked source preimages, an atom by interpolation on joint pins. Supports of a current tuple set are closed under intersection, giving an equivariant representative for every coextension class. For a necessarily occupied profile, choose one target tuple per arrow kind. Additional source probes carry its ordinary support to every arrow of that kind. The number of kinds and the resulting common pin are at most the chosen support bound.
 
-*Write-up: [injective-integer-stages](injective-integer-stages.html). Address: `injective-integer-stages-sigma-top#atomicity-and-selections`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [injective-integer-stages](injective-integer-stages.html). Address: `injective-integer-stages-sigma-top#atomicity-and-selections`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Holds □Rigid Power.
 
 At an arrow bijective onto the ranges permitted by its kind, every weakly rigid relation has as its extension the direct image of its actual extension. A symmetry-supported subset of the actual extension of a fully rigid relation again gives a fully rigid relation when defined by these extensions. For two successive representatives, their composite differs from an onto-range representative on the left by an injection of the ordinary pools fixing the combined parameter pin and all target markers. This injection acts by local interpolation with symmetries. Full rigidity makes it surjective on the larger representative extension, whence it is also surjective on the supported subset. A future rigid subrelation therefore lifts by taking its inverse image within the current bound at a representative. The proof applies at every stage.
 
-*Write-up: [injective-integer-stage-rigid-power](injective-integer-stage-rigid-power.html). Address: `injective-integer-stages-sigma-top#rigid-power`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [injective-integer-stage-rigid-power](injective-integer-stage-rigid-power.html). Address: `injective-integer-stages-sigma-top#rigid-power`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Fails Mathematical Possibilism.
 
 Every scalar is a union of injection kinds, invariant under source symmetries. Word events provide real codes; arbitrary current graphs on these and the pure ordinal thresholds are admitted. The resulting small complete atomless algebra cannot occur in an atomic scalar interval.
 
-*Write-up: [countable-bases-and-mathematical-possibilism](countable-bases-and-mathematical-possibilism.html). Address: `injective-integer-stages-sigma-top#ordinal-benchmark-and-scalar-intervals`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [countable-bases-and-mathematical-possibilism](countable-bases-and-mathematical-possibilism.html). Address: `injective-integer-stages-sigma-top#ordinal-benchmark-and-scalar-intervals`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails Mathematical Possibilism.
 
 The word events and pure ordinal thresholds are invariant under every stage symmetry, admitting all the current comparisons for the small Cantor algebra. Every scalar is a union of injection kinds, so its nonzero interval contains an atom.
 
-*Write-up: [countable-bases-and-mathematical-possibilism](countable-bases-and-mathematical-possibilism.html). Address: `injective-integer-stages-sigma-top#ordinal-benchmark-and-scalar-intervals-top`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [countable-bases-and-mathematical-possibilism](countable-bases-and-mathematical-possibilism.html). Address: `injective-integer-stages-sigma-top#ordinal-benchmark-and-scalar-intervals-top`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds No Contingency (signature Σ), B for sentences of Σ.
 
@@ -106,7 +106,7 @@ Let $c\in\Sigma$ have relational type $\tau$, so $c=\top_\tau$ necessarily. Witn
 
 - **Dorr and Claude, 6 Oct** — Claude Fable 5.1 at Cian Dorr's direction, the old-and-new individuals model, 6 October 2026, with the corrected inextensibility argument by Claude Opus 5.5.
 - **Integer stages and marked individuals** — Integer-stage translation and free-word gluing in the integer-stages-paired-individuals-glued-constants construction; single-new-individual joins in the upper-point model.
-- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026, the stagewise injection product and its joint verdicts.
+- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026, the stagewise injection product and its joint verdicts.
 
 <p class='cert'>Record: <code>topics/classicism/models/injective-integer-stages.yaml</code></p>
 

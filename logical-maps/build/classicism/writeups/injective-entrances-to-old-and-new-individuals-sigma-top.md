@@ -1,6 +1,6 @@
 # Injective entrances to old and new individuals [Σ top]
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026; checked by Independently reviewed by two further OpenAI Codex (GPT-6) agents, 26 November 2026.</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026; checked by Independently reviewed by two further OpenAI Codex (GPT-6) agents, 26 November 2026.</p>
 
 ## Package
 
@@ -51,55 +51,55 @@ Interpretation of Σ, fixed for this record: every constant of Σ is relational,
 
 At any occupied upper extension, modify the entrance off its finite pin to cover the tuple's finite support and the unique new individual if the target has one. The orbit of that tuple with those preimages marked is an atom. At an unmarked target, finite partial bijections extend to permutations there; at the marked target, the marked preimage forces every further occupied extension to occur along a permutation. Its transports are atoms or bottom. At the upper objects the same finite marking within each arrow class gives ordinary atoms below all nonzero relations.
 
-*Write-up: [injective-entrances-to-old-and-new-individuals](injective-entrances-to-old-and-new-individuals.html). Address: `injective-entrances-to-old-and-new-individuals-sigma-top#strong-atoms`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.*
+*Write-up: [injective-entrances-to-old-and-new-individuals](injective-entrances-to-old-and-new-individuals.html). Address: `injective-entrances-to-old-and-new-individuals-sigma-top#strong-atoms`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.*
 
 ### Fails □Inextensible Comprehension.
 
 At $E$, a coextension of the universal property has full extensions at every injection into $E$, by finite approximation with permutations. Weak inextensibility forces its extension at the old inclusion into $O$ to omit $*$. All these members remain different from $*$ by injectivity, but after returning to $E$ the extension contains the image of $*$. This contradicts inextensibility at the inclusion.
 
-*Write-up: [injective-entrances-to-old-and-new-individuals](injective-entrances-to-old-and-new-individuals.html). Address: `injective-entrances-to-old-and-new-individuals-sigma-top#inextensibility`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.*
+*Write-up: [injective-entrances-to-old-and-new-individuals](injective-entrances-to-old-and-new-individuals.html). Address: `injective-entrances-to-old-and-new-individuals-sigma-top#inextensibility`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.*
 
 ### Holds BF. Fails □BF (type t).
 
 A bijective entrance agreeing on the tester's pin lifts any target value by extending its extensions along the matching finite restrictions. At $E$ all old propositions identify the two kinds of endomorphism after entering $O$, while a target proposition distinguishes them. A root of this upper model therefore fails propositional BF.
 
-*Write-up: [injective-entrances-to-old-and-new-individuals](injective-entrances-to-old-and-new-individuals.html). Address: `injective-entrances-to-old-and-new-individuals-sigma-top#barcan`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.*
+*Write-up: [injective-entrances-to-old-and-new-individuals](injective-entrances-to-old-and-new-individuals.html). Address: `injective-entrances-to-old-and-new-individuals-sigma-top#barcan`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.*
 
 ### Fails Countable Boolean Completeness, Boolean Completeness (type t).
 
 For each old root individual the proposition that its image is the new point is admitted. The even-indexed family is countable. A join would separate fresh even and odd marked preimages, which no finite pin can do.
 
-*Write-up: [injective-entrances-to-old-and-new-individuals](injective-entrances-to-old-and-new-individuals.html). Address: `injective-entrances-to-old-and-new-individuals-sigma-top#countable-completeness`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.*
+*Write-up: [injective-entrances-to-old-and-new-individuals](injective-entrances-to-old-and-new-individuals.html). Address: `injective-entrances-to-old-and-new-individuals-sigma-top#countable-completeness`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.*
 
 ### Holds Well-Ordering, □Intensional Choice. Fails Modalized Relational Choice, □Relational Choice.
 
 Free actual extensions admit well-orders and hence choices at the root. For Intensional Choice take one witness per orbit of the finite pin's images. A common finite list of additional source points supplies enough unmarked images to fix the support of the chosen witnesses. This gives an equivariant unique choice at every arrow. At the upper unmarked object, swapping two individuals outside a selector's finite pin prevents any choice of an element from each two-element individual property, even for a necessarily serial relation.
 
-*Write-up: [injective-entrances-to-old-and-new-individuals](injective-entrances-to-old-and-new-individuals.html). Address: `injective-entrances-to-old-and-new-individuals-sigma-top#choice`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.*
+*Write-up: [injective-entrances-to-old-and-new-individuals](injective-entrances-to-old-and-new-individuals.html). Address: `injective-entrances-to-old-and-new-individuals-sigma-top#choice`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.*
 
 ### Holds Arithmetic Necessitism, Necessity of Arithmetic, Necessity of Second-Order Analysis, □Axiom of Infinity (type e), Axiom of Infinity (type t). Fails Analytic Necessitism, □Potential Infinity (type t).
 
 At upper points every present subset fixed by the stabilizer of a finite support is admitted. Thus the standard numeral cut is admitted. The structure data of any real structure admit all external subsets and relations of its numbers and reals, which are pointwise fixed by its stabilizer. The root supports a real structure on its continuum many individual properties; the upper unmarked object has only countably many individual properties and has no such structure. Upper proposition sorts are finite, the root proposition sort and all individual sorts infinite.
 
-*Write-up: [injective-entrances-to-old-and-new-individuals](injective-entrances-to-old-and-new-individuals.html). Address: `injective-entrances-to-old-and-new-individuals-sigma-top#arithmetic-and-analysis`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.*
+*Write-up: [injective-entrances-to-old-and-new-individuals](injective-entrances-to-old-and-new-individuals.html). Address: `injective-entrances-to-old-and-new-individuals-sigma-top#arithmetic-and-analysis`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.*
 
 ### Fails B for pure sentences.
 
 Only the root has a current well-order of individuals, since a fresh transposition preserves any proposed upper order having a finite pin. This pure truth cannot return from an upper object. Coupling it with the two requirements that the same name is respectively top and bottom prevents Witnessed Possibility.
 
-*Write-up: [injective-entrances-to-old-and-new-individuals](injective-entrances-to-old-and-new-individuals.html). Address: `injective-entrances-to-old-and-new-individuals-sigma-top#modal-obstruction`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.*
+*Write-up: [injective-entrances-to-old-and-new-individuals](injective-entrances-to-old-and-new-individuals.html). Address: `injective-entrances-to-old-and-new-individuals-sigma-top#modal-obstruction`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.*
 
 ### Fails Mathematical Possibilism.
 
 Finite ordinal thresholds and full actual extensions make the continuum-sized regular-open algebra of Cantor space revised-small. The root has enough individual properties to carry this algebra but all its propositional intervals are atomic.
 
-*Write-up: [injective-entrances-to-old-and-new-individuals](injective-entrances-to-old-and-new-individuals.html). Address: `injective-entrances-to-old-and-new-individuals-sigma-top#mathematical-possibilism`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.*
+*Write-up: [injective-entrances-to-old-and-new-individuals](injective-entrances-to-old-and-new-individuals.html). Address: `injective-entrances-to-old-and-new-individuals-sigma-top#mathematical-possibilism`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.*
 
 ### Holds Truths are ND-necessary, □Truths are 5-necessary. Fails Self-atoms are atoms (type t).
 
 A marked-preimage name moves under a permutation of root individuals fixing all pure denotations. The union of two distinct such events is a self-atom but splits at the root. The isolated root identity gives the ND guard for all root truths, and the upper model's two-hat and 5-necessity calculations for all upper truths hold with one distinguished new point.
 
-*Write-up: [injective-entrances-to-old-and-new-individuals](injective-entrances-to-old-and-new-individuals.html). Address: `injective-entrances-to-old-and-new-individuals-sigma-top#marked-propositions`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.*
+*Write-up: [injective-entrances-to-old-and-new-individuals](injective-entrances-to-old-and-new-individuals.html). Address: `injective-entrances-to-old-and-new-individuals-sigma-top#marked-propositions`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.*
 
 ### Holds Axiom of Infinity (type e).
 
@@ -127,7 +127,7 @@ Let $c\in\Sigma$ have relational type $\tau$, so $c=\top_\tau$ necessarily. Witn
 ## Sources
 
 - **Dorr and Claude, 6 Oct** — Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 6 October 2026: the symmetric old-and-new model and obstruction to Inextensible Comprehension, with later verification by Claude Opus 5.5.
-- **Codex via Kodsi, 26 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026, the single new individual and the independent root with unrestricted injective entrances.
+- **Codex via Kodsi, 26 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026, the single new individual and the independent root with unrestricted injective entrances.
 
 <p class='cert'>Record: <code>topics/classicism/models/injective-entrances-to-old-and-new-individuals.yaml</code></p>
 

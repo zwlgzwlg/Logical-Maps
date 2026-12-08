@@ -20,4 +20,4 @@ In a ground universe with a proper class of Woodin cardinals, Woodin's generic a
 
 The lottery's existing CH separation concerns the map's second-order analytical language, which also quantifies over relations on reals. It continues to hold in the large-cardinal setting. [Lottery-cloud CH calculation](modalized-lottery-cloud.html)
 
-Ordinary mathematical proof by OpenAI Codex (GPT-6), prompted by Daniel Kodsi and independently checked by a second GPT-6 research agent, 26 November 2026.
+Ordinary mathematical proof by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi and independently checked by a second GPT-6 research agent, 26 November 2026.

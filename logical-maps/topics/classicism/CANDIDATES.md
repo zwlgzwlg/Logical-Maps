@@ -149,7 +149,7 @@ closed over $p$ (and $q$):
 - **.3:** $\forall p\,q\, .\,\Box(\Box p\to q)\lor\Box(\Box q\to p)$.
 
 **Checked connections over C.** The following implications concern the displayed, unboxed
-axioms at the evaluation point. OpenAI Codex (GPT-6), prompted by Daniel Kodsi,
+axioms at the evaluation point. OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi,
 26 November 2026.
 
 - **5 entails .2 and .3.** For .2, $\Diamond\Box p$ gives $\Diamond p$ by T, hence

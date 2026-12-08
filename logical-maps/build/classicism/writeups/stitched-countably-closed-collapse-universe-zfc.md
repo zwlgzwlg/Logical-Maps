@@ -1,6 +1,6 @@
 # Stitched forcing model: ground-model root with a countably closed collapse at its one other world [over any ground model]
 
-<p class='cert'>Model — Source: Continuum Contingency (draft); produced by Neil Barton and Zachary Goodsell (the stitching construction and the bare CH-reversing collapse); OpenAI Codex (GPT-6), prompted by Daniel Kodsi (all-type Analytic Necessitism and the verdicts at the type of sets of reals).; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, independent mathematical review.</p>
+<p class='cert'>Model — Source: Continuum Contingency (draft); produced by Neil Barton and Zachary Goodsell (the stitching construction and the bare CH-reversing collapse); OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi (all-type Analytic Necessitism and the verdicts at the type of sets of reals).; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, independent mathematical review.</p>
 
 ## Package
 
@@ -57,7 +57,7 @@ Interpretation of Σ, fixed for these records: every constant of Σ is relationa
 
 A relational type with an individual argument anywhere in its type tree has a ground-coded continuum of root labels with distinct terminal images. Exact images of the natural numbers and reals on these labels give a rigid real number structure at both objects, because the forcing adds no reals. The purely propositional types are finite and individuals remain countable.
 
-*Write-up: [stitched-countably-closed-collapse](stitched-countably-closed-collapse.html). Address: `stitched-countably-closed-collapse-universe-zfc#retained-reals`. By Neil Barton and Zachary Goodsell (the stitching construction and the bare CH-reversing collapse); OpenAI Codex (GPT-6), prompted by Daniel Kodsi (all-type Analytic Necessitism and the verdicts at the type of sets of reals)., 2026-11-26.*
+*Write-up: [stitched-countably-closed-collapse](stitched-countably-closed-collapse.html). Address: `stitched-countably-closed-collapse-universe-zfc#retained-reals`. By Neil Barton and Zachary Goodsell (the stitching construction and the bare CH-reversing collapse); OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi (all-type Analytic Necessitism and the verdicts at the type of sets of reals)., 2026-11-26.*
 
 *Revised 2026-12-01 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr:* Its last sentence, on CH, is now the argument changed-ch, which applies only over a ground where CH fails; this argument applies over every ground.
 
@@ -65,27 +65,27 @@ A relational type with an individual argument anywhere in its type tree has a gr
 
 For every ground actual extension its exact terminal image is ground-definable. Pairing the two gives its rigid coextension. Current unions and unions of the corresponding terminal values give both coordinates of each requested join. Each universe has well-orders of its own carriers.
 
-*Write-up: [stitched-countably-closed-collapse](stitched-countably-closed-collapse.html). Address: `stitched-countably-closed-collapse-universe-zfc#exact-images-and-unions`. By Neil Barton and Zachary Goodsell (the stitching construction and the bare CH-reversing collapse); OpenAI Codex (GPT-6), prompted by Daniel Kodsi (all-type Analytic Necessitism and the verdicts at the type of sets of reals)., 2026-11-26.*
+*Write-up: [stitched-countably-closed-collapse](stitched-countably-closed-collapse.html). Address: `stitched-countably-closed-collapse-universe-zfc#exact-images-and-unions`. By Neil Barton and Zachary Goodsell (the stitching construction and the bare CH-reversing collapse); OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi (all-type Analytic Necessitism and the verdicts at the type of sets of reals)., 2026-11-26.*
 
 ### Fails Weakly Rigid Power, Rigid Power, Weakly Rigid Weak Rigidity, Rigid Rigidity, BF (relational types), Intensional Choice, Atomicity, Modal Well-Ordering.
 
 Ground and terminal reals agree, but the collapse adds a subset of that ground set. Weak homogeneity rules out any ground-parameter definition of a new subset. The property of being an old subset tests the power of the rigid universal bound on individual properties and the rigidity predicates. Its complement has no ground-definable singleton or selected element.
 
-*Write-up: [stitched-countably-closed-collapse](stitched-countably-closed-collapse.html). Address: `stitched-countably-closed-collapse-universe-zfc#first-new-subsets`. By Neil Barton and Zachary Goodsell (the stitching construction and the bare CH-reversing collapse); OpenAI Codex (GPT-6), prompted by Daniel Kodsi (all-type Analytic Necessitism and the verdicts at the type of sets of reals)., 2026-11-26.*
+*Write-up: [stitched-countably-closed-collapse](stitched-countably-closed-collapse.html). Address: `stitched-countably-closed-collapse-universe-zfc#first-new-subsets`. By Neil Barton and Zachary Goodsell (the stitching construction and the bare CH-reversing collapse); OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi (all-type Analytic Necessitism and the verdicts at the type of sets of reals)., 2026-11-26.*
 
 ### Holds □Strong Atomicity (type t), □BF (type t), □Self-atoms are strong atoms, □Truths are ND-necessary. Fails Infinity Schema (type t).
 
 Propositions are arbitrary truth bits at the two objects; the root-only bit guards every root truth. A self-atom has one root tuple and empty terminal value or empty extension at the root and one definable terminal tuple, and its transport is an atom or bottom.
 
-*Write-up: [stitched-countably-closed-collapse](stitched-countably-closed-collapse.html). Address: `stitched-countably-closed-collapse-universe-zfc#finite-proposition-profile`. By Neil Barton and Zachary Goodsell (the stitching construction and the bare CH-reversing collapse); OpenAI Codex (GPT-6), prompted by Daniel Kodsi (all-type Analytic Necessitism and the verdicts at the type of sets of reals)., 2026-11-26.*
+*Write-up: [stitched-countably-closed-collapse](stitched-countably-closed-collapse.html). Address: `stitched-countably-closed-collapse-universe-zfc#finite-proposition-profile`. By Neil Barton and Zachary Goodsell (the stitching construction and the bare CH-reversing collapse); OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi (all-type Analytic Necessitism and the verdicts at the type of sets of reals)., 2026-11-26.*
 
 ### Holds □Self-atoms are atoms, □Self-atoms are strong atoms, □Atoms are self-atoms (type t), □Atoms are strong atoms (type t).
 
 A root self-atom with a current instance is already an atom and must have exactly that tuple and empty terminal extension. A root self-atom instantiated only at the terminal has a singleton extension there. These entities transport to atoms or bottom. The two terminal truth values and four root truth profiles also give strongness of all propositional atoms.
 
-*Write-up: [stitched-forcing-generic-orbits](stitched-forcing-generic-orbits.html). From the group *Stitched forcing models*, shared argument `stitched-forcing#self-atoms-and-strong-atoms`. By Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 25 October 2026; corrected by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.*
+*Write-up: [stitched-forcing-generic-orbits](stitched-forcing-generic-orbits.html). From the group *Stitched forcing models*, shared argument `stitched-forcing#self-atoms-and-strong-atoms`. By Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 25 October 2026; corrected by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.*
 
-*Revised 2026-11-26 by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, independent mathematical reviews by two further GPT-6 agents:* The 25 October argument also asserted that all higher-type root atoms transport to atoms or bottom. It assumed that an atom of the algebra of ground-parameter-definable subsets is a singleton. The generic-orbit argument gives the opposite verdict in the recorded forcing instances. The two self-atom implications and the propositional cases still hold.
+*Revised 2026-11-26 by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, independent mathematical reviews by two further GPT-6 agents:* The 25 October argument also asserted that all higher-type root atoms transport to atoms or bottom. It assumed that an atom of the algebra of ground-parameter-definable subsets is a singleton. The generic-orbit argument gives the opposite verdict in the recorded forcing instances. The two self-atom implications and the propositional cases still hold.
 
 ### Fails Atoms are self-atoms, Atoms are strong atoms.
 
@@ -93,9 +93,9 @@ Take the root predicate with empty actual extension whose terminal members are t
 
 For the bare collapse of stitched-countably-closed-collapse: countably supported coordinate permutations of the collapse act weakly homogeneously. A common range derangement at every coordinate sends the generic to a different orbit. The root predicate for the orbits generating this extension has no definable proper nonempty terminal subpredicate, yet its terminal extension splits.
 
-*Write-up: [stitched-forcing-generic-orbits](stitched-forcing-generic-orbits.html). From the group *Stitched forcing models*, shared argument `stitched-forcing#generic-orbit-atom`. It requires that The forcing admits a ground subgroup $N$ of automorphisms acting weakly homogeneously, and another ground automorphism sending the generic filter outside its $N$-orbit in every generic extension. The forcing set injects in the ground universe into the powerset of the ground reals. Here: Countably supported range permutations of the collapse act weakly homogeneously, and a common fixed-point-free range permutation at every coordinate sends the generic outside its orbit. A countable collapse condition is coded by a sequence of reals, so the set of conditions injects into the powerset of the ground reals. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stitched-forcing-generic-orbits](stitched-forcing-generic-orbits.html). From the group *Stitched forcing models*, shared argument `stitched-forcing#generic-orbit-atom`. It requires that The forcing admits a ground subgroup $N$ of automorphisms acting weakly homogeneously, and another ground automorphism sending the generic filter outside its $N$-orbit in every generic extension. The forcing set injects in the ground universe into the powerset of the ground reals. Here: Countably supported range permutations of the collapse act weakly homogeneously, and a common fixed-point-free range permutation at every coordinate sends the generic outside its orbit. A countable collapse condition is coded by a sequence of reals, so the set of conditions injects into the powerset of the ground reals. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
-*Revised 2026-12-01 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr:* The second paragraph is the text of the argument indistinguishable-generics of stitched-countably-closed-collapse (OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026), with the same verdicts, merged here when that model joined the group.
+*Revised 2026-12-01 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr:* The second paragraph is the text of the argument indistinguishable-generics of stitched-countably-closed-collapse (OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026), with the same verdicts, merged here when that model joined the group.
 
 ### Holds □Rigid Comprehension.
 

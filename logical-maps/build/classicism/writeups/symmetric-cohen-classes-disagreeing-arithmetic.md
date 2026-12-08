@@ -1,6 +1,6 @@
 # Generic labelled classes with entrances to two disagreeing arithmetics
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Independent OpenAI Codex (GPT-6) researchers, prompted by Daniel Kodsi, checked the interpreted incompleteness argument, source semantics and analytical guards..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by Independent OpenAI Codex (GPT-6) researchers, prompted by Daniel Kodsi, checked the interpreted incompleteness argument, source semantics and analytical guards..</p>
 
 ## Package
 
@@ -28,18 +28,18 @@ The source of [[symmetric-cohen-classes-with-new-numbers]], with entrances into 
 
 Every proposed real structure at the source has one finite pin for all its numbers and real codes. Their membership traces belong to the restricted generic extension, which omits the Cohen real of a fresh class despite the admitted property for its trace. Neither old cone has any possible real structure. Their arithmetics disagree on Con(T_ar) and one has a nonstandard number missed by a tester necessarily covering all source numbers. Every exit projects onto the entire old domain and all other arrows are bijective. All three points have quantified infinity at propositional type.
 
-*Write-up: [analysis-with-disagreeing-arithmetic](analysis-with-disagreeing-arithmetic.html). Address: `symmetric-cohen-classes-disagreeing-arithmetic#generic-current-analysis`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [analysis-with-disagreeing-arithmetic](analysis-with-disagreeing-arithmetic.html). Address: `symmetric-cohen-classes-disagreeing-arithmetic#generic-current-analysis`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails Relational Choice, □Relational Choice, Modalized Relational Choice.
 
 At the generic source and at its first old component, the serial relation assigns to each class-bit scalar the other labels in its generic class. A putative selector with finite support has its output exchanged with a fresh classmate by a permutation fixing the input, support and generic. The old coordinates are fixed by these permutations.
 
-*Write-up: [analysis-with-disagreeing-arithmetic](analysis-with-disagreeing-arithmetic.html). Address: `symmetric-cohen-classes-disagreeing-arithmetic#generic-classmate-choice`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [analysis-with-disagreeing-arithmetic](analysis-with-disagreeing-arithmetic.html). Address: `symmetric-cohen-classes-disagreeing-arithmetic#generic-classmate-choice`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 
 ## Sources
 
-- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, two arithmetically disagreeing components without real structures, 27 November 2026.
+- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, two arithmetically disagreeing components without real structures, 27 November 2026.
 - **Generic classes and coalesced sums** — The symmetric Cohen-class construction and Cian Dorr's coalesced arithmetic models.
 
 <p class='cert'>Record: <code>topics/classicism/models/symmetric-cohen-classes-disagreeing-arithmetic.yaml</code></p>

@@ -38,4 +38,4 @@ With countable conditions suppose also that there is a represented unary power. 
 
 Both variants also fail the weak and strong rigid power principles. Take $H_E$ on a continuum of separated real labels as above. At the source the rigid and weakly rigid subrelations are exactly $H_A$ for ground $A\subseteq E$. At the next forcing site the newly added subset gives a new rigid subrelation. The exact-image tester of the old family necessarily covers each old member and misses the new one. Thus the defining family of subrelations fails weak inextensibility in either case. For finite conditions use a countably infinite subfamily of labels.
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Two further GPT-6 researchers independently checked the forcing profiles, signature witnesses, rigid direct images and failure of the represented unary power.
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026. Two further GPT-6 researchers independently checked the forcing profiles, signature witnesses, rigid direct images and failure of the represented unary power.

@@ -20,6 +20,6 @@ notes: >-
   when identity is contingent.
 changes:
 - date: '2026-11-26'
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   summary: Updated the converse to match the October countermodels already cited in its conjecture record.
 lean_def: Classicism.P.RigidRigidity.schemaIn

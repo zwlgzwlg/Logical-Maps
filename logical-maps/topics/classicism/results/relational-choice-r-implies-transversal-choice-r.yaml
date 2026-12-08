@@ -42,3 +42,10 @@ notes: >-
   ([[vicinity-and-relational-choice-imply-transversal-choice]], from GPT-6 Astra, prompted by Daniel
   Kodsi). So a model separating Relational Choice from Transversal Choice must falsify Vicinity, and
   hence ND at type $t$ and Actuality.
+
+  Update of 8 December 2026: Daniel Kodsi and GPT-6.2 Astra (OpenAI) show that seventeen Choice
+  questions on the November map stand or fall together. From a countable transitive model of ZFC
+  they construct a C model with necessary choice on all necessarily well-orderable input domains,
+  at every type pair, in which a fixed graph equivalence lacks a transversal. The write-up gives
+  proofs, a finite-type reduction, a four-request criterion, a positive result for compact scattered
+  classes, and restrictions on any counterexample. The unrestricted implication remains open.

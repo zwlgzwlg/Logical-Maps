@@ -28,4 +28,4 @@ A candidate ground structure witnessing Analytic Necessitism at $t$ has rigid ca
 
 At every stage, full internal actual extensions make each actual real structure compute its universe's sign of CH. The high maps preserve the ground's GCH. A single Cohen real preserves CH by the count of nice names and the countable chain condition. For $\mu=\aleph_2$, the generic columns are distinct and cardinals are preserved, so the forcing site violates CH although the source satisfies it. This gives the two recorded verdicts on Non-contingency of CH.
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Two other GPT-6 researchers checked the countable family, its missing supremum, and the analytical and continuum assertions.
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026. Two other GPT-6 researchers checked the countable family, its missing supremum, and the analytical and continuum assertions.

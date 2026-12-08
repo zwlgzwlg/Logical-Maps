@@ -86,4 +86,4 @@ Choose $A\subseteq\omega$ such that $b[A]$ is not the extension of any internal 
 
 At the higher type now take a tester full everywhere except at $x$, where it omits just the entity $A$. Every current weakly rigid subrelation of $F$ necessarily satisfies it. The future power at $x$ includes $A$, so its weak inextensibility fails. This refutes both power principles despite necessary Rigid Rigidity and necessary individual infinity. The separation of Rigid Rigidity from Rigid Power without these additional premises was already known for Dorr's coalesced arithmetic model. [Earlier model record](coalesced-two-extensional-arithmetics-root.html)
 
-Construction by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026. Multiple further GPT-6 agents independently checked the constructions and their stated mathematical verdicts.
+Construction by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026. Multiple further GPT-6 agents independently checked the constructions and their stated mathematical verdicts.

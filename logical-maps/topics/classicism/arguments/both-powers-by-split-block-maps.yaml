@@ -3,7 +3,7 @@ requires: [integer-stages-with-countably-pinned-pair-profiles, unrestricted-bloc
 given: [necessary-tame-rigidity-r]
 holds: [necessary-rigid-power-r, necessary-weakly-rigid-power-r]
 choice: uses
-by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
 date: '2026-11-27'
 writeup: rigid-powers-at-the-unrestricted-paired-stages
 text: >-

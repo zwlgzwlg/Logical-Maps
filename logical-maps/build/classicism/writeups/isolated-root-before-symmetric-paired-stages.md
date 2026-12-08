@@ -1,6 +1,6 @@
 # An isolated root before the symmetric paired stages
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Independent OpenAI Codex (GPT-6) review of the entrance and the two inherited modal separations..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by Independent OpenAI Codex (GPT-6) review of the entrance and the two inherited modal separations..</p>
 
 ## Package
 
@@ -42,25 +42,25 @@ Interpretation of Σ, fixed for this record: every constant of Σ is relational,
 
 The identity-only truth is a true strong atom and guards the ND-necessity of each present truth. Every current well-order is available. A relation with all exit values bottom is inextensible.
 
-*Write-up: [isolated-entrances-to-existing-components](isolated-entrances-to-existing-components.html). From the group *Coalesced sums*, shared argument `coalesced-sums#isolated-root`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [isolated-entrances-to-existing-components](isolated-entrances-to-existing-components.html). From the group *Coalesced sums*, shared argument `coalesced-sums#isolated-root`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Strong Actuality, Truths are ND-necessary, □BF, □Truths are 5-necessary, □Axiom of Infinity (type e), Well-Ordering, Inextensible Comprehension. Fails □Actuality, □5-necessities are two-hat necessary, □Two-hat necessities are ND-necessary.
 
 The entrance is onto at each sort and the Barcan Formula holds on the old cone, hence at the new root too. The root-only true strong atom witnesses ND-necessity of each root truth. Every old truth is 5-necessary by the stage-equality and pin tests. The two original coordinate tests still refute the converse modal comparisons at stage zero, where atomlessness also prevents Actuality. Full current subsets provide well-orders and numeral cuts at the root, and an empty exit gives an inextensible representative.
 
-*Write-up: [isolated-entrances-and-modal-necessities](isolated-entrances-and-modal-necessities.html). From the group *Coalesced sums*, shared argument `coalesced-sums#integer-pairs-barcan-and-modal-comparisons`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [isolated-entrances-and-modal-necessities](isolated-entrances-and-modal-necessities.html). From the group *Coalesced sums*, shared argument `coalesced-sums#integer-pairs-barcan-and-modal-comparisons`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails Mathematical Possibilism.
 
 The free current truth bit gives one atom and the old paired-stage scalar factor is atomless. Mathematical Possibilism would require arbitrarily many propositional atoms by representing the finite power algebras.
 
-*Write-up: [finite-scalar-atoms-exclude-mathematical-possibilism](finite-scalar-atoms-exclude-mathematical-possibilism.html). From the group *Coalesced sums*, shared argument `coalesced-sums#integer-pairs-finite-scalar-atom-obstruction`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [finite-scalar-atoms-exclude-mathematical-possibilism](finite-scalar-atoms-exclude-mathematical-possibilism.html). From the group *Coalesced sums*, shared argument `coalesced-sums#integer-pairs-finite-scalar-atom-obstruction`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □Countable Boolean Completeness. Fails Boolean Completeness (type t).
 
 A countable union of old countable pins is still a pin, so every externally countable family has its coordinatewise union. For an uncountable scalar family index source doublets by the countable ordinals. The event that a given doublet is the first one collapsed has a countable pin. A join of the even cells would have to distinguish an even first collapse from an odd first collapse beyond any prescribed countable pin, which two endomorphisms agreeing on the pin can realize. The free actual extensions admit this family at the new root.
 
-*Write-up: [scalar-joins-before-symmetric-paired-stages](scalar-joins-before-symmetric-paired-stages.html). From the group *Coalesced sums*, shared argument `coalesced-sums#integer-pairs-all-countable-joins-and-a-missing-scalar-join`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [scalar-joins-before-symmetric-paired-stages](scalar-joins-before-symmetric-paired-stages.html). From the group *Coalesced sums*, shared argument `coalesced-sums#integer-pairs-all-countable-joins-and-a-missing-scalar-join`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails Witnessed Possibility, Separated Structure, Independence (signature Σ), Maximalism (signature Σ).
 
@@ -74,7 +74,7 @@ Let $c\in\Sigma$ have relational type $\tau$, so $c=\top_\tau$ necessarily. Witn
 ## Sources
 
 - **Symmetric integer stages of paired individuals** — The symmetric integer stages of paired individuals adapt Cian Dorr's paired-points constructions.
-- **Codex via Kodsi** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.
+- **Codex via Kodsi** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/isolated-root-before-symmetric-paired-stages.yaml</code></p>
 

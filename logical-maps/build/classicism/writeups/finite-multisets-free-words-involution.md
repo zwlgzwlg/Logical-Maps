@@ -63,6 +63,6 @@ too fails. The pure counterexample repeats at the sole object. By the
 ordering $\Box_{\ne}\le\hat{\hat\Box}\le\Box_5$, the same $p$ also fails
 the two-hat and distinctness-preserving necessity tests.
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, produced this variation on
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, produced this variation on
 26 November 2026. Two additional OpenAI Codex agents independently checked the construction
 and the modal separation.

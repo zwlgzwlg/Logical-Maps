@@ -2,14 +2,14 @@ id: cantor-loops-with-reduced-returns-and-maximalist-exits
 name: Reduced-power retraction with Cantor loops and an entrance to a Maximalist model
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
   checked_by:
   - A separate OpenAI Codex (GPT-6) agent checked the loop/germ term calculation, moving tuple, inextensibility testers and both necessity operators, 27 November 2026.
   date: '2026-11-27'
   lean: stated
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, the reduced-power retraction, 26 November 2026, and the Cantor-copy Maximalist construction and their combination, 27 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, the reduced-power retraction, 26 November 2026, and the Cantor-copy Maximalist construction and their combination, 27 November 2026.
 source_names:
 - Codex via Kodsi, 26–27 Nov
 definition: >-

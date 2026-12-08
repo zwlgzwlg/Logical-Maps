@@ -1,6 +1,6 @@
 # Finite-rank partial class embeddings with a glued name [finite pins, rank cutoffs and the index points as individuals; top name]
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Independent GPT-6 researchers checked the modal guards, rank saturation, countable-pin joins, choice and the two Boolean representation arguments..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by Independent GPT-6 researchers checked the modal guards, rank saturation, countable-pin joins, choice and the two Boolean representation arguments..</p>
 
 ## Package
 
@@ -33,25 +33,25 @@ Restricts the coefficients of [[bounded-partial-injections-logical-necessity]] t
 
 The guard keeps every pinned site live with empty word and sufficient tag. Any partial embedding meeting these requirements agrees on the pin with a class automorphism. A current truth is therefore ND-necessary. A partial identity erasing the second of two pins precludes a transversal for properties representing fresh classes. The independent word coordinate supplies persistent real labels and exact representatives of all their powers.
 
-*Write-up: [partial-embeddings-of-infinite-classes](partial-embeddings-of-infinite-classes.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#class-guards`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [partial-embeddings-of-infinite-classes](partial-embeddings-of-infinite-classes.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#class-guards`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □Atomicity. Fails Boolean Completeness (type t), Countable Boolean Completeness, Mathematical Possibilism.
 
 A saturated finite-rank orbit supplies an atom below every nonzero extension. The even-tag family has no join and the represented Dedekind-finite clopen algebra has no atomic principal interval as its representative.
 
-*Write-up: [partial-embeddings-of-infinite-classes](partial-embeddings-of-infinite-classes.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#finite-rank`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [partial-embeddings-of-infinite-classes](partial-embeddings-of-infinite-classes.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#finite-rank`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds No Contingency (signature Σ).
 
 Every arrow fixes the top name in this one-object model.
 
-*Write-up: [partial-embeddings-of-infinite-classes](partial-embeddings-of-infinite-classes.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#signature-invariance`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [partial-embeddings-of-infinite-classes](partial-embeddings-of-infinite-classes.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#signature-invariance`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 
 ## Sources
 
 - **Dorr's class-pattern argument** — Cian Dorr, the class-pattern guard in the symmetric model with class-reflecting surjections, 16 October 2026.
-- **Codex via Kodsi** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, partial injections on equivalence classes and their modal comparisons, 27 November 2026.
+- **Codex via Kodsi** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, partial injections on equivalence classes and their modal comparisons, 27 November 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/partial-embeddings-of-infinite-classes.yaml</code></p>
 

@@ -5,7 +5,7 @@ requires:
 choice: free
 fails:
 - forcing-possibilism
-by: OpenAI Codex (GPT-6), prompted by Andrew Bacon. Choice-free strengthening by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.
+by: OpenAI Codex (GPT-6), prompted by Andrew Bacon. Choice-free strengthening by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.
 date: '2026-11-16'
 writeup: choiceless-ordinal-obstruction-to-mathematical-possibilism
 text: >-

@@ -2,15 +2,15 @@ id: fixed-traces-before-symmetric-surjections
 name: Invariant traces before symmetric surjections
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
   checked_by:
   - Two independent OpenAI Codex (GPT-6) reviews, 27 November 2026
   date: '2026-11-27'
   lean: stated
 sources:
 - GPT-6 Astra at Daniel Kodsi's direction, 22 October 2026, extending Cian Dorr's symmetric all-surjections model. Claude Opus 5.5 checked and presented the symmetric surjection products on 28 October.
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026, the entrance restricted to invariant traces, its external joins and power lifting.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026, the entrance restricted to invariant traces, its external joins and power lifting.
 source_names:
 - Symmetric surjection products
 - Codex via Kodsi, 27 Nov
@@ -74,7 +74,7 @@ arguments:
 - id: old-cone-necessity-and-transversal
   holds: [necessary-truths-are-nd-necessary, necessary-transversal-r]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: fixed-traces-before-symmetric-surjections
   text: >-

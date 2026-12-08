@@ -2,14 +2,14 @@ id: finite-multisets-free-words
 name: Finite multisets with free words
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
   checked_by:
-  - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, two independent reviews of the model and its local verdicts, 26 November 2026
+  - OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, two independent reviews of the model and its local verdicts, 26 November 2026
   date: '2026-11-26'
   lean: stated
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, finite-multiset construction and separation, 26 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, finite-multiset construction and separation, 26 November 2026.
 - The earlier free-word gluing of typed constants in supported-product-free-monoids-glued-constants.
 source_names:
 - Codex via Kodsi, 26 Nov

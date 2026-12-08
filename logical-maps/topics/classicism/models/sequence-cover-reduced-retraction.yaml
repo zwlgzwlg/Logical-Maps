@@ -2,14 +2,14 @@ id: sequence-cover-reduced-retraction
 name: Exact-sequence cover of the reduced-power retraction
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   checked_by:
   - Two further OpenAI Codex (GPT-6) agents checked typed transport, the ordinal bound, Barcan, the modal failure and the Rigid Power extension.
   date: '2026-11-26'
   lean: none
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, exact-sequence cover and verification, 26 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, exact-sequence cover and verification, 26 November 2026.
 - The reduced-power retraction, for its old action model and the diagonal argument bounding its inextensible relations.
 source_names:
 - Kodsi and Codex, 26 Nov

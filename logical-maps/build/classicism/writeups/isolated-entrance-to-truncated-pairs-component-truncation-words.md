@@ -1,6 +1,6 @@
 # Isolated entrance to truncated paired stages [truncation words]
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by An independent GPT-6 researcher checked both directions of the atom transfer and the Barcan and comprehension arguments..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by An independent GPT-6 researcher checked both directions of the atom transfer and the Barcan and comprehension arguments..</p>
 
 ## Package
 
@@ -42,38 +42,38 @@ A root relation has an arbitrary actual extension and one freely chosen whole va
 
 The identity-only truth is a true strong atom and guards the ND-necessity of each present truth. Every current well-order is available. A relation with all exit values bottom is inextensible.
 
-*Write-up: [isolated-entrances-to-existing-components](isolated-entrances-to-existing-components.html). From the group *Coalesced sums*, shared argument `coalesced-sums#isolated-root`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [isolated-entrances-to-existing-components](isolated-entrances-to-existing-components.html). From the group *Coalesced sums*, shared argument `coalesced-sums#isolated-root`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Independence (signature Σ). Fails Possibly Witnessed Possibility.
 
 The new name is independent and is never top, while the pure matrix asking for top has a witness.
 
-*Write-up: [isolated-entrances-to-existing-components](isolated-entrances-to-existing-components.html). From the group *Coalesced sums*, shared argument `coalesced-sums#isolated-root-operator-name`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [isolated-entrances-to-existing-components](isolated-entrances-to-existing-components.html). From the group *Coalesced sums*, shared argument `coalesced-sums#isolated-root-operator-name`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Strong Actuality, □Atomicity, □Truths are ND-necessary. Fails □Actuality.
 
 The true root-only atom disappears at all proper futures and guards each root truth. An old true proposition holds at all high truncations with empty word. The possibility of this pinned guard forces membership in it by coefficient minimum and word concatenation. The old algebras are atomic and so are their products with the root current power sets. Every old true proposition contains several distinct truncation atoms.
 
-*Write-up: [isolated-entrances-and-modal-necessities](isolated-entrances-and-modal-necessities.html). From the group *Coalesced sums*, shared argument `coalesced-sums#truncation-words-true-guards-and-atoms`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [isolated-entrances-and-modal-necessities](isolated-entrances-and-modal-necessities.html). From the group *Coalesced sums*, shared argument `coalesced-sums#truncation-words-true-guards-and-atoms`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □Countable Boolean Completeness, Mathematical Possibilism, Modal Well-Ordering, Inextensible Comprehension. Fails Boolean Completeness (type t).
 
 Countably many old pins have a joint pin. Full current numeral cuts turn represented countability into external countability. Projection of a join of the lifted cofinal truncation family would give an old join. Constant old well-order extensions and any present root well-order yield Modal Well-Ordering. Singleton individuals bound the ordinal benchmark, so finite unions of old atoms suffice for the revised Mathematical Possibilism test. An extension at the root with empty exit is inextensible.
 
-*Write-up: [isolated-entrances-and-modal-necessities](isolated-entrances-and-modal-necessities.html). From the group *Coalesced sums*, shared argument `coalesced-sums#truncation-words-countability-and-choice`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [isolated-entrances-and-modal-necessities](isolated-entrances-and-modal-necessities.html). From the group *Coalesced sums*, shared argument `coalesced-sums#truncation-words-countability-and-choice`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □Tame Rigidity, □Weakly Rigid Power, □Rigid Power. Fails Rigid Comprehension.
 
 A root weakly rigid relation projects to an old weakly rigid relation, whose current members are all fixed by a common truncation. A tester on the high empty-word tail forces the projected current root members to exhaust this extension. Its subcollections share that fixing truncation and their exact-image profiles lift old power members. The whole old proposition carrier has no common fixing truncation.
 
-*Write-up: [isolated-entrances-and-modal-necessities](isolated-entrances-and-modal-necessities.html). From the group *Coalesced sums*, shared argument `coalesced-sums#truncation-words-both-powers`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [isolated-entrances-and-modal-necessities](isolated-entrances-and-modal-necessities.html). From the group *Coalesced sums*, shared argument `coalesced-sums#truncation-words-both-powers`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 
 ## Sources
 
 - **Original component records** — The original component constructions, linked with each setting.
 - **Coalesced sums and Stone catalogue** — The isolated entrance, coalesced models of Bacon and Dorr, and the Stone-terminal catalogue.
-- **Codex via Kodsi 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, combined source and local transfers, 27 November 2026.
+- **Codex via Kodsi 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, combined source and local transfers, 27 November 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/isolated-entrance-to-truncated-pairs.yaml</code></p>
 

@@ -2,8 +2,8 @@ id: symmetric-finite-image-target
 name: Symmetric two-object model with finite-image nonunits at the target
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
   checked_by:
   - Two other OpenAI Codex (GPT-6) researchers independently reviewed the target monoid, the atom and hull arguments, and the failure of Tame Rigidity.
   date: '2026-11-27'
@@ -11,7 +11,7 @@ certificate:
 sources:
 - Cian Dorr, Boolean Completeness does not imply Rigid Comprehension, Definition 39 and Propositions 40–41, for the two-object construction and the original separation.
 - GPT-6 Astra (OpenAI), prompted by Cian Dorr, 11 October 2026, propositional failure of Tame Rigidity in the singleton-individuals variant.
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, finite-image modification of the target and the necessary self-atom bridge, 27 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, finite-image modification of the target and the necessary self-atom bridge, 27 November 2026.
 source_names:
 - Dorr, BC does not imply RC
 - Astra via Dorr, 11 Oct 2026
@@ -103,7 +103,7 @@ arguments:
 - id: finite-scalar-atom-obstruction
   fails: [forcing-possibilism]
   choice: free
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: finite-scalar-atoms-exclude-mathematical-possibilism
   text: >-

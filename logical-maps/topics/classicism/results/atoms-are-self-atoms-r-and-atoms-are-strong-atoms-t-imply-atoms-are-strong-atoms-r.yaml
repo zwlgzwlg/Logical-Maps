@@ -6,15 +6,15 @@ conclusion: atoms-are-strong-atoms-r
 status: proved
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
   checked_by:
   - Two other GPT-6 researchers independently checked the modal scopes and the argument at arbitrary relational types.
   date: '2026-11-27'
   lean: verified
   lean_ref: Classicism.Map.atoms_are_self_atoms_r_and_atoms_are_strong_atoms_t_imply_atoms_are_strong_atoms_r
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.
 - Cian Dorr's self-atoms and the 30 October instance-proposition argument of Claude Opus 5.5 prompted by Cian Dorr.
 source_names:
 - Codex via Kodsi, 27 Nov

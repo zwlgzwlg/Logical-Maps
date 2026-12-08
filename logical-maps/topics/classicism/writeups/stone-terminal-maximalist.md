@@ -1,6 +1,6 @@
 # Maximalism with revised Mathematical Possibilism
 
-For each set-sized free relational signature $\Sigma$ there is a C action model satisfying both signature Maximalism and revised Mathematical Possibilism at every admitted carrier type. The same construction transfers pure Maximalism. The version with the signature-definable old component also satisfies signature Possibility+. The construction and proof are due to OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026. Work in ZFC.
+For each set-sized free relational signature $\Sigma$ there is a C action model satisfying both signature Maximalism and revised Mathematical Possibilism at every admitted carrier type. The same construction transfers pure Maximalism. The version with the signature-definable old component also satisfies signature Possibility+. The construction and proof are due to OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026. Work in ZFC.
 
 ## The old model and the sinks
 

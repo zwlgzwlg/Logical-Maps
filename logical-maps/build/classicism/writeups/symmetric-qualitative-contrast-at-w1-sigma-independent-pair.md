@@ -44,7 +44,7 @@ Interpretation of Σ, fixed for this record: Σ is two propositional constants $
 
 A well-order of any current type is represented by using its graph on all arrows into the object with trivial symmetries and the empty extension elsewhere. For any nonzero proposition confined to this object, take an arrow it contains and a fresh coefficient outside its finite pin. Testing the image of that coefficient splits the proposition by permuting two fresh inputs. The object-only truth therefore contains no atom, and no atom is true here. The countable nonjoin at this same point is the family in the necessary-countable-boolean-completeness argument of symmetric-qualitative-contrast. Neither its counting graph nor its permutations require moving actual individuals. The proof of Intensional Choice at both objects in that record also applies with singleton individuals. The objects reached from either evaluation are the same.
 
-*Address: `symmetric-qualitative-contrast-at-w1-sigma-independent-pair#trivial-target-extensions`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Address: `symmetric-qualitative-contrast-at-w1-sigma-independent-pair#trivial-target-extensions`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □ND.
 
@@ -86,7 +86,7 @@ Any two arrows into $W_0$ differ by a member of $G_{W_0}$, so a proposition cont
 
 Arrows to the fully symmetric object give the only atom. At the trivially symmetric target, two permutations can agree on the finite pin and take a fresh input to different values. Mathematical Possibilism would require arbitrarily many propositional atoms by representing the finite power algebras.
 
-*Write-up: [finite-scalar-atoms-exclude-mathematical-possibilism](finite-scalar-atoms-exclude-mathematical-possibilism.html). Address: `symmetric-qualitative-contrast-at-w1-sigma-independent-pair#finite-scalar-atom-obstruction`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [finite-scalar-atoms-exclude-mathematical-possibilism](finite-scalar-atoms-exclude-mathematical-possibilism.html). Address: `symmetric-qualitative-contrast-at-w1-sigma-independent-pair#finite-scalar-atom-obstruction`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Axiom of Infinity (type e).
 

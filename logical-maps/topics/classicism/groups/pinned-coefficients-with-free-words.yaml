@@ -11,7 +11,7 @@ references:
   note: Gluing the interpretations of Σ at fresh arrows.
 
 # Formed 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr) from eight one-object models recorded by
-# OpenAI Codex (GPT-6), prompted by Daniel Kodsi, on 26–27 November 2026: graded maps, finite multisets and
+# OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, on 26–27 November 2026: graded maps, finite multisets and
 # truncations, each paired with a free monoid of words on whose last letters Σ is glued, an entity's extensions
 # depending only on its coefficient's values on one small pin. partitioned-graded-maps-with-a-single-individual
 # was folded into partitioned-graded-maps-with-free-words as its single-individual variant (its arguments
@@ -215,7 +215,7 @@ arguments:
   when: {sigma: glued}
   holds: [logical-necessity-r]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   text: >-
     Give each realizable sentence over Σ (with each realizable assignment to its constants) its own last
@@ -238,7 +238,7 @@ arguments:
 - id: countable-joins
   holds: [necessary-countable-boolean-completeness-r]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   text: >-
     The external set of standard numeral values at any base type is an admitted current inductive extension, with
@@ -252,7 +252,7 @@ arguments:
   requires: [identity-isolated]
   holds: [necessary-strong-actuality]
   choice: free
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   text: >-
     The proposition true at the identity alone is admitted and true. Its transport along an arrow $h$ is true
@@ -265,7 +265,7 @@ arguments:
   requires: [identity-isolated, no-proper-units]
   holds: [necessary-truths-are-nd-necessary]
   choice: free
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   text: >-
     Let $q$ be true only at the identity. At every proper arrow its transport is bottom, since no proper arrow
@@ -277,7 +277,7 @@ arguments:
   when: {coefficients: [graded-maps, graded-maps-preserving-a-pair, partitioned-graded-maps]}
   holds: [modal-well-ordering-r]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   text: >-
     Constant extensions of an external well-order of a type, with the empty pin, form a single relation that
@@ -287,7 +287,7 @@ arguments:
   when: {coefficients: [finite-multisets, finite-multisets-involution, two-colour-multisets]}
   holds: [necessary-tame-rigidity-r, necessary-inextensible-comprehension-r]
   choice: free
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: rigid-relations-in-the-multiset-models
   text: >-
@@ -301,7 +301,7 @@ arguments:
   when: {coefficients: [finite-multisets, finite-multisets-involution, two-colour-multisets]}
   fails: [rigid-power-r, weakly-rigid-power-r]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: rigid-relations-in-the-multiset-models
   text: >-
@@ -317,7 +317,7 @@ arguments:
   when: {coefficients: [finite-multisets, finite-multisets-involution]}
   holds: [necessary-rigid-rigidity-r, necessary-weakly-rigid-weak-rigidity-r]
   choice: free
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: rigid-relations-in-the-multiset-models
   text: >-

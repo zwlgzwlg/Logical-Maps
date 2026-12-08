@@ -2,14 +2,14 @@ id: coalesced-analytic-agreement-disagreeing-arithmetic
 name: Coalesced root over two disagreeing arithmetical group models and a full countable S5 model
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   checked_by:
   - Independent OpenAI Codex (GPT-6) researchers, prompted by Daniel Kodsi, checked the interpreted incompleteness argument, source semantics and analytical guards.
   date: '2026-11-27'
   lean: none
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, two arithmetically disagreeing components without real structures, 27 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, two arithmetically disagreeing components without real structures, 27 November 2026.
 - The symmetric Cohen-class construction and Cian Dorr's coalesced arithmetic models.
 source_names:
 - Codex via Kodsi, 27 Nov
@@ -67,7 +67,7 @@ arguments:
     coordinate with the other coordinates bottom.
 - id: generic-classmate-choice
   fails: [necessary-relational-choice-r, modalized-relational-choice-r]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: analysis-with-disagreeing-arithmetic

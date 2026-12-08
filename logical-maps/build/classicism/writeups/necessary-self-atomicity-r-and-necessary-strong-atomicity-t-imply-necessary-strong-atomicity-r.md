@@ -1,6 +1,6 @@
 # □Self-Atomicity ∧ □Strong Atomicity (type t) ⇒ □Strong Atomicity
 
-<p class='cert'>Result — Source: Misc., Lean `Classicism.Map.necessary_self_atomicity_r_and_necessary_strong_atomicity_t_imply_necessary_strong_atomicity_r`; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; checked by Two other GPT-6 researchers independently checked the modal scopes and the argument at arbitrary relational types..</p>
+<p class='cert'>Result — Source: Misc., Lean `Classicism.Map.necessary_self_atomicity_r_and_necessary_strong_atomicity_t_imply_necessary_strong_atomicity_r`; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026; checked by Two other GPT-6 researchers independently checked the modal scopes and the argument at arbitrary relational types..</p>
 
 ## Premises
 
@@ -17,7 +17,7 @@ As for [[self-atomicity-r-and-strong-atomicity-t-imply-strong-atomicity-r]], und
 
 ## Sources
 
-- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.
+- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.
 - **Dorr and Opus, 30 Oct** — Cian Dorr's self-atoms and the 30 October instance-proposition argument of Claude Opus 5.5 prompted by Cian Dorr.
 
 <p class='cert'>Record: <code>topics/classicism/results/necessary-self-atomicity-r-and-necessary-strong-atomicity-t-imply-necessary-strong-atomicity-r.yaml</code></p>

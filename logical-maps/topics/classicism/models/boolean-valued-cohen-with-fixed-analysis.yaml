@@ -2,8 +2,8 @@ id: boolean-valued-cohen-with-fixed-analysis
 name: 'Full Boolean-valued model: one atom and a Cohen subset of ω₁'
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
   checked_by:
   - Two further GPT-6 researchers independently checked the forcing, full analytical semantics and exclusion of all candidate represented powers.
   date: '2026-11-27'
@@ -11,7 +11,7 @@ certificate:
 sources:
 - Andrew Bacon, Could the truths of mathematics have been different?, online appendix §B.2, full Boolean-valued semantics.
 - The map's Boolean-valued collapse without new reals for the designated-atom calculation.
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, countably closed Cohen forcing and analytical powers, 27 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, countably closed Cohen forcing and analytical powers, 27 November 2026.
 source_names:
 - Bacon, Boolean-valued model
 - Countably closed collapse

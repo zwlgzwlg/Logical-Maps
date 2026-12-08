@@ -70,7 +70,7 @@ arguments:
 - id: trivial-target-extensions
   holds: [well-ordering-r, necessary-intensional-choice-r]
   fails: [actuality, atomicity-t, boolean-completeness-t, countable-boolean-completeness-r]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   text: >-
@@ -153,7 +153,7 @@ arguments:
 - id: finite-scalar-atom-obstruction
   fails: [forcing-possibilism]
   choice: free
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: finite-scalar-atoms-exclude-mathematical-possibilism
   text: >-

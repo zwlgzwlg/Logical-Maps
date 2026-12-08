@@ -2,15 +2,15 @@ id: truncation-words
 name: Truncations of a regular cardinal with free words
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   checked_by:
   - Two additional GPT-6 agents independently checked the signature construction and necessary Atomicity without Actuality.
   date: '2026-11-26'
   lean: none
 sources:
 - Andrew Bacon and Cian Dorr, Classicism, Appendix D, Proposition D.5(6), truncation example.
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, regular-cardinal truncations with free words, 26 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, regular-cardinal truncations with free words, 26 November 2026.
 source_names:
 - Classicism
 - Codex via Kodsi, 26 Nov
@@ -20,7 +20,7 @@ references:
   locator: Appendix D, Proposition D.5(6), pp. 74–75, 78–79
 meets:
   pure-reduct-top-recorded: >-
-    Recorded as truncation-words-top by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.
+    Recorded as truncation-words-top by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.
   one-object-action-model: There is one object, with the indicated arrow monoid.
   one-individual: The unique individual is fixed by every arrow.
   extensionally-full: Each constant-extension profile has empty truncation pin.
@@ -51,7 +51,7 @@ arguments:
   when: {sigma: top}
   holds: [necessary-axiom-of-infinity-t]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   text: >-
     The truncations, word action and support bounds on the pure sort domains are those of the source. The pure

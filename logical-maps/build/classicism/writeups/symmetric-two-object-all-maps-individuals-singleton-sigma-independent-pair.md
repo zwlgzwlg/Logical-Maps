@@ -60,7 +60,7 @@ A proposition at $W_0$ pinned down by $S$ is, by symmetry, a set of patterns of 
 
 The singleton exit is the sole atom. The cylinder of any endomap with a fixed finite restriction splits on a fresh equality of images. Mathematical Possibilism would require arbitrarily many propositional atoms by representing the finite power algebras.
 
-*Write-up: [finite-scalar-atoms-exclude-mathematical-possibilism](finite-scalar-atoms-exclude-mathematical-possibilism.html). Address: `symmetric-two-object-all-maps-individuals-singleton-sigma-independent-pair#finite-scalar-atom-obstruction`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [finite-scalar-atoms-exclude-mathematical-possibilism](finite-scalar-atoms-exclude-mathematical-possibilism.html). Address: `symmetric-two-object-all-maps-individuals-singleton-sigma-independent-pair#finite-scalar-atom-obstruction`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Axiom of Infinity (type t).
 

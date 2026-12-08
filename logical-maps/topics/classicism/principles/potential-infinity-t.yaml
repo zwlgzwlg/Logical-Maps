@@ -97,7 +97,7 @@ changes:
   summary: 'Credit corrected: Bacon''s comparison of the exact and at-least numbers (28 October 2026, pull request
     #19 of this repository) is added to the sources. It proved that the at-least form implies the Peano form.'
 - date: '2026-11-26'
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   summary: >-
     The four-proposition entrance with a hyperfinite future verifies the proposed separation from Possible Infinity, even with necessary Boolean Completeness at type $t$.
 lean_def: Classicism.P.PotentialInfinityT.schemaIn

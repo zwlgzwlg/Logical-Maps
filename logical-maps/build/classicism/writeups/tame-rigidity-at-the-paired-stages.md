@@ -18,4 +18,4 @@ In the unrestricted model one may instead send each new $L$-pair bijectively to 
 
 In either case $h'z\in F_{h'}=F_h$ by persistence and pinning. Necessity of the tester at that tuple gives $k'h'z\in W_{k'}=W_k$. The matching word and agreement on $L$ give $k'h'z=dz=y$ as whole tuples. This proves weak inextensibility after $h$. If either coefficient in the composite is zero, $F_{kh}=(kh)[E]$ by the isolated zero extension. Each member thus already has the form $k(hz)$ with $hz\in F_h$, giving the same conclusion directly. Together with the persistence assertion, every transport of $F$ is weakly rigid. Since the initial stage was arbitrary this proves necessary Tame Rigidity.
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Two other OpenAI Codex agents independently reviewed the closure of the source pin and the factorization for fixed-or-collapsed pairs.
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026. Two other OpenAI Codex agents independently reviewed the closure of the source pin and the factorization for fixed-or-collapsed pairs.

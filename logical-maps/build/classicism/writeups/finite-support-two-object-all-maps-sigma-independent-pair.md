@@ -148,7 +148,7 @@ Write $\mathrm{fix}_N$ for the arrows agreeing with the identity on the finite s
 
 The unique map into the singleton is the only atom. An endomap cylinder always splits by prescribing equal or unequal images at two fresh inputs. Mathematical Possibilism would require arbitrarily many propositional atoms by representing the finite power algebras.
 
-*Write-up: [finite-scalar-atoms-exclude-mathematical-possibilism](finite-scalar-atoms-exclude-mathematical-possibilism.html). Address: `finite-support-two-object-all-maps-sigma-independent-pair#finite-scalar-atom-obstruction`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [finite-scalar-atoms-exclude-mathematical-possibilism](finite-scalar-atoms-exclude-mathematical-possibilism.html). Address: `finite-support-two-object-all-maps-sigma-independent-pair#finite-scalar-atom-obstruction`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Analytic Necessitism, Second-Order Analytic Necessitism.
 

@@ -1,6 +1,6 @@
 # Graded maps collapsing a large part into a pair [one individual]
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; checked by An independent GPT-6 researcher checked signature gluing, the Barcan lifts, the small-or-full extension test and the interval obstruction., For the single-individual version (formerly the model partitioned-graded-maps-with-a-single-individual): An independent GPT-6 researcher checked scalar site codes, the Barcan lifts, both power failures, the finite benchmark and the represented powers of the reals..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026; checked by An independent GPT-6 researcher checked signature gluing, the Barcan lifts, the small-or-full extension test and the interval obstruction., For the single-individual version (formerly the model partitioned-graded-maps-with-a-single-individual): An independent GPT-6 researcher checked scalar site codes, the Barcan lifts, both power failures, the finite benchmark and the represented powers of the reals..</p>
 
 ## Package
 
@@ -41,61 +41,61 @@ A variant of [[graded-maps-free-words-glued-constants]] that combines the pair c
 
 Every positive-grade function agrees on the tested pin with a surjection, using the unrestricted part C. All typed entities lift through this surjection by choosing preimages of the pin. Simultaneous suffix gluing and the unique individual assignment implement every realizable assignment on the symbols of a sentence.
 
-*Write-up: [partitioned-graded-maps-with-free-words](partitioned-graded-maps-with-free-words.html). Address: `partitioned-graded-maps-with-free-words-individuals-singleton#necessity-and-barcan-one-individual`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [partitioned-graded-maps-with-free-words](partitioned-graded-maps-with-free-words.html). Address: `partitioned-graded-maps-with-free-words-individuals-singleton#necessity-and-barcan-one-individual`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Fails Tame Rigidity, Rigid Power, Weakly Rigid Power.
 
 A site x is coded by the proposition testing whether the coefficient sends x to a fixed member of B. These distinct codes transport by the coefficient function. The property whose extensions consist of L-codes at grade zero and B-codes at positive grades is weakly rigid and loses weak inextensibility after a positive arrow. The set of all site codes gives a rigid bound. Every weakly rigid subrelation has small or full-code positive extensions, whereas a rigid subrelation at the positive target can have a large proper current code set.
 
-*Write-up: [partitioned-graded-maps-with-free-words](partitioned-graded-maps-with-free-words.html). Address: `partitioned-graded-maps-with-free-words-individuals-singleton#power-and-tameness-one-individual`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [partitioned-graded-maps-with-free-words](partitioned-graded-maps-with-free-words.html). Address: `partitioned-graded-maps-with-free-words-individuals-singleton#power-and-tameness-one-individual`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Holds □Self-Atomicity, □Strong Actuality, □Atoms are strong atoms, □Inextensible Comprehension, □Truths are ND-necessary. Fails Atomicity (type t).
 
 A single occupied tuple, grade and word defines a self-atom. A positive-grade occurrence splits by changing a fresh C-input, so genuine atoms are singletons of one grade-zero address. These transport to atoms or bottom, and the identity-only truth is a true strong atom which witnesses ND-necessity of every truth. A current-only extension gives an inextensible coextension.
 
-*Write-up: [partitioned-graded-maps-with-free-words](partitioned-graded-maps-with-free-words.html). Address: `partitioned-graded-maps-with-free-words-individuals-singleton#grading-and-atoms-one-individual`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [partitioned-graded-maps-with-free-words](partitioned-graded-maps-with-free-words.html). Address: `partitioned-graded-maps-with-free-words-individuals-singleton#grading-and-atoms-one-individual`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Holds □Countable Boolean Completeness, Modal Well-Ordering, □Axiom of Infinity (type t). Fails Boolean Completeness (type t), Potential Infinity (type e).
 
 The countable union of pins is a pin. A large family distinguished on the unrestricted C sites lacks a scalar join. Constant extensions provide necessary well-orders. There are infinitely many propositions and the standard numeral cut is admitted. The unique individual remains the only individual at every point.
 
-*Write-up: [partitioned-graded-maps-with-free-words](partitioned-graded-maps-with-free-words.html). Address: `partitioned-graded-maps-with-free-words-individuals-singleton#countability-and-orders-one-individual`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [partitioned-graded-maps-with-free-words](partitioned-graded-maps-with-free-words.html). Address: `partitioned-graded-maps-with-free-words-individuals-singleton#countability-and-orders-one-individual`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Holds Mathematical Possibilism, Second-Order Analytic Necessitism.
 
 Singleton individuals give a finite ordinal benchmark. Every infinite current carrier contains a countably infinite power-closed set larger than the benchmark, while the grade-zero word atoms realize every finite Boolean interval. At each relational type leftmost-letter labels encode continuum many objects that stay distinct. Their exact subsets of tuples, and the family of all such exact relations at each finite arity, depend only on the word, so they form rigid real structures and their represented powers.
 
-*Write-up: [partitioned-graded-maps-with-free-words](partitioned-graded-maps-with-free-words.html). Address: `partitioned-graded-maps-with-free-words-individuals-singleton#small-algebras-and-real-labels-one-individual`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [partitioned-graded-maps-with-free-words](partitioned-graded-maps-with-free-words.html). Address: `partitioned-graded-maps-with-free-words-individuals-singleton#small-algebras-and-real-labels-one-individual`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Holds Logical Necessity.
 
 Give each realizable sentence over Σ (with each realizable assignment to its constants) its own last letter and choose a realizing assignment at the sole object. With one individual there is nothing to choose for the individual names. With moving individuals choose a coefficient whose map is surjective (on the relevant pin) and sends the initially distinct names to the assignment's values: a positive-grade surjection for graded maps; a grade-zero surjection fixing $B$ when the pair is preserved, with the relational witnesses lifted by a right inverse fixing $B$; for partitioned maps a positive-grade map, surjective on the unrestricted part $C_0$ in which the names start. Lift the relational witnesses along it by choosing preimages of their pins. On the words ending in the letter put the lifted profiles, after stripping off the letter, and the empty extension elsewhere; the letters are not the distinguished letter of the two-colour model, so its colour observation is preserved, and the bit of the involution model is kept. Each constant unites at most $\kappa$ pins, of size at most $\kappa$ (for truncations, of size below $\lambda$, by the regularity of $\lambda$; in the two-colour model, whose pins are countable, a witness tuple is chosen once for each pure matrix, type tuple and pattern of repeated names, of which there are countably many, so each constant's pins have countable union). Transport along the letter, with the chosen coefficient, realizes the whole assignment at once; with one object, a Σ-sentence is possible iff it is true under some interpretation, which gives Logical Necessity.
 
-*From the group *Pinned coefficients with free words*, shared argument `pinned-coefficients-with-free-words#logical-necessity`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*From the group *Pinned coefficients with free words*, shared argument `pinned-coefficients-with-free-words#logical-necessity`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds □Countable Boolean Completeness.
 
 The external set of standard numeral values at any base type is an admitted current inductive extension, with constant extensions and the empty pin. All current internal numbers therefore belong to this at most countable set. A countable family's nonempty, pairwise disjoint numerical fibers then show that it is externally at most countable. Its rowwise union is admitted by taking the union of a countable choice of pins (still of size at most $\kappa$, countable in the two-colour model, or below $\lambda$ for truncations), and it is the least upper bound, entailment being inclusion at each arrow. The argument holds at the sole object, so necessarily.
 
-*From the group *Pinned coefficients with free words*, shared argument `pinned-coefficients-with-free-words#countable-joins`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*From the group *Pinned coefficients with free words*, shared argument `pinned-coefficients-with-free-words#countable-joins`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds □Strong Actuality.
 
 The proposition true at the identity alone is admitted and true. Its transport along an arrow $h$ is true exactly at the arrows $j$ with $jh=1$: at most one arrow, since $jh=1$ needs the empty word and the identity's observation on both sides (with grade-zero coefficients only the identity, with multisets only the empty one) and leaves at most the inverse of a unit, such as the involution's bit. So the transport is a singleton or bottom, and at every arrow it entails each proposition or its complement. So it is a true strong atom, at the sole object, and Strong Actuality holds necessarily.
 
-*From the group *Pinned coefficients with free words*, shared argument `pinned-coefficients-with-free-words#identity-only-atom`. It requires that The identity is the only arrow with its word, its observation and its coefficient's values on some pin, so the proposition true at the identity alone is admitted. Here: Only the identity map occurs at grade zero, so the empty pin isolates the identity among the arrows of grade zero and empty word. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*From the group *Pinned coefficients with free words*, shared argument `pinned-coefficients-with-free-words#identity-only-atom`. It requires that The identity is the only arrow with its word, its observation and its coefficient's values on some pin, so the proposition true at the identity alone is admitted. Here: Only the identity map occurs at grade zero, so the empty pin isolates the identity among the arrows of grade zero and empty word. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds □Truths are ND-necessary.
 
 Let $q$ be true only at the identity. At every proper arrow its transport is bottom, since no proper arrow has a left inverse, so for every currently true $p$ the identity witnesses $q$ and every arrow satisfies $\Diamond q\to p$. Thus $p$ is ND-necessary. The universally quantified pure sentence holds throughout the model.
 
-*From the group *Pinned coefficients with free words*, shared argument `pinned-coefficients-with-free-words#identity-only-guard`. It requires that The identity is the only arrow with its word, its observation and its coefficient's values on some pin, so the proposition true at the identity alone is admitted. Here: Only the identity map occurs at grade zero, so the empty pin isolates the identity among the arrows of grade zero and empty word. It requires that No arrow other than the identity has a left inverse: $jh=1$ only if $h=1$. Here: Grades add and words concatenate, so $jh=1$ forces grade zero and the empty word on both sides, where the only coefficient is the identity. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*From the group *Pinned coefficients with free words*, shared argument `pinned-coefficients-with-free-words#identity-only-guard`. It requires that The identity is the only arrow with its word, its observation and its coefficient's values on some pin, so the proposition true at the identity alone is admitted. Here: Only the identity map occurs at grade zero, so the empty pin isolates the identity among the arrows of grade zero and empty word. It requires that No arrow other than the identity has a left inverse: $jh=1$ only if $h=1$. Here: Grades add and words concatenate, so $jh=1$ forces grade zero and the empty word on both sides, where the only coefficient is the identity. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds Modal Well-Ordering.
 
 Constant extensions of an external well-order of a type, with the empty pin, form a single relation that well-orders the type at every arrow.
 
-*From the group *Pinned coefficients with free words*, shared argument `pinned-coefficients-with-free-words#constant-extension-well-orders`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*From the group *Pinned coefficients with free words*, shared argument `pinned-coefficients-with-free-words#constant-extension-well-orders`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds No Pure Contingency.
 
@@ -124,7 +124,7 @@ The numeral $\operatorname{Suc}_e\operatorname{Suc}_e\mathbf{0}_e$, a finite car
 
 - **Graded maps** — The graded maps construction and simultaneous signature gluing in [[graded-maps-free-words-glued-constants]].
 - **Pair-preserving graded maps** — The pair-image witness to failure of Tame Rigidity in [[graded-maps-with-a-preserved-pair]].
-- **Codex via Kodsi 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, combined a collapsible large part with a second unrestricted large part, and verified the resulting verdicts.
+- **Codex via Kodsi 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, combined a collapsible large part with a second unrestricted large part, and verified the resulting verdicts.
 
 <p class='cert'>Record: <code>topics/classicism/models/partitioned-graded-maps-with-free-words.yaml</code></p>
 

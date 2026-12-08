@@ -4,14 +4,14 @@ conclusion: false
 status: proved
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   checked_by:
   - Two further GPT-6 researchers independently reviewed the finite-support partition model, the upper-bound argument at newly available numbers, and the arithmetic contradiction.
   date: '2026-11-27'
   lean: stated
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026, the partition model and its recurrent family of propositions.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026, the partition model and its recurrent family of propositions.
 - Zachary Goodsell, Arithmetic is Necessary, Theorems 9 and 11, the arithmetic induction and incompleteness arguments.
 source_names: [Codex via Kodsi, Arithmetic is Necessary]
 references:

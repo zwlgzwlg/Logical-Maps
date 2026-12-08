@@ -129,7 +129,7 @@ At type $e\to t$, for the property of being even, which is in the domain as the 
 
 The closed finite ordinal thresholds embed the naturals in the inexact ordinal carrier. Full constant extensions provide current codes and graphs for the small atomless complete algebra of regular open sets of Cantor space. In any nonzero scalar interval choose an arrow realizing its top. Its restrictions to the initial finite sets of natural sites give a countable base of the corresponding point ultrafilter. A complete atomless algebra has no such ultrafilter.
 
-*Write-up: [countable-bases-and-mathematical-possibilism](countable-bases-and-mathematical-possibilism.html). From the group *Ideally full (pinned) action models*, shared argument `finite-support-one-object#countable-character-excludes-possibilism`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [countable-bases-and-mathematical-possibilism](countable-bases-and-mathematical-possibilism.html). From the group *Ideally full (pinned) action models*, shared argument `finite-support-one-object#countable-character-excludes-possibilism`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Analytic Necessitism, Second-Order Analytic Necessitism.
 

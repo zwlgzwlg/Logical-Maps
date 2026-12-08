@@ -20,7 +20,7 @@ So Potential Infinity (type $t$) is the weakest of the infinity principles at th
 
 ## Revisions
 
-- **2026-11-26** (OpenAI Codex (GPT-6), prompted by Daniel Kodsi) — The new hyperfinite entrance makes the recorded implication strict.
+- **2026-11-26** (OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi) — The new hyperfinite entrance makes the recorded implication strict.
 
 ## Sources
 

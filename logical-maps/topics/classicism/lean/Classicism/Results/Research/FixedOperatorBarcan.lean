@@ -8,7 +8,7 @@ Shallow C derivations for the fixed-operator test in
 (removed 30 November 2026; see https://github.com/zwlgzwlg/Logical-Maps/blob/2d9210ce1c1ec7124102d07b59c7dab7689b6f24/logical-maps/topics/classicism/writeups/signature-strong-possibility-and-relational-barcan-incompatible.md).
 The signature Strong Possibility argument, the finite witness and the unique
 selection obstruction are due to the parallel research group of OpenAI Codex
-(GPT-6), prompted by Daniel Kodsi, 27 November 2026. Its original
+(GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026. Its original
 `FixedOperators.lean` supplies the unique-instance calculation and the
 general function-equality and predicate-name steps below. This consolidation
 also derives the pure tester's Barcan contradiction from its distinctness-

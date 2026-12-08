@@ -45,7 +45,7 @@ Interpretation of Σ, fixed for this record: every constant of Σ is relational,
 
 Actuality gives Transversal at the fully symmetric object. At the other object the symmetry group is trivial. An externally selected transversal of current coextension is the extension of the empty-pin profile using this extension at every arrow into that object and the empty extension at the symmetric one. Thus both objects satisfy every instance, as in the transfer-boxed argument of symmetric-qualitative-contrast-at-w1. Both choices of individual domain have the same two symmetry groups, and the assertion is pure.
 
-*Address: `symmetric-qualitative-contrast-individuals-singleton#transversal-at-both-objects`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Address: `symmetric-qualitative-contrast-individuals-singleton#transversal-at-both-objects`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □ND, Actuality. Fails Atomicity.
 
@@ -77,7 +77,7 @@ At $W_1$, reached from $W_0$, whose symmetry group is trivial, at $\sigma=\tau=t
 
 All arrows into the symmetric object form one atom. At the trivially symmetric target, a finite permutation cylinder splits by prescribing a fresh input's image. Mathematical Possibilism would require arbitrarily many propositional atoms by representing the finite power algebras.
 
-*Write-up: [finite-scalar-atoms-exclude-mathematical-possibilism](finite-scalar-atoms-exclude-mathematical-possibilism.html). Address: `symmetric-qualitative-contrast-individuals-singleton#finite-scalar-atom-obstruction`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [finite-scalar-atoms-exclude-mathematical-possibilism](finite-scalar-atoms-exclude-mathematical-possibilism.html). Address: `symmetric-qualitative-contrast-individuals-singleton#finite-scalar-atom-obstruction`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Analytic Necessitism.
 

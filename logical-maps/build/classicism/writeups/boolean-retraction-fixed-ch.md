@@ -1,6 +1,6 @@
 # Universal Boolean retraction with standard and nonstandard terminals sharing the sign of CH
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, two independent mathematical reviews of the fixed-CH components, the base and ultrapower guards, and the transfer of the original arguments.</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, two independent mathematical reviews of the fixed-CH components, the base and ultrapower guards, and the transfer of the original arguments.</p>
 
 ## Package
 
@@ -47,60 +47,60 @@ Work in the universe of sets. Two kinds of [[core-and-stages|stage]] alternate, 
 
 The mod-finite part still forces each weakly rigid bound at the base $r$ to have finitely many current tuples. The separating tester is full on the four terminal coordinates. At $s$ a weakly rigid bound has rigid return with actual extension the projected current tuples. A finite subcollection at a later stage lifts by taking the inverse image of its chosen finite list at the return. Both powers follow at the base kinds and throughout the iterated stages by Łoś.
 
-*Write-up: [boolean-retraction-disagreeing-arithmetic](boolean-retraction-disagreeing-arithmetic.html). From the group *Reduced-power retractions*, shared argument `reduced-power-retractions#necessary-powers`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [boolean-retraction-disagreeing-arithmetic](boolean-retraction-disagreeing-arithmetic.html). From the group *Reduced-power retractions*, shared argument `reduced-power-retractions#necessary-powers`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □Axiom of Infinity (type e). Fails Necessity of Arithmetic, Necessity of Analysis, Analytic Necessitism.
 
 All base and terminal individual domains are infinite in their local hierarchy. The classical terminals disagree on a fixed arithmetic consistency sentence in their Frege numbers and their real number structures. There is a current real structure on propositions, while each terminal has only two propositions.
 
-*Write-up: [boolean-retraction-disagreeing-arithmetic](boolean-retraction-disagreeing-arithmetic.html). From the group *Reduced-power retractions*, shared argument `reduced-power-retractions#arithmetic-and-analysis`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [boolean-retraction-disagreeing-arithmetic](boolean-retraction-disagreeing-arithmetic.html). From the group *Reduced-power retractions*, shared argument `reduced-power-retractions#arithmetic-and-analysis`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Mathematical Possibilism.
 
 The two extension-invariant order/field tables and the four fixed terminal coordinates bound all current ordinal codes independently of the universal Boolean factor. Rigid limit families are finite. Each revised-small complete algebra occurs in its own factor of the proposition order.
 
-*Write-up: [boolean-retraction-disagreeing-arithmetic](boolean-retraction-disagreeing-arithmetic.html). From the group *Reduced-power retractions*, shared argument `reduced-power-retractions#representing-algebras`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [boolean-retraction-disagreeing-arithmetic](boolean-retraction-disagreeing-arithmetic.html). From the group *Reduced-power retractions*, shared argument `reduced-power-retractions#representing-algebras`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Modal Well-Ordering, □Strong Actuality, Independence (signature Σ). Fails Countable Boolean Completeness, Atomicity (type t), Rigid Comprehension.
 
 Choose the component well-orders in their respective hierarchies and use the current-only true atoms at the two retraction modes. The mod-finite proposition factor is atomless and has a countable family without a join. No finite weakly rigid actual extension is coextensive with the infinite individual domain. The propositional name avoids all pure closed terms.
 
-*Write-up: [boolean-retraction-disagreeing-arithmetic](boolean-retraction-disagreeing-arithmetic.html). From the group *Reduced-power retractions*, shared argument `reduced-power-retractions#local-tests`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [boolean-retraction-disagreeing-arithmetic](boolean-retraction-disagreeing-arithmetic.html). From the group *Reduced-power retractions*, shared argument `reduced-power-retractions#local-tests`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □Truths are two-hat necessary. Fails Truths are ND-necessary, B for pure sentences, □Potential Infinity (type t).
 
 The current-only root truth is two-hat necessary by the odd-stage current guard; it becomes bottom at the new terminals. Its ND-necessity fails on the old entrance-return pair. A classical terminal lacks contingent truths and cannot possibly realize the third propositional numeral.
 
-*Write-up: [boolean-retraction-disagreeing-arithmetic](boolean-retraction-disagreeing-arithmetic.html). From the group *Reduced-power retractions*, shared argument `reduced-power-retractions#return-guards`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [boolean-retraction-disagreeing-arithmetic](boolean-retraction-disagreeing-arithmetic.html). From the group *Reduced-power retractions*, shared argument `reduced-power-retractions#return-guards`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails BF (type t), Inextensible Comprehension, Gallin Extensional Comprehension, Rigid Rigidity, Weakly Rigid Weak Rigidity, Boolean Completeness (type t).
 
 Take the old diagonal testers full at the new terminals. The constant individual projection also identifies two distinct current individuals. Every current rigid or weakly rigid property has finite image in the standard terminal and misses the infinite rigid universal property there.
 
-*Write-up: [boolean-retraction-disagreeing-arithmetic](boolean-retraction-disagreeing-arithmetic.html). From the group *Reduced-power retractions*, shared argument `reduced-power-retractions#old-and-new-tests`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [boolean-retraction-disagreeing-arithmetic](boolean-retraction-disagreeing-arithmetic.html). From the group *Reduced-power retractions*, shared argument `reduced-power-retractions#old-and-new-tests`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails Self-Atomicity (type t), Atoms are self-atoms (type t), Self-atoms are atoms (type t).
 
 Every nonzero element of the mod-finite factor splits as soon as its entrance extension is true, since its nonzero return is also visible. The same splitting applies to a scalar atom in the universal Boolean factor. Two isolated terminal units together are a self-atom with a proper nonzero part.
 
-*Write-up: [boolean-retraction-disagreeing-arithmetic](boolean-retraction-disagreeing-arithmetic.html). From the group *Reduced-power retractions*, shared argument `reduced-power-retractions#three-kinds-of-propositional-part`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [boolean-retraction-disagreeing-arithmetic](boolean-retraction-disagreeing-arithmetic.html). From the group *Reduced-power retractions*, shared argument `reduced-power-retractions#three-kinds-of-propositional-part`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails Witnessed Possibility, Separated Structure.
 
 The named proposition has top terminal coordinates and cannot possibly equal bottom. Its meet with the Fregean Axiom agrees with that axiom everywhere, although the corresponding pure operations differ at bottom.
 
-*Write-up: [boolean-retraction-disagreeing-arithmetic](boolean-retraction-disagreeing-arithmetic.html). From the group *Reduced-power retractions*, shared argument `reduced-power-retractions#one-independent-name`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [boolean-retraction-disagreeing-arithmetic](boolean-retraction-disagreeing-arithmetic.html). From the group *Reduced-power retractions*, shared argument `reduced-power-retractions#one-independent-name`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Non-contingency of the Continuum Hypothesis.
 
 The base modes have full actual extensions, so each real structure there has the ambient continuum and CH sign. All four classical terminals have the same sign by construction. Each fixed guarded CH sentence passes to all iterated stages by Łoś. The standard and nonstandard terminals still disagree about the arithmetical sentence Con(T).
 
-*Write-up: [fixed-ch-and-disagreeing-arithmetic](fixed-ch-and-disagreeing-arithmetic.html). From the group *Reduced-power retractions*, shared argument `reduced-power-retractions#agreement-on-ch`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [fixed-ch-and-disagreeing-arithmetic](fixed-ch-and-disagreeing-arithmetic.html). From the group *Reduced-power retractions*, shared argument `reduced-power-retractions#agreement-on-ch`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 
 ## Sources
 
-- **Boolean retraction** — The universal Boolean retraction and the reduced-power retraction, OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.
+- **Boolean retraction** — The universal Boolean retraction and the reduced-power retraction, OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.
 - **Coalesced arithmetic models** — The arithmetically disagreeing Henkin components of the infinite-individual Stone-terminal models, building on Cian Dorr's coalesced arithmetic and analysis models.
 
 <p class='cert'>Record: <code>topics/classicism/models/boolean-retraction-fixed-ch.yaml</code></p>

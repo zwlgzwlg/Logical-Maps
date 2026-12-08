@@ -255,7 +255,7 @@ powers of $R_D$, witnessing failure of [Rigid Power](../index.html#principle/rig
 and [Weakly Rigid Power](../index.html#principle/weakly-rigid-power-r).
 
 The free-word extension and its signature and model calculations are
-by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.
+by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.
 Two further GPT-6 research agents independently checked the arguments.
 
 ## Paper references

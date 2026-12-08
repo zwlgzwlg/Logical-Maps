@@ -2,14 +2,14 @@ id: two-returning-sites-with-named-witnesses
 name: Two returning sites with named witnesses
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
   checked_by:
   - Two other GPT-6 researchers independently checked the signature gluing, the pure B argument and the distinguishing pure sentence. One also checked the remaining verdicts.
   date: '2026-11-27'
   lean: none
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.
 - The map's full-free-monoid-glued-constants model for the gluing of whole relational witnesses.
 source_names:
 - Codex via Kodsi, 27 Nov

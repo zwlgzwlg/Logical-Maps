@@ -1,6 +1,6 @@
 # Full Boolean-valued model: one atom and a Cohen subset of ω₁
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; checked by Two further GPT-6 researchers independently checked the forcing, full analytical semantics and exclusion of all candidate represented powers..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026; checked by Two further GPT-6 researchers independently checked the forcing, full analytical semantics and exclusion of all candidate represented powers..</p>
 
 ## Package
 
@@ -43,25 +43,25 @@ Universe, fixed for this record: first adjoin countably many columns of Cohen su
 
 No new reals appear, so crisp ground labels and relations give a necessary rigid continuum at every relational type. A represented unary power of any proposed rigid continuum at propositional type would be crisp, with crisp ground members. The new subset of omega-one, placed on a ground family of real labels, agrees with no ground member on any positive condition.
 
-*Write-up: [countably-closed-cohen-forcing-and-analysis](countably-closed-cohen-forcing-and-analysis.html). Address: `boolean-valued-cohen-with-fixed-analysis#the-continuum-and-its-powers`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [countably-closed-cohen-forcing-and-analysis](countably-closed-cohen-forcing-and-analysis.html). Address: `boolean-valued-cohen-with-fixed-analysis#the-continuum-and-its-powers`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Holds Necessity of Second-Order Analysis.
 
 The preliminary forcing adds no countable sequences, so the further poset is the old poset. One more column is absorbed by reindexing the countably many original columns. Homogeneity makes the original forcing decide every parameter-free analytical sentence. Both coordinates consequently compute the same full second-order analytical truth.
 
-*Write-up: [countably-closed-cohen-forcing-and-analysis](countably-closed-cohen-forcing-and-analysis.html). Address: `boolean-valued-cohen-with-fixed-analysis#absorption-of-another-column`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [countably-closed-cohen-forcing-and-analysis](countably-closed-cohen-forcing-and-analysis.html). Address: `boolean-valued-cohen-with-fixed-analysis#absorption-of-another-column`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Holds □Countable Boolean Completeness, Boolean Completeness. Fails □Boolean Completeness (type t).
 
 Countable sequences of ground elements remain ground sequences, so their pointwise bounds are available in both coordinates. Any ground meet of complements of omega-one disjoint Boolean cells selected by the generic subset would determine that subset by ground comparisons.
 
-*Write-up: [countably-closed-cohen-forcing-and-analysis](countably-closed-cohen-forcing-and-analysis.html). Address: `boolean-valued-cohen-with-fixed-analysis#countable-bounds`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [countably-closed-cohen-forcing-and-analysis](countably-closed-cohen-forcing-and-analysis.html). Address: `boolean-valued-cohen-with-fixed-analysis#countable-bounds`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Holds Functional Choice, Rigid Comprehension, □Intensional Choice, Modal Well-Ordering, □ND, □BF, Strong Actuality. Fails Atomicity (type t), Mathematical Possibilism, Infinity Schema (type e).
 
 Crisp ground predicates rigidify actual extensions, and full ground functions admit choice at the designated atom. Disjoint refinement gives modal singleton choices and ground well-orders persist. Ground identity and constant domains give boxed ND and Barcan. There is one atom and an atomless factor, giving no interval representing the four-element algebra.
 
-*Write-up: [countably-closed-cohen-forcing-and-analysis](countably-closed-cohen-forcing-and-analysis.html). Address: `boolean-valued-cohen-with-fixed-analysis#designated-atom`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [countably-closed-cohen-forcing-and-analysis](countably-closed-cohen-forcing-and-analysis.html). Address: `boolean-valued-cohen-with-fixed-analysis#designated-atom`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Holds □Axiom of Infinity (type t).
 
@@ -96,7 +96,7 @@ Let $c\in\Sigma$ have relational type $\tau$, so $c=\top_\tau$ necessarily. Witn
 
 - **Bacon, Boolean-valued model** — Andrew Bacon, Could the truths of mathematics have been different?, online appendix §B.2, full Boolean-valued semantics.
 - **Countably closed collapse** — The map's Boolean-valued collapse without new reals for the designated-atom calculation.
-- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, countably closed Cohen forcing and analytical powers, 27 November 2026.
+- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, countably closed Cohen forcing and analytical powers, 27 November 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/boolean-valued-cohen-with-fixed-analysis.yaml</code></p>
 

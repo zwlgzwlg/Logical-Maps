@@ -1,6 +1,6 @@
 # Profinite cosets with finite stabilizers
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; checked by Two other OpenAI Codex (GPT-6) agents, prompted by Daniel Kodsi, independently checked the free tail orbits, absence of a necessary selector and the terminal extension, 27 November 2026..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026; checked by Two other OpenAI Codex (GPT-6) agents, prompted by Daniel Kodsi, independently checked the free tail orbits, absence of a necessary selector and the terminal extension, 27 November 2026..</p>
 
 ## Package
 
@@ -47,49 +47,49 @@ Worlds consist of one regular group orbit and, for each n, the coset space of th
 
 At each core point a sufficiently deep tail group acts freely on its orbit, so every external set of current tuples extends equivariantly there. These extensions give local well-orders and selectors at every stage. Every transport is onto at every type.
 
-*Write-up: [free-tail-orbits-and-intensional-choice](free-tail-orbits-and-intensional-choice.html). Address: `profinite-cosets-with-finite-stabilizers#all-current-graphs`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [free-tail-orbits-and-intensional-choice](free-tail-orbits-and-intensional-choice.html). Address: `profinite-cosets-with-finite-stabilizers#all-current-graphs`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Fails Intensional Choice, Modal Well-Ordering.
 
 On the coset orbit with the nth stabilizer require one of the two propositions distinguishing the nth bit of the regular orbit. For any proposed necessary selector choose an index beyond its support. Its bit flip fixes a site there and swaps the only two candidates.
 
-*Write-up: [free-tail-orbits-and-intensional-choice](free-tail-orbits-and-intensional-choice.html). Address: `profinite-cosets-with-finite-stabilizers#incompatible-local-choices`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [free-tail-orbits-and-intensional-choice](free-tail-orbits-and-intensional-choice.html). Address: `profinite-cosets-with-finite-stabilizers#incompatible-local-choices`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Holds □ND, No Pure Contingency, Atomlessness, □Atoms are strong atoms.
 
 A permutation commuting with a sufficiently deep tail swaps freely acting tail orbits through any chosen pair of worlds and extends through all types. The worlds therefore have the same pure theory. Every occupied core observation splits by varying a sufficiently high bit while fixing its tuple, and identity transports preserve the entire Boolean orders.
 
-*Write-up: [free-tail-orbits-and-intensional-choice](free-tail-orbits-and-intensional-choice.html). Address: `profinite-cosets-with-finite-stabilizers#homogeneous-core`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [free-tail-orbits-and-intensional-choice](free-tail-orbits-and-intensional-choice.html). Address: `profinite-cosets-with-finite-stabilizers#homogeneous-core`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Holds Second-Order Analytic Necessitism, □Axiom of Infinity (type t).
 
 Unions of the countably many components supply continuum many pointwise fixed codes at every relational type. Constant-world relations on them present the full real structure and its rigid finite-arity powers. Current extensions also supply the standard Frege numeral cut on the infinite proposition sort.
 
-*Write-up: [free-tail-orbits-and-intensional-choice](free-tail-orbits-and-intensional-choice.html). Address: `profinite-cosets-with-finite-stabilizers#fixed-codes`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [free-tail-orbits-and-intensional-choice](free-tail-orbits-and-intensional-choice.html). Address: `profinite-cosets-with-finite-stabilizers#fixed-codes`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Fails □Boolean Completeness (type t), □Countable Boolean Completeness.
 
 Every world sees the free-orbit world. There the countable first-one cylinder family in regular-point has no least upper bound among the supported clopens.
 
-*Write-up: [profinite-s5-boolean-algebras](profinite-s5-boolean-algebras.html). From the group *Action models supported under an external group*, shared argument `externally-supported-action-models#accessible-even-cylinders`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [profinite-s5-boolean-algebras](profinite-s5-boolean-algebras.html). From the group *Action models supported under an external group*, shared argument `externally-supported-action-models#accessible-even-cylinders`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □ND.
 
 Domains are common to all worlds. An entity is its whole profile, and every arrow transports it identically. Consequently both identity and distinctness persist.
 
-*Write-up: [profinite-s5-boolean-algebras](profinite-s5-boolean-algebras.html). From the group *Action models supported under an external group*, shared argument `externally-supported-action-models#extensional-identity`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [profinite-s5-boolean-algebras](profinite-s5-boolean-algebras.html). From the group *Action models supported under an external group*, shared argument `externally-supported-action-models#extensional-identity`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Fails Atomicity (type t), □Actuality.
 
 Propositions below the regular orbit form the clopen algebra of the Cantor group. Any nonempty clopen there splits on a fresh bit. At its identity every true proposition contains a clopen neighbourhood of the identity and misses the condition for a true atom.
 
-*Write-up: [profinite-s5-boolean-algebras](profinite-s5-boolean-algebras.html). From the group *Action models supported under an external group*, shared argument `externally-supported-action-models#no-atoms-on-regular-orbit`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [profinite-s5-boolean-algebras](profinite-s5-boolean-algebras.html). From the group *Action models supported under an external group*, shared argument `externally-supported-action-models#no-atoms-on-regular-orbit`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds Well-Ordering. Fails Actuality, Boolean Completeness (type t), Countable Boolean Completeness.
 
 Transport an arbitrary chosen actual extension along the free group orbit, taking the extension empty elsewhere. This admits every current well-order and every counting graph. The cylinders with first 1 at an even position have no least clopen upper bound.
 
-*Write-up: [profinite-s5-boolean-algebras](profinite-s5-boolean-algebras.html). From the group *Action models supported under an external group*, shared argument `externally-supported-action-models#regular-point`. It requires that The evaluation world is the identity of the regular orbit. Here: The evaluation world is the identity of the regular orbit. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [profinite-s5-boolean-algebras](profinite-s5-boolean-algebras.html). From the group *Action models supported under an external group*, shared argument `externally-supported-action-models#regular-point`. It requires that The evaluation world is the identity of the regular orbit. Here: The evaluation world is the identity of the regular orbit. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds No Contingency (signature Σ), B for sentences of Σ.
 
@@ -110,7 +110,7 @@ Let $c\in\Sigma$ have relational type $\tau$, so $c=\top_\tau$ necessarily. Witn
 
 ## Sources
 
-- **Kodsi and Codex, 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, free tail orbits with stabilizers moving the required choice at unbounded bits, 27 November 2026.
+- **Kodsi and Codex, 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, free tail orbits with stabilizers moving the required choice at unbounded bits, 27 November 2026.
 - **Supported profinite models** — The profinite Boolean models provide the supported S5 type interpretation and the fixed-code real structures.
 
 <p class='cert'>Record: <code>topics/classicism/models/profinite-cosets-with-finite-stabilizers.yaml</code></p>

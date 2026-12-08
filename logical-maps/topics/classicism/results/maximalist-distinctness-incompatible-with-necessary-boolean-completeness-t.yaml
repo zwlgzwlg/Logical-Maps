@@ -32,6 +32,6 @@ notes: >-
   such a starting point even under pure Maximalism.
 changes:
 - date: '2026-11-26'
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   summary: Added a conditional construction for the question about unboxed Boolean Completeness.
   minor: true

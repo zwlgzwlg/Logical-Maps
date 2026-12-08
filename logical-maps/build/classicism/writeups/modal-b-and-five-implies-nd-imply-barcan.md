@@ -6,7 +6,7 @@ So if also $\Box_5p\to\Box_{\ne}p$ for every $p$, then, since $\Box\le\Box_{\ne}
 
 C proves B equivalent to ND at type $t$; Plenitude entails ND, and Functional Choice entails Plenitude, so each can replace B here. Neither premise needs to hold necessarily.
 
-Ordinary proof by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, independently checked by two other GPT-6 research agents on 26 November 2026.
+Ordinary proof by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, independently checked by two other GPT-6 research agents on 26 November 2026.
 
 ## Paper references
 

@@ -256,7 +256,7 @@ lean:
 # Revised 2 December 2026: then the two-object model of Classicism p. 79 and its re-rooting, the map's
 # two-object models (as finite-support-two-object ordered them), and Astra's supported products.
 # Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): supported-product-surjections-glued-constants-top
-# (OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026, in expansions-of-pure-reducts), the pure
+# (OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026, in expansions-of-pure-reducts), the pure
 # reduct of supported-product-surjections-glued-constants with one propositional constant denoting top, was
 # deleted as a duplicate of the generated variant supported-product-surjections-glued-constants-sigma-top,
 # which already had all of its verdicts; its one argument listed verdicts of the member.
@@ -670,7 +670,7 @@ arguments:
   when: {individuals: singleton}
   requires: [evens-avoidable]
   fails: [weakly-inextensible-comprehension-r]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: free
   text: >-
@@ -690,7 +690,7 @@ arguments:
   when: {individuals: naturals}
   fails: [forcing-possibilism]
   choice: free
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: countable-bases-and-mathematical-possibilism
   text: >-
@@ -706,7 +706,7 @@ arguments:
   requires: [pinned-atoms, infinitely-many-propositions]
   holds: [forcing-possibilism]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: countable-bases-and-mathematical-possibilism
   text: >-

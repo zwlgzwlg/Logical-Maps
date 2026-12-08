@@ -6,14 +6,14 @@ conclusion: necessity-of-arithmetic
 status: proved
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   checked_by:
-  - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, two independent reviews of the ordinary proof
+  - OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, two independent reviews of the ordinary proof
   date: '2026-11-26'
   lean: none
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, local representation of Frege arithmetic in a real number structure, 26 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, local representation of Frege arithmetic in a real number structure, 26 November 2026.
 source_names:
 - Kodsi and Codex, 26 Nov
 references:

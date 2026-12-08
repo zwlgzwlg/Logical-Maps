@@ -235,7 +235,7 @@ arguments:
   when: {catalogue: [representatives, bounded], terminals: singleton}
   holds: [forcing-possibilism]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: stone-terminal-maximalist
   text: >-
@@ -246,7 +246,7 @@ arguments:
   when: {catalogue: [representatives, bounded], terminals: singleton}
   holds: [well-ordering-r]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: stone-terminal-maximalist
   text: The current graph of an external well-order at any type is admitted with constant loop table and empty entrance coordinates.
@@ -254,7 +254,7 @@ arguments:
   when: {catalogue: [representatives, bounded], terminals: singleton}
   fails: [self-atoms-are-atoms-t, atomicity-t]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: stone-terminal-maximalist
   text: The proposition supported on the regular-open Cantor algebra factor has no atom below it. Wherever it is true it is the top of a two-valued terminal, so it is a self-atom.
@@ -262,7 +262,7 @@ arguments:
   when: {catalogue: [representatives, bounded], terminals: singleton, loops: [identity, involution, left-inverses], components: [named, paired, abundant, finite-support-rigid, permutation, correlated-pairs]}
   fails: [boolean-completeness-t]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: stone-terminal-maximalist
   text: An old propositional algebra lacking a join is a principal interval of the root algebra. Its offending family is admitted as a current property.
@@ -270,40 +270,40 @@ arguments:
   when: {catalogue: [representatives, bounded], terminals: singleton, components: [named, paired, abundant, finite-support-rigid], names: inherited}
   holds: [possibility-plus-signature-r]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: stone-terminal-maximalist
   text: The entrance into the signature-definable point preserves the individuals and their named values. Each eligible tuple there retains its Possibility+ witness by composition.
 - id: one-current-individual
   when: {catalogue: [representatives, bounded], terminals: singleton, components: [named, paired]}
   fails: [infinity-e]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   text: There is exactly one individual at the root.
 - id: lifted-barcan-failure
   when: {catalogue: [representatives, bounded], terminals: singleton, components: paired}
   fails: [barcan-t]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: stone-terminal-maximalist
   text: Lift the old dual Barcan counterexample on the second branch with every other coordinate empty. Its possible instance survives and no new current argument can witness it possibly.
 - id: isolated-identity
   when: {catalogue: [representatives, bounded], terminals: singleton, loops: [identity, involution]}
   holds: [strong-actuality]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: stone-terminal-maximalist
   text: The proposition supported at the identity loop is true and a strong atom. Along each loop it remains a singleton and on every entrance it becomes bottom.
 - id: isolated-truths
   when: {catalogue: [representatives, bounded], terminals: singleton, loops: identity}
   holds: [truths-are-nd-necessary]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   text: The identity-only proposition witnesses the distinctness-preserving necessity of each current truth. Outside the root it cannot return to truth.
 - id: returning-loop
   when: {catalogue: [representatives, bounded], terminals: singleton, loops: [involution, cantor]}
   fails: [truths-are-nd-necessary]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: stone-terminal-cantor
   text: Choose a truth false at another loop. Every proposed true guard becomes possibly true there, by returning along the inverse loop.
@@ -312,7 +312,7 @@ arguments:
   holds: [vicinity]
   fails: [actuality, countable-boolean-completeness-r, boolean-completeness-t]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: stone-terminal-cantor
   text: The whole loop region entails the possibility of every truth. Every neighbourhood of the identity splits at a fresh bit, and alternating first-one cylinders have no least clopen upper bound.
@@ -321,7 +321,7 @@ arguments:
   holds: [necessary-barcan-r, necessary-atoms-are-strong-atoms-r, necessary-rigid-rigidity-r, necessary-tame-rigidity-r, necessary-weakly-rigid-power-r]
   fails: [necessary-actuality]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: stone-terminal-permutation
   text: >-
@@ -333,7 +333,7 @@ arguments:
   holds: [axiom-of-infinity-t]
   fails: [necessary-potential-infinity-e, necessary-potential-infinity-t, pure-b-r]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: stone-terminal-maximalist
   text: >-
@@ -346,7 +346,7 @@ arguments:
   when: {terminals: naturals}
   holds: [forcing-possibilism]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: stone-terminals-infinite-individuals
   text: >-
@@ -360,7 +360,7 @@ arguments:
   holds: [necessary-boolean-completeness-t]
   fails: [countable-boolean-completeness-r]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: stone-terminals-infinite-individuals
   text: >-
@@ -373,7 +373,7 @@ arguments:
   holds: [necessary-axiom-of-infinity-e, axiom-of-infinity-t, necessary-barcan-r]
   fails: [necessary-potential-infinity-t]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: stone-terminals-infinite-individuals
   text: >-
@@ -387,7 +387,7 @@ arguments:
   when: {terminals: naturals}
   holds: [modal-well-ordering-r]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: stone-terminals-infinite-individuals
   text: >-
@@ -397,7 +397,7 @@ arguments:
   when: {terminals: naturals}
   holds: [necessary-tame-rigidity-r, necessary-inextensible-comprehension-r]
   choice: free
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: stone-terminals-infinite-individuals
   text: >-
@@ -410,7 +410,7 @@ arguments:
   holds: [necessary-strong-actuality, necessary-atoms-are-strong-atoms-r]
   fails: [atomicity-t, self-atoms-are-atoms-t]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: stone-terminals-infinite-individuals
   text: >-
@@ -422,7 +422,7 @@ arguments:
   when: {terminals: naturals}
   fails: [analytic-necessitism, second-order-analytic-necessitism]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: stone-terminals-infinite-individuals
   text: >-
@@ -433,7 +433,7 @@ arguments:
   when: {terminals: naturals, components: none}
   holds: [arithmetic-necessitism, necessity-of-arithmetic, necessity-of-second-order-analysis]
   choice: free
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: stone-terminals-infinite-individuals
   text: >-
@@ -445,7 +445,7 @@ arguments:
   when: {terminals: naturals, components: mixed}
   fails: [necessity-of-arithmetic, arithmetic-necessitism, necessity-of-analysis, non-contingency-of-ch]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: stone-terminals-infinite-individuals
   text: >-
@@ -457,7 +457,7 @@ arguments:
   when: {terminals: naturals}
   holds: [necessary-rigid-rigidity-r, necessary-weakly-rigid-weak-rigidity-r]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: stone-terminals-infinite-individuals
   text: >-
@@ -470,7 +470,7 @@ arguments:
   when: {terminals: naturals}
   fails: [weakly-rigid-power-r, rigid-power-r]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: stone-terminals-infinite-individuals
   text: >-
@@ -483,7 +483,7 @@ arguments:
   when: {terminals: naturals, components: mixed}
   fails: [weakly-rigid-power-r, rigid-power-r]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: stone-terminals-infinite-individuals
   text: >-
@@ -497,7 +497,7 @@ arguments:
   holds: [necessary-truths-are-nd-necessary]
   fails: [pure-b-r]
   choice: free
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: stone-terminals-witnessed-possibility
   text: >-
@@ -509,7 +509,7 @@ arguments:
   when: {terminals: naturals, loops: words, names: glued}
   holds: [possibly-witnessed-possibility-r]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: stone-terminals-witnessed-possibility
   text: >-
@@ -522,7 +522,7 @@ arguments:
   holds: [non-contingency-of-ch]
   fails: [necessity-of-arithmetic, arithmetic-necessitism, necessity-of-analysis]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: fixed-ch-and-disagreeing-arithmetic
   text: >-

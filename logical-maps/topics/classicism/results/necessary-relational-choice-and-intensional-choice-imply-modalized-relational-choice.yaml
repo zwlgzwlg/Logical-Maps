@@ -32,6 +32,6 @@ notes: >-
   selector can choose a member of every individual pair.
 changes:
 - date: '2026-11-26'
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   summary: Replaced the obsolete open question by recorded countermodels.
   minor: true

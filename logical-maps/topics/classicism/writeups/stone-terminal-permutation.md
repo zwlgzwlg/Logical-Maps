@@ -1,6 +1,6 @@
 # Necessary Rigid Power with homogeneous Stone sinks
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.
 
 This is an ordinary ZFC argument first at the identity-only new root, with one old exit to the finite-support permutation group on the old object, and continuous finite-valued sections on the sink Stone space X. It shows □Tame Rigidity, □Rigid Power and □Weakly Rigid Power at all relational types. Its special hypotheses include invertibility of all old arrows, independent full old lifts, and completeness of the Boolean algebra used for the sink Stone space.
 

@@ -41,7 +41,7 @@ shows that necessarily, if $I_\sigma$ then $A$ agrees with $A^\dagger$ in some
 real number structure at $\tau$. So $\Box(I_\sigma\to A)\lor\Box(I_\sigma\to\neg A)$.
 Varying $A$ and $\sigma$ gives the full schema.
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026. Two additional GPT-6 agents independently checked the ordinary argument.
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026. Two additional GPT-6 agents independently checked the ordinary argument.
 
 ## Paper references
 

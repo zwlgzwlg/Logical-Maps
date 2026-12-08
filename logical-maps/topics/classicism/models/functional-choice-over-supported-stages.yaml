@@ -2,14 +2,14 @@ id: functional-choice-over-supported-stages
 name: A split root over bounded partial-injection and permutation stages
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   checked_by:
   - Two other OpenAI Codex (GPT-6) researchers independently checked the typed retraction and the three accessible choice failures. The power counterexample, ordinal bound and represented powers of the continuum received independent review.
   date: '2026-11-27'
   lean: none
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, Functional Choice with supported stages and returns, 27 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, Functional Choice with supported stages and returns, 27 November 2026.
 source_names:
 - Codex via Kodsi, 27 Nov
 references:
@@ -76,7 +76,7 @@ arguments:
 - id: all-self-atoms-are-strong
   holds: [necessary-self-atoms-are-strong-atoms-r]
   choice: free
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi; independently checked by two other GPT-6 researchers
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; independently checked by two other GPT-6 researchers
   date: '2026-11-27'
   writeup: self-atoms-at-split-return-stages
   text: >-

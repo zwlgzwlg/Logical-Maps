@@ -1,6 +1,6 @@
 # Free words over four infinite arithmetic shifts [one individual]
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; checked by A second OpenAI Codex (GPT-6) agent, prompted by Daniel Kodsi, checked the shifted component semantics, new and old Frege numbers, rigid lifts and power failures, and the Boolean and ordinal arguments on 27 November 2026., For the single-individual version (formerly the model free-words-over-infinite-arithmetic-shifts-one-individual): A second OpenAI Codex (GPT-6) agent, prompted by Daniel Kodsi, checked the singleton ordinal bound and revised Mathematical Possibilism, the scalar arithmetic and CH witnesses, and the rigid lifting and power arguments on 27 November 2026..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026; checked by A second OpenAI Codex (GPT-6) agent, prompted by Daniel Kodsi, checked the shifted component semantics, new and old Frege numbers, rigid lifts and power failures, and the Boolean and ordinal arguments on 27 November 2026., For the single-individual version (formerly the model free-words-over-infinite-arithmetic-shifts-one-individual): A second OpenAI Codex (GPT-6) agent, prompted by Daniel Kodsi, checked the singleton ordinal bound and revised Mathematical Possibilism, the scalar arithmetic and CH witnesses, and the rigid lifting and power arguments on 27 November 2026..</p>
 
 ## Package
 
@@ -42,25 +42,25 @@ Work in ZFC. There are four components, each built on its own set-theoretic inte
 
 The word and component sections on individuals are now the unique maps of a singleton. The same suffix copies, isolated arrows, direct image extensions and extension well-orders give these conclusions at the stated scopes.
 
-*Write-up: [free-words-over-infinite-arithmetic-shifts](free-words-over-infinite-arithmetic-shifts.html). Address: `free-words-over-infinite-arithmetic-shifts-individuals-singleton#same-transports-one-individual`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [free-words-over-infinite-arithmetic-shifts](free-words-over-infinite-arithmetic-shifts.html). Address: `free-words-over-infinite-arithmetic-shifts-individuals-singleton#same-transports-one-individual`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Holds □Axiom of Infinity (type t). Fails Potential Infinity (type e), Necessity of Arithmetic, Arithmetic Necessitism, Necessity of Analysis, Non-contingency of the Continuum Hypothesis, B for pure sentences.
 
 At each component the scalars form its powerset of its naturals. Its Frege numbers counted there and its tagged scalar copies of the numbers and their subsets witness the disagreements. The root has the standard Frege numbers at scalar type. At individual type two is a number which no property can ever realize.
 
-*Write-up: [free-words-over-infinite-arithmetic-shifts](free-words-over-infinite-arithmetic-shifts.html). Address: `free-words-over-infinite-arithmetic-shifts-individuals-singleton#scalar-arithmetic-one-individual`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [free-words-over-infinite-arithmetic-shifts](free-words-over-infinite-arithmetic-shifts.html). Address: `free-words-over-infinite-arithmetic-shifts-individuals-singleton#scalar-arithmetic-one-individual`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Fails Rigid Power, Weakly Rigid Power, Boolean Completeness (type t), Countable Boolean Completeness.
 
 In the correlation take the unary predicates of the sole individual supported at one standard shift in the nonstandard component. Their external family would define the standard cut. The scalar atoms at those shifts have no least upper bound at the root.
 
-*Write-up: [free-words-over-infinite-arithmetic-shifts](free-words-over-infinite-arithmetic-shifts.html). Address: `free-words-over-infinite-arithmetic-shifts-individuals-singleton#missing-subfamilies-one-individual`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [free-words-over-infinite-arithmetic-shifts](free-words-over-infinite-arithmetic-shifts.html). Address: `free-words-over-infinite-arithmetic-shifts-individuals-singleton#missing-subfamilies-one-individual`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Holds Mathematical Possibilism.
 
 Uniform extensional tables on an order and a field on the single individual form a finite inductive bound on the inexact ordinals. Every infinite actual carrier has a countably infinite power-closed subset exceeding that bound. Each finite Boolean algebra is represented below the union of the appropriate finite number of scalar atoms.
 
-*Write-up: [free-words-over-infinite-arithmetic-shifts](free-words-over-infinite-arithmetic-shifts.html). Address: `free-words-over-infinite-arithmetic-shifts-individuals-singleton#finite-ordinal-benchmark-one-individual`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [free-words-over-infinite-arithmetic-shifts](free-words-over-infinite-arithmetic-shifts.html). Address: `free-words-over-infinite-arithmetic-shifts-individuals-singleton#finite-ordinal-benchmark-one-individual`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Fails Axiom of Infinity (type e), Infinity Schema (type e), Possible Infinity (type e).
 
@@ -80,7 +80,7 @@ The numeral $\operatorname{Suc}_e\operatorname{Suc}_e\mathbf{0}_e$, a finite car
 ## Sources
 
 - **Coalesced arithmetics and free words** — Cian Dorr's coalesced arithmetics and the four arithmetic and CH components of the free-word construction.
-- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, replacing each classical component by its internal action on the additive monoid of natural numbers, 27 November 2026.
+- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, replacing each classical component by its internal action on the additive monoid of natural numbers, 27 November 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/free-words-over-infinite-arithmetic-shifts.yaml</code></p>
 

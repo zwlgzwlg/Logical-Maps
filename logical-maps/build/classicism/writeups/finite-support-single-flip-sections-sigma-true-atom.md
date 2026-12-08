@@ -69,7 +69,7 @@ At $W_1$, $\{1_{W_1}\}$ is a proposition (identity-singletons) distinct from $\b
 
 The countable pinning base gives each realized arrow a countable scalar neighborhood base. An infinite individual carrier and full current coding present the small complete atomless Cantor algebra, which has no countably based ultrafilter.
 
-*Write-up: [countable-bases-and-mathematical-possibilism](countable-bases-and-mathematical-possibilism.html). Address: `finite-support-single-flip-sections-sigma-true-atom#ordinal-benchmark-and-scalar-intervals`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [countable-bases-and-mathematical-possibilism](countable-bases-and-mathematical-possibilism.html). Address: `finite-support-single-flip-sections-sigma-true-atom#ordinal-benchmark-and-scalar-intervals`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Weakly Rigid Power.
 

@@ -31,7 +31,7 @@ about: >-
   [[gluing|named witnesses]] for the signature. For the witness bases the ground hierarchy is
   generated: the full hierarchy over the standard naturals, or the internal hierarchy of a
   countable model of Zermelo set theory with Choice, with the actual or the opposite sign of CH.
-  All are by OpenAI Codex (GPT-6), prompted by Daniel Kodsi. Related: [[reduced-power-retractions]]
+  All are by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi. Related: [[reduced-power-retractions]]
   also pass through ultrapowers, but return from them; [[iterated-ultrafilter-fronts]] takes
   ultrapowers along whole trees of ultrafilters.
 definition: >-
@@ -97,7 +97,7 @@ arguments:
   when: {shape: [tree, words]}
   holds: [possibly-witnessed-possibility-r, necessary-strong-atomicity-r, necessary-strong-actuality, necessary-truths-are-nd-necessary, necessary-boolean-completeness-t, necessary-barcan-t, modal-well-ordering-r, necessary-axiom-of-infinity-e, necessary-inextensible-comprehension-r]
   fails: [barcan-relational, arithmetic-necessitism, analytic-necessitism]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: witnessed-possibility-before-diagonal-ultrapowers
@@ -110,7 +110,7 @@ arguments:
   when: {shape: [tree, words]}
   holds: [necessary-rigid-power-r]
   fails: [tame-rigidity-r]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: witnessed-possibility-before-diagonal-ultrapowers
@@ -123,7 +123,7 @@ arguments:
 - id: full-ground
   when: {ground: full}
   holds: [boolean-completeness-r, weak-rigid-comprehension-r, necessity-of-second-order-analysis, necessity-of-arithmetic]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: witnessed-possibility-before-diagonal-ultrapowers
@@ -134,7 +134,7 @@ arguments:
 - id: nonstandard-ground
   when: {ground: [fixed-ch, changed-ch]}
   fails: [countable-boolean-completeness-r, weak-rigid-comprehension-r, necessity-of-arithmetic, necessity-of-analysis]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: witnessed-possibility-before-diagonal-ultrapowers
@@ -145,7 +145,7 @@ arguments:
 - id: fixed-ch
   when: {ground: fixed-ch}
   holds: [non-contingency-of-ch]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: witnessed-possibility-before-diagonal-ultrapowers
@@ -155,7 +155,7 @@ arguments:
 - id: changed-ch
   when: {ground: changed-ch}
   fails: [non-contingency-of-ch]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: witnessed-possibility-before-diagonal-ultrapowers
@@ -164,7 +164,7 @@ arguments:
 - id: scalar-finiteness
   when: {shape: tree}
   fails: [potential-infinity-t, possible-infinity-t]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: witnessed-possibility-before-diagonal-ultrapowers
@@ -173,7 +173,7 @@ arguments:
 - id: scalar-infinitude
   when: {shape: words}
   holds: [axiom-of-infinity-t]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: witnessed-possibility-before-diagonal-ultrapowers

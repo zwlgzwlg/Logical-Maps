@@ -34,4 +34,4 @@ The current-only true propositional atom remains strong at both base kinds. The 
 
 For the one-proposition signature choose a root denotation outside the countably many pure term denotations and transport it along the histories. For modal well-ordering select a well-order of each sort at each of $r,s$ and use the same target well-order at all entrance indices. All later stages satisfy the well-order sentence by Łoś. Individual domains always have size one or two.
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, developed the mixed model on 26 November 2026. Two additional GPT-6 research agents independently reviewed the quotient construction, ordinal bound and incompleteness arguments.
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, developed the mixed model on 26 November 2026. Two additional GPT-6 research agents independently reviewed the quotient construction, ordinal bound and incompleteness arguments.

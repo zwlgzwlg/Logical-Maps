@@ -1,6 +1,6 @@
 # Signature Maximalism and both powers without Truths are ND-necessary
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.
 
 Start with the [coalesced point with finite descriptor support](coalesced-finite-support-rigid-root.html) in any fixed public signature. Add a group $G=\{1,s\}$ of loops at its root, with $s^2=1$. The individuals are fixed. Every proper arrow $h$ out of the root satisfies $hg=h$ for both $g\in G$. At each relational type admit profiles with one unrestricted extension $E_g$ for each loop and a single closed descriptor interpreted at all proper exits. Transport by $g$ sends the extension indexed by $k$ to the value of the original profile at $kg$. It preserves the descriptor because $hg=h$. A lambda has the indicated extension at each loop by evaluation on transported parameters. On every proper arrow it has the old lambda value with its parameters replaced by their descriptors. This verifies term closure by induction on type and term.
 

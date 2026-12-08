@@ -1,6 +1,6 @@
 # Pinned interpretation arrows over a growing individual domain
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; checked by A second OpenAI Codex (GPT-6) agent, prompted by Daniel Kodsi, independently checked the finite-pin witness at every type, the individual countertester, and the scope of the relational Barcan instances on 27 November 2026..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026; checked by A second OpenAI Codex (GPT-6) agent, prompted by Daniel Kodsi, independently checked the finite-pin witness at every type, the individual countertester, and the scope of the relational Barcan instances on 27 November 2026..</p>
 
 ## Package
 
@@ -32,7 +32,7 @@ The root individuals are the expanded signature's individual names. A relational
 
 At a possible witness beyond the new root, change a fresh name outside the tester's pin to denote that witness. The new root thus satisfies Barcan at every type. In the old full chain every terminal relation lifts by prescribing its extension at the nonidentity arrow, but the second terminal individual is absent from the image of the earlier singleton. The current-only scalar is a true strong atom at the new root and at the old initial point, and top is a true strong atom at the terminal.
 
-*Write-up: [pinned-interpretations-and-barcan](pinned-interpretations-and-barcan.html). Address: `pinned-interpretations-over-the-growing-individual-chain#barcan-scopes`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [pinned-interpretations-and-barcan](pinned-interpretations-and-barcan.html). Address: `pinned-interpretations-over-the-growing-individual-chain#barcan-scopes`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Holds Relational Choice.
 
@@ -62,7 +62,7 @@ For a true $p$, $a\le p$, since $a$ entails every truth. Take $q:=a$ in the defi
 ## Sources
 
 - **Dorr 11 and 19 Oct** — Cian Dorr's full two-object chain with one individual becoming two, 11 October 2026, and his finitely pinned interpretation root, 19 October 2026.
-- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, selecting this single component for the interpretation root, 27 November 2026.
+- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, selecting this single component for the interpretation root, 27 November 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/pinned-interpretations-over-the-growing-individual-chain.yaml</code></p>
 

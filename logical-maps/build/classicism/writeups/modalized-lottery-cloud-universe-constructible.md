@@ -36,7 +36,7 @@ Carry out the entire construction inside Gödel's constructible universe L. The 
 
 ### Holds Mathematical Possibilism. Conjectured.
 
-*Withdrawn 2026-11-26 by OpenAI Codex (GPT-6), prompted by Daniel Kodsi: The ordinal thresholds below give the reverse cardinal bound. The conjecture that the model satisfies revised Mathematical Possibilism (Andrew Bacon and Claude Opus 5.5, 21 October 2026, recorded as a separate conjectured model) is thereby refuted; that record was removed on 1 December 2026.*
+*Withdrawn 2026-11-26 by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi: The ordinal thresholds below give the reverse cardinal bound. The conjecture that the model satisfies revised Mathematical Possibilism (Andrew Bacon and Claude Opus 5.5, 21 October 2026, recorded as a separate conjectured model) is thereby refuted; that record was removed on 1 December 2026.*
 
 The lottery represents all complete Boolean algebras of size below μ. To obtain the revised verdict it suffices to prove that the root inexact ordinal carrier has size below μ. Then any carrier of size at least μ contains a subset of size μ, strictly larger than H and power-closed by strong limit and full actual extensions. The strict-propositional-smallness calculation alone does not give the ordinal bound.
 
@@ -46,7 +46,7 @@ The lottery represents all complete Boolean algebras of size below μ. To obtain
 
 Rigid check-closures generate a distinct inexact ordinal threshold for each ordinal below μ. Small collapse factors distinguish them, so the root ordinal carrier has at least μ members. Root fullness now supplies a revised-small complete algebra at type t with every nonzero interval of size $2^\mu$, whereas each nonzero proposition has a nonzero subinterval of size below μ. A second witness is the powerset of the root proposition carrier.
 
-*Write-up: [singular-lottery-ordinal-thresholds](singular-lottery-ordinal-thresholds.html). Address: `modalized-lottery-cloud-universe-constructible#revised-small-unrepresentable`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [singular-lottery-ordinal-thresholds](singular-lottery-ordinal-thresholds.html). Address: `modalized-lottery-cloud-universe-constructible#revised-small-unrepresentable`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Fails Non-contingency of the Continuum Hypothesis.
 
@@ -142,13 +142,13 @@ Extensionality at $t$ fails at the root (Theorem 4.4(c)) and holds at every clou
 
 The atomless factor has a countable disjoint family of nonzero elements, whose joins give at least continuum many root propositions. All actual extensions on their identity classes are available at the root. At type $t$ these present the usual numbers, reals, successor and membership, giving an actual real number structure. At every cloud point propositions are internally limited to top and bottom (Remark 4.6(iv)), so no real number structure of this type exists there. Hence none is necessarily a real number structure. This refutes both principles.
 
-*Write-up: [modalized-cloud-analysis](modalized-cloud-analysis.html). From the group *Modalized domains on possibility frames*, shared argument `modalized-atomless-cloud#analytic-necessitism-finite-cloud-propositions`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, independently checked by a second GPT-6 agent, 2026-11-26.*
+*Write-up: [modalized-cloud-analysis](modalized-cloud-analysis.html). From the group *Modalized domains on possibility frames*, shared argument `modalized-atomless-cloud#analytic-necessitism-finite-cloud-propositions`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, independently checked by a second GPT-6 agent, 2026-11-26.*
 
 ### Fails Necessity of Analysis.
 
 The Cohen algebra occurs as a factor (in the lottery it has size below the strong limit $\mu$). The parameter-free analytical sentence that every real is constructible holds at the isolated root built in $L$. The Cohen factor forces a nonconstructible real. At type $et$ there is a real number structure at the root and a forced one in that factor, so neither necessity disjunct holds. In an arbitrary ground universe the verdict depends on its analytical theory.
 
-*Write-up: [modalized-cloud-analysis](modalized-cloud-analysis.html). From the group *Modalized domains on possibility frames*, shared argument `modalized-atomless-cloud#necessity-of-analysis-constructible`. It requires that The family contains the Cohen algebra $\mathrm{RO}(\mathrm{Fn}(\omega,2))$. Here: The family contains the Cohen algebra, of cardinality $2^{\aleph_0}<\mu$. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, independently checked by a second GPT-6 agent, 2026-11-26.*
+*Write-up: [modalized-cloud-analysis](modalized-cloud-analysis.html). From the group *Modalized domains on possibility frames*, shared argument `modalized-atomless-cloud#necessity-of-analysis-constructible`. It requires that The family contains the Cohen algebra $\mathrm{RO}(\mathrm{Fn}(\omega,2))$. Here: The family contains the Cohen algebra, of cardinality $2^{\aleph_0}<\mu$. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, independently checked by a second GPT-6 agent, 2026-11-26.*
 
 *Revised 2026-12-01 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr:* Merged from the members' own arguments of the same id, whose texts differed only in their first sentence ("Its one factor is the Cohen algebra." for modalized-cohen-cloud; "The Cohen algebra has size below the strong limit $\mu$ and occurs as a factor." for modalized-lottery-cloud).
 

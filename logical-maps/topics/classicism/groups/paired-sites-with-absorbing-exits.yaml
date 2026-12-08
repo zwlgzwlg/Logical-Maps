@@ -112,7 +112,7 @@ parameters:
 arguments:
 - id: inherited-possibilities
   holds: [possibility-plus-signature-r]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   choice: uses
   writeup: stone-terminals-paired-sites
@@ -123,7 +123,7 @@ arguments:
     with the Cantor copies, each old entrance preserves the individual tuple and public signature interpretation.
 - id: current-graphs
   holds: [well-ordering-r]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   choice: uses
   writeup: stone-terminals-paired-sites
@@ -133,7 +133,7 @@ arguments:
 - id: five-and-two-hat
   when: {core: two-coordinate}
   fails: [five-implies-two-hat-necessity]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   choice: free
   writeup: stone-terminals-paired-sites
@@ -148,7 +148,7 @@ arguments:
 - id: two-hat-and-nd
   when: {core: two-coordinate}
   fails: [two-hat-implies-nd-necessity]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   choice: free
   writeup: stone-terminals-paired-sites
@@ -161,7 +161,7 @@ arguments:
 - id: terminal-self-atom
   when: {stone: homogeneous}
   fails: [self-atoms-are-atoms-t, atomicity-t]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   choice: uses
   writeup: stone-terminals-paired-sites
@@ -172,7 +172,7 @@ arguments:
 - id: small-algebras
   when: {old: definable, stone: homogeneous}
   holds: [forcing-possibilism]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   choice: uses
   writeup: stone-terminals-paired-sites
@@ -186,7 +186,7 @@ arguments:
 - id: old-missing-join
   when: {old: definable}
   fails: [boolean-completeness-t]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   choice: uses
   writeup: stone-terminals-paired-sites
@@ -196,7 +196,7 @@ arguments:
 - id: one-individual
   when: {old: definable}
   fails: [infinity-e]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   choice: free
   text: The sole individual is the individual of the old coalesced point.

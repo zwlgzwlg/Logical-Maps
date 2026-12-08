@@ -1,6 +1,6 @@
 # Entrance to one nonstandard integer-group arithmetic
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Two additional OpenAI Codex (GPT-6) researchers independently checked the one-component power lift and the two readings of Frege arithmetic..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by Two additional OpenAI Codex (GPT-6) researchers independently checked the one-component power lift and the two readings of Frege arithmetic..</p>
 
 ## Package
 
@@ -45,44 +45,44 @@ The one-individual, group-action version of [[entrance-to-one-nonstandard-classi
 
 Projection and every group translation are onto. For a weakly rigid root bound, a tester may omit a single tuple at a single old address, so each later extension is exactly the image of the extension at the root. If a represented rigid subrelation is requested there, translate it back to the generating entrance and restrict the extension at the root to its inverse image. This lifts the whole subrelation. Giving an actual extension empty old coordinates gives an inextensible coextension.
 
-*Write-up: [one-nonstandard-arithmetic-terminal](one-nonstandard-arithmetic-terminal.html). From the group *Roots over hierarchies built inside countable set models*, shared argument `roots-over-internal-hierarchies#exact-images`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [one-nonstandard-arithmetic-terminal](one-nonstandard-arithmetic-terminal.html). From the group *Roots over hierarchies built inside countable set models*, shared argument `roots-over-internal-hierarchies#exact-images`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Modal Well-Ordering, □Strong Atomicity, □Atoms are strong atoms, □Self-atoms are strong atoms, □Strong Actuality, Truths are ND-necessary, Independence (signature Σ). Fails Weak Rigid Comprehension, Countable Boolean Completeness, Possibly Witnessed Possibility, B for pure sentences.
 
 Single occupied tuples at single addresses give exactly the atoms and remain atoms or become bottom. Every nonzero self-atom is already a singleton at one address. The orders use arbitrary extensions at the root and internally chosen old orders. The true root-only proposition guards every root truth. A standard-cut family of old singletons has no join. The name is nonpure at the old component and never bottom. The true guarded arithmetic assertion at the root is impossible at the old component.
 
-*Write-up: [one-nonstandard-arithmetic-terminal](one-nonstandard-arithmetic-terminal.html). From the group *Roots over hierarchies built inside countable set models*, shared argument `roots-over-internal-hierarchies#choice-and-atoms`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [one-nonstandard-arithmetic-terminal](one-nonstandard-arithmetic-terminal.html). From the group *Roots over hierarchies built inside countable set models*, shared argument `roots-over-internal-hierarchies#choice-and-atoms`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails Necessity of Arithmetic, Arithmetic Necessitism, Necessity of Analysis.
 
 An unrestricted actual extension picks out just the standard numeral orbit at the root, whereas the infinite counting sort in the old component has its internal Frege numbers, including a nonstandard proof of a contradiction in T. Arithmetic therefore differs at two Peano points. Both points admit a real structure at a common higher sort, whose interpreted arithmetic has the corresponding sign.
 
-*Write-up: [one-nonstandard-arithmetic-terminal](one-nonstandard-arithmetic-terminal.html). From the group *Roots over hierarchies built inside countable set models*, shared argument `roots-over-internal-hierarchies#arithmetic`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [one-nonstandard-arithmetic-terminal](one-nonstandard-arithmetic-terminal.html). From the group *Roots over hierarchies built inside countable set models*, shared argument `roots-over-internal-hierarchies#arithmetic`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails Non-contingency of the Continuum Hypothesis.
 
 At a common higher type the root has a copy of all ambient reals and the old component a copy of all its internal reals. These disagree on CH.
 
-*Write-up: [one-nonstandard-arithmetic-terminal](one-nonstandard-arithmetic-terminal.html). From the group *Roots over hierarchies built inside countable set models*, shared argument `roots-over-internal-hierarchies#changed-continuum`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [one-nonstandard-arithmetic-terminal](one-nonstandard-arithmetic-terminal.html). From the group *Roots over hierarchies built inside countable set models*, shared argument `roots-over-internal-hierarchies#changed-continuum`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □Axiom of Infinity (type t), Mathematical Possibilism. Fails Potential Infinity (type e), Boolean Completeness (type t), □Truths are 5-necessary.
 
 The group supplies infinitely many scalar addresses, but individuals remain a singleton. Uniform extensional tables on a singleton bound the ordinal benchmark by a finite family. Every revised-small algebra is thus finite at the root and is represented by finitely many scalar atoms. The standard-cut singleton family in the old group lacks a least upper bound at the root. Ordinary group necessity is an admitted S5 operator at the old component, where the identity-only proposition is a contingent truth.
 
-*Write-up: [one-nonstandard-arithmetic-terminal](one-nonstandard-arithmetic-terminal.html). From the group *Roots over hierarchies built inside countable set models*, shared argument `roots-over-internal-hierarchies#group-component`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [one-nonstandard-arithmetic-terminal](one-nonstandard-arithmetic-terminal.html). From the group *Roots over hierarchies built inside countable set models*, shared argument `roots-over-internal-hierarchies#group-component`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails Witnessed Possibility.
 
 In the classical setting the existence of four propositions holds only at the root. In the group setting a truth can become permanently false only at the root. Conjoin this root-isolating pure sentence separately with equality of the argument to top and to bottom. Both actual witnesses exist, while the one root address cannot make a relational name equal to both. This excludes every re-interpretation meeting the standing signature condition.
 
-*Write-up: [witnessed-possibility-before-diagonal-ultrapowers](witnessed-possibility-before-diagonal-ultrapowers.html). From the group *Roots over hierarchies built inside countable set models*, shared argument `roots-over-internal-hierarchies#isolated-root-signature`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [witnessed-possibility-before-diagonal-ultrapowers](witnessed-possibility-before-diagonal-ultrapowers.html). From the group *Roots over hierarchies built inside countable set models*, shared argument `roots-over-internal-hierarchies#isolated-root-signature`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 
 ## Sources
 
 - **Dorr 19 Oct** — Cian Dorr's coalesced sum of two disagreeing extensional arithmetics, 19 October 2026.
 - **Full group actions** — The map's full group actions and singleton-individual ordinal bound.
-- **Codex via Kodsi 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, single-component construction, 27 November 2026.
+- **Codex via Kodsi 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, single-component construction, 27 November 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/entrance-to-one-nonstandard-group.yaml</code></p>
 

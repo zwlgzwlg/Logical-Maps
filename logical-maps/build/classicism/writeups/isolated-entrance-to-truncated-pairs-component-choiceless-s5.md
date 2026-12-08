@@ -1,6 +1,6 @@
 # Isolated entrance to truncated paired stages [choiceless s5]
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by An independent GPT-6 researcher checked both directions of the atom transfer and the Barcan and comprehension arguments..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by An independent GPT-6 researcher checked both directions of the atom transfer and the Barcan and comprehension arguments..</p>
 
 ## Package
 
@@ -40,32 +40,32 @@ A root relation has an arbitrary actual extension and one freely chosen whole va
 
 The old S5 point has necessary distinctness, Tame Rigidity and both hereditary powers. The old coordinate of a weakly rigid root bound is weakly rigid. Testing against each old tuple's persistent inequality removes anything outside the image of its extension at the root. Old subbounds therefore lift by retaining them as the entire old coordinate and taking their preimages in the extension at the root. These lifts and the old power's inextensibility cover every later test. This proves the weak power necessarily and yields both other boxed conclusions.
 
-*Write-up: [isolated-entrances-to-existing-components](isolated-entrances-to-existing-components.html). From the group *Coalesced sums*, shared argument `coalesced-sums#powers-over-s5-entrances`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [isolated-entrances-to-existing-components](isolated-entrances-to-existing-components.html). From the group *Coalesced sums*, shared argument `coalesced-sums#powers-over-s5-entrances`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Strong Actuality, Well-Ordering, Truths are ND-necessary, Inextensible Comprehension.
 
 The identity-only truth is a true strong atom and guards the ND-necessity of each present truth. Every current well-order is available. A relation with all exit values bottom is inextensible.
 
-*Write-up: [isolated-entrances-to-existing-components](isolated-entrances-to-existing-components.html). From the group *Coalesced sums*, shared argument `coalesced-sums#isolated-root`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [isolated-entrances-to-existing-components](isolated-entrances-to-existing-components.html). From the group *Coalesced sums*, shared argument `coalesced-sums#isolated-root`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Independence (signature Σ). Fails Possibly Witnessed Possibility.
 
 The new name is independent and is never top, while the pure matrix asking for top has a witness.
 
-*Write-up: [isolated-entrances-to-existing-components](isolated-entrances-to-existing-components.html). From the group *Coalesced sums*, shared argument `coalesced-sums#isolated-root-operator-name`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [isolated-entrances-to-existing-components](isolated-entrances-to-existing-components.html). From the group *Coalesced sums*, shared argument `coalesced-sums#isolated-root-operator-name`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □Axiom of Infinity (type t), □BF, □Self-atoms are strong atoms (type t), □Strong Atomicity (type t). Fails □Intensional Choice, □Potential Infinity (type e), □Relational Choice, □Truths are 5-necessary.
 
 At the old S5 component the countable-choice obstruction for reals refutes the two choice principles. Its world singletons are strong scalar atoms and distinguish truth from 5-necessity.
 
-*Write-up: [isolated-entrances-to-existing-components](isolated-entrances-to-existing-components.html). From the group *Coalesced sums*, shared argument `coalesced-sums#choiceless-s5-component`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [isolated-entrances-to-existing-components](isolated-entrances-to-existing-components.html). From the group *Coalesced sums*, shared argument `coalesced-sums#choiceless-s5-component`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 
 ## Sources
 
 - **Original component records** — The original component constructions, linked with each setting.
 - **Coalesced sums and Stone catalogue** — The isolated entrance, coalesced models of Bacon and Dorr, and the Stone-terminal catalogue.
-- **Codex via Kodsi 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, combined source and local transfers, 27 November 2026.
+- **Codex via Kodsi 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, combined source and local transfers, 27 November 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/isolated-entrance-to-truncated-pairs.yaml</code></p>
 

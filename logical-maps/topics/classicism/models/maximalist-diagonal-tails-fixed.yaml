@@ -2,14 +2,14 @@ id: maximalist-diagonal-tails-fixed
 name: Diagonal-tail core with absorbing entrances, evaluated at the fixed point
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   checked_by:
   - Additional GPT-6 researchers independently checked the choice obstructions, componentwise semantics and representation of small Boolean algebras.
   date: '2026-11-27'
   lean: stated
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, supported diagonal-tail core with Maximalist and Boolean-valued exits.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, supported diagonal-tail core with Maximalist and Boolean-valued exits.
 - GPT-6 Astra (OpenAI), prompted by Cian Dorr, on supported diagonal tail permutations, 30 October 2026.
 - Cian Dorr, signature-definable Maximalist point, October 2026.
 source_names:

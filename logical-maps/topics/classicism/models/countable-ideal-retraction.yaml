@@ -2,14 +2,14 @@ id: countable-ideal-retraction
 name: Retraction over the countable ideal on the first uncountable ordinal
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   checked_by:
   - Two additional OpenAI Codex (GPT-6) agents independently checked the typed domains, iterated generic ultrapowers, selection operation and both rigid-power failures.
   date: '2026-11-27'
   lean: none
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.
 - The reduced-power retraction and its typed entrance and return construction.
 source_names:
 - Codex via Kodsi, 27 Nov

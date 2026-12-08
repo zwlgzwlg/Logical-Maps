@@ -1,6 +1,6 @@
 # Root over the Stone terminals of a complete atomless algebra
 
-<p class='cert'>Model — Source: Misc.; produced by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 3 December 2026, as the basic case of the Stone-terminal constructions of OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26–27 November 2026; recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 3 December 2026.</p>
+<p class='cert'>Model — Source: Misc.; produced by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 3 December 2026, as the basic case of the Stone-terminal constructions of OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26–27 November 2026; recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 3 December 2026.</p>
 
 ## Package
 
@@ -53,31 +53,31 @@ The basic construction of the group, with nothing added: the root sees only the 
 
 As for [[stonean-finite-terminals]], which uses only the completeness of the algebra. For a current tuple set $E$ let $O_b$ be the open set of terminals where some member projects to $b$; its closure is clopen because $A$ is complete. These finitely many closures give the terminal fibres of a persistent relation with actual extension $E$, every tester necessary on $E$ covers each closure, and any weakly rigid coextension is this relation. Every terminal relation has a rigid lift with constant terminal labels, and all terminal relations are rigid.
 
-*Write-up: [stonean-finite-terminals](stonean-finite-terminals.html). Address: `stone-terminal-root#rigid-coextensions`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, adapting the argument of OpenAI Codex (GPT-6), prompted by Daniel Kodsi, for stonean-finite-terminals, 2026-12-03.*
+*Write-up: [stonean-finite-terminals](stonean-finite-terminals.html). Address: `stone-terminal-root#rigid-coextensions`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, adapting the argument of OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, for stonean-finite-terminals, 2026-12-03.*
 
 ### Holds □Rigid Power, □Weakly Rigid Power.
 
 As for [[stonean-finite-terminals]]. For a rigid bound with actual extension $E$ and a terminal subrelation $D$ at $x$, the opens $O_b$ ($b\in D$) contain a dense subset of the clopen neighbourhood $\bigcap_{b\in D}\overline{O_b}$ of $x$, on which a finite union of haecceities of members of $E$ projects to exactly $D$; a tester necessary on the current subrelations accepts $D$ throughout it. The empty subrelation lifts by bottom.
 
-*Write-up: [stonean-finite-terminals](stonean-finite-terminals.html). Address: `stone-terminal-root#finite-terminal-powers`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, adapting the argument of OpenAI Codex (GPT-6), prompted by Daniel Kodsi, for stonean-finite-terminals, 2026-12-03.*
+*Write-up: [stonean-finite-terminals](stonean-finite-terminals.html). Address: `stone-terminal-root#finite-terminal-powers`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, adapting the argument of OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, for stonean-finite-terminals, 2026-12-03.*
 
 ### Holds □Atoms are strong atoms, □Self-Atomicity, □Strong Actuality. Fails Atomicity (type t), Self-atoms are atoms (type t).
 
 $A$ is atomless, so the only atoms of $\mathbf 2\times A$ are the single current tuples, among them the root-only truth $(1,0_A)$, an actual strong atom; and $(0,1_A)$ has no atom below it. Every occupied relation contains a current-only singleton or a terminal-only singleton tuple on a nonempty clopen fibre, the latter an atom wherever it is instantiated, since every terminal is classical with one individual. The terminal-only truth $(0,1_A)$ is an atom wherever true but splits at the root, so it is a self-atom that is not an atom.
 
-*Write-up: [stonean-finite-terminals](stonean-finite-terminals.html). Address: `stone-terminal-root#atoms`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, adapting the argument of OpenAI Codex (GPT-6), prompted by Daniel Kodsi, for stonean-finite-terminals, 2026-12-03.*
+*Write-up: [stonean-finite-terminals](stonean-finite-terminals.html). Address: `stone-terminal-root#atoms`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, adapting the argument of OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, for stonean-finite-terminals, 2026-12-03.*
 
 ### Holds □Boolean Completeness, Modal Well-Ordering, □BF, □Truths are ND-necessary. Fails B for pure sentences, Gallin Extensional Comprehension.
 
 As for [[stonean-finite-terminals]]. The root relation algebra at each type is the product of the power set of the current tuples and one copy of $A$ for each terminal tuple, so complete; the terminals are complete. Well-order the root and the finite terminal domains separately, with a constant terminal table. The entrances are onto by constant sections. Every root truth is ND-necessary by way of the root-only truth, and terminal truths are necessary. The proposition false only at the root is possibly lost while true, which is impossible at a terminal, refuting pure B; and an actual extension distinguishing top from it cannot persist with its complement, the two being identified at the terminals, which refutes Gallin comprehension.
 
-*Write-up: [stonean-finite-terminals](stonean-finite-terminals.html). Address: `stone-terminal-root#complete-order-and-choice`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, adapting the argument of OpenAI Codex (GPT-6), prompted by Daniel Kodsi, for stonean-finite-terminals, 2026-12-03.*
+*Write-up: [stonean-finite-terminals](stonean-finite-terminals.html). Address: `stone-terminal-root#complete-order-and-choice`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, adapting the argument of OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, for stonean-finite-terminals, 2026-12-03.*
 
 ### Holds Necessity of Arithmetic, Necessity of Second-Order Analysis, Axiom of Infinity (type t). Fails Analytic Necessitism, □Potential Infinity (type t), Potential Infinity (type e), Infinity Schema (type e).
 
 As for [[stonean-finite-terminals]]. Only the root can support Peano arithmetic or a real structure at any fixed type, its actual extensions being full at every arity; at $t$ it has at least continuum many propositions, $A$ being infinite and complete, and no finite cardinality counts them, while the two propositions of a terminal carry no real structure. Individuals are singletons everywhere.
 
-*Write-up: [stonean-finite-terminals](stonean-finite-terminals.html). Address: `stone-terminal-root#finite-terminal-sorts`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, adapting the argument of OpenAI Codex (GPT-6), prompted by Daniel Kodsi, for stonean-finite-terminals, 2026-12-03.*
+*Write-up: [stonean-finite-terminals](stonean-finite-terminals.html). Address: `stone-terminal-root#finite-terminal-sorts`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, adapting the argument of OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, for stonean-finite-terminals, 2026-12-03.*
 
 ### Fails Mathematical Possibilism.
 
@@ -168,7 +168,7 @@ The propositions are those of [[full-boolean-valued-atom-and-atomless]], evaluat
 
 ## Sources
 
-- **Stone-terminal constructions** — The Stone-terminal constructions of OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26–27 November 2026, in particular [[stonean-finite-terminals]], whose arguments are adapted here.
+- **Stone-terminal constructions** — The Stone-terminal constructions of OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26–27 November 2026, in particular [[stonean-finite-terminals]], whose arguments are adapted here.
 - **Bacon, full Boolean-valued models** — Andrew Bacon, Could the truths of mathematics have been different?, online appendix §B.2, for the algebra $\mathbf 2\times A$ evaluated at its atom $(1,0_A)$.
 
 <p class='cert'>Record: <code>topics/classicism/models/stone-terminal-root.yaml</code></p>

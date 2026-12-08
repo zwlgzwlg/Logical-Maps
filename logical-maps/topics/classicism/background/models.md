@@ -145,7 +145,7 @@ models in this way, and vary what a root entity may be.
 
 ::: definition {#descriptive-coalesced-sum}
 title: descriptive coalesced sums
-credit: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; this formulation, Claude Fable 5.2 (Anthropic) and Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 28 November 2026
+credit: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026; this formulation, Claude Fable 5.2 (Anthropic) and Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 28 November 2026
 ---
 Fix a signature $\Sigma$ and extend it to $\Sigma^+$ by adding any fresh individual constants
 (at least one if $\Sigma$ has none). Take a family of [[modal-model|modal models]]

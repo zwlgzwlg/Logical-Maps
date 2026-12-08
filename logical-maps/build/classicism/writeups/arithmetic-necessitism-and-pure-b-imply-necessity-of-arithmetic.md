@@ -18,7 +18,7 @@ Countable Boolean Completeness, so his proof of Theorem 9 gives
 $\Box(I\to A)\lor\Box(I\to\neg A)$ for each arithmetical sentence $A$.
 [Goodsell's Lemma 8 and Theorem 9](countable-boolean-completeness-implies-necessity-of-arithmetic.html)
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, obtained this combination
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, obtained this combination
 of the pure B instance with Arithmetic Necessitism's restricted
 quantification on 26 November 2026, using Zachary Goodsell's arithmetic
 persistence and formula induction. Two additional GPT-6 research agents

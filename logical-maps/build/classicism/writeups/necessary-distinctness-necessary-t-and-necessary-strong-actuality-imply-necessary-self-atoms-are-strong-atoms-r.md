@@ -1,6 +1,6 @@
 # □ND (type t) ∧ □Strong Actuality ⇒ □Self-atoms are strong atoms
 
-<p class='cert'>Result — Source: Misc., Lean `Classicism.Map.necessary_distinctness_necessary_t_and_necessary_strong_actuality_imply_necessary_self_atoms_are_strong_atoms_r`; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Two other OpenAI Codex researchers checked the unboxed result..</p>
+<p class='cert'>Result — Source: Misc., Lean `Classicism.Map.necessary_distinctness_necessary_t_and_necessary_strong_actuality_imply_necessary_self_atoms_are_strong_atoms_r`; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by Two other OpenAI Codex researchers checked the unboxed result..</p>
 
 ## Premises
 
@@ -21,6 +21,6 @@ Alternatively, as for [[distinctness-necessary-t-and-strong-actuality-imply-self
 
 ## Sources
 
-- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.
+- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.
 
 <p class='cert'>Record: <code>topics/classicism/results/necessary-distinctness-necessary-t-and-necessary-strong-actuality-imply-necessary-self-atoms-are-strong-atoms-r.yaml</code></p>

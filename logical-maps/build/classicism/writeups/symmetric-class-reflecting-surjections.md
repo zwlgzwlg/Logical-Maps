@@ -188,7 +188,7 @@ Compare $f$ with $h$. For the extra points of $S$ in a class meeting $N$, choose
 
 For an internally countable current family of relations, take a common finite pin $N$ of the family and its numerical indexing graph. At any index type the standard Frege numeral terms give an invariant extension that can be used at every arrow, with empty pin. The extension is inductive, so all actual Frege numbers are standard numeral denotations and are fixed by every symmetry. A symmetry fixing $N$ preserves the indexing and the family; distinct members cannot receive the same numerical label. Each member is consequently fixed as a whole entity. By the pin claim, $N$ pins every member. Their rowwise union is left equivariant, is pinned by $N$, and is their least upper bound. This proves necessary Countable Boolean Completeness for all admitted index types and relation types.
 
-These two proofs are due to OpenAI Codex (GPT-6) at Daniel Kodsi's direction, 27 November 2026, with independent checks by two other Codex agents. The model construction and the earlier local Boolean refutation retain their original attributions.
+These two proofs are due to OpenAI Codex (GPT-6.2 Astra) at Daniel Kodsi's direction, 27 November 2026, with independent checks by two other Codex agents. The model construction and the earlier local Boolean refutation retain their original attributions.
 
 ## Left open
 

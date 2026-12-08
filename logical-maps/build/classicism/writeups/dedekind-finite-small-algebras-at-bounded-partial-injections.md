@@ -22,4 +22,4 @@ A single clopen invariant under all automorphisms fixing $P$ is itself a union o
 
 The construction uses only finitely many auxiliary points to pin each clopen and each candidate injection graph. The entire counterexample at type $t$ is a single pure sentence and passes through the compactness argument adding Logical Necessity. Separate [countably pinned models](bounded-partial-injections.html) have the opposite possibilism verdict.
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Two additional GPT-6 researchers independently checked the Dedekind-finiteness argument, the diagonal and the finite-support computation of clopen joins.
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026. Two additional GPT-6 researchers independently checked the Dedekind-finiteness argument, the diagonal and the finite-support computation of clopen joins.

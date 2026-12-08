@@ -2,14 +2,14 @@ id: periodic-integer-entrance
 name: Periodic integer entrance from one individual to the integers with a fixed point
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   checked_by:
   - Three independent OpenAI Codex (GPT-6) researchers checked the periodic orbit split, terminal self-atoms and completeness. Two checked the additional choice, rigidity and arithmetic arguments.
   date: '2026-11-27'
   lean: none
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, periodic suborbits in an integer action and the distinction between propositional and higher-type atomicity, 27 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, periodic suborbits in an integer action and the distinction between propositional and higher-type atomicity, 27 November 2026.
 source_names:
 - Codex via Kodsi, 27 Nov
 references:

@@ -5,8 +5,8 @@ conclusion: arithmetic-necessitism
 status: proved
 certificate:
   source_id: goodsell-arithmetic-necessary
-  produced_by: Zachary Goodsell (Lemmas 3, 4 and 8); applied to the map's Arithmetic Necessitism by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
+  produced_by: Zachary Goodsell (Lemmas 3, 4 and 8); applied to the map's Arithmetic Necessitism by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
   checked_by:
   - Independently reviewed by a second OpenAI Codex (GPT-6) agent, prompted by Daniel Kodsi, 26 November 2026
   date: '2026-11-26'

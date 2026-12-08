@@ -28,4 +28,4 @@ Fix a relational name $C$ of any admitted relational type. Write $T(C)=\forall\b
 
 The matrix $x\ne y\land\neg T(C)$ is C-consistent, as shown by a two-individual extensional model with $C$ bottom. At the designated point its side condition is satisfied by $a,b$, since they are distinct and the matrix contains no individual names. At the identity $T(C)$ is true. Any path beginning with a root letter or a direct $V$ entrance identifies $a$ and $b$, permanently. On every path beginning with a direct $U$ entrance, $C$ is top throughout the old component cone. This exhausts the paths from $r$. The required matrix is consequently impossible for this particular pair.
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Independent GPT-6 researchers checked the signatures, the path decomposition and the whole-entity assignments.
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026. Independent GPT-6 researchers checked the signatures, the path decomposition and the whole-entity assignments.

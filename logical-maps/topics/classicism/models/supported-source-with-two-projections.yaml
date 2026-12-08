@@ -2,14 +2,14 @@ id: supported-source-with-two-projections
 name: A supported source with two projections back to it
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
   checked_by:
   - Two other OpenAI Codex (GPT-6) agents, prompted by Daniel Kodsi, independently checked the two projection tests, typed lambda closure and rigidity arguments, 27 November 2026.
   date: '2026-11-27'
   lean: stated
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, two split projections and an unsupported image of a rigid subrelation, 27 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, two split projections and an unsupported image of a rigid subrelation, 27 November 2026.
 source_names:
 - Kodsi and Codex, 27 Nov
 references:

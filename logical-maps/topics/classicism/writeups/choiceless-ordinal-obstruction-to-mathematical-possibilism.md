@@ -15,4 +15,4 @@ contradicts $C<Y$. Thus $B$ is small in the revised sense.
 
 In a full action model the propositional algebra at the designated point is the powerset of its outgoing arrows. Each nontrivial principal interval has singleton atoms and the interval at bottom is trivial. No such interval represents $B$. This establishes the negative verdict in particular for fixed infinite individuals in the map's full infinite S5, full permutation and full surjection examples, in both choiceless metatheories where the relevant variant is defined. The finite-individual cases require a separate argument because the injection into $H$ used above requires infinitely many finite order thresholds.
 
-The original full-action argument was recorded by OpenAI Codex, prompted by Andrew Bacon, on 16 November 2026. OpenAI Codex (GPT-6), prompted by Daniel Kodsi, supplied the choice-free proof on 27 November 2026.
+The original full-action argument was recorded by OpenAI Codex, prompted by Andrew Bacon, on 16 November 2026. OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, supplied the choice-free proof on 27 November 2026.

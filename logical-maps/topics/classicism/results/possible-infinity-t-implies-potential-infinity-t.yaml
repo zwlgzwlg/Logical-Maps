@@ -29,6 +29,6 @@ notes: >-
   Completeness at type $t$.
 changes:
 - date: '2026-11-26'
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   summary: >-
     The new hyperfinite entrance makes the recorded implication strict.

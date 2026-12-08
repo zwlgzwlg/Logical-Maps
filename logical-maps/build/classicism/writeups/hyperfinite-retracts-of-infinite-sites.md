@@ -35,7 +35,7 @@ for every input $x$ and every target tuple $\bar y$. Extend the extension arbitr
 * At a type with a necessary Peano guard, the numbers in every factor are precisely the distinct standard numerals, as above. They transport to the same numerals, giving both necessary distinctness and exactly the images of the old numbers at every arrow. Their property is therefore rigid. This proves Arithmetic Necessitism in the ultraproduct, one instance at a time.
 * At $s$ a real number structure can be formed on its continuum-sized scalar carrier using distinct number labels, the usual subsets of the naturals and the usual membership relation. Full actual extensions admit all the required relations. At $r$ its finite scalar carrier cannot contain an injective successor on an inhabited subset omitting zero. This refutes Analytic Necessitism at $t$ in every factor and hence in the ultraproduct. For any real structure in a factor, full current tests make its numbers standard and its reals the full powerset of the numbers, by induction, extensionality and fullness. All second-order predicates on these objects are also available. Each guarded second-order analytical sentence thus has the same truth value wherever it is instantiated and transfers as a fixed sentence.
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Two other GPT-6 researchers independently checked the category, the model, Functional Choice and the infinity separations.
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026. Two other GPT-6 researchers independently checked the category, the model, Functional Choice and the infinity separations.
 
 ## Paper references
 

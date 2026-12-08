@@ -1,6 +1,6 @@
 # Sequence cover of both levels of the fork with a merged composite
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Independent OpenAI Codex researchers checked the old atom, root density and modal scopes..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by Independent OpenAI Codex researchers checked the old atom, root density and modal scopes..</p>
 
 ## Package
 
@@ -26,19 +26,19 @@ The old model is [[full-three-object-fork]], with $u$ its initial object and two
 
 A nonempty middle or extension at the terminal now occurs at an isolated copy, and every middle-object atom is strong. These and current singletons give strong atoms densely at the new root. Every possible witness beyond the root lifts directly or on another entrance with the same tester. The merged address and the unequal-bit Barcan tester persist in the old fork.
 
-*Write-up: [sequence-covers-of-a-pair-and-a-fork](sequence-covers-of-a-pair-and-a-fork.html). Address: `sequence-cover-of-both-levels-of-the-merged-fork#atom-scopes`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [sequence-covers-of-a-pair-and-a-fork](sequence-covers-of-a-pair-and-a-fork.html). Address: `sequence-cover-of-both-levels-of-the-merged-fork#atom-scopes`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Mathematical Possibilism.
 
 Individuals are singletons throughout. Full actual extensions make infinite algebras large relative to the finite ordinal benchmark; the independent isolated sequence indices provide enough scalar atoms to represent every finite algebra.
 
-*Write-up: [countable-bases-and-mathematical-possibilism](countable-bases-and-mathematical-possibilism.html). Address: `sequence-cover-of-both-levels-of-the-merged-fork#ordinal-benchmark-and-scalar-intervals`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [countable-bases-and-mathematical-possibilism](countable-bases-and-mathematical-possibilism.html). Address: `sequence-cover-of-both-levels-of-the-merged-fork#ordinal-benchmark-and-scalar-intervals`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 
 ## Sources
 
 - **Fable via Dorr, 25 Oct** — Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, full three-object fork, 25 October 2026.
-- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, sequence cover, 27 November 2026.
+- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, sequence cover, 27 November 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/sequence-cover-of-both-levels-of-the-merged-fork.yaml</code></p>
 

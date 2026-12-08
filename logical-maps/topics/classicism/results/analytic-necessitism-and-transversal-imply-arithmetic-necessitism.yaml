@@ -6,14 +6,14 @@ conclusion: arithmetic-necessitism
 status: proved
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
   checked_by:
-  - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, two independent reviews of the ordinary proof, 26 November 2026
+  - OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, two independent reviews of the ordinary proof, 26 November 2026
   date: '2026-11-26'
   lean: none
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026, constructing a possible real structure from a coextension transversal and transferring rigidity to the Frege numbers.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026, constructing a possible real structure from a coextension transversal and transferring rigidity to the Frege numbers.
 - Dedekind categoricity for the Peano numbers, as used in the map's real-structures-isomorphic background lemma recorded 26 November 2026.
 source_names:
 - Codex via Kodsi, 26 Nov

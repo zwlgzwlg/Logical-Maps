@@ -2,8 +2,8 @@ id: partial-class-isomorphisms-with-terminals
 name: Surjective partial class isomorphisms with terminal entrances
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
   checked_by:
   - Independent OpenAI Codex (GPT-6) reviews of the partial-map lifts, exact images, modal guard, two-pin obstruction and terminal extension, 27 November 2026
   date: '2026-11-27'
@@ -11,7 +11,7 @@ certificate:
 sources:
 - Cian Dorr's symmetric ideally-full models and the truth-collapse proof for symmetric-class-reflecting-surjections.
 - The two-pin coextension obstruction of bounded-partial-injections.
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, the partial-isomorphism construction and terminal extension, 27 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, the partial-isomorphism construction and terminal extension, 27 November 2026.
 source_names:
 - Dorr, symmetric surjections
 - Bounded partial injections

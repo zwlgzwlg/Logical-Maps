@@ -2,14 +2,14 @@ id: symmetric-cohen-classes-with-new-numbers
 name: Generic labelled classes with an ultrapower entrance
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
   checked_by:
   - Two other OpenAI Codex agents independently reviewed the model, the support and forcing arguments and the failure of weak inextensibility, 27 November 2026.
   date: '2026-11-27'
   lean: none
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, original construction and verification, 27 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, original construction and verification, 27 November 2026.
 source_names:
 - Codex via Kodsi, 27 Nov
 references:

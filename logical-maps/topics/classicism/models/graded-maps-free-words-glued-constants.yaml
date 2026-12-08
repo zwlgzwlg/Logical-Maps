@@ -2,14 +2,14 @@ id: graded-maps-free-words-glued-constants
 name: Graded maps with free words and glued constants
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
   checked_by:
-  - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, two independent reviews of the model and its local verdicts, 26 November 2026
+  - OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, two independent reviews of the model and its local verdicts, 26 November 2026
   date: '2026-11-26'
   lean: stated
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, graded-map construction and separation, 26 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, graded-map construction and separation, 26 November 2026.
 - The supported product and free-word gluing in symmetric-surjection-products, adapted to graded maps.
 source_names:
 - Codex via Kodsi, 26 Nov
@@ -39,7 +39,7 @@ arguments:
   holds: [necessary-tame-rigidity-r, necessary-inextensible-comprehension-r, modal-well-ordering-r, necessary-axiom-of-infinity-e, necessary-axiom-of-infinity-t]
   fails: [rigid-rigidity-r, weakly-rigid-weak-rigidity-r, forcing-possibilism]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: graded-maps-free-words-glued-constants
   text: >-

@@ -113,7 +113,7 @@ arguments:
 - id: unbounded-finite-individuals-exclude-possibilism
   fails: [forcing-possibilism]
   choice: free
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: mathematical-possibilism-in-full-action-models
   text: >-

@@ -104,7 +104,7 @@ At the root, at type $t$. A root proposition is any choice of truth values at $o
 
 Singleton individuals at every object bound the ordinal benchmark by three. Root extensions are unrestricted, so an infinite complete Boolean algebra contains a countably infinite power-closed set exceeding that benchmark. Finite algebras are represented by the separately addressable terminal atoms.
 
-*Write-up: [countable-bases-and-mathematical-possibilism](countable-bases-and-mathematical-possibilism.html). Address: `ultralimit-fork#ordinal-benchmark-and-scalar-intervals`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [countable-bases-and-mathematical-possibilism](countable-bases-and-mathematical-possibilism.html). Address: `ultralimit-fork#ordinal-benchmark-and-scalar-intervals`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails Analytic Necessitism.
 

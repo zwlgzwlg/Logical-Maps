@@ -1,6 +1,6 @@
 # Iterated ultrafilter fronts with a top proposition name
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026, reinterpretation of the source model; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026; checked by Independent OpenAI Codex review of signature substitution, preservation of pure schemata and their side conditions, 26 November 2026.</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026, reinterpretation of the source model; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026; checked by Independent OpenAI Codex review of signature substitution, preservation of pure schemata and their side conditions, 26 November 2026.</p>
 
 ## Package
 
@@ -36,13 +36,13 @@ Start with [[iterated-ultrafilter-fronts]]. Take its pure reduct with the same a
 
 The one-step branching front introduces an ultrapower Frege number omitted by the root tester. The same obstruction prevents a rigid real-number structure. The iterated Łoś calculation makes the stages agree on every closed pure sentence. The pure verdicts below are those of the source or consequences of its recorded verdicts over C. They transfer by the pure term induction in the group definition.
 
-*Address: `iterated-ultrafilter-fronts-top#pure-reduct`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026, reinterpretation of the source model.*
+*Address: `iterated-ultrafilter-fronts-top#pure-reduct`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026, reinterpretation of the source model.*
 
 ### Fails Mathematical Possibilism.
 
 At the empty front the individual set is infinite and an arbitrary actual extension has the representative with all proper-address extensions empty. The ordinal thresholds therefore give a countable sequence in the benchmark, and the regular-open algebra of Cantor space has a small complete presentation. Strong Atomicity ensures that every nonzero scalar interval contains an atom.
 
-*Write-up: [countable-bases-and-mathematical-possibilism](countable-bases-and-mathematical-possibilism.html). Address: `iterated-ultrafilter-fronts-top#small-atomless-algebra-at-the-root`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [countable-bases-and-mathematical-possibilism](countable-bases-and-mathematical-possibilism.html). Address: `iterated-ultrafilter-fronts-top#small-atomless-algebra-at-the-root`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds No Contingency (signature Σ), B for sentences of Σ.
 
@@ -63,7 +63,7 @@ Let $c\in\Sigma$ have relational type $\tau$, so $c=\top_\tau$ necessarily. Witn
 
 ## Sources
 
-- **Iterated ultrafilter fronts** — Underlying construction and pure verdicts in [[iterated-ultrafilter-fronts]]. OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.
+- **Iterated ultrafilter fronts** — Underlying construction and pure verdicts in [[iterated-ultrafilter-fronts]]. OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.
 - **Signature substitution** — Signature substitution uses Cian Dorr’s sigma-top-npc argument.
 
 <p class='cert'>Record: <code>topics/classicism/models/iterated-ultrafilter-fronts-top.yaml</code></p>

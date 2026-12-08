@@ -1,6 +1,6 @@
 # A split root over bounded partial-injection and permutation stages, two returns from one stage
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by An independent OpenAI Codex (GPT-6) researcher checked both return coordinates, whole-entity choice and the self-atom that splits after the entrance..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by An independent OpenAI Codex (GPT-6) researcher checked both return coordinates, whole-entity choice and the self-atom that splits after the entrance..</p>
 
 ## Package
 
@@ -39,12 +39,12 @@ A [[roots-and-entrances|root]] $r$ has an [[roots-and-entrances|entrance]] $h_b$
 
 The source-only truth is a self-atom since it is true only at the root. At the distinguished site its transport splits into two nonempty independent return coordinates. Each entrance still embeds the entire source, admitting the choice operations, coherent continua and exact image profiles. The ordinal tables and finite Boolean intervals are unchanged.
 
-*Write-up: [functional-choice-over-supported-stages](functional-choice-over-supported-stages.html). Address: `functional-choice-with-two-site-returns#two-returns`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [functional-choice-over-supported-stages](functional-choice-over-supported-stages.html). Address: `functional-choice-with-two-site-returns#two-returns`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 
 ## Sources
 
-- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, two returns in the countable-site Functional Choice model, 27 November 2026.
+- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, two returns in the countable-site Functional Choice model, 27 November 2026.
 - **Dorr, double retraction** — Cian Dorr's full two-object double retraction, for the distinction between self-atoms and strong atoms.
 
 <p class='cert'>Record: <code>topics/classicism/models/functional-choice-with-two-site-returns.yaml</code></p>

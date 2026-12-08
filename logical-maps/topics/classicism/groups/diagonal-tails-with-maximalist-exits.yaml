@@ -42,7 +42,7 @@ arguments:
 - id: signature-witnesses
   holds: [possibility-plus-signature-r]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: diagonal-tails-with-maximalist-exits
   text: >-
@@ -53,7 +53,7 @@ arguments:
   when: {point: fixed}
   holds: [forcing-possibilism, strong-actuality]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: diagonal-tails-with-maximalist-exits
   text: >-
@@ -67,7 +67,7 @@ arguments:
   when: {point: fixed}
   fails: [relational-choice-r, transversal-choice-r]
   choice: free
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: diagonal-tails-with-maximalist-exits
   text: >-
@@ -79,7 +79,7 @@ arguments:
   when: {point: cantor}
   fails: [transversal-r, relational-choice-r]
   choice: free
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: diagonal-tails-with-maximalist-exits
   text: >-

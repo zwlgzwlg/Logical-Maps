@@ -49,7 +49,7 @@ settings:
       the domain: it is pinned down by $f(S)$, and its transports are transports of the original.'
 meets:
   pure-reduct-top-recorded: >-
-    Recorded as coalesced-pinned-substitutions-root-top by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.
+    Recorded as coalesced-pinned-substitutions-root-top by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.
   complete-components: The models in $A$ are complete for C($\Sigma$), so in particular for C.
   pinned-substitution-root: This is the model whose root the condition describes.
 arguments:
@@ -61,7 +61,7 @@ arguments:
   when: {sigma: top}
   holds: [possibility-plus-r]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   text: >-
     The interpretation and substitution arrows, supports and component interpretations all remain part of the

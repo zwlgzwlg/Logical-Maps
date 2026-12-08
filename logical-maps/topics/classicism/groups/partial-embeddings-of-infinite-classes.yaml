@@ -113,7 +113,7 @@ arguments:
   when: {coefficients: classes}
   holds: [necessary-truths-are-nd-necessary, necessary-axiom-of-infinity-t, arithmetic-necessitism, second-order-analytic-necessitism]
   fails: [actuality, self-atomicity-t, transversal-r, relational-choice-r, transversal-choice-r]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: partial-embeddings-of-infinite-classes
@@ -125,7 +125,7 @@ arguments:
   when: {coefficients: arbitrary}
   holds: [necessary-five-implies-nd-necessity]
   fails: [truth-implies-five-necessity]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: partial-embeddings-of-infinite-classes
@@ -137,7 +137,7 @@ arguments:
   when: {observations: [cutoff, cutoff-moving]}
   holds: [necessary-atomicity-r]
   fails: [boolean-completeness-t, countable-boolean-completeness-r, forcing-possibilism]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: partial-embeddings-of-infinite-classes
@@ -148,7 +148,7 @@ arguments:
   when: {coefficients: arbitrary, observations: [cutoff, cutoff-moving]}
   holds: [second-order-analytic-necessitism, arithmetic-necessitism]
   fails: [countable-boolean-completeness-r, boolean-completeness-t]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: bounded-partial-injections
@@ -164,7 +164,7 @@ arguments:
 - id: internally-finite-clopens
   when: {coefficients: arbitrary, observations: [cutoff, cutoff-moving]}
   fails: [forcing-possibilism]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: dedekind-finite-small-algebras-at-bounded-partial-injections
@@ -177,7 +177,7 @@ arguments:
 - id: countable-unions
   when: {observations: [exact, untagged]}
   holds: [necessary-countable-boolean-completeness-r]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: partial-embeddings-of-infinite-classes
@@ -185,7 +185,7 @@ arguments:
 - id: singleton-individuals
   when: {observations: [exact, cutoff, countable-cutoff]}
   fails: [potential-infinity-e]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: free
   writeup: partial-embeddings-of-infinite-classes
@@ -194,7 +194,7 @@ arguments:
   when: {observations: exact}
   holds: [forcing-possibilism]
   fails: [atomicity-t, boolean-completeness-t]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: partial-embeddings-of-infinite-classes
@@ -205,7 +205,7 @@ arguments:
   when: {observations: untagged}
   holds: [necessary-boolean-completeness-t, necessary-atomlessness, necessary-axiom-of-infinity-e]
   fails: [boolean-completeness-r, forcing-possibilism]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: partial-embeddings-of-infinite-classes
@@ -216,7 +216,7 @@ arguments:
 - id: logical-necessity
   when: {names: glued}
   holds: [logical-necessity-r]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: partial-embeddings-of-infinite-classes
@@ -224,7 +224,7 @@ arguments:
 - id: signature-invariance
   when: {names: top}
   holds: [no-contingency-signature-r]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: free
   writeup: partial-embeddings-of-infinite-classes

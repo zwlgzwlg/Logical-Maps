@@ -2,14 +2,14 @@ id: paired-stages-with-zero-arrows
 name: Paired stages with zero arrows
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   checked_by:
   - Two further OpenAI Codex (GPT-6) agents independently reviewed the two modal separations, gluing and Boolean intervals.
   date: '2026-11-26'
   lean: none
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, isolated zero coefficients over paired integer stages, 26 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, isolated zero coefficients over paired integer stages, 26 November 2026.
 - Cian Dorr and Claude Fable 5.1 (Anthropic), paired-individuals-two-object, 14 October 2026.
 source_names:
 - Kodsi and Codex, 26 Nov
@@ -44,7 +44,7 @@ purpose: >-
 # singleton tests are now the group's shared arguments logical-necessity and modal-separations.
 meets:
   pure-reduct-top-recorded: >-
-    Recorded as paired-stages-with-zero-arrows-top by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.
+    Recorded as paired-stages-with-zero-arrows-top by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.
   unrestricted-block-maps-at-paired-stages: >-
     Adjoining zero coefficients retains every ordinary block map between the external paired coordinates.
   integer-stages-with-countably-pinned-pair-profiles: >-
@@ -58,7 +58,7 @@ arguments:
   when: {sigma: top}
   holds: [necessary-axiom-of-infinity-t, no-pure-contingency-r]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   text: >-
     The zero arrows and paired-stage return maps remain available in the same cones. The ordinal bound and the
@@ -72,7 +72,7 @@ arguments:
   when: {sigma: own}
   holds: [logical-necessity-r]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi; merged from the members' texts by Claude Opus 5.5,
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; merged from the members' texts by Claude Opus 5.5,
     prompted by Cian Dorr, 1 December 2026
   date: '2026-11-26'
   writeup: integer-stages-paired-individuals-glued-constants

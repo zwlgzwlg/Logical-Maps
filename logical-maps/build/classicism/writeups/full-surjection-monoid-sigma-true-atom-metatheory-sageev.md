@@ -55,7 +55,7 @@ Work in Sageev's 1975 model of ZF in which every infinite cardinal equals twice 
 
 The singleton individual bounds the inexact ordinal benchmark by at most three thresholds. Sageev's cardinal-doubling principle supplies a countably infinite subset of each infinite carrier. This subset is power-closed with full current extensions and exceeds the benchmark. Thus every revised-small algebra is finite. Infinitely many singleton-arrow atoms supply all finite Boolean intervals.
 
-*Write-up: [mathematical-possibilism-in-full-action-models](mathematical-possibilism-in-full-action-models.html). From the group *Full action models*, shared argument `full-action-models#sageev-finite-benchmark`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [mathematical-possibilism-in-full-action-models](mathematical-possibilism-in-full-action-models.html). From the group *Full action models*, shared argument `full-action-models#sageev-finite-benchmark`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Analytic Necessitism, Second-Order Analytic Necessitism.
 

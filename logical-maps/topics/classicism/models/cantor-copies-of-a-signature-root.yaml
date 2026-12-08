@@ -2,14 +2,14 @@ id: cantor-copies-of-a-signature-root
 name: Cantor root loops with entrances to Cantor-many copies of an old model
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   checked_by:
   - An independent OpenAI Codex (GPT-6) researcher checked the locally constant whole-entity sections, signature transfer and atomless scalar order.
   date: '2026-11-27'
   lean: stated
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, independent Cantor parameters for loops and copies of a signature Possibility+ entrance, 27 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, independent Cantor parameters for loops and copies of a signature Possibility+ entrance, 27 November 2026.
 source_names:
 - Codex via Kodsi, 27 Nov
 references:

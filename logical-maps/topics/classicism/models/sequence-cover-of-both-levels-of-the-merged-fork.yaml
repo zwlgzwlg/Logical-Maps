@@ -2,15 +2,15 @@ id: sequence-cover-of-both-levels-of-the-merged-fork
 name: Sequence cover of both levels of the fork with a merged composite
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   checked_by:
   - Independent OpenAI Codex researchers checked the old atom, root density and modal scopes.
   date: '2026-11-27'
   lean: stated
 sources:
 - Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, full three-object fork, 25 October 2026.
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, sequence cover, 27 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, sequence cover, 27 November 2026.
 source_names:
 - Fable via Dorr, 25 Oct
 - Codex via Kodsi, 27 Nov
@@ -42,7 +42,7 @@ arguments:
 - id: ordinal-benchmark-and-scalar-intervals
   holds: [forcing-possibilism]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: countable-bases-and-mathematical-possibilism
   text: >-

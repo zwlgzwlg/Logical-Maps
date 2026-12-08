@@ -6,7 +6,7 @@ references:
   locator: §2.5, pp. 37–39; §3.5, pp. 58–61, pure sentences, signatures, signature schemata and action models.
 
 # Formed on 2 December 2026 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, by merging three groups
-# recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26–27 November 2026:
+# recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26–27 November 2026:
 # top-interpretations-of-pure-reducts (its prose parameter `reduct` is now `source` set to the member's own
 # prose), independent-expansions-of-pure-models and expansions-by-disjoint-propositions (their generated
 # `source` parameters are now one, each value gated by `requires` to its family, so that a member gets
@@ -289,7 +289,7 @@ arguments:
     entrance variants the named haecceity has unequal transports along arrows with the same old target, whereas every
     closed pure term has equal transports. The bottom predicate witnesses emptiness at the starting point and the
     named predicate cannot be empty.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: one-constant-modal-freedom
   when:
@@ -303,7 +303,7 @@ arguments:
     The two tuples of constants in a Modal Freedom instance are disjoint. With only one available symbol, at least
     one side is pure. No Pure Contingency makes that side necessary whenever it is possible, so it may be conjoined
     with the other side at an accessible witness.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: pure-term-signature-b-r
   when:
@@ -320,7 +320,7 @@ arguments:
     Every finite approximation interprets the new constant by a closed pure numeral haecceity. Replacing the constant
     by that term gives a pure instance of the source schema. Compactness preserves all requested signature instances
     together with Independence.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: pure-term-no-contingency-signature-r
   when:
@@ -334,7 +334,7 @@ arguments:
     Every finite approximation interprets the new constant by a closed pure numeral haecceity. Replacing the constant
     by that term gives a pure instance of the source schema. Compactness preserves all requested signature instances
     together with Independence.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: reduct-absorbing-entrance-hyperfinite-group
   when:
@@ -346,7 +346,7 @@ arguments:
   text: >-
     The designated point of [[absorbing-entrance-hyperfinite-group]] has these pure verdicts. The construction preserves
     its complete pure theory.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: reduct-absorbing-entrance-swappable-pairs
   when:
@@ -358,7 +358,7 @@ arguments:
   text: >-
     The designated point of [[absorbing-entrance-swappable-pairs]] has these pure verdicts. The construction preserves
     its complete pure theory.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: reduct-boolean-valued-collapse-without-new-reals
   when:
@@ -370,7 +370,7 @@ arguments:
   text: >-
     The designated point of [[boolean-valued-collapse-without-new-reals]] has these pure verdicts. The construction
     preserves its complete pure theory.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: reduct-descriptor-entrance-to-two-returns
   when:
@@ -382,7 +382,7 @@ arguments:
   text: >-
     The designated point of [[descriptor-entrance-to-two-returns]] has these pure verdicts. The construction preserves
     its complete pure theory.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: reduct-finite-support-sections-and-projection
   when:
@@ -394,7 +394,7 @@ arguments:
   text: >-
     The designated point of [[finite-support-sections-and-projection]] has these pure verdicts. The construction preserves
     its complete pure theory.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: reduct-finite-support-truncations
   when:
@@ -406,7 +406,7 @@ arguments:
   text: >-
     The designated point of [[finite-support-truncations]] has these pure verdicts. The construction preserves its
     complete pure theory.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: reduct-finite-support-two-object-all-maps-at-singleton
   when:
@@ -419,7 +419,7 @@ arguments:
   text: >-
     The designated point of [[finite-support-two-object-all-maps-at-singleton]] has these pure verdicts. The construction
     preserves its complete pure theory.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: reduct-four-proposition-entrance-to-paired-stages
   when:
@@ -431,7 +431,7 @@ arguments:
   text: >-
     The designated point of [[four-proposition-entrance-to-paired-stages]] has these pure verdicts. The construction
     preserves its complete pure theory.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: reduct-full-boolean-valued-atom-and-cohen-real-universe-constructible
   when:
@@ -443,7 +443,7 @@ arguments:
   text: >-
     The designated point of [[full-boolean-valued-atom-and-cohen-real]] in its built in L setting has these pure verdicts.
     The construction preserves its complete pure theory.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: reduct-full-infinite-s5-metatheory-socks
   when:
@@ -455,7 +455,7 @@ arguments:
   text: >-
     The designated point of [[full-infinite-s5]] in its ZF + socks setting has these pure verdicts. The construction
     preserves its complete pure theory.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: reduct-full-monoid-ac-equals-bc
   when:
@@ -467,7 +467,7 @@ arguments:
   text: >-
     The designated point of [[full-monoid-ac-equals-bc]] has these pure verdicts. The construction preserves its complete
     pure theory.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: reduct-full-omega-chain-new-individuals
   when:
@@ -479,7 +479,7 @@ arguments:
   text: >-
     The designated point of [[full-omega-chain-new-individuals]] has these pure verdicts. The construction preserves
     its complete pure theory.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: reduct-full-two-object-double-retraction-individuals-fixed-infinite
   when:
@@ -491,7 +491,7 @@ arguments:
   text: >-
     The designated point of [[full-two-object-double-retraction]] in its infinitely many fixed individuals setting
     has these pure verdicts. The construction preserves its complete pure theory.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: reduct-iterated-ultrafilter-fronts
   when:
@@ -503,7 +503,7 @@ arguments:
   text: >-
     The designated point of [[iterated-ultrafilter-fronts]] has these pure verdicts. The construction preserves its
     complete pure theory.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: reduct-paired-individuals-two-object
   when:
@@ -515,7 +515,7 @@ arguments:
   text: >-
     The designated point of [[paired-individuals-two-object]] has these pure verdicts. The construction preserves
     its complete pure theory.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: reduct-paired-stages-with-zero-arrows
   when:
@@ -527,7 +527,7 @@ arguments:
   text: >-
     The designated point of [[paired-stages-with-zero-arrows]] has these pure verdicts. The construction preserves
     its complete pure theory.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: reduct-profinite-s5-regular-world
   when:
@@ -539,7 +539,7 @@ arguments:
   text: >-
     The designated point of [[profinite-s5-regular-world]] has these pure verdicts. The construction preserves its
     complete pure theory.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: reduct-stationary-entrance-successor
   when:
@@ -551,7 +551,7 @@ arguments:
   text: >-
     The designated point of [[stationary-entrance-successor]] has these pure verdicts. The construction preserves
     its complete pure theory.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: reduct-stitched-ch-reversing-universe-constructible
   when:
@@ -563,7 +563,7 @@ arguments:
   text: >-
     The designated point of [[stitched-ch-reversing]] in its over L setting has these pure verdicts. The construction
     preserves its complete pure theory.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: reduct-stone-terminal-cantor
   when:
@@ -574,7 +574,7 @@ arguments:
   text: >-
     The designated point of [[stone-terminal-cantor]] has these pure verdicts. The construction preserves its complete
     pure theory.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: reduct-supported-diagonal-tail-permutations
   when:
@@ -586,7 +586,7 @@ arguments:
   text: >-
     The designated point of [[supported-diagonal-tail-permutations]] has these pure verdicts. The construction preserves
     its complete pure theory.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: reduct-symmetric-class-reflecting-surjections
   when:
@@ -598,7 +598,7 @@ arguments:
   text: >-
     The designated point of [[symmetric-class-reflecting-surjections]] has these pure verdicts. The construction preserves
     its complete pure theory.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: reduct-symmetric-collapse-pair
   when:
@@ -610,7 +610,7 @@ arguments:
   text: >-
     The designated point of [[symmetric-collapse-pair]] has these pure verdicts. The construction preserves its complete
     pure theory.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: reduct-symmetric-entrance-qualitative-links
   when:
@@ -622,7 +622,7 @@ arguments:
   text: >-
     The designated point of [[symmetric-entrance-qualitative-links]] has these pure verdicts. The construction preserves
     its complete pure theory.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: reduct-symmetric-infinite-classes
   when:
@@ -634,7 +634,7 @@ arguments:
   text: >-
     The designated point of [[symmetric-infinite-classes]] has these pure verdicts. The construction preserves its
     complete pure theory.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: reduct-symmetric-old-new-individuals
   when:
@@ -646,7 +646,7 @@ arguments:
   text: >-
     The designated point of [[symmetric-old-new-individuals]] has these pure verdicts. The construction preserves
     its complete pure theory.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: reduct-symmetric-qualitative-links
   when:
@@ -658,7 +658,7 @@ arguments:
   text: >-
     The designated point of [[symmetric-qualitative-links]] has these pure verdicts. The construction preserves its
     complete pure theory.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: reduct-symmetric-two-object-unpinned
   when:
@@ -670,7 +670,7 @@ arguments:
   text: >-
     The designated point of [[symmetric-two-object-unpinned]] has these pure verdicts. The construction preserves
     its complete pure theory.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: reduct-symmetry-constrained-full-point-and-three
   when:
@@ -682,7 +682,7 @@ arguments:
   text: >-
     The designated point of [[symmetry-constrained-full-point-and-three]] has these pure verdicts. The construction
     preserves its complete pure theory.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: reduct-symmetry-constrained-full-point-and-three-forward
   when:
@@ -694,7 +694,7 @@ arguments:
   text: >-
     The designated point of [[symmetry-constrained-full-point-and-three-forward]] has these pure verdicts. The construction
     preserves its complete pure theory.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: reduct-ultralimit-fork
   when:
@@ -706,7 +706,7 @@ arguments:
   text: >-
     The designated point of [[ultralimit-fork]] has these pure verdicts. The construction preserves its complete pure
     theory.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: reduct-ultraproduct-finite-full-s5
   when:
@@ -718,7 +718,7 @@ arguments:
   text: >-
     The designated point of [[ultraproduct-finite-full-s5]] has these pure verdicts. The construction preserves its
     complete pure theory.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: reduct-universal-actual-diagonal-tails
   when:
@@ -730,14 +730,14 @@ arguments:
   text: >-
     The designated point of [[universal-actual-diagonal-tails]] has these pure verdicts. The construction preserves
     its complete pure theory.
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
 - id: finite-atoms-in-the-pure-reduct
   when:
     source: [boolean-valued-collapse-without-new-reals, full-boolean-valued-atom-and-cohen-real-universe-constructible, four-proposition-entrance-to-paired-stages, symmetric-collapse-pair, symmetric-entrance-qualitative-links, symmetric-old-new-individuals, symmetric-qualitative-links, symmetric-two-object-unpinned]
   fails: [forcing-possibilism]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: finite-scalar-atoms-exclude-mathematical-possibilism
   text: >-
@@ -755,7 +755,7 @@ arguments:
     source: [finite-support-sections-and-projection, finite-support-truncations, finite-support-two-object-all-maps-at-singleton, full-omega-chain-new-individuals, full-two-object-double-retraction-individuals-fixed-infinite, iterated-ultrafilter-fronts]
   fails: [forcing-possibilism]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: countable-bases-and-mathematical-possibilism
   text: >-
@@ -770,7 +770,7 @@ arguments:
     source: [full-monoid-ac-equals-bc, ultralimit-fork]
   holds: [forcing-possibilism]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: countable-bases-and-mathematical-possibilism
   text: >-

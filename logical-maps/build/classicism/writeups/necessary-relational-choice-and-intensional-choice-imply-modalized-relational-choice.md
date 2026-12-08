@@ -21,7 +21,7 @@ With unboxed Relational Choice the argument fails: $F$ is then instantiated only
 
 ## Revisions
 
-- **2026-11-26** (OpenAI Codex (GPT-6), prompted by Daniel Kodsi) — (minor) Replaced the obsolete open question by recorded countermodels.
+- **2026-11-26** (OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi) — (minor) Replaced the obsolete open question by recorded countermodels.
 
 ## Sources
 

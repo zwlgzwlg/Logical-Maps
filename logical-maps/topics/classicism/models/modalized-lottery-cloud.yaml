@@ -41,7 +41,7 @@ arguments:
   standing: conjectured
   withdrawn:
     date: '2026-11-26'
-    by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+    by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
     reason: >-
       The ordinal thresholds below give the reverse cardinal bound. The conjecture that the model
       satisfies revised Mathematical Possibilism (Andrew Bacon and Claude Opus 5.5, 21 October 2026,
@@ -52,7 +52,7 @@ arguments:
 
 - id: revised-small-unrepresentable
   fails: [forcing-possibilism]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   choice: uses
   writeup: singular-lottery-ordinal-thresholds

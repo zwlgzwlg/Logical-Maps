@@ -1,6 +1,6 @@
 # A signature-Maximalist point with both local power principles
 
-OpenAI GPT-6, prompted by Daniel Kodsi, found the construction on 26 November 2026. Two independent AI research agents checked the ordinary proof. The model works for any fixed set-sized
+OpenAI GPT-6.2 Astra, prompted by Daniel Kodsi, found the construction on 26 November 2026. Two independent AI research agents checked the ordinary proof. The model works for any fixed set-sized
 signature Σ of free nonlogical constants. It realizes every instance
 of signature Possibility/Maximalism and every instance of Weakly Rigid
 Power and Rigid Power at the *same* designated point. It does not claim

@@ -2,14 +2,14 @@ id: absorbing-entrance-hyperfinite-group
 name: Four-proposition entrance into a hyperfinite group action
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026, completing the entrance proposed in the notes to Potential Infinity (type t)
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026, completing the entrance proposed in the notes to Potential Infinity (type t)
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
   checked_by: []
   date: '2026-11-26'
   lean: none
 sources:
 - The proposal in the 24–25 November 2026 map records for Potential Infinity (type t) and its comparison with Possible Infinity, to put a four-proposition entrance before a hyperfinite world.
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, construction with finite cyclic groups and verification of the entrance's domains and infinity verdicts, 26 November 2026, in the accompanying write-up.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, construction with finite cyclic groups and verification of the entrance's domains and infinity verdicts, 26 November 2026, in the accompanying write-up.
 source_names:
 - Potential Infinity notes, Nov 2026
 - Codex via Kodsi, 26 Nov
@@ -92,7 +92,7 @@ arguments:
   holds: [arithmetic-necessitism, necessity-of-arithmetic, necessity-of-second-order-analysis]
   fails: [analytic-necessitism]
   choice: free
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by two other GPT-6 agents
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by two other GPT-6 agents
   date: '2026-11-27'
   writeup: absorbing-entrance-hyperfinite-group
   text: >-
@@ -106,7 +106,7 @@ arguments:
   holds: [necessary-atomicity-r, necessary-self-atoms-are-strong-atoms-r, necessary-strong-actuality]
   fails: [self-atomicity-t, atoms-are-self-atoms-t]
   choice: free
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by two other GPT-6 agents
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by two other GPT-6 agents
   date: '2026-11-27'
   writeup: absorbing-entrance-hyperfinite-group
   text: >-
@@ -119,7 +119,7 @@ arguments:
   holds: [necessary-tame-rigidity-r, necessary-rigid-power-r, necessary-weakly-rigid-power-r, necessary-inextensible-comprehension-r]
   fails: [rigid-rigidity-r, weakly-rigid-weak-rigidity-r]
   choice: free
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by two other GPT-6 agents
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by two other GPT-6 agents
   date: '2026-11-27'
   writeup: absorbing-entrance-hyperfinite-group
   text: >-
@@ -133,7 +133,7 @@ arguments:
   holds: [modal-well-ordering-r, truths-are-nd-necessary]
   fails: [necessary-truth-implies-five-necessity]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by two other GPT-6 agents
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by two other GPT-6 agents
   date: '2026-11-27'
   writeup: absorbing-entrance-hyperfinite-group
   text: >-

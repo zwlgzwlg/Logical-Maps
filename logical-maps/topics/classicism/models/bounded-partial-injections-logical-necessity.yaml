@@ -2,14 +2,14 @@ id: bounded-partial-injections-logical-necessity
 name: Logical Necessity over bounded partial injections
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   checked_by:
   - Independent OpenAI Codex (GPT-6) reviewers, prompted by Daniel Kodsi, checked the atomic profile model and its classifier obstruction. A further review checked scalar coding and finite gluing for compactness.
   date: '2026-11-27'
   lean: none
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, coding the sites by propositions and realizing finite fragments of Logical Necessity, 27 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, coding the sites by propositions and realizing finite fragments of Logical Necessity, 27 November 2026.
 source_names:
 - Codex via Kodsi, 27 Nov
 references:

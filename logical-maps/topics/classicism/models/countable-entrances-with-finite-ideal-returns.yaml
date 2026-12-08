@@ -2,14 +2,14 @@ id: countable-entrances-with-finite-ideal-returns
 name: Countable-ideal entrances with finite-ideal returns
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   checked_by:
   - Two other OpenAI Codex researchers checked the typed construction, the generic and elementary arrows, Functional Choice and the failure of Tame Rigidity. A separate review checked the finite bound for rigid relations.
   date: '2026-11-27'
   lean: none
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.
 source_names:
 - Codex via Kodsi, 27 Nov
 references:

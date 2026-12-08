@@ -1,6 +1,6 @@
 # Stone terminals with a root involution and a name fixed at top
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi.</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi.</p>
 
 ## Package
 
@@ -37,61 +37,61 @@ Add a [[roots-and-entrances|root]] in front of the old components and of a [[ter
 
 Pure Possibility+ survives the change of interpretation. The named proposition equals top at the root, although this identity of a free constant is unprovable in C.
 
-*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). Address: `stone-terminal-involution-fixed-name#reinterpretation`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). Address: `stone-terminal-involution-fixed-name#reinterpretation`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds Mathematical Possibilism.
 
 Rigid-family limits preserve constancy across the homogeneous terminals. The admitted ordinal closure test bounds the root inexact ordinals before the terminal space is chosen. Every revised-small algebra then has size below μ and occurs as its own principal interval.
 
-*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#small-algebra-intervals`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#small-algebra-intervals`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds Well-Ordering.
 
 The current graph of an external well-order at any type is admitted with constant loop table and empty entrance coordinates.
 
-*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#current-graphs`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#current-graphs`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Fails Self-atoms are atoms (type t), Atomicity (type t).
 
 The proposition supported on the regular-open Cantor algebra factor has no atom below it. Wherever it is true it is the top of a two-valued terminal, so it is a self-atom.
 
-*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#terminal-self-atom`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#terminal-self-atom`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Fails Boolean Completeness (type t).
 
 An old propositional algebra lacking a join is a principal interval of the root algebra. Its offending family is admitted as a current property.
 
-*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#old-missing-join`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#old-missing-join`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Fails Infinity Schema (type e).
 
 There is exactly one individual at the root.
 
-*From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#one-current-individual`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#one-current-individual`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Fails BF (type t).
 
 Lift the old dual Barcan counterexample on the second branch with every other coordinate empty. Its possible instance survives and no new current argument can witness it possibly.
 
-*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#lifted-barcan-failure`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#lifted-barcan-failure`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds Strong Actuality.
 
 The proposition supported at the identity loop is true and a strong atom. Along each loop it remains a singleton and on every entrance it becomes bottom.
 
-*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#isolated-identity`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#isolated-identity`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Fails Truths are ND-necessary.
 
 Choose a truth false at another loop. Every proposed true guard becomes possibly true there, by returning along the inverse loop.
 
-*Write-up: [stone-terminal-cantor](stone-terminal-cantor.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#returning-loop`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminal-cantor](stone-terminal-cantor.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#returning-loop`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds Axiom of Infinity (type t). Fails □Potential Infinity (type e), □Potential Infinity (type t), B for pure sentences.
 
 Actual extensions admit the standard-numeral cut, and the Stone algebra gives infinitely many root propositions. At an ordinary terminal there is one individual and there are two propositions. The second and third Frege numerals respectively count nothing even possibly. A contingent truth exists at the root, but its existence is impossible at that terminal.
 
-*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#finite-terminal-carriers`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#finite-terminal-carriers`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Fails Witnessed Possibility, Separated Structure, Independence (signature Σ), Maximalism (signature Σ).
 
@@ -104,7 +104,7 @@ Let $c\in\Sigma$ have relational type $\tau$, so $c=\top_\tau$ necessarily. Witn
 
 ## Sources
 
-- **Kodsi and Codex, 26 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, homogeneous Stone-terminal construction and verification of this variant, 26 November 2026.
+- **Kodsi and Codex, 26 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, homogeneous Stone-terminal construction and verification of this variant, 26 November 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/stone-terminal-involution-fixed-name.yaml</code></p>
 

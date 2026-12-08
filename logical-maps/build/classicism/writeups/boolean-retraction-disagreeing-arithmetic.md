@@ -60,7 +60,7 @@ A nonzero proposition supported solely on the mod-finite part admits no self-ato
 
 Choose the one propositional name $c$ outside all pure denotations with the additional requirement that its four sink values be top. There remain continuum many choices in the countable entrance factor. Its value can never equal bottom, since the sink coordinates survive every retraction history and each direct sink value is true. Witnessed Possibility fails on the pure matrix $p=\bot$. Let $F$ be the Fregean Axiom. At a retraction stage it is false, and at a sink it is true. Thus $c\land F=F$ as entities. The pure functions $p\mapsto p\land F$ and $p\mapsto F$ agree at $c$ but differ at bottom, since $F$ is possible. Separated Structure fails for this independent name.
 
-The extension and its verdicts were found by OpenAI Codex (GPT-6), prompted by Daniel Kodsi. Two further GPT-6 agents independently checked its terms, iterated exits, power proofs and ordinal bound on 27 November 2026.
+The extension and its verdicts were found by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi. Two further GPT-6 agents independently checked its terms, iterated exits, power proofs and ordinal bound on 27 November 2026.
 
 ## Paper references
 

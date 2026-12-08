@@ -154,7 +154,7 @@ injectivity keep their modal scopes. $\square$
 
 ::: lemma {#internally-finite-rigid-power}
 title: both canonical powers are rigid for a Frege-finite weakly rigid bound
-credit: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
+credit: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
 ---
 Write $\operatorname{Fin}(A)$ for the assertion that some Frege finite
 cardinality counts the actual extension of $A$. For a weakly rigid

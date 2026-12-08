@@ -23,7 +23,7 @@ In the full $\omega$-chain that adds one individual at each step, all stages hav
 
 For finite-pin models whose actual extensions are full, the same threshold and smallness arguments can apply even when scalar intervals are not full powersets. [Countable bases and scalar intervals](countable-bases-and-mathematical-possibilism.html)
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Two other OpenAI Codex researchers independently verified the equivalence, including the case of unbounded finite individual domains.
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026. Two other OpenAI Codex researchers independently verified the equivalence, including the case of unbounded finite individual domains.
 
 ## Two models without countable choice for reals
 
@@ -57,4 +57,4 @@ The obstruction applies to **every** full action model in this universe. Finitel
 
 Sageev constructed a model of ZF where every infinite cardinal $m$ satisfies $m+m=m$ and some countable family of nonempty sets of reals has no choice function. Each infinite set $B$ there has an injection into a proper subset, by restricting a cardinal-doubling bijection to one copy of $B$. Iterating the injection from a missed element gives a countably infinite subset. Hence the only Dedekind-finite carriers are finite. Under a uniform finite individual bound, every revised-small complete Boolean algebra is finite. If there are infinitely many outgoing arrows, an interval consisting of all subsets of $k$ chosen arrows represents the algebra with $k$ atoms. This proves the positive verdict in Sageev's model without appealing to any choice principle which fails there. [Gershon Sageev, *An independence result concerning the axiom of choice* (1975)](https://doi.org/10.1016/0003-4843(75)90002-9)
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.

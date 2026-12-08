@@ -1,6 +1,6 @@
 # Principal entrances with countable-ideal returns [continuum ideal and collapse]
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Two independent GPT-6 researchers checked the generic partition argument, the bound on inextensible extensions, the missing rigid subproperty and the analytic representations..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by Two independent GPT-6 researchers checked the generic partition argument, the bound on inextensible extensions, the missing rigid subproperty and the analytic representations..</p>
 
 ## Package
 
@@ -45,30 +45,30 @@ Two kinds of [[core-and-stages|stage]] alternate: [[roots-and-entrances|roots]],
 
 A set has a rigid exact-image representative up to size $\lambda$. Above the cutoff a tester omitting a varying member at the low return eliminates every inextensible coextension. At the cutoff a new subset in the ultrapower gives a rigid subrelation missed by a second tester. Constant entrance tags give completely independent selector tables. Countable unions of null sets remain null at every ordinary site.
 
-*Write-up: [principal-entrances-over-cardinal-ideals](principal-entrances-over-cardinal-ideals.html). From the group *Principal entrances with ultrapower returns*, shared argument `principal-entrances#cutoff`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [principal-entrances-over-cardinal-ideals](principal-entrances-over-cardinal-ideals.html). From the group *Principal entrances with ultrapower returns*, shared argument `principal-entrances#cutoff`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □Truths are two-hat necessary, Self-atoms are atoms, Mathematical Possibilism, □Axiom of Infinity (type t), Independence (signature Σ), Arithmetic Necessitism. Fails Potential Infinity (type e), Possibly Witnessed Possibility, Strong Actuality, Self-Atomicity (type t), Self-atoms are strong atoms (type t), □Atomicity (type t), Two-hat necessities are ND-necessary.
 
 Countably many isolated addresses represent all finite Boolean algebras, exhausting the small algebras under the finite ordinal bound. A permutation moves the named address, and it stays nonbottom. At an ordinary site each nonzero scalar germ splits. The current root bit guards two-hat necessity but fails ND-necessity. Every return is onto the internal naturals.
 
-*Write-up: [principal-entrances-over-cardinal-ideals](principal-entrances-over-cardinal-ideals.html). From the group *Principal entrances with ultrapower returns*, shared argument `principal-entrances#principal-addresses`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [principal-entrances-over-cardinal-ideals](principal-entrances-over-cardinal-ideals.html). From the group *Principal entrances with ultrapower returns*, shared argument `principal-entrances#principal-addresses`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Analytic Necessitism. Fails Second-Order Analytic Necessitism.
 
 Every relational sort admits enough labels for a rigid structure for the reals. All their subsets cannot fit into a rigid represented power. The collapse introduces no new reals.
 
-*Write-up: [principal-entrances-over-cardinal-ideals](principal-entrances-over-cardinal-ideals.html). From the group *Principal entrances with ultrapower returns*, shared argument `principal-entrances#continuum-rigidity`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [principal-entrances-over-cardinal-ideals](principal-entrances-over-cardinal-ideals.html). From the group *Principal entrances with ultrapower returns*, shared argument `principal-entrances#continuum-rigidity`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails Atomicity (type t), Non-contingency of the Continuum Hypothesis.
 
 The atomless forcing changes the cardinality of the reals. Ground and extension both have real structures at scalar type.
 
-*Write-up: [principal-entrances-over-cardinal-ideals](principal-entrances-over-cardinal-ideals.html). From the group *Principal entrances with ultrapower returns*, shared argument `principal-entrances#collapse-of-the-continuum`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [principal-entrances-over-cardinal-ideals](principal-entrances-over-cardinal-ideals.html). From the group *Principal entrances with ultrapower returns*, shared argument `principal-entrances#collapse-of-the-continuum`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 
 ## Sources
 
-- **Codex via Kodsi** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, principal entrances with generic returns and retractions over cardinal ideals, 27 November 2026.
+- **Codex via Kodsi** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, principal entrances with generic returns and retractions over cardinal ideals, 27 November 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/principal-entrances-over-cardinal-ideals.yaml</code></p>
 

@@ -43,4 +43,4 @@ For $\lambda=2^{2^{\aleph_0}}$ with no forcing, each set of finite-arity relatio
 
 Without the collapse, full current relations interpret each fixed second-order analytical sentence in the underlying set model and elementary excursions preserve its sign. With the collapse, the ground and extension have real structures at type $t$ and agree on first-order analysis, while CH changes from false to true. This gives failure of Non-contingency of CH.
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Two independent GPT-6 researchers checked the low generic, the inextensibility cutoff and the power tester. The argument uses the [larger-ideal analysis construction](countable-ideal-retraction.html) on the return side of an ordinary entrance.
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026. Two independent GPT-6 researchers checked the low generic, the inextensibility cutoff and the power tester. The argument uses the [larger-ideal analysis construction](countable-ideal-retraction.html) on the return side of an ordinary entrance.

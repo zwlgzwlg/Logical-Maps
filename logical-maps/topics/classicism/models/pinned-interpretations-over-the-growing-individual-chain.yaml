@@ -2,15 +2,15 @@ id: pinned-interpretations-over-the-growing-individual-chain
 name: Pinned interpretation arrows over a growing individual domain
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
   checked_by:
   - A second OpenAI Codex (GPT-6) agent, prompted by Daniel Kodsi, independently checked the finite-pin witness at every type, the individual countertester, and the scope of the relational Barcan instances on 27 November 2026.
   date: '2026-11-27'
   lean: stated
 sources:
 - Cian Dorr's full two-object chain with one individual becoming two, 11 October 2026, and his finitely pinned interpretation root, 19 October 2026.
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, selecting this single component for the interpretation root, 27 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, selecting this single component for the interpretation root, 27 November 2026.
 source_names:
 - Dorr 11 and 19 Oct
 - Codex via Kodsi, 27 Nov

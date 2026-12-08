@@ -2,14 +2,14 @@ id: integer-stages-with-decreasing-subgroups
 name: Integer stages with decreasing subgroups of translations
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
   checked_by:
   - Independent OpenAI Codex (GPT-6) review of the equivariant action, finite-orbit comprehension, two powers, scalar witnesses and word assignment, 27 November 2026
   date: '2026-11-27'
   lean: none
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, the periodic-source orbit obstruction and this translation-homogeneous version, 27 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, the periodic-source orbit obstruction and this translation-homogeneous version, 27 November 2026.
 - The word assignment and integer translations used in the paired integer-stage models.
 source_names:
 - Codex via Kodsi, 27 Nov
@@ -111,7 +111,7 @@ arguments:
 - id: ordinal-benchmark-and-scalar-intervals
   fails: [forcing-possibilism]
   choice: free
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: countable-bases-and-mathematical-possibilism
   text: >-

@@ -6,8 +6,8 @@ conclusion: arithmetic-necessitism
 status: proved
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026, using Zachary Goodsell's Lemmas 3, 4 and 8
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026, using Zachary Goodsell's Lemmas 3, 4 and 8
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
   checked_by:
   - Independently reviewed by a second OpenAI Codex (GPT-6) agent, prompted by Daniel Kodsi, 26 November 2026
   date: '2026-11-26'
@@ -15,7 +15,7 @@ certificate:
   lean_ref: Classicism.Map.tame_rigidity_and_countable_boolean_completeness_imply_arithmetic_necessitism
 sources:
 - Zachary Goodsell, Arithmetic is Necessary, draft of 5 June 2024, §5, Lemmas 3, 4 and 8.
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, application of Tame Rigidity to the property of being a number, 26 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, application of Tame Rigidity to the property of being a number, 26 November 2026.
 source_names:
 - Arithmetic is Necessary
 - Codex via Kodsi, 26 Nov

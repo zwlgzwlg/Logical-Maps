@@ -2,14 +2,14 @@ id: paired-descriptor-sites
 name: Paired sites with finite-descriptor entrances and Stone terminals
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   checked_by:
   - Two independent GPT-6 researchers checked the core factorizations, finite descriptor and terminal lifts, the modal guards, and the atomicity claims.
   date: '2026-11-27'
   lean: stated
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, paired-site lifting with finite descriptor support and a Stone catalogue, 27 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, paired-site lifting with finite descriptor support and a Stone catalogue, 27 November 2026.
 - Cian Dorr's paired-individuals model and the lifting proof of GPT-6 Astra, prompted by Cian Dorr, October 2026.
 source_names:
 - Codex via Kodsi, 27 Nov

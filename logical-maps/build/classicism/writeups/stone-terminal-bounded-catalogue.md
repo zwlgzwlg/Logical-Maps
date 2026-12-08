@@ -1,6 +1,6 @@
 # Stone terminals over the bounded Boolean algebra catalogue
 
-<p class='cert'>Model — Source: Misc., Lean `Classicism.Meta.Coalesced.StoneFan.CatalogueModel.certificate`; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Two independent OpenAI Codex (GPT-6) agents reviewed the ordinal guard, order graph and signature scope..</p>
+<p class='cert'>Model — Source: Misc., Lean `Classicism.Meta.Coalesced.StoneFan.CatalogueModel.certificate`; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by Two independent OpenAI Codex (GPT-6) agents reviewed the ordinal guard, order graph and signature scope..</p>
 
 ## Package
 
@@ -31,48 +31,48 @@ Add a [[roots-and-entrances|root]] in front of the old components and of a [[ter
 
 The old entrance preserves signature and pure Maximalism. Native rigidity bounds the actual inexact ordinals independently of the terminal space. Each current set of size at least μ contains a power-closed subcarrier of size μ, using full actual extensions for its membership graphs. Hence each revised-small complete Boolean algebra occurs in the catalogue. The interval below the unit of its factor has precisely its order and the root admits the graph of the representing bijection.
 
-*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). Address: `stone-terminal-bounded-catalogue#bounded-catalogue`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). Address: `stone-terminal-bounded-catalogue#bounded-catalogue`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Mathematical Possibilism.
 
 Rigid-family limits preserve constancy across the homogeneous terminals. The admitted ordinal closure test bounds the root inexact ordinals before the terminal space is chosen. Every revised-small algebra then has size below μ and occurs as its own principal interval.
 
-*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#small-algebra-intervals`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#small-algebra-intervals`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds Well-Ordering.
 
 The current graph of an external well-order at any type is admitted with constant loop table and empty entrance coordinates.
 
-*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#current-graphs`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#current-graphs`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Fails Self-atoms are atoms (type t), Atomicity (type t).
 
 The proposition supported on the regular-open Cantor algebra factor has no atom below it. Wherever it is true it is the top of a two-valued terminal, so it is a self-atom.
 
-*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#terminal-self-atom`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#terminal-self-atom`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds Strong Actuality.
 
 The proposition supported at the identity loop is true and a strong atom. Along each loop it remains a singleton and on every entrance it becomes bottom.
 
-*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#isolated-identity`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#isolated-identity`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds Truths are ND-necessary.
 
 The identity-only proposition witnesses the distinctness-preserving necessity of each current truth. Outside the root it cannot return to truth.
 
-*From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#isolated-truths`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#isolated-truths`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds Axiom of Infinity (type t). Fails □Potential Infinity (type e), □Potential Infinity (type t), B for pure sentences.
 
 Actual extensions admit the standard-numeral cut, and the Stone algebra gives infinitely many root propositions. At an ordinary terminal there is one individual and there are two propositions. The second and third Frege numerals respectively count nothing even possibly. A contingent truth exists at the root, but its existence is impossible at that terminal.
 
-*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#finite-terminal-carriers`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#finite-terminal-carriers`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 
 ## Sources
 
-- **Kodsi and Codex, 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, bounded catalogue construction and native Lean proof, 27 November 2026.
+- **Kodsi and Codex, 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, bounded catalogue construction and native Lean proof, 27 November 2026.
 - **Bacon, PR 28 finite powers** — Andrew Bacon's revised Mathematical Possibilism and the PR 28 finite-power cardinal formulation.
 
 <p class='cert'>Record: <code>topics/classicism/models/stone-terminal-bounded-catalogue.yaml</code></p>

@@ -4,7 +4,7 @@ Dorr’s boxed result follows directly from an instance of propositional Boolean
 
 ## The unboxed question
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, developed the following conditional construction on 26 November 2026. It concerns local Boolean Completeness.
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, developed the following conditional construction on 26 November 2026. It concerns local Boolean Completeness.
 
 Let $M_\Sigma$ be signature Maximalism, and let $C_t$ be the native
 unboxed propositional Boolean Completeness principle. The following

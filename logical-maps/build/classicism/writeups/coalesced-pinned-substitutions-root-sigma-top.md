@@ -52,7 +52,7 @@ Interpretation of Σ, fixed for this record: every constant of Σ is relational,
 
 The interpretation and substitution arrows, supports and component interpretations all remain part of the underlying action. Its pure Possibility statements still use the same pure benchmark theory. The pure verdicts below are those of the source or consequences of its recorded verdicts over C. They transfer by the pure term induction in the group definition.
 
-*Address: `coalesced-pinned-substitutions-root-sigma-top#pure-reduct`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Address: `coalesced-pinned-substitutions-root-sigma-top#pure-reduct`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Fails Self-atoms are atoms (type t), Self-atoms are strong atoms (type t).
 

@@ -92,7 +92,7 @@ Mathematical Possibilism fails. On four current propositions use a current predi
 
 Throughout, the individual sort at each stage has exactly one or two members, since finite fixed carriers retain their sizes in ultrapowers. The third standard finite count is never instantiated. Both Potential Infinity and Possible Infinity at $e$ fail.
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, developed this construction on 26 November 2026. Two additional GPT-6 research agents independently checked the ordinary mathematical proofs.
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, developed this construction on 26 November 2026. Two additional GPT-6 research agents independently checked the ordinary mathematical proofs.
 
 ## Paper references
 

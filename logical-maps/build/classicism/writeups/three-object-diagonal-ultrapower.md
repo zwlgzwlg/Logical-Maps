@@ -1,6 +1,6 @@
 # Three-object chain into a diagonal ultrapower
 
-Boolean Completeness at every relational type can hold where Arithmetic Necessitism fails. The failure is at the individual-type numbers. They are weakly inextensible at the evaluation point, as follows from local Boolean Completeness. At its immediate successor an admitted tester separates the current numbers from one new number farther along the chain. This prevents the numbers from being fully rigid at the evaluation point. OpenAI Codex (GPT-6), prompted by Daniel Kodsi, supplied this model and its verification on 26 November 2026.
+Boolean Completeness at every relational type can hold where Arithmetic Necessitism fails. The failure is at the individual-type numbers. They are weakly inextensible at the evaluation point, as follows from local Boolean Completeness. At its immediate successor an admitted tester separates the current numbers from one new number farther along the chain. This prevents the numbers from being fully rigid at the evaluation point. OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, supplied this model and its verification on 26 November 2026.
 
 ## Three levels of domains
 

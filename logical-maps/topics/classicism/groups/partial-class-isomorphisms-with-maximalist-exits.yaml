@@ -104,7 +104,7 @@ arguments:
 - id: old-possibility-and-barcan
   when: {core: class-isomorphisms, exits: [cantor-old, cantor-old-and-stone]}
   holds: [possibility-plus-signature-r, barcan-r]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: partial-class-isomorphisms-with-maximalist-exits
@@ -117,7 +117,7 @@ arguments:
   when: {core: class-isomorphisms}
   holds: [inextensible-comprehension-r, truths-are-nd-necessary]
   fails: [transversal-r, relational-choice-r, actuality]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: partial-class-isomorphisms-with-maximalist-exits
@@ -130,7 +130,7 @@ arguments:
 - id: individuals
   when: {exits: [cantor-old, cantor-old-and-stone]}
   holds: [axiom-of-infinity-e]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: free
   writeup: partial-class-isomorphisms-with-maximalist-exits
@@ -141,7 +141,7 @@ arguments:
 - id: alternating-cylinders
   when: {exits: [cantor-old, cantor-old-and-stone]}
   fails: [countable-boolean-completeness-r, boolean-completeness-t, weak-rigid-comprehension-r]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: free
   writeup: partial-class-isomorphisms-with-maximalist-exits
@@ -153,7 +153,7 @@ arguments:
 - id: represented-intervals
   when: {core: class-isomorphisms, exits: cantor-old-and-stone}
   holds: [forcing-possibilism]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: partial-class-isomorphisms-with-maximalist-exits
@@ -166,7 +166,7 @@ arguments:
 - id: no-terminal-atoms
   when: {exits: cantor-old}
   holds: [atomlessness]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: free
   writeup: partial-class-isomorphisms-with-maximalist-exits

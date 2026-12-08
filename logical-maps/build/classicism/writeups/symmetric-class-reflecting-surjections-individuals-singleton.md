@@ -58,7 +58,7 @@ Let $p$ be possible, pinned down by $N$, containing $h$. Choose $m\ne m^{\prime}
 
 A weakly rigid relation has exact direct-image extensions. Choose preimages of the finitely many target points pinning a proposed new member, and move its other involved classes to target classes with distinct fresh source ancestors. A reflecting finite prescription then lifts that member to the actual extension. For countable joins, all members of a numerically indexed family are fixed by the stabilizer of the indexing pin. Each is genuinely pinned by that set: compare two maps agreeing there with one common extension that splits each source class into only finitely many target classes. Their rowwise union is therefore an admitted supremum.
 
-*Write-up: [symmetric-class-reflecting-surjections](symmetric-class-reflecting-surjections.html). Address: `symmetric-class-reflecting-surjections-individuals-singleton#tame-and-countable-joins`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, with two independent Codex reviews, 2026-11-27.*
+*Write-up: [symmetric-class-reflecting-surjections](symmetric-class-reflecting-surjections.html). Address: `symmetric-class-reflecting-surjections-individuals-singleton#tame-and-countable-joins`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, with two independent Codex reviews, 2026-11-27.*
 
 ### Holds BF.
 

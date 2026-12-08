@@ -14,4 +14,4 @@ The family $E=\{p_i:i<\omega_1\}$ is an admitted actual extension because an ext
 
 Define a tester with full extensions except at ordinary empty-word endomorphisms $g$ of $n$ moving $a_i$, where it excludes the single whole proposition $p_i$. Its pin is $\{a_i\}$. Every current member of $Y$ necessarily satisfies it, since at each restricted extension all transported $gp_j$ differ from $p_i$ by the word or current-bit test above. But the tester excludes $p_i$ at $f$, contradicting weak inextensibility of $Y$. The argument works at every stage.
 
-The earlier two-object paired-individuals model uses a different support argument for a related failure. Here the word profiles distinguish the source members even where the only allowed change to the selected pair is a collapse. OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.
+The earlier two-object paired-individuals model uses a different support argument for a related failure. Here the word profiles distinguish the source members even where the only allowed change to the selected pair is a collapse. OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.

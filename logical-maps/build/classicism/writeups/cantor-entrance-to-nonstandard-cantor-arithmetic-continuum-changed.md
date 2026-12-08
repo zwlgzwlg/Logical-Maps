@@ -1,6 +1,6 @@
 # Cantor entrance to nonstandard Cantor arithmetic [opposite CH]
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Two further OpenAI Codex (GPT-6) researchers independently checked the Cantor tables, standard and nonstandard arithmetic and the bounded subrelation lifts..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by Two further OpenAI Codex (GPT-6) researchers independently checked the Cantor tables, standard and nonstandard arithmetic and the bounded subrelation lifts..</p>
 
 ## Package
 
@@ -46,13 +46,13 @@ The Cantor-loop version of [[entrance-to-one-nonstandard-group]], with the loop 
 
 All maps are onto. A weakly rigid bound has hereditary persistence, hence exact images along invertible loops. If an extra old tuple occurs at the entrance, delete all its translates at their respective old loops using its internally finite prefix, with the source extensions full. This contradicts weak inextensibility. For an old rigid subbound with actual extension D, intersect the source extension and all its extensions at the loops with the inverse image of D. That intersection preserves the prefix bound and gives a rigid lift of the entire old relation. Taking the whole source inverse image also lifts arbitrary old rigid relations.
 
-*Write-up: [cantor-entrance-to-nonstandard-cantor-arithmetic](cantor-entrance-to-nonstandard-cantor-arithmetic.html). Address: `cantor-entrance-to-nonstandard-cantor-arithmetic-continuum-changed#rigid-powers`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [cantor-entrance-to-nonstandard-cantor-arithmetic](cantor-entrance-to-nonstandard-cantor-arithmetic.html). Address: `cantor-entrance-to-nonstandard-cantor-arithmetic-continuum-changed#rigid-powers`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □Axiom of Infinity (type t). Fails Necessity of Arithmetic, Arithmetic Necessitism, Necessity of Analysis, B for pure sentences.
 
 Source actual extensions select the standard numeral orbit; the old group has full actual extensions internally and its scalar Frege numbers are precisely the naturals of its ambient nonstandard model. Both satisfy the Peano guard and Infinity at scalar type. Their arithmetic disagrees about the consistency of the old base theory. At tt both modes have a current real structure and the same disagreement in its number part.
 
-*Write-up: [cantor-entrance-to-nonstandard-cantor-arithmetic](cantor-entrance-to-nonstandard-cantor-arithmetic.html). Address: `cantor-entrance-to-nonstandard-cantor-arithmetic-continuum-changed#disjoint-arithmetics`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [cantor-entrance-to-nonstandard-cantor-arithmetic](cantor-entrance-to-nonstandard-cantor-arithmetic.html). Address: `cantor-entrance-to-nonstandard-cantor-arithmetic-continuum-changed#disjoint-arithmetics`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 *Revised 2026-12-01 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr:* Its last sentence, on CH, is now the argument structural-ch-agrees, which applies only when the component takes the ambient sign of CH (the group's shared argument of the same name gives the same verdict there).
 
@@ -60,13 +60,13 @@ Source actual extensions select the standard numeral orbit; the old group has fu
 
 Split any occupied extension by a fresh bit beyond its prefix, in the appropriate universe. Current well-orders and choices of functional subrows on finitely many cells give the modal choice conclusions. Inverse loops preserve the possibility of each actual truth; the represented S5 operator testing truth throughout each mode bounds 5-necessity. The coordinate halfspaces have no common open stabilizer and hence no weakly inextensible coextension. Alternate first-one cylinders give a countable family without a join. The name moves under a loop and never becomes top.
 
-*Write-up: [cantor-entrance-to-nonstandard-cantor-arithmetic](cantor-entrance-to-nonstandard-cantor-arithmetic.html). Address: `cantor-entrance-to-nonstandard-cantor-arithmetic-continuum-changed#atomlessness-and-choice`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [cantor-entrance-to-nonstandard-cantor-arithmetic](cantor-entrance-to-nonstandard-cantor-arithmetic.html). Address: `cantor-entrance-to-nonstandard-cantor-arithmetic-continuum-changed#atomlessness-and-choice`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails Non-contingency of the Continuum Hypothesis.
 
 At a common higher type the root has a copy of all ambient reals and the old component a copy of all its internal reals. These disagree on CH.
 
-*Write-up: [one-nonstandard-arithmetic-terminal](one-nonstandard-arithmetic-terminal.html). From the group *Roots over hierarchies built inside countable set models*, shared argument `roots-over-internal-hierarchies#changed-continuum`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [one-nonstandard-arithmetic-terminal](one-nonstandard-arithmetic-terminal.html). From the group *Roots over hierarchies built inside countable set models*, shared argument `roots-over-internal-hierarchies#changed-continuum`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails Axiom of Infinity (type e), Infinity Schema (type e), Possible Infinity (type e).
 
@@ -87,7 +87,7 @@ The numeral $\operatorname{Suc}_e\operatorname{Suc}_e\mathbf{0}_e$, a finite car
 
 - **Dorr 19 Oct** — Cian Dorr's two-component arithmetic model, 19 October 2026.
 - **Cantor and arithmetic entrances** — The map's Cantor-loop profiles and entrance to one nonstandard arithmetic group.
-- **Codex via Kodsi 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.
+- **Codex via Kodsi 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/cantor-entrance-to-nonstandard-cantor-arithmetic.yaml</code></p>
 

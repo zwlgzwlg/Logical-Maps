@@ -1,6 +1,6 @@
 # Symmetric paired sites evaluated at W [one individual]
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; checked by Two other OpenAI Codex (GPT-6) researchers independently checked the two recovery maps, target symmetry, and the 5-necessity argument on 27 November 2026..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026; checked by Two other OpenAI Codex (GPT-6) researchers independently checked the two recovery maps, target symmetry, and the 5-necessity argument on 27 November 2026..</p>
 
 ## Package
 
@@ -36,13 +36,13 @@ Interpretation of Σ, fixed for this record: every constant of Σ is relational,
 
 At W the proposition P of ending at W is 5-necessary by the Barcan theorem for 5-necessity and the predicate of having a pin omitting V's singleton. For every W truth p, an injectivity guard on its saturated pin gives ND-necessity of P implying p. Normality gives 5-necessity of p. At V every truth is already two-hat necessary.
 
-*Write-up: [symmetric-paired-sites-and-truth-necessity](symmetric-paired-sites-and-truth-necessity.html). Address: `symmetric-paired-sites-at-w-individuals-singleton#all-truths-five`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [symmetric-paired-sites-and-truth-necessity](symmetric-paired-sites-and-truth-necessity.html). Address: `symmetric-paired-sites-at-w-individuals-singleton#all-truths-five`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Holds Two-hat necessities are ND-necessary. Fails Truths are two-hat necessary, Truths are ND-necessary, 5-necessities are two-hat necessary.
 
 For each true guard on a saturated pin N, the true endomorphism test of injectivity on N ensures that any arrow seeing the new guard can return so as to recover N and keep any specified target truth possible. Hence two-hat necessity implies ND-necessity. The proposition saying that the target is W is true and 5-necessary. It fails two-hat necessity at the inclusion into V, where every original true guard is ND-possible.
 
-*Write-up: [symmetric-paired-sites-and-truth-necessity](symmetric-paired-sites-and-truth-necessity.html). Address: `symmetric-paired-sites-at-w-individuals-singleton#equality-at-w`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [symmetric-paired-sites-and-truth-necessity](symmetric-paired-sites-and-truth-necessity.html). Address: `symmetric-paired-sites-at-w-individuals-singleton#equality-at-w`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Fails Axiom of Infinity (type e), Infinity Schema (type e), Possible Infinity (type e).
 
@@ -70,7 +70,7 @@ Let $c\in\Sigma$ have relational type $\tau$, so $c=\top_\tau$ necessarily. Witn
 ## Sources
 
 - **Dorr, 29 Oct 2026** — Cian Dorr's two-object block-map model and the modal tests on paired sites, 29 October 2026.
-- **Codex via Kodsi, 27 Nov 2026** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, single-coordinate target symmetry and modal comparison, 27 November 2026.
+- **Codex via Kodsi, 27 Nov 2026** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, single-coordinate target symmetry and modal comparison, 27 November 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/symmetric-paired-sites-at-w.yaml</code></p>
 

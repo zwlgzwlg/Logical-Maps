@@ -1,6 +1,6 @@
 # Rigid Power with one individual name and infinitely many unary predicates
 
-*OpenAI Codex (GPT-6), prompted by Daniel Kodsi. Independent mathematical review. The underlying signature-definable root is due to Cian Dorr with GPT-6 Astra and Claude Fable 5.2, prompted by Cian Dorr.*
+*OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi. Independent mathematical review. The underlying signature-definable root is due to Cian Dorr with GPT-6 Astra and Claude Fable 5.2, prompted by Cian Dorr.*
 
 Fix one individual name and countably many unary predicate names in the public signature $\Sigma$. Let $W$ be the coalesced definable root over any family of components complete for $C(\Sigma)$. For every rigid property $F:t\to t$ at $W$, its canonical power
 

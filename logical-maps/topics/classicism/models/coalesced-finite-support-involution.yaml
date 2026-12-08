@@ -2,14 +2,14 @@ id: coalesced-finite-support-involution
 name: 'Coalesced sum: finite descriptor support with a root involution'
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
   checked_by:
-  - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, independent review of the group action, power witnesses and distinctness-preserving necessity, 26 November 2026
+  - OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, independent review of the group action, power witnesses and distinctness-preserving necessity, 26 November 2026
   date: '2026-11-26'
   lean: none
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, involution variant of the coalesced model with finite descriptor support, 26 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, involution variant of the coalesced model with finite descriptor support, 26 November 2026.
 source_names:
 - Codex via Kodsi, 26 Nov
 purpose: >-
@@ -36,7 +36,7 @@ arguments:
 - id: maximalism-powers-and-barcan
   holds: [possibility-plus-signature-r, weakly-rigid-power-r]
   fails: [barcan-t]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: coalesced-finite-support-involution
   text: >-
@@ -49,7 +49,7 @@ arguments:
 - id: necessities-at-the-root
   holds: [five-implies-nd-necessity]
   fails: [truths-are-nd-necessary]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: coalesced-finite-support-involution
   text: >-

@@ -9,7 +9,7 @@ certificate:
   produced_by: Cian Dorr (the conjecture, and the idea that different maximalist models can place the
     witness of a Russell–Myhill collision differently), with Claude Fable 5.2 (Anthropic), prompted by
     Cian Dorr, who found the sentences and the models and wrote the partial proof, 21–22 November
-    2026. OpenAI Codex (GPT-6), prompted by Daniel Kodsi,
+    2026. OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi,
     supplied the full proof on 27 November 2026.
   recorded_by: Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, 22 November 2026
   checked_by:
@@ -27,7 +27,7 @@ sources:
 - Cian Dorr, conjecture of 22 November 2026.
 - Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, 21–22 November 2026, for the partial proof in the
   write-up.
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026, the six-place Russell–Myhill construction and the two incompatible pure instances.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026, the six-place Russell–Myhill construction and the two incompatible pure instances.
   The unary proof uses singleton and twin fibres to recover each tester's argument.
 - Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, exposition of 28 November 2026 (separation property,
   parameter-free term), edited by Cian Dorr; the proof and write-up follow it.
@@ -74,9 +74,9 @@ changes:
     to origin).
   minor: true
 - date: '2026-11-27'
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   summary: Recorded the full inconsistency proof using a closed pure six-place test and
     two individually Maximalist-compatible sentences.
 - date: '2026-11-27'
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   summary: Proved the signature result with the same two pure sentences and the same unary diagonal as the pure result.

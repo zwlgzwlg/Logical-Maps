@@ -1,6 +1,6 @@
 # Truncations of a regular cardinal with free words [Σ top]
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Two additional GPT-6 agents independently checked the signature construction and necessary Atomicity without Actuality..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by Two additional GPT-6 agents independently checked the signature construction and necessary Atomicity without Actuality..</p>
 
 ## Package
 
@@ -50,31 +50,31 @@ The truncation model [[finite-support-truncations]] of Classicism, Proposition D
 
 The truncations, word action and support bounds on the pure sort domains are those of the source. The pure verdicts below are those of the source or consequences of its recorded verdicts over C. They transfer by the pure term induction in the group definition.
 
-*Address: `truncation-words-sigma-top#pure-reduct`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Address: `truncation-words-sigma-top#pure-reduct`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds □Atomicity. Fails Actuality, Atoms are self-atoms (type t).
 
 An individual truncation address at a fixed word is isolated by the marker $\alpha+1$ and supports a singleton tuple atom. A profile occupied at an identity-truncation address is also occupied at every sufficiently high truncation at that word. Hence every nonzero relation contains an atom, but every true proposition contains many disjoint atoms. A truncation singleton splits when transported by its idempotent.
 
-*Write-up: [truncation-words](truncation-words.html). Address: `truncation-words-sigma-top#atomic-without-actuality`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [truncation-words](truncation-words.html). Address: `truncation-words-sigma-top#atomic-without-actuality`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds □Countable Boolean Completeness, Mathematical Possibilism. Fails Boolean Completeness (type t).
 
 Countable families have a rowwise-union profile on the union of their pins. Current full extensions bound the Frege numbers by the standard numeral orbit, so internal countability implies external countability. A cofinal and co-cofinal family of singleton truncations at the empty word has no join. The singleton individual bounds the inexact ordinal benchmark by the three closed thresholds, so all revised-small algebras are finite. Arbitrary finite sets of isolated addresses give every finite Boolean interval.
 
-*Write-up: [truncation-words](truncation-words.html). Address: `truncation-words-sigma-top#countable-and-missing-joins`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [truncation-words](truncation-words.html). Address: `truncation-words-sigma-top#countable-and-missing-joins`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds □Tame Rigidity, □Weakly Rigid Power, □Rigid Power. Fails Weakly Inextensible Comprehension.
 
 The actual universal extension is repeated at all sufficiently high truncations. A tester full except for the image at one such isolated truncation necessarily accepts every old proposition but misses a new one, excluding any weakly inextensible coextension. For a weakly rigid bound the same tests force exact images at isolated truncations. Its current members thus share one idempotent fixing them all, and the exact-image description holds at the identity-truncation addresses too. Subsets inherit this common bound, so every later power member lifts.
 
-*Write-up: [truncation-words](truncation-words.html). Address: `truncation-words-sigma-top#inextensibility-and-rigid-powers`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [truncation-words](truncation-words.html). Address: `truncation-words-sigma-top#inextensibility-and-rigid-powers`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds □Countable Boolean Completeness.
 
 The external set of standard numeral values at any base type is an admitted current inductive extension, with constant extensions and the empty pin. All current internal numbers therefore belong to this at most countable set. A countable family's nonempty, pairwise disjoint numerical fibers then show that it is externally at most countable. Its rowwise union is admitted by taking the union of a countable choice of pins (still of size at most $\kappa$, countable in the two-colour model, or below $\lambda$ for truncations), and it is the least upper bound, entailment being inclusion at each arrow. The argument holds at the sole object, so necessarily.
 
-*From the group *Pinned coefficients with free words*, shared argument `pinned-coefficients-with-free-words#countable-joins`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*From the group *Pinned coefficients with free words*, shared argument `pinned-coefficients-with-free-words#countable-joins`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds Arithmetic Necessitism.
 
@@ -172,7 +172,7 @@ Each constant of Σ denotes what the closed pure term $\top_\tau$ of its type de
 ## Sources
 
 - **Classicism** — Andrew Bacon and Cian Dorr, Classicism, Appendix D, Proposition D.5(6), truncation example.
-- **Codex via Kodsi, 26 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, regular-cardinal truncations with free words, 26 November 2026.
+- **Codex via Kodsi, 26 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, regular-cardinal truncations with free words, 26 November 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/truncation-words.yaml</code></p>
 

@@ -47,7 +47,7 @@ For a weakly rigid $F$ write $E$ for its actual extension. Weak persistence give
 
 Conversely, when one truncation $g_\gamma$ fixes every tuple in $E$, the profile with extensions $a[E]$ is admitted: the initial segment through $\gamma$ pins the truncation action on all the tuples at once. Exact-image extensions prove hereditary rigidity, since every member after any further arrow is the image of a current one. This gives Tame Rigidity. For a rigid or weakly rigid subrelation $X$ below $aF$, let $E'=E\cap a^{-1}[X_{(1,\epsilon)}]$. Its members share the old bound and $a[E']=X_{(1,\epsilon)}$. The exact-image relation on $E'$ lies below $F$ and transports to $X$. Consequently the current members of either canonical power transport onto its actual members at each future, and the converse inclusion follows by persistence. Exact-image extensions again prove rigidity. Both powers hold necessarily.
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, developed the extension on 26 November 2026. Two additional GPT-6 research agents independently checked the ordinal pinning, signature and Atomicity arguments; the power classification and completeness consequences received separate review.
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, developed the extension on 26 November 2026. Two additional GPT-6 research agents independently checked the ordinal pinning, signature and Atomicity arguments; the power classification and completeness consequences received separate review.
 
 ## Paper references
 

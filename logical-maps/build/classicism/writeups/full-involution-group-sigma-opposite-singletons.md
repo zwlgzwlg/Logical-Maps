@@ -49,7 +49,7 @@ Metatheory, fixed for this record: the axiom of choice is used freely, as in ord
 
 Let the two distinct propositional constants be $c,d$. Each is true at its own arrow, so both $\Diamond c$ and $\Diamond d$ hold. No arrow lies in both singletons, so $\Diamond(c\land d)$ fails. Taking the two disjoint one-variable formulas to be their respective variables refutes the signature schema. Atomicity and necessary distinctness still hold at every relational type by fullness and the invertibility of the group action.
 
-*Address: `full-involution-group-sigma-opposite-singletons#disjoint-possible-names`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Address: `full-involution-group-sigma-opposite-singletons#disjoint-possible-names`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds Arithmetic Necessitism.
 

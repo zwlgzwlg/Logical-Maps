@@ -1,6 +1,6 @@
 # Symmetric two-object model with finite-image nonunits at the target [one individual; Σ true atom]
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; checked by Two other OpenAI Codex (GPT-6) researchers independently reviewed the target monoid, the atom and hull arguments, and the failure of Tame Rigidity..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026; checked by Two other OpenAI Codex (GPT-6) researchers independently reviewed the target monoid, the atom and hull arguments, and the failure of Tame Rigidity..</p>
 
 ## Package
 
@@ -44,31 +44,31 @@ Interpretation of Σ, fixed for this record: one designated relational constant 
 
 The permutation-only scalar is a true strong atom at either object. No nonunit has a continuation to a unit. At the upper object a finite-image arrow is fixed by a finite-image endomap of its target. At an entrance one can fix the image of the finite pin of the relation instead. Thus every relation with a tuple on one of those arrows has a transport instantiated on the actual extension and also on a nonunit extension. The permutation-only scalar splits that transport. A self-atom has support only over units, where transport is invertible, so it is strong.
 
-*Write-up: [symmetric-finite-image-target](symmetric-finite-image-target.html). Address: `symmetric-finite-image-target-individuals-singleton-sigma-true-atom#self-atoms`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [symmetric-finite-image-target](symmetric-finite-image-target.html). Address: `symmetric-finite-image-target-individuals-singleton-sigma-true-atom#self-atoms`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Holds □Boolean Completeness, □Weak Rigid Comprehension, □Inextensible Comprehension.
 
 The lower object has Dorr's hull conditions. At the upper object arbitrary unions of symmetric profiles are symmetric. Thus both objects satisfy Boolean Completeness and Actuality, giving Weak Rigid Comprehension. At the lower object keep the given extension on permutations and put empty extensions at entrances for an inextensible coextension. At the upper object the exact direct image of the given extension gives even a rigid coextension.
 
-*Write-up: [symmetric-finite-image-target](symmetric-finite-image-target.html). Address: `symmetric-finite-image-target-individuals-singleton-sigma-true-atom#comprehension`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [symmetric-finite-image-target](symmetric-finite-image-target.html). Address: `symmetric-finite-image-target-individuals-singleton-sigma-true-atom#comprehension`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Fails Tame Rigidity, Rigid Comprehension.
 
 With individuals the base sites, the universal individual property is weakly rigid at the lower object since a function can hit any specified point off a tester's finite pin. At the upper object the range-of-arrow tester refutes its weak inextensibility along a constant. With singleton individuals the same computation applies to the property of equality tests of site images described in the write-up. A weakly rigid relation coextensive with a rigid one equals it, so Rigid Comprehension also fails.
 
-*Write-up: [symmetric-finite-image-target](symmetric-finite-image-target.html). Address: `symmetric-finite-image-target-individuals-singleton-sigma-true-atom#untamed`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [symmetric-finite-image-target](symmetric-finite-image-target.html). Address: `symmetric-finite-image-target-individuals-singleton-sigma-true-atom#untamed`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Holds □Rigid Power.
 
 For a fully rigid lower bound, transport along a bijective entrance and then retract onto the image of its finite pin. The retraction fixes all images of current bound members. Interpolating arbitrary entrance maps on each member's pin by finite-image maps shows that one common finite pin controls all their entrance transports. Consequently every bounded rigid upper subrelation lifts by taking an inverse image on the lower extension. At the upper object the unrestricted symmetric domains admit all exact-image hulls.
 
-*Write-up: [symmetric-finite-image-target](symmetric-finite-image-target.html). Address: `symmetric-finite-image-target-individuals-singleton-sigma-true-atom#bounded-powers`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [symmetric-finite-image-target](symmetric-finite-image-target.html). Address: `symmetric-finite-image-target-individuals-singleton-sigma-true-atom#bounded-powers`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Fails Mathematical Possibilism.
 
 The permutation loops make one atom. The unrestricted entrance maps split on equality of two fresh images, regardless of subsequent target loops. Mathematical Possibilism would require arbitrarily many propositional atoms by representing the finite power algebras.
 
-*Write-up: [finite-scalar-atoms-exclude-mathematical-possibilism](finite-scalar-atoms-exclude-mathematical-possibilism.html). Address: `symmetric-finite-image-target-individuals-singleton-sigma-true-atom#finite-scalar-atom-obstruction`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [finite-scalar-atoms-exclude-mathematical-possibilism](finite-scalar-atoms-exclude-mathematical-possibilism.html). Address: `symmetric-finite-image-target-individuals-singleton-sigma-true-atom#finite-scalar-atom-obstruction`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Boolean Completeness.
 
@@ -117,7 +117,7 @@ The original [[symmetric-two-object-unpinned]] allows every target endomap and f
 
 - **Dorr, BC does not imply RC** — Cian Dorr, Boolean Completeness does not imply Rigid Comprehension, Definition 39 and Propositions 40–41, for the two-object construction and the original separation.
 - **Astra via Dorr, 11 Oct 2026** — GPT-6 Astra (OpenAI), prompted by Cian Dorr, 11 October 2026, propositional failure of Tame Rigidity in the singleton-individuals variant.
-- **Codex via Kodsi, 27 Nov 2026** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, finite-image modification of the target and the necessary self-atom bridge, 27 November 2026.
+- **Codex via Kodsi, 27 Nov 2026** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, finite-image modification of the target and the necessary self-atom bridge, 27 November 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/symmetric-finite-image-target.yaml</code></p>
 

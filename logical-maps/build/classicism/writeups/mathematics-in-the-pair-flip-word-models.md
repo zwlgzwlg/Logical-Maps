@@ -18,4 +18,4 @@ Use disjoint such labels for the usual numbers and reals, with their successor a
 
 There is no real structure at the individual type. Suppose one is presented, and take a common countable support for its finitely many parameters. Its pointwise stabilizer fixes the zero and every standard iterate of its successor. Their set is a supported current property, so Peano induction exhausts the number extension by those standard iterates. Every subset of this infinite extension has the same stabilizer and is admitted. For any element in the real extension, its image under any stabilizer flip has exactly the same number members. Extensionality therefore fixes that real individually. But the stabilizer fixes only the individuals in pairs meeting the countable support. Fullness for subsets of the number extension requires continuum many distinct reals, a contradiction. The same reasoning applies to the stated finite-support interpretation.
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.

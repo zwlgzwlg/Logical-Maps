@@ -2,14 +2,14 @@ id: pair-shift-with-an-ultrafilter-character
 name: Pair shift with an ultrafilter character
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
   checked_by:
   - Two other OpenAI Codex (GPT-6) agents, prompted by Daniel Kodsi, independently reviewed the twisted action, the split unary atom and gluing of all signatures, 26 November 2026.
   date: '2026-11-26'
   lean: stated
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, twisted pair action and hereditarily supported word profiles, 26 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, twisted pair action and hereditarily supported word profiles, 26 November 2026.
 - The existing supported pair-flip word model provides the earlier gluing construction and the calculation for propositional singleton-word atoms.
 source_names:
 - Kodsi and Codex, 26 Nov
@@ -93,7 +93,7 @@ arguments:
 - id: ordinal-benchmark-and-scalar-intervals
   fails: [forcing-possibilism]
   choice: free
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: countable-bases-and-mathematical-possibilism
   text: >-

@@ -51,4 +51,4 @@ At each vertex the singleton proposition true only there is impossible after eve
 
 Every simple type is finite at every vertex in a factor. An injective successor of an inhabited finite set cannot omit its zero. This rules out a real structure at each type at each vertex. The same argument applied to the Frege cardinalities rules out the Peano condition $I^*_\sigma$. For each fixed $\sigma$, the boxed assertions of these exclusions are single sentences and transfer to the ultraproduct. In particular Second-Order Analytic Necessitism holds, as do Arithmetic Necessitism and the guarded sentence schemata for arithmetic and analysis.
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, obtained these additional verdicts on 27 November 2026. Two other GPT-6 research agents independently checked the finite-factor arguments and their transfer.
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, obtained these additional verdicts on 27 November 2026. Two other GPT-6 research agents independently checked the finite-factor arguments and their transfer.

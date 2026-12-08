@@ -1,6 +1,6 @@
 # ND (type t) ∧ Strong Actuality ⇒ Self-atoms are strong atoms
 
-<p class='cert'>Result — Source: Misc., Lean `Classicism.Map.distinctness_necessary_t_and_strong_actuality_imply_self_atoms_are_strong_atoms_r`; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Two other OpenAI Codex researchers independently checked the use of propositional ND, selfhood and the strong actual atom with new parameters..</p>
+<p class='cert'>Result — Source: Misc., Lean `Classicism.Map.distinctness_necessary_t_and_strong_actuality_imply_self_atoms_are_strong_atoms_r`; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by Two other OpenAI Codex researchers independently checked the use of propositional ND, selfhood and the strong actual atom with new parameters..</p>
 
 ## Premises
 
@@ -17,6 +17,6 @@ Let $a$ be a true strong atom and $X$ a self-atom of a relational type. Since $a
 
 ## Sources
 
-- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.
+- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.
 
 <p class='cert'>Record: <code>topics/classicism/results/distinctness-necessary-t-and-strong-actuality-imply-self-atoms-are-strong-atoms-r.yaml</code></p>

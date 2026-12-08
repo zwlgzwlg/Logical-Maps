@@ -2,7 +2,7 @@ id: forcing-possibilism-full-singleton-individuals
 requires: [full-action-model, one-individual, infinitely-many-propositions]
 holds: [forcing-possibilism]
 choice: uses
-by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
 date: '2026-11-27'
 writeup: mathematical-possibilism-in-full-action-models
 text: >-

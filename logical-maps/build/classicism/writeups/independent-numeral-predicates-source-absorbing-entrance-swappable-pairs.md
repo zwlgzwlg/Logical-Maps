@@ -1,6 +1,6 @@
 # Pure models with one independent relation [Absorbing entrance to an integer action, with finitely supported swappable pairs]
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by A second OpenAI Codex (GPT-6) agent, prompted by Daniel Kodsi, independently checked the distinct numeral haecceities, finite avoidance and the modal substitution argument..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by A second OpenAI Codex (GPT-6) agent, prompted by Daniel Kodsi, independently checked the distinct numeral haecceities, finite avoidance and the modal substitution argument..</p>
 
 ## Package
 
@@ -21,18 +21,18 @@ Use [[absorbing-entrance-swappable-pairs]]. Use Frege numerals counted at $e$, d
 
 In the numerical variants every finite list of closed pure terms excludes at most finitely many distinct numeral haecceities. Compactness supplies a necessarily nonempty predicate unequal to every such term. In the two finite entrance variants the named haecceity has unequal transports along arrows with the same old target, whereas every closed pure term has equal transports. The bottom predicate witnesses emptiness at the starting point and the named predicate cannot be empty.
 
-*Write-up: [independent-numeral-predicates](independent-numeral-predicates.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#independent-nonempty`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [independent-numeral-predicates](independent-numeral-predicates.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#independent-nonempty`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Intensional Choice. Fails □Intensional Choice.
 
 The designated point of [[absorbing-entrance-swappable-pairs]] has these pure verdicts. The construction preserves its complete pure theory.
 
-*Write-up: [independent-numeral-predicates](independent-numeral-predicates.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#reduct-absorbing-entrance-swappable-pairs`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [independent-numeral-predicates](independent-numeral-predicates.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#reduct-absorbing-entrance-swappable-pairs`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 
 ## Sources
 
-- **Codex via Kodsi 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, construction preserving the complete pure theory with an independent relational constant, 26–27 November 2026.
+- **Codex via Kodsi 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, construction preserving the complete pure theory with an independent relational constant, 26–27 November 2026.
 - **Classicism map model records** — The original models and their selected settings are identified in each variant.
 
 <p class='cert'>Record: <code>topics/classicism/models/independent-numeral-predicates.yaml</code></p>

@@ -28,7 +28,7 @@ This holds necessarily, so whichever of $\Box A_\kappa$ and $\Box\neg A_\kappa$
 holds gives $\Box(I_\sigma\to A)$ or $\Box(I_\sigma\to\neg A)$.
 [Cross-type isomorphism](../index.html#background/arithmetic/real-structures-isomorphic)
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026. Two further GPT-6 agents independently checked the ordinary proof.
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026. Two further GPT-6 agents independently checked the ordinary proof.
 
 ## Paper references
 

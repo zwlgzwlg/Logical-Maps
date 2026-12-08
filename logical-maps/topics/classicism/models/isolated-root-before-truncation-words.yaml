@@ -2,15 +2,15 @@ id: isolated-root-before-truncation-words
 name: An isolated root before truncations with words
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   checked_by:
   - Two independent OpenAI Codex (GPT-6) reviews of the truncation guard, the entrance and the rigid power lifts.
   date: '2026-11-27'
   lean: stated
 sources:
 - The truncation-word model extends Proposition D.5(6) of Bacon and Dorr.
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.
 source_names: [Classicism, Codex via Kodsi]
 references:
 - paper: bacon-dorr-classicism

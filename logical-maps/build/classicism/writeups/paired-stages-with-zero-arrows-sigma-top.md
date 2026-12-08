@@ -1,6 +1,6 @@
 # Paired stages with zero arrows [Σ top]
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Two further OpenAI Codex (GPT-6) agents independently reviewed the two modal separations, gluing and Boolean intervals..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by Two further OpenAI Codex (GPT-6) agents independently reviewed the two modal separations, gluing and Boolean intervals..</p>
 
 ## Package
 
@@ -42,31 +42,31 @@ The objects are [[core-and-stages|stages]] indexed by the integers. At stage $n$
 
 The zero arrows and paired-stage return maps remain available in the same cones. The ordinal bound and the comparison of the intermediate modalities concern the pure typed structure. The pure verdicts below are those of the source or consequences of its recorded verdicts over C. They transfer by the pure term induction in the group definition.
 
-*Address: `paired-stages-with-zero-arrows-sigma-top#pure-reduct`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Address: `paired-stages-with-zero-arrows-sigma-top#pure-reduct`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds Mathematical Possibilism.
 
 With one individual the three closed ordinal thresholds bound the benchmark. Full actual extensions give an infinite carrier a countable power-closed subset above it. Every remaining small Boolean algebra is finite and is represented below a finite union of the isolated zero-arrow addresses.
 
-*Write-up: [paired-stages-with-zero-arrows](paired-stages-with-zero-arrows.html). Address: `paired-stages-with-zero-arrows-sigma-top#finite-intervals`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [paired-stages-with-zero-arrows](paired-stages-with-zero-arrows.html). Address: `paired-stages-with-zero-arrows-sigma-top#finite-intervals`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Fails BF (type t).
 
 At a single isolated zero exit accept exactly its image of the root propositions, and accept all propositions elsewhere. Transport across this exit forgets the continuation coefficient, while a target proposition can distinguish two ordinary maps with a common word and target.
 
-*Write-up: [paired-stages-with-zero-arrows](paired-stages-with-zero-arrows.html). Address: `paired-stages-with-zero-arrows-sigma-top#barcan-failure`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [paired-stages-with-zero-arrows](paired-stages-with-zero-arrows.html). Address: `paired-stages-with-zero-arrows-sigma-top#barcan-failure`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds □Countable Boolean Completeness, Modal Well-Ordering. Fails Boolean Completeness (type t), Atomicity (type t), Actuality.
 
 Current fullness makes internally countable families externally countable, and pointwise unions use countable unions of pins. Target-only orders witness Modal Well-Ordering. The ordinary sector retains the uncountable cylinder family without a join and the fresh-pair splitting of each of its nonzero propositions. Every true proposition has a nonzero ordinary part at the identity.
 
-*Write-up: [paired-stages-with-zero-arrows](paired-stages-with-zero-arrows.html). Address: `paired-stages-with-zero-arrows-sigma-top#orders-and-joins`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [paired-stages-with-zero-arrows](paired-stages-with-zero-arrows.html). Address: `paired-stages-with-zero-arrows-sigma-top#orders-and-joins`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds Second-Order Analytic Necessitism, Necessity of Second-Order Analysis.
 
 Every relational type has continuum many rigid labels testing the target stage, with all relations on these labels and all their powers represented by target-only extensions at every stage. One individual cannot support a real number structure. Full actual extensions also make every actual real number structure standard and supply every unrestricted second-order relation on its numbers and reals.
 
-*Write-up: [paired-stages-with-zero-arrows](paired-stages-with-zero-arrows.html). Address: `paired-stages-with-zero-arrows-sigma-top#represented-powers-and-analysis`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [paired-stages-with-zero-arrows](paired-stages-with-zero-arrows.html). Address: `paired-stages-with-zero-arrows-sigma-top#represented-powers-and-analysis`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Fails 5-necessities are two-hat necessary, Two-hat necessities are ND-necessary.
 
@@ -74,13 +74,13 @@ The proposition that coordinate 1 still lacks a singleton fails after the inclus
 The proposition that coordinate 0 has a singleton is two-hat necessary. A loop test can demand that the singleton be fixed; at a target lacking it, test both members of the pair containing its image, which a return to the singleton must collapse. Distinctness-preserving necessity fails: send the singleton to a fresh pair outside any given pin and collapse that pair on return. The composite fixes the given pin. Translation repeats both separations at every stage.
 The same returns are available in each setting. Fix-or-collapse coefficients may send a singleton anywhere in its coordinate and collapse a pair. With truncations, tail maps moving the new singleton to a sufficiently late pair and collapsing the tail back are nonexpansive and fix the two countable pins on return. With zero arrows, give both stage propositions and the pin-omission tester full extensions on the zero arrows; an ordinary empty-word guard can only be recovered by ordinary composition, and the 5-Barcan theorem applies to the universal pin-omission tester as an equality of whole proposition entities. With equivariance the pin-omission property is equivariant, a possible return is required to be injective on the original pin and its partners, and the reverse test asks for distinct images of the singleton's replacement doublet.
 
-*Write-up: [integer-stages-paired-individuals-glued-constants](integer-stages-paired-individuals-glued-constants.html). From the group *Translation-homogeneous integer stages*, shared argument `integer-stages#modal-separations`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi; merged from the members' texts by Claude Opus 5.5, prompted by Cian Dorr, 1 December 2026, 2026-11-26.*
+*Write-up: [integer-stages-paired-individuals-glued-constants](integer-stages-paired-individuals-glued-constants.html). From the group *Translation-homogeneous integer stages*, shared argument `integer-stages#modal-separations`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; merged from the members' texts by Claude Opus 5.5, prompted by Cian Dorr, 1 December 2026, 2026-11-26.*
 
 ### Fails Weakly Inextensible Comprehension.
 
 Give one proposition per ordinary pair a different nonempty-word profile and make its empty-word test ask whether the coefficient fixes the selected seat of that pair. A predicate representing this whole current family repeats its extension at an endomorphism collapsing a pair off its pin. The tester deleting that pair's proposition on empty-word endomorphisms moving its seat still necessarily accepts every old family member, by the distinct word profiles and the selected seat's truth bit. It misses the repeated member, so no such predicate is weakly inextensible.
 
-*Write-up: [weak-inextensibility-at-the-paired-stages](weak-inextensibility-at-the-paired-stages.html). General argument `arguments/no-weakly-inextensible-coextension`. It requires that The pure action model, including its admitted profiles at every type, is isomorphic to one of [[integer-stages-paired-individuals-glued-constants]], [[fixed-or-collapsed-pairs]] or [[paired-stages-with-zero-arrows]]. Ordinary arrows have free words and their extensions have countable pins in the paired coordinates. In the zero-arrow construction those coordinates are external, the individual domain is a singleton and the zero extensions are unrestricted. Here: The paired coordinates and ordinary arrows are those of the unrestricted stages. Each zero address has an unrestricted extension, and the individual domain is a singleton. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [weak-inextensibility-at-the-paired-stages](weak-inextensibility-at-the-paired-stages.html). General argument `arguments/no-weakly-inextensible-coextension`. It requires that The pure action model, including its admitted profiles at every type, is isomorphic to one of [[integer-stages-paired-individuals-glued-constants]], [[fixed-or-collapsed-pairs]] or [[paired-stages-with-zero-arrows]]. Ordinary arrows have free words and their extensions have countable pins in the paired coordinates. In the zero-arrow construction those coordinates are external, the individual domain is a singleton and the zero extensions are unrestricted. Here: The paired coordinates and ordinary arrows are those of the unrestricted stages. Each zero address has an unrestricted extension, and the individual domain is a singleton. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds No Contingency (signature Σ), B for sentences of Σ.
 
@@ -102,18 +102,18 @@ Let $c\in\Sigma$ have relational type $\tau$, so $c=\top_\tau$ necessarily. Witn
 
 A weakly rigid relation has the union of the images of its current members over arrows agreeing on any enlarged countable pin. Enlarge the source pin to include the source copies of intermediate ordinary pairs meeting the next tester's pin or the image of the enlarged source pin. Pairs required to stay fixed can now stay fixed through both factors. Fresh intermediate pairs implement the prescribed values on the remaining member support. Thus any tester necessarily covering an intermediate extension also covers every later extension. Zeros, when present, have exact current images by their isolated addresses.
 
-*Write-up: [tame-rigidity-at-the-paired-stages](tame-rigidity-at-the-paired-stages.html). General argument `arguments/tame-rigidity-by-countable-factorization`. It requires that The pure action model, including its admitted profiles at every type, is isomorphic to one of [[integer-stages-paired-individuals-glued-constants]], [[fixed-or-collapsed-pairs]] or [[paired-stages-with-zero-arrows]]. Ordinary arrows have free words and their extensions have countable pins in the paired coordinates. In the zero-arrow construction those coordinates are external, the individual domain is a singleton and the zero extensions are unrestricted. Here: The paired coordinates and ordinary arrows are those of the unrestricted stages. Each zero address has an unrestricted extension, and the individual domain is a singleton. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [tame-rigidity-at-the-paired-stages](tame-rigidity-at-the-paired-stages.html). General argument `arguments/tame-rigidity-by-countable-factorization`. It requires that The pure action model, including its admitted profiles at every type, is isomorphic to one of [[integer-stages-paired-individuals-glued-constants]], [[fixed-or-collapsed-pairs]] or [[paired-stages-with-zero-arrows]]. Ordinary arrows have free words and their extensions have countable pins in the paired coordinates. In the zero-arrow construction those coordinates are external, the individual domain is a singleton and the zero extensions are unrestricted. Here: The paired coordinates and ordinary arrows are those of the unrestricted stages. Each zero address has an unrestricted extension, and the individual domain is a singleton. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □Rigid Power, □Weakly Rigid Power.
 
 Match an ordinary arrow on a common pin of the bound and tester by a map split on every target block. Pull a future rigid subrelation back through this map and saturate its preimage over an enlarged source pin. The resulting rigid subrelation has the required whole image. Zero arrows, when present, already give exact images, and absorb the endomorphisms used in the saturation. Necessary Tame Rigidity identifies the two power properties at every stage.
 
-*Write-up: [rigid-powers-at-the-unrestricted-paired-stages](rigid-powers-at-the-unrestricted-paired-stages.html). General argument `arguments/both-powers-by-split-block-maps`. It requires that The pure action model, including its admitted profiles at every type, is isomorphic to one of [[integer-stages-paired-individuals-glued-constants]], [[fixed-or-collapsed-pairs]] or [[paired-stages-with-zero-arrows]]. Ordinary arrows have free words and their extensions have countable pins in the paired coordinates. In the zero-arrow construction those coordinates are external, the individual domain is a singleton and the zero extensions are unrestricted. Here: The paired coordinates and ordinary arrows are those of the unrestricted stages. Each zero address has an unrestricted extension, and the individual domain is a singleton. It requires that Between every two paired stages, all coordinate-preserving block-respecting maps of their paired coordinates are admitted as ordinary coefficients. In particular an ordinary pair may be sent bijectively to a different ordinary pair in its coordinate. Here: Adjoining zero coefficients retains every ordinary block map between the external paired coordinates. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [rigid-powers-at-the-unrestricted-paired-stages](rigid-powers-at-the-unrestricted-paired-stages.html). General argument `arguments/both-powers-by-split-block-maps`. It requires that The pure action model, including its admitted profiles at every type, is isomorphic to one of [[integer-stages-paired-individuals-glued-constants]], [[fixed-or-collapsed-pairs]] or [[paired-stages-with-zero-arrows]]. Ordinary arrows have free words and their extensions have countable pins in the paired coordinates. In the zero-arrow construction those coordinates are external, the individual domain is a singleton and the zero extensions are unrestricted. Here: The paired coordinates and ordinary arrows are those of the unrestricted stages. Each zero address has an unrestricted extension, and the individual domain is a singleton. It requires that Between every two paired stages, all coordinate-preserving block-respecting maps of their paired coordinates are admitted as ordinary coefficients. In particular an ordinary pair may be sent bijectively to a different ordinary pair in its coordinate. Here: Adjoining zero coefficients retains every ordinary block map between the external paired coordinates. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 
 ## Sources
 
-- **Kodsi and Codex, 26 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, isolated zero coefficients over paired integer stages, 26 November 2026.
+- **Kodsi and Codex, 26 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, isolated zero coefficients over paired integer stages, 26 November 2026.
 - **Dorr and Fable, 14 Oct** — Cian Dorr and Claude Fable 5.1 (Anthropic), paired-individuals-two-object, 14 October 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/paired-stages-with-zero-arrows.yaml</code></p>

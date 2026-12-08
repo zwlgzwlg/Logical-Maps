@@ -68,7 +68,7 @@ As in symmetric-collapse-pair: the proposition $\{h:W_0\to W_0 : h0=h1\}$ has no
 
 The symmetry group and the unique exit to the point give two atoms. A finite restriction of any remaining map, including a constant, extends to collapsers differing on a fresh merge. Mathematical Possibilism would require arbitrarily many propositional atoms by representing the finite power algebras.
 
-*Write-up: [finite-scalar-atoms-exclude-mathematical-possibilism](finite-scalar-atoms-exclude-mathematical-possibilism.html). Address: `symmetric-collapse-pair-and-point-individuals-singleton-sigma-independent-pair#finite-scalar-atom-obstruction`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [finite-scalar-atoms-exclude-mathematical-possibilism](finite-scalar-atoms-exclude-mathematical-possibilism.html). Address: `symmetric-collapse-pair-and-point-individuals-singleton-sigma-independent-pair#finite-scalar-atom-obstruction`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Axiom of Infinity (type t).
 

@@ -1,6 +1,6 @@
 # Cantor root loops with a finite-support permutation component
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi.</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi.</p>
 
 ## Package
 
@@ -38,48 +38,48 @@ Add a [[roots-and-entrances|root]] in front of the old components and of a [[ter
 
 Rigid-family limits preserve constancy across the homogeneous terminals. The admitted ordinal closure test bounds the root inexact ordinals before the terminal space is chosen. Every revised-small algebra then has size below μ and occurs as its own principal interval.
 
-*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#small-algebra-intervals`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#small-algebra-intervals`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds Well-Ordering.
 
 The current graph of an external well-order at any type is admitted with constant loop table and empty entrance coordinates.
 
-*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#current-graphs`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#current-graphs`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Fails Self-atoms are atoms (type t), Atomicity (type t).
 
 The proposition supported on the regular-open Cantor algebra factor has no atom below it. Wherever it is true it is the top of a two-valued terminal, so it is a self-atom.
 
-*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#terminal-self-atom`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#terminal-self-atom`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Fails Truths are ND-necessary.
 
 Choose a truth false at another loop. Every proposed true guard becomes possibly true there, by returning along the inverse loop.
 
-*Write-up: [stone-terminal-cantor](stone-terminal-cantor.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#returning-loop`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminal-cantor](stone-terminal-cantor.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#returning-loop`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds Vicinity. Fails Actuality, Countable Boolean Completeness, Boolean Completeness (type t).
 
 The whole loop region entails the possibility of every truth. Every neighbourhood of the identity splits at a fresh bit, and alternating first-one cylinders have no least clopen upper bound.
 
-*Write-up: [stone-terminal-cantor](stone-terminal-cantor.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#cantor-neighbourhood`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminal-cantor](stone-terminal-cantor.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#cantor-neighbourhood`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds □BF, □Atoms are strong atoms, □Rigid Rigidity, □Tame Rigidity, □Weakly Rigid Power. Fails □Actuality.
 
 The old group has invertible transports and fails Actuality. All entrances are onto. Exact old images of rigid extensions and clopen closures of their terminal images give the rigid lifts and the power property. Atoms transport to atoms or to bottom.
 
-*Write-up: [stone-terminal-permutation](stone-terminal-permutation.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#onto-permutation-branch`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminal-permutation](stone-terminal-permutation.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#onto-permutation-branch`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds Axiom of Infinity (type t). Fails □Potential Infinity (type e), □Potential Infinity (type t), B for pure sentences.
 
 Actual extensions admit the standard-numeral cut, and the Stone algebra gives infinitely many root propositions. At an ordinary terminal there is one individual and there are two propositions. The second and third Frege numerals respectively count nothing even possibly. A contingent truth exists at the root, but its existence is impossible at that terminal.
 
-*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#finite-terminal-carriers`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminal-maximalist](stone-terminal-maximalist.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#finite-terminal-carriers`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 
 ## Sources
 
-- **Kodsi and Codex, 26 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, homogeneous Stone-terminal construction and verification of this variant, 26 November 2026.
+- **Kodsi and Codex, 26 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, homogeneous Stone-terminal construction and verification of this variant, 26 November 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/stone-terminal-cantor-permutation.yaml</code></p>
 

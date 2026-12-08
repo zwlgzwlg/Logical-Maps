@@ -30,7 +30,7 @@ Pair the class of new subsets with an empty extension at the root. This is a non
 
 At $t$ the root has the four possible pairs of truth bits, every truth bit at the sink has a preimage, and the singleton root truth guards the distinctness-preserving necessity of each current truth. Both points have a true strong atom. For a self-atom at any relational type, a nonempty actual extension entails that the relation itself is an atom, so it consists of one current tuple and empty sink value. If only the sink is inhabited, its value there must be a singleton by self-atomicity. Its transports are then atoms or bottom. Thus at both objects every self-atom is strong. A higher-type root atom formed from the orbits of generics splits on transport, so the converse implications from atoms fail. [Proof of the generic-orbit separation](stitched-forcing-generic-orbits.html)
 
-Barton and Goodsell's forcing and stitching construction is used with their original countably closed CH-reversing choice from Theorem 20. The all-type label and higher-type power calculations were supplied by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, and independently reviewed by two further GPT-6 agents on 26 November 2026.
+Barton and Goodsell's forcing and stitching construction is used with their original countably closed CH-reversing choice from Theorem 20. The all-type label and higher-type power calculations were supplied by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, and independently reviewed by two further GPT-6 agents on 26 November 2026.
 
 ## Paper references
 

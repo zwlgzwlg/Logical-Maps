@@ -2,14 +2,14 @@ id: boolean-retraction-disagreeing-arithmetic
 name: Universal Boolean retraction with a standard terminal and three countable Zermelo terminals
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   checked_by:
-  - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, two independent mathematical reviews of the four-mode extension and the necessary power arguments
+  - OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, two independent mathematical reviews of the four-mode extension and the necessary power arguments
   date: '2026-11-27'
   lean: none
 sources:
-- The universal Boolean retraction and the reduced-power retraction, OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.
+- The universal Boolean retraction and the reduced-power retraction, OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.
 - The arithmetically disagreeing Henkin components of the infinite-individual Stone-terminal models, building on Cian Dorr's coalesced arithmetic and analysis models.
 source_names:
 - Boolean retraction

@@ -22,7 +22,7 @@ about: >-
 
 
   The members differ only in the forcing: countable conditions on $\omega_1$, which add no reals, or
-  finite conditions on $\omega$, which add a Cohen real. The construction is OpenAI Codex's (GPT-6),
+  finite conditions on $\omega$, which add a Cohen real. The construction is OpenAI Codex's (GPT-6.2 Astra),
   prompted by Daniel Kodsi. Compare [[stitched-forcing]], where a single forcing step separates a root
   built in the ground from one later world, and [[generic-labelled-classes]], where a generic partition
   supplies the scalars of one source object.
@@ -65,7 +65,7 @@ arguments:
 - id: signature-and-rigid-relations
   holds: [logical-necessity-r, necessary-rigid-comprehension-r, necessary-tame-rigidity-r, necessary-boolean-completeness-r, necessary-barcan-r, modal-well-ordering-r, necessary-strong-actuality]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: homogeneous-forcing-with-free-words
   text: >-
@@ -78,7 +78,7 @@ arguments:
 - id: rigid-power-and-singleton
   fails: [rigid-power-r, weakly-rigid-power-r, infinity-e]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: homogeneous-forcing-with-free-words
   text: >-
@@ -96,7 +96,7 @@ arguments:
   holds: [analytic-necessitism]
   fails: [second-order-analytic-necessitism]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: homogeneous-forcing-with-free-words
   text: >-
@@ -112,7 +112,7 @@ arguments:
   holds: [arithmetic-necessitism]
   fails: [analytic-necessitism]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: homogeneous-forcing-with-free-words
   text: >-

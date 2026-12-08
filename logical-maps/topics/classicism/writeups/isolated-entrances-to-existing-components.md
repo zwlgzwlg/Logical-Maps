@@ -28,7 +28,7 @@ In the three catalogue settings keep the old entrance and add an independent sin
 
 Constant sink sections preserve the surjectivity needed for the Barcan calculation. One modal well-order or selector in the finite hierarchy \(F\) can be used locally on each clopen piece of a given section. All local well-orders and inextensible coextensions are still available at the root, and all extensionalist sinks satisfy Strong Actuality and necessity of all truths. Atomlessness of a scalar interval follows by choosing the factor of any nontrivial complete atomless Boolean algebra of size below \(\mu\). Thus the root fails scalar Atomicity. The unit supported on two isolated sink atoms is a self-atom at the root, since it is instantiated only at extensionalist sinks, but it has proper nonzero parts. An old-only atom retains its old instantiation and transport failures. These facts give the catalogue verdicts without applying the single-entrance density equivalence to the enlarged product.
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. An independent GPT-6 researcher checked the two-way transfer for the atom bridges and density principles and the Barcan calculation. The verdicts at the old points and the original authors are recorded in each linked component.
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026. An independent GPT-6 researcher checked the two-way transfer for the atom bridges and density principles and the Barcan calculation. The verdicts at the old points and the original authors are recorded in each linked component.
 
 ## Lifting subrelations over a single entrance with necessary inequalities
 

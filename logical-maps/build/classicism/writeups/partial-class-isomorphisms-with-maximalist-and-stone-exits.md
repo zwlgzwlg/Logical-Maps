@@ -1,6 +1,6 @@
 # Partial class isomorphisms with a Cantor family of pinned-substitution entrances and Stone terminals
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Two independent OpenAI Codex (GPT-6) mathematical reviews of the entrance, symmetry and ordinal arguments, 27 November 2026.</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by Two independent OpenAI Codex (GPT-6) mathematical reviews of the entrance, symmetry and ordinal arguments, 27 November 2026.</p>
 
 ## Package
 
@@ -31,37 +31,37 @@ Adds the Stone terminals to [[partial-class-isomorphisms-with-atomless-maximalis
 
 The identity entrance on individuals preserves each eligible tuple at the old Possibility+ point. Core maps lift a profile using the unique live preimages of its pin. Constant sections lift every value at each entrance. Local BF at the old point then establishes acceptance of every argument at its further successors.
 
-*Write-up: [partial-class-isomorphisms-with-maximalist-exits](partial-class-isomorphisms-with-maximalist-exits.html). From the group *Partial-injection cores with absorbing entrances*, shared argument `partial-class-isomorphisms-with-maximalist-exits#old-possibility-and-barcan`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [partial-class-isomorphisms-with-maximalist-exits](partial-class-isomorphisms-with-maximalist-exits.html). From the group *Partial-injection cores with absorbing entrances*, shared argument `partial-class-isomorphisms-with-maximalist-exits#old-possibility-and-barcan`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Inextensible Comprehension, Truths are ND-necessary. Fails Transversal, Relational Choice, Actuality.
 
 Transport an actual extension along units while its pin survives and take bottom at the exits. Every member then has a preimage and after losing the pin the relation stays empty. Liveness of a truth's pin witnesses its ND-necessity. Site-liveness codes in a fresh class obstruct Transversal and Relational Choice. Every true scalar splits by a fresh liveness test.
 
-*Write-up: [partial-class-isomorphisms-with-maximalist-exits](partial-class-isomorphisms-with-maximalist-exits.html). From the group *Partial-injection cores with absorbing entrances*, shared argument `partial-class-isomorphisms-with-maximalist-exits#live-pins`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [partial-class-isomorphisms-with-maximalist-exits](partial-class-isomorphisms-with-maximalist-exits.html). From the group *Partial-injection cores with absorbing entrances*, shared argument `partial-class-isomorphisms-with-maximalist-exits#live-pins`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Axiom of Infinity (type e).
 
 The current set of standard Frege numerals is admitted and inductive. Each finite subset of the countably infinite individual carrier is available, and no numeral counts the entire carrier.
 
-*Write-up: [partial-class-isomorphisms-with-maximalist-exits](partial-class-isomorphisms-with-maximalist-exits.html). From the group *Partial-injection cores with absorbing entrances*, shared argument `partial-class-isomorphisms-with-maximalist-exits#individuals`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [partial-class-isomorphisms-with-maximalist-exits](partial-class-isomorphisms-with-maximalist-exits.html). From the group *Partial-injection cores with absorbing entrances*, shared argument `partial-class-isomorphisms-with-maximalist-exits#individuals`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails Countable Boolean Completeness, Boolean Completeness (type t), Weak Rigid Comprehension.
 
 The countable family of old-section bits on the even first-one cylinders has no join. Leastness would give alternating top and bottom old values near the all-zero point. For a weakly rigid coextension, persistence at the even cylinders and the bottom-haecceity tester at each odd cylinder give the same obstruction.
 
-*Write-up: [partial-class-isomorphisms-with-maximalist-exits](partial-class-isomorphisms-with-maximalist-exits.html). From the group *Partial-injection cores with absorbing entrances*, shared argument `partial-class-isomorphisms-with-maximalist-exits#alternating-cylinders`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [partial-class-isomorphisms-with-maximalist-exits](partial-class-isomorphisms-with-maximalist-exits.html). From the group *Partial-injection cores with absorbing entrances*, shared argument `partial-class-isomorphisms-with-maximalist-exits#alternating-cylinders`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Mathematical Possibilism.
 
 Core images of each weakly rigid family are exact. The inexact ordinals therefore fit in a fixed set of uniform core tables, old sections and homogeneous terminal values. Every graph on at most μ tuples is admitted via a common pin. Revised-small algebras have external size below μ and occur as complete principal intervals of the independent Stone factor, with an admitted isomorphism graph.
 
-*Write-up: [partial-class-isomorphisms-with-maximalist-exits](partial-class-isomorphisms-with-maximalist-exits.html). From the group *Partial-injection cores with absorbing entrances*, shared argument `partial-class-isomorphisms-with-maximalist-exits#represented-intervals`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [partial-class-isomorphisms-with-maximalist-exits](partial-class-isomorphisms-with-maximalist-exits.html). From the group *Partial-injection cores with absorbing entrances*, shared argument `partial-class-isomorphisms-with-maximalist-exits#represented-intervals`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 
 ## Sources
 
 - **Dorr, coalesced pinned substitutions** — Cian Dorr's coalesced pinned-substitutions model supplies the old signature Possibility+ and Barcan point.
-- **Kodsi and Codex, 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, combining the partial class isomorphism and Stone-terminal constructions, 27 November 2026.
+- **Kodsi and Codex, 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, combining the partial class isomorphism and Stone-terminal constructions, 27 November 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/partial-class-isomorphisms-with-maximalist-and-stone-exits.yaml</code></p>
 

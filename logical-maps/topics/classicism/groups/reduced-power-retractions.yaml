@@ -2,13 +2,13 @@ id: reduced-power-retractions
 name: Reduced-power retractions
 
 # Formed 1 December 2026 by Claude Opus 5.5, prompted by Cian Dorr, from reduced-power-retraction,
-# mixed-reduced-power-retraction and universal-boolean-retraction (OpenAI Codex (GPT-6), prompted by
+# mixed-reduced-power-retraction and universal-boolean-retraction (OpenAI Codex (GPT-6.2 Astra), prompted by
 # Daniel Kodsi, 26 November 2026), each of which was defined by modifying the one before.
 #
 # Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): merged with the former groups
 # boolean-retractions-with-arithmetic-terminals (new parameter `terminals`; its shared arguments are
 # kept below, gated to the two terminal values) and cardinal-ideal-retractions (revised 1 December
-# 2026 from cohen-returns-over-cardinal-ideals; its shared arguments, by OpenAI Codex (GPT-6)
+# 2026 from cohen-returns-over-cardinal-ideals; its shared arguments, by OpenAI Codex (GPT-6.2 Astra)
 # prompted by Daniel Kodsi, are kept below, still gated to `excursion: cohen`). All nine
 # constructions give a root entity a germ of extensions at the entrances modulo an ideal and enter by
 # ultrafilters off that ideal; they differ in the ideal, in whether the ultrafilters are actual
@@ -40,7 +40,7 @@ about: >-
   generic ultrapowers in place of actual ones ($\lambda$ generated). They vary the return (a
   projection, or a germ modulo the finite ideal, so that the return is itself a generic
   ultrapower), and some add forcing entrances or classical [[terminals|terminals]]. All are by
-  OpenAI Codex (GPT-6), prompted by Daniel Kodsi; [[reduced-power-retraction]] drew on the
+  OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; [[reduced-power-retraction]] drew on the
   ultrapowers of [[iterated-ultrafilter-fronts]]. Related: [[principal-entrances]] enters through
   principal entrances and puts the reduced power on the return side;
   [[sequence-cover-reduced-retraction]] and [[cantor-loops-with-reduced-returns-and-maximalist-exits]]
@@ -282,7 +282,7 @@ arguments:
 - id: necessary-powers
   when: {terminals: [mixed, fixed]}
   holds: [necessary-rigid-power-r, necessary-weakly-rigid-power-r, necessary-tame-rigidity-r]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: boolean-retraction-disagreeing-arithmetic
@@ -297,7 +297,7 @@ arguments:
   when: {terminals: [mixed, fixed]}
   holds: [necessary-axiom-of-infinity-e]
   fails: [necessity-of-arithmetic, necessity-of-analysis, analytic-necessitism]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: boolean-retraction-disagreeing-arithmetic
@@ -309,7 +309,7 @@ arguments:
 - id: representing-algebras
   when: {terminals: [mixed, fixed]}
   holds: [forcing-possibilism]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: boolean-retraction-disagreeing-arithmetic
@@ -322,7 +322,7 @@ arguments:
   when: {terminals: [mixed, fixed]}
   holds: [modal-well-ordering-r, necessary-strong-actuality, independence-signature-r]
   fails: [countable-boolean-completeness-r, atomicity-t, rigid-comprehension-r]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: boolean-retraction-disagreeing-arithmetic
@@ -336,7 +336,7 @@ arguments:
   when: {terminals: [mixed, fixed]}
   holds: [necessary-truth-implies-two-hat-necessity]
   fails: [truths-are-nd-necessary, pure-b-r, necessary-potential-infinity-t]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: free
   writeup: boolean-retraction-disagreeing-arithmetic
@@ -348,7 +348,7 @@ arguments:
 - id: old-and-new-tests
   when: {terminals: [mixed, fixed]}
   fails: [barcan-t, inextensible-comprehension-r, gallin-extensional-comprehension-r, rigid-rigidity-r, weakly-rigid-weak-rigidity-r, boolean-completeness-t]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: boolean-retraction-disagreeing-arithmetic
@@ -360,7 +360,7 @@ arguments:
 - id: three-kinds-of-propositional-part
   when: {terminals: [mixed, fixed]}
   fails: [self-atomicity-t, atoms-are-self-atoms-t, self-atoms-are-atoms-t]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: boolean-retraction-disagreeing-arithmetic
@@ -372,7 +372,7 @@ arguments:
 - id: one-independent-name
   when: {terminals: [mixed, fixed]}
   fails: [witnessed-possibility-r, separated-structure-r]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: boolean-retraction-disagreeing-arithmetic
@@ -384,7 +384,7 @@ arguments:
   when: {terminals: mixed}
   fails: [non-contingency-of-ch]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: boolean-retraction-disagreeing-arithmetic
   text: >-
@@ -394,7 +394,7 @@ arguments:
   when: {terminals: fixed}
   holds: [non-contingency-of-ch]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: fixed-ch-and-disagreeing-arithmetic
   text: >-
@@ -408,7 +408,7 @@ arguments:
   when: {excursion: cohen}
   holds: [functional-choice-r, gallin-extensional-comprehension-r, modal-well-ordering-r, necessary-tame-rigidity-r, necessary-weakly-inextensible-comprehension-r]
   fails: [rigid-power-r, weakly-rigid-power-r]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: cohen-returns-and-countable-joins
@@ -422,7 +422,7 @@ arguments:
   when: {excursion: cohen}
   holds: [countable-boolean-completeness-r, arithmetic-necessitism, necessity-of-arithmetic, necessary-axiom-of-infinity-e, necessary-axiom-of-infinity-t]
   fails: [necessary-countable-boolean-completeness-r, boolean-completeness-t, analytic-necessitism, necessity-of-analysis]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: cohen-returns-and-countable-joins
@@ -438,7 +438,7 @@ arguments:
   when: {excursion: cohen}
   holds: [necessary-atoms-are-strong-atoms-r, necessary-self-atoms-are-strong-atoms-r, necessary-strong-actuality]
   fails: [atomicity-t, self-atomicity-t]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: cohen-returns-and-countable-joins
@@ -450,7 +450,7 @@ arguments:
 - id: continuum-fixed
   when: {excursion: cohen, columns: one}
   holds: [non-contingency-of-ch]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: cohen-returns-and-countable-joins
@@ -460,7 +460,7 @@ arguments:
 - id: continuum-changes
   when: {excursion: cohen, columns: many}
   fails: [non-contingency-of-ch]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: cohen-returns-and-countable-joins

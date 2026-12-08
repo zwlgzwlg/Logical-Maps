@@ -8,4 +8,4 @@ Fix one coordinate at stage zero and distinct ordinary doublets $D_\alpha$ index
 
 Partition $\omega_1$ into two cofinal sets $A$ and $B$, for instance by the parity of the finite remainder following a limit ordinal or zero. Lift each $p_\alpha$ to the root with empty current bit. The family of lifts with indices in $A$ is an admitted current family since the root has arbitrary actual extensions. A least upper bound would have an old scalar coordinate containing every $p_\alpha$ for $\alpha\in A$ and disjoint from every $p_\beta$ for $\beta\in B$, by comparison with the complements of their lifts. Take a countable pin for that old coordinate. Beyond the supremum of the indices of doublets meeting the pin, choose $\alpha\in A$ and $\beta\in B$. The two empty-word endomorphisms that collapse just $D_\alpha$ or just $D_\beta$ agree on the pin. The purported bound must be true at the first and false at the second. This proves the scalar failure at the root.
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.

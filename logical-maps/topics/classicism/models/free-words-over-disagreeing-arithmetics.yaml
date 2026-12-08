@@ -2,8 +2,8 @@ id: free-words-over-disagreeing-arithmetics
 name: Free words over two disagreeing arithmetics
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
   checked_by:
   - Independently reviewed by two further OpenAI Codex (GPT-6) agents, 26 November 2026
   date: '2026-11-26'
@@ -11,7 +11,7 @@ certificate:
 sources:
 - Cian Dorr, two disagreeing extensional arithmetics, 19 October 2026, with Claude Opus 5.5 (Anthropic), who verified the original coalescence.
 - The map's full-free-monoid-glued-constants construction for signature gluing on words.
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026, replicated terminal entrances and the combined model.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026, replicated terminal entrances and the combined model.
 source_names:
 - Dorr 19 Oct
 - Free-monoid signature gluing

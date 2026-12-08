@@ -2,7 +2,7 @@
 
 At one point of this model, B holds for pure sentences and for sentences of the fixed signature. Necessary Distinctness, Gallin Extensional Comprehension and local Well-Ordering all hold there, yet Necessity of Arithmetic fails. In particular, neither local Relational Choice nor local Transversal Choice prevents the disagreement.
 
-*OpenAI Codex (GPT-6), prompted by Daniel Kodsi. Independently reviewed ordinary mathematical proof in ZFC.*
+*OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi. Independently reviewed ordinary mathematical proof in ZFC.*
 
 The model has two worlds. Each can reach the other, so any closed pure sentence true at one world can be made true again after any move. The individuals carry Peano arithmetic at both worlds. One fixed arithmetic sentence is true at the first and false at the second. The work is to interpret relations of *all* the simple types while keeping induction for every numerical property they define.
 

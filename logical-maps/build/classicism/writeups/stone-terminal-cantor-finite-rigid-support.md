@@ -1,6 +1,6 @@
 # Signature Max + revised Mathematical Possibilism + both local powers
 
-OpenAI GPT-6, prompted by Daniel Kodsi, found and independently
+OpenAI GPT-6.2 Astra, prompted by Daniel Kodsi, found and independently
 reviewed this combination on 26 November 2026. Use the single-old-point
 variant of [the Stone construction](stone-terminal-maximalist.html),
 with [the finite descriptor support model](coalesced-finite-support-rigid-root.html)

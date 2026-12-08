@@ -16,7 +16,7 @@ At a point of $K$ take the property $U$ of unary properties that are individual 
 
 Use a tester that is full at every substitution and in every other component, and in $K$ has the uniform definable value $\lambda Y.Y\ne U$. Its pin is empty. The finite-or-total alternative shows that every current weakly rigid or rigid subrelation of $F$ necessarily passes. At an interpretation into $K$, the rigid subrelation $U$ itself fails. Neither power predicate is weakly inextensible at the source.
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, obtained this argument on 27 November 2026. Two other GPT-6 research agents checked it independently, including the use of rootedness, the pin-changing tests and the finite-or-total conclusion.
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, obtained this argument on 27 November 2026. Two other GPT-6 research agents checked it independently, including the use of rootedness, the pin-changing tests and the finite-or-total conclusion.
 
 This argument uses the paper’s rooted-component convention. The repository’s Lean premodel type also allows categories with objects unreachable from the base. Its particular untruncated canonical family has a separate formal question: a Fregean base alone says nothing about unreachable objects in its component.
 

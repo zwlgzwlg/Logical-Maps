@@ -2,8 +2,8 @@ id: integer-stages-with-compressible-coordinates
 name: Integer stages with successively compressible coordinates
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
   checked_by:
   - Two other OpenAI Codex (GPT-6) researchers independently checked the affected coordinates in the Boolean join, the necessary self-atom bridge, the cardinality argument and both counterexamples.
   date: '2026-11-27'
@@ -11,7 +11,7 @@ certificate:
 sources:
 - Cian Dorr, Boolean Completeness does not imply Rigid Comprehension, Definition 39 and Proposition 41.
 - GPT-6 Astra (OpenAI), prompted by Cian Dorr, equality tests on pairs of coefficient sites, 11 October 2026.
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, successive countable-image compressions and Mathematical Possibilism, 27 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, successive countable-image compressions and Mathematical Possibilism, 27 November 2026.
 source_names:
 - Dorr, BC does not imply RC
 - Astra via Dorr, 11 Oct 2026

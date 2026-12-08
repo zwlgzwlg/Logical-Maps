@@ -217,7 +217,7 @@ The map derives the versions at all relational types.
 
 *The Cantor regular-open obstruction for the pure definable root was recorded
 by OpenAI Codex (GPT-6), prompted by Andrew Bacon, on 16 November 2026. The
-arbitrary-signature argument here is by OpenAI Codex (GPT-6), prompted by
+arbitrary-signature argument here is by OpenAI Codex (GPT-6.2 Astra), prompted by
 Daniel Kodsi, 26 November 2026. Work in external ZFC.*
 
 **No infinite principal interval is complete.** Suppose $[0,b]$ is an
@@ -325,7 +325,7 @@ what makes the verdicts turn on how many constants $\Sigma$ has.
 
 ## The number of relational constants and the two-world cell
 
-*Added 26 November 2026 by OpenAI Codex (GPT-6), prompted by Daniel Kodsi.
+*Added 26 November 2026 by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi.
 The two-world cell and its completeness were proved in the October
 work used in [[strong-possibility-incompatible-with-barcan-t]].*
 
@@ -408,7 +408,7 @@ signatures for the all-type weak power question in this family.
 
 ## Power at the singleton-individual root
 
-*OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.*
+*OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.*
 
 Suppose $\Sigma^+$ has exactly one individual name $d$, and let $F$ be
 weakly rigid at the root. Separate its individual arguments $\bar x$ from
@@ -439,7 +439,7 @@ and satisfies both power principles. For any arity the separate
 
 ## Finite subrelations detected by root tests
 
-*OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.*
+*OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.*
 
 Suppose $F$ is weakly rigid and a tester $W$ holds necessarily of each
 current rigid $X\le F$. At any component point $W$ holds of **every**
@@ -558,7 +558,7 @@ chosen component parts, which are not available here.
 
 ## Weakly rigid bounds have finite numerical images
 
-*OpenAI GPT-6, prompted by Daniel Kodsi, 26 November 2026. Independently
+*OpenAI GPT-6.2 Astra, prompted by Daniel Kodsi, 26 November 2026. Independently
 reviewed ordinary proof.*
 
 Let $F$ be weakly rigid at the signature-definable root, with descriptor

@@ -2,15 +2,15 @@ id: partial-class-isomorphisms-with-atomless-maximalist-exits
 name: Partial class isomorphisms with a Cantor family of pinned-substitution entrances
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   checked_by:
   - Independent OpenAI Codex (GPT-6) mathematical reviews of the entrance lifts, choice obstruction and Cantor splitting, 27 November 2026
   date: '2026-11-27'
   lean: stated
 sources:
 - Cian Dorr's coalesced pinned-substitutions model supplies the old signature Possibility+ and Barcan point.
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, Cantor family over the partial class isomorphism construction, 27 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, Cantor family over the partial class isomorphism construction, 27 November 2026.
 source_names:
 - Dorr, coalesced pinned substitutions
 - Kodsi and Codex, 27 Nov

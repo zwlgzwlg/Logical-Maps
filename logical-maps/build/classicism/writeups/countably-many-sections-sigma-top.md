@@ -1,6 +1,6 @@
 # Full retraction with countably many sections [Σ top]
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Two additional GPT-6 research agents independently reviewed the ordinal bound, choice and Barcan arguments..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by Two additional GPT-6 research agents independently reviewed the ordinal bound, choice and Barcan arguments..</p>
 
 ## Package
 
@@ -53,13 +53,13 @@ Metatheory, fixed for this record: the axiom of choice is used freely, as in ord
 
 At the ordinal type take root entities using one extensional extension table at $r$ and another common table for all the sections at $s$. There are finitely many since the individual sets have sizes one and two. Zero and successor preserve these tables. A rigid family of them is the finite union of its actual members' haecceities; its limit is calculated by the same finite list along each section and again has the required tables. The actual ordinal benchmark is therefore finite. Any infinite carrier contains a countable power-closed subset above the benchmark. Every small algebra is finite, and the powerset of the arrows out of $r$ realizes one with $k$ atoms below a proposition consisting of $k$ arrows.
 
-*Write-up: [countably-many-sections](countably-many-sections.html). Address: `countably-many-sections-sigma-top#mathematical-possibilism`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [countably-many-sections](countably-many-sections.html). Address: `countably-many-sections-sigma-top#mathematical-possibilism`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds Functional Choice. Fails BF (type t).
 
 The common left inverse makes each section injective on all types. Choose outputs and splice their whole transported extensions on the distinct transported inputs at each section. This represents the selector. A tester containing exactly the images at each section necessarily holds of every old input. The new individual, or at a relational sort a target with unequal identity and $e_i$ extensions, falsifies the future universal. Thus Barcan fails at every input type.
 
-*Write-up: [countably-many-sections](countably-many-sections.html). Address: `countably-many-sections-sigma-top#choice-without-barcan`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [countably-many-sections](countably-many-sections.html). Address: `countably-many-sections-sigma-top#choice-without-barcan`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Fails Analytic Necessitism.
 
@@ -97,7 +97,7 @@ In a full action model the actual-world proposition $\{1\}$ is in the domain at 
 
 A uniform finite bound on the reachable individual domains bounds the inexact ordinal carrier by finitely many ordered-field thresholds. With full actual extensions, every infinite complete Boolean algebra has a countably infinite power-closed subset larger than that benchmark. Therefore every small algebra is finite. Infinitely many scalar propositions in a full action model require infinitely many outgoing arrows, and the powerset of any finite selection of these addresses is a principal interval representing the corresponding finite algebra.
 
-*Write-up: [mathematical-possibilism-in-full-action-models](mathematical-possibilism-in-full-action-models.html). General argument `arguments/forcing-possibilism-full-bounded-individuals`. It requires that The model is a full action model: an action model (Classicism, Appendix D) that is full at every object. Here: An action model, full at every object (Classicism, §3.5, p. 59; Appendix D). It requires that There is a natural number $n$ such that every object reachable from the evaluation point has at most $n$ individuals. Here: Every object has at most two individuals. It requires that There are infinitely many propositions at the evaluation world. Here: Distinct subsets of the countably many arrows give distinct propositions. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [mathematical-possibilism-in-full-action-models](mathematical-possibilism-in-full-action-models.html). General argument `arguments/forcing-possibilism-full-bounded-individuals`. It requires that The model is a full action model: an action model (Classicism, Appendix D) that is full at every object. Here: An action model, full at every object (Classicism, §3.5, p. 59; Appendix D). It requires that There is a natural number $n$ such that every object reachable from the evaluation point has at most $n$ individuals. Here: Every object has at most two individuals. It requires that There are infinitely many propositions at the evaluation world. Here: Distinct subsets of the countably many arrows give distinct propositions. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □Atomicity.
 
@@ -220,7 +220,7 @@ In a full action model the actual-world proposition $\{1\}$ is in the domain at 
 
 ## Sources
 
-- **Codex via Kodsi, 26 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, retraction with countably many sections, 26 November 2026.
+- **Codex via Kodsi, 26 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, retraction with countably many sections, 26 November 2026.
 - **Classicism** — Andrew Bacon and Cian Dorr, Classicism, full action models and the two-object retraction.
 
 <p class='cert'>Record: <code>topics/classicism/models/countably-many-sections.yaml</code></p>

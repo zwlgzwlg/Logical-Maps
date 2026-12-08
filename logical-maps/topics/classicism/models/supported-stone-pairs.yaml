@@ -2,18 +2,18 @@ id: supported-stone-pairs
 name: Supported Stone terminals over the supported-pairs descriptor point
 certificate:
   source_id: misc
-  produced_by: OpenAI GPT-6, prompted by Daniel Kodsi, 27 November 2026
-  recorded_by: OpenAI GPT-6, prompted by Daniel Kodsi, 27 November 2026
+  produced_by: OpenAI GPT-6.2 Astra, prompted by Daniel Kodsi, 27 November 2026
+  recorded_by: OpenAI GPT-6.2 Astra, prompted by Daniel Kodsi, 27 November 2026
   checked_by: []
   date: '2026-11-27'
   lean: stated
 sources:
-- OpenAI GPT-6, prompted by Daniel Kodsi, supported Stone-terminal construction, 27 November 2026.
+- OpenAI GPT-6.2 Astra, prompted by Daniel Kodsi, supported Stone-terminal construction, 27 November 2026.
 - The Stone-terminal and finite descriptor support constructions of 26 November 2026.
 - Andrew Bacon and Cian Dorr, Classicism, draft of 16 May 2023, §3.6 and Appendix E.
 source_names:
-- GPT-6 27 Nov
-- GPT-6 26 Nov
+- GPT-6.2 Astra 27 Nov
+- GPT-6.2 Astra 26 Nov
 - Classicism
 references:
 - paper: bacon-dorr-classicism
@@ -46,7 +46,7 @@ sigma_scope: "any Σ"
 arguments:
 - id: supported-algebra-intervals
   holds: [forcing-possibilism]
-  by: OpenAI GPT-6, prompted by Daniel Kodsi
+  by: OpenAI GPT-6.2 Astra, prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: supported-stone-pairs
@@ -57,7 +57,7 @@ arguments:
     remaining small internal Boolean algebra has its stabilizer-equivariant principal factor in $L$.
 - id: supported-rigid-lifts
   holds: [weakly-rigid-power-r]
-  by: OpenAI GPT-6, prompted by Daniel Kodsi
+  by: OpenAI GPT-6.2 Astra, prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: supported-stone-pairs
@@ -69,7 +69,7 @@ arguments:
 - id: surviving-possibility-and-choices
   holds: [possibility-plus-signature-r, atoms-are-strong-atoms-r, axiom-of-infinity-e, strong-actuality]
   fails: [relational-choice-r, boolean-completeness-t]
-  by: OpenAI GPT-6, prompted by Daniel Kodsi
+  by: OpenAI GPT-6.2 Astra, prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: supported-stone-pairs

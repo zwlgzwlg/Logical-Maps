@@ -42,7 +42,7 @@ For an admitted family $\mathcal F$ of scalars choose a pin $P$ whose pointwise 
 
 For higher-type failure take the family indexed by one class $C$ whose member at $x$ has the singleton extension $\{p_{fx}\}$ when $x$ lives, and the empty extension otherwise. These individual predicates of scalars have pin $x$, and the family is an actual extension with a pin in $C$. For each $y\notin C$ the tester which omits $p_{fy}$ if $y$ lives and otherwise omits nothing is an upper bound by partial injectivity. Any proposed supremum with pin $P$ has the same extension at the two singleton maps $x\mapsto z$ and $y\mapsto z$ where $x\in C$, $y\notin C$ and both are outside $P$. Its extension must contain $p_z$ at the first and omit it at the second. Thus Boolean Completeness at all relational types fails. The lack of scalar atoms also prevents representation of the two-element Boolean algebra by a principal interval and refutes revised Mathematical Possibilism.
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Independent GPT-6 researchers checked the guards, the unrestricted permutation operator, the class obstructions, the scalar joins and the higher-type counterexample.
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026. Independent GPT-6 researchers checked the guards, the unrestricted permutation operator, the class obstructions, the scalar joins and the higher-type counterexample.
 
 ## Paper references
 

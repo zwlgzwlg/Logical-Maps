@@ -2,14 +2,14 @@ id: injective-stages-with-surjections
 name: Injective integer stages with an auxiliary surjection
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
   checked_by:
   - Independent OpenAI Codex (GPT-6) review of the two-coordinate Boolean join, splitting and marked-coordinate tests, 27 November 2026
   date: '2026-11-27'
   lean: stated
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026, injective integer stages and the present mixed product.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026, injective integer stages and the present mixed product.
 - Cian Dorr's symmetric surjections and the join argument for symmetric-surjection-products.
 source_names:
 - Codex via Kodsi, 27 Nov

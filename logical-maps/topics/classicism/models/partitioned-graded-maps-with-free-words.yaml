@@ -2,8 +2,8 @@ id: partitioned-graded-maps-with-free-words
 name: Graded maps collapsing a large part into a pair
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
   checked_by:
   - An independent GPT-6 researcher checked signature gluing, the Barcan lifts, the small-or-full extension test and the interval obstruction.
   - 'For the single-individual version (formerly the model partitioned-graded-maps-with-a-single-individual): An independent GPT-6 researcher checked scalar site codes, the Barcan lifts, both power failures, the finite benchmark and the represented powers of the reals.'
@@ -12,7 +12,7 @@ certificate:
 sources:
 - The graded maps construction and simultaneous signature gluing in [[graded-maps-free-words-glued-constants]].
 - The pair-image witness to failure of Tame Rigidity in [[graded-maps-with-a-preserved-pair]].
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, combined a collapsible large part with a second unrestricted large part, and verified the resulting verdicts.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, combined a collapsible large part with a second unrestricted large part, and verified the resulting verdicts.
 source_names: [Graded maps, Pair-preserving graded maps, Codex via Kodsi 27 Nov]
 references:
 - paper: bacon-dorr-classicism

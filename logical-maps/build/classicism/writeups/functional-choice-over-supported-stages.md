@@ -80,7 +80,7 @@ Indeed, given a rigid $Z\le hF$, take the preimage of its actual extension among
 
 There is a useful criterion for individual arrows. Suppose distinctness of current tuples is necessary, and let $j:v\to r$ satisfy $jh=1_r$. For $b\in (hF)_v$ put $a=jb$. Each current tuple $x$ necessarily satisfies $\Diamond(x=a)\to x=a$, since even the current inequality would persist. Weak inextensibility gives this test at $b$. At $v$, $b=ha$ is possible via $j$, so $b=ha$ there. If $a$ were outside $F_r$, every member of $F_r$ would be necessarily distinct from $a$, contradicting $ha\in(hF)_v$. Weak persistence gives the reverse inclusion. Such an arrow therefore has exact extensions on every weakly rigid source bound. In particular the preceding consequence applies to a current-full Functional Choice point if every outgoing arrow has a categorical left inverse. Functional Choice supplies the required Plenitude and necessary distinctness at the source.
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, obtained this restriction on 27 November 2026. Two other GPT-6 research agents independently checked the Plenitude argument and its application to exact images.
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, obtained this restriction on 27 November 2026. Two other GPT-6 research agents independently checked the Plenitude argument and its application to exact images.
 
 ## Paper references
 

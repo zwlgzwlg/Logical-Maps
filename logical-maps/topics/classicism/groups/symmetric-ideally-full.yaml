@@ -25,7 +25,7 @@ references:
 # Order added 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): Bacon and Dorr's Appendix D
 # precursor, then the models of Dorr's draft in its order, then the rest, a model after those it
 # varies. one-new-individual-upper-point and injective-entrances-to-old-and-new-individuals (OpenAI
-# Codex (GPT-6), prompted by Daniel Kodsi, 26–27 November 2026) joined on the same day.
+# Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26–27 November 2026) joined on the same day.
 order:
 - symmetric-qualitative-contrast
 - symmetric-all-surjections
@@ -847,7 +847,7 @@ arguments:
   requires: [full-symmetric-group]
   holds: [necessary-transversal-r]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: transversals-from-intersecting-supports
   text: >-

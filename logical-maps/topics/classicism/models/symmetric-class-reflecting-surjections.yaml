@@ -162,7 +162,7 @@ arguments:
     Completeness and Inextensible Comprehension.
 - id: tame-and-countable-joins
   holds: [necessary-tame-rigidity-r, necessary-countable-boolean-completeness-r, necessary-truths-are-nd-necessary]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, with two independent Codex reviews
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, with two independent Codex reviews
   date: '2026-11-27'
   choice: uses
   writeup: symmetric-class-reflecting-surjections

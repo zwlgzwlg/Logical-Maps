@@ -2,10 +2,10 @@ id: stitched-countably-closed-collapse
 name: 'Stitched forcing model: ground-model root with a countably closed collapse at its one other world'
 certificate:
   source_id: barton-goodsell-continuum-contingency
-  produced_by: Neil Barton and Zachary Goodsell (the stitching construction and the bare CH-reversing collapse); OpenAI Codex (GPT-6), prompted by Daniel Kodsi (all-type Analytic Necessitism and the verdicts at the type of sets of reals).
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  produced_by: Neil Barton and Zachary Goodsell (the stitching construction and the bare CH-reversing collapse); OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi (all-type Analytic Necessitism and the verdicts at the type of sets of reals).
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   checked_by:
-  - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, independent mathematical review
+  - OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, independent mathematical review
   date: '2026-11-26'
   lean: none
 sources:

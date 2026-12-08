@@ -43,6 +43,6 @@ With $V$ the actual extension of $Z$, take the source tuple set $E'=L_h[V]$, usi
 
 In the colour model there is a proposition $p$ with no preimage at its distinguished letter $h$, as shown in the model's Barcan counterexample. Its haecceity is rigid at that object. If an old weakly rigid relation transported to that haecceity, its current members would project onto $\{p\}$ by exactness, furnishing a preimage of $p$. A tester omitting just that haecceity at the isolated address $h$ therefore defeats weak inextensibility for the predicate of rigid relations and for that of weakly rigid relations.
 
-The exact-image and power arguments in the colour setting also have an independent proof using the missing scalar and its singleton-arrow atoms. The two-word argument above gives the same verdict in models with surjective transport. OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Two further OpenAI Codex agents independently checked the tuple-deletion and two-word arguments.
+The exact-image and power arguments in the colour setting also have an independent proof using the missing scalar and its singleton-arrow atoms. The two-word argument above gives the same verdict in models with surjective transport. OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026. Two further OpenAI Codex agents independently checked the tuple-deletion and two-word arguments.
 
 A separate GPT-6 research group independently obtained necessary Tame Rigidity and the two power failures for the two-colour variant.

@@ -238,7 +238,7 @@ Dedekind finiteness to finiteness.
   $d$ hold of every individual everywhere; but its transport, the universal
   property, is weakly inextensible at a component world only where BF at type
   $e$ holds, and some component refutes that. Weakly Rigid Power fails with it.
-  *Withdrawn 26 November 2026 by OpenAI Codex (GPT-6), prompted by Daniel
+  *Withdrawn 26 November 2026 by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel
   Kodsi.* Take the root test property $X=\lambda x\, .\,x=d$. Necessarily
   $Xd$ by reflexivity and NI. At an exit $\langle V,a\rangle$ into a
   two-individual component $X$ contains only $a$ whereas the transported
@@ -253,7 +253,7 @@ Dedekind finiteness to finiteness.
   component satisfying $B$, its transport is $\top$ and there are four
   propositions. Hence the transported $B$ is true and has a proper nonzero
   part. This witnesses failure of the bridge at the root. *OpenAI Codex
-  (GPT-6), prompted by Daniel Kodsi, 26 November 2026.*
+  (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.*
 - **Boxed principles.** The group's argument that every pure sentence
   consistent with C is possible at the root refutes □Vicinity, □Weakly
   Inextensible Comprehension and □Transversal.

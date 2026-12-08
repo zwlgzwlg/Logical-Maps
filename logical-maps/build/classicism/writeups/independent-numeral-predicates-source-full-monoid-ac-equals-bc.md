@@ -1,6 +1,6 @@
 # Pure models with one independent relation [Full action model: the monoid with ac = bc]
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by A second OpenAI Codex (GPT-6) agent, prompted by Daniel Kodsi, independently checked the distinct numeral haecceities, finite avoidance and the modal substitution argument..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by A second OpenAI Codex (GPT-6) agent, prompted by Daniel Kodsi, independently checked the distinct numeral haecceities, finite avoidance and the modal substitution argument..</p>
 
 ## Package
 
@@ -28,42 +28,42 @@ Use [[full-monoid-ac-equals-bc]]. Use Frege numerals counted at $t$, distinguish
 
 In the numerical variants every finite list of closed pure terms excludes at most finitely many distinct numeral haecceities. Compactness supplies a necessarily nonempty predicate unequal to every such term. In the two finite entrance variants the named haecceity has unequal transports along arrows with the same old target, whereas every closed pure term has equal transports. The bottom predicate witnesses emptiness at the starting point and the named predicate cannot be empty.
 
-*Write-up: [independent-numeral-predicates](independent-numeral-predicates.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#independent-nonempty`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [independent-numeral-predicates](independent-numeral-predicates.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#independent-nonempty`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Modal Freedom (signature Σ).
 
 The two tuples of constants in a Modal Freedom instance are disjoint. With only one available symbol, at least one side is pure. No Pure Contingency makes that side necessary whenever it is possible, so it may be conjoined with the other side at an accessible witness.
 
-*Write-up: [independent-numeral-predicates](independent-numeral-predicates.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#one-constant-modal-freedom`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [independent-numeral-predicates](independent-numeral-predicates.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#one-constant-modal-freedom`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds B for sentences of Σ.
 
 Every finite approximation interprets the new constant by a closed pure numeral haecceity. Replacing the constant by that term gives a pure instance of the source schema. Compactness preserves all requested signature instances together with Independence.
 
-*Write-up: [independent-numeral-predicates](independent-numeral-predicates.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#pure-term-signature-b-r`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [independent-numeral-predicates](independent-numeral-predicates.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#pure-term-signature-b-r`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds No Contingency (signature Σ).
 
 Every finite approximation interprets the new constant by a closed pure numeral haecceity. Replacing the constant by that term gives a pure instance of the source schema. Compactness preserves all requested signature instances together with Independence.
 
-*Write-up: [independent-numeral-predicates](independent-numeral-predicates.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#pure-term-no-contingency-signature-r`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [independent-numeral-predicates](independent-numeral-predicates.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#pure-term-no-contingency-signature-r`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □Atomicity, □Self-Atomicity, No Pure Contingency, Truths are ND-necessary. Fails Strong Atomicity (type t).
 
 The designated point of [[full-monoid-ac-equals-bc]] has these pure verdicts. The construction preserves its complete pure theory.
 
-*Write-up: [independent-numeral-predicates](independent-numeral-predicates.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#reduct-full-monoid-ac-equals-bc`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [independent-numeral-predicates](independent-numeral-predicates.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#reduct-full-monoid-ac-equals-bc`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Mathematical Possibilism.
 
 At both chosen source settings there is one individual throughout, the actual extensions are unrestricted, and arbitrarily many scalar atoms give finite principal intervals. Thus every small algebra has a representation there. The expansion preserves each pure instance.
 
-*Write-up: [countable-bases-and-mathematical-possibilism](countable-bases-and-mathematical-possibilism.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#finite-benchmark-sources-satisfying-possibilism`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [countable-bases-and-mathematical-possibilism](countable-bases-and-mathematical-possibilism.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#finite-benchmark-sources-satisfying-possibilism`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 
 ## Sources
 
-- **Codex via Kodsi 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, construction preserving the complete pure theory with an independent relational constant, 26–27 November 2026.
+- **Codex via Kodsi 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, construction preserving the complete pure theory with an independent relational constant, 26–27 November 2026.
 - **Classicism map model records** — The original models and their selected settings are identified in each variant.
 
 <p class='cert'>Record: <code>topics/classicism/models/independent-numeral-predicates.yaml</code></p>

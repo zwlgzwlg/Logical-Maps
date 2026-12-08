@@ -1,6 +1,6 @@
 # Profinite cosets with finite stabilizers and classical exits
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; checked by Two other OpenAI Codex (GPT-6) agents, prompted by Daniel Kodsi, independently checked the free tail orbits, absence of a necessary selector and the terminal extension, 27 November 2026..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026; checked by Two other OpenAI Codex (GPT-6) agents, prompted by Daniel Kodsi, independently checked the free tail orbits, absence of a necessary selector and the terminal extension, 27 November 2026..</p>
 
 ## Package
 
@@ -32,30 +32,30 @@ A core relation is admitted when its extension at the core arrows is supported b
 
 At each core point a sufficiently deep tail group acts freely on its orbit, so every external set of current tuples extends equivariantly there. These extensions give local well-orders and selectors at every stage. Every transport is onto at every type.
 
-*Write-up: [free-tail-orbits-and-intensional-choice](free-tail-orbits-and-intensional-choice.html). Address: `profinite-cosets-with-finite-stabilizers-and-terminals#all-current-graphs`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [free-tail-orbits-and-intensional-choice](free-tail-orbits-and-intensional-choice.html). Address: `profinite-cosets-with-finite-stabilizers-and-terminals#all-current-graphs`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Fails Intensional Choice, Modal Well-Ordering.
 
 On the coset orbit with the nth stabilizer require one of the two propositions distinguishing the nth bit of the regular orbit. For any proposed necessary selector choose an index beyond its support. Its bit flip fixes a site there and swaps the only two candidates.
 
-*Write-up: [free-tail-orbits-and-intensional-choice](free-tail-orbits-and-intensional-choice.html). Address: `profinite-cosets-with-finite-stabilizers-and-terminals#incompatible-local-choices`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [free-tail-orbits-and-intensional-choice](free-tail-orbits-and-intensional-choice.html). Address: `profinite-cosets-with-finite-stabilizers-and-terminals#incompatible-local-choices`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Holds □Atoms are strong atoms, Mathematical Possibilism.
 
 Every nonempty core observation splits by a smooth scalar test. The atoms are exactly the single-tuple observations in a single terminal, all strong. The unique individual bounds the ordinal benchmark by finitely many uniform truth tables. Only finite algebras are revised-small, and the terminal propositional atoms represent every finite Boolean algebra.
 
-*Write-up: [free-tail-orbits-and-intensional-choice](free-tail-orbits-and-intensional-choice.html). Address: `profinite-cosets-with-finite-stabilizers-and-terminals#terminal-atoms`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [free-tail-orbits-and-intensional-choice](free-tail-orbits-and-intensional-choice.html). Address: `profinite-cosets-with-finite-stabilizers-and-terminals#terminal-atoms`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 ### Holds □Tame Rigidity, □Weakly Rigid Power, □Rigid Power.
 
 Single-tuple deletion tests force every weakly rigid relation to have the same extension at core arrows at every site and exactly its projection at each terminal. For a subrelation at one terminal, take its inverse image in that supported extension at core arrows and use exact terminal projections. This supplies a rigid lift.
 
-*Write-up: [free-tail-orbits-and-intensional-choice](free-tail-orbits-and-intensional-choice.html). Address: `profinite-cosets-with-finite-stabilizers-and-terminals#terminal-subrelations`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+*Write-up: [free-tail-orbits-and-intensional-choice](free-tail-orbits-and-intensional-choice.html). Address: `profinite-cosets-with-finite-stabilizers-and-terminals#terminal-subrelations`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.*
 
 
 ## Sources
 
-- **Kodsi and Codex, 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, free tail orbits with stabilizers moving the required choice at unbounded bits, 27 November 2026.
+- **Kodsi and Codex, 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, free tail orbits with stabilizers moving the required choice at unbounded bits, 27 November 2026.
 - **Supported profinite models** — The profinite Boolean models provide the supported S5 type interpretation and the fixed-code real structures.
 
 <p class='cert'>Record: <code>topics/classicism/models/profinite-cosets-with-finite-stabilizers-and-terminals.yaml</code></p>

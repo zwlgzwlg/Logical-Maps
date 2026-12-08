@@ -3,7 +3,7 @@ name: Principal entrances with ultrapower returns
 
 # Formed 1 December 2026 by Claude Opus 5.5, prompted by Cian Dorr, by merging the one-member groups
 # principal-entrances-with-generic-returns, principal-entrances-with-an-ultrafilter-return and
-# principal-entrances-over-cardinal-ideals (each by OpenAI Codex (GPT-6), prompted by Daniel Kodsi,
+# principal-entrances-over-cardinal-ideals (each by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi,
 # 27 November 2026), whose definitions were nearly verbatim the same and differed in the return.
 # The new parameter `return` records that difference; it is not generated, each member having its
 # own. `setting` keeps its name and values so that every generated variant keeps its id; the
@@ -35,7 +35,7 @@ about: >-
   first generic ultrapower with principal entrances. Besides the return, the members vary, as the
   generated parameter `setting`, the number of principal entrances, the individuals and signature,
   the cardinal $\lambda$, and an optional forcing entrance adding Cohen reals or collapsing the
-  continuum. All are by OpenAI Codex (GPT-6), prompted by Daniel Kodsi.
+  continuum. All are by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi.
 definition: >-
   Two kinds of [[core-and-stages|stage]] alternate: [[roots-and-entrances|roots]], and *ordinary
   sites*, the targets of the principal [[roots-and-entrances|entrances]] from a root. A root
@@ -153,7 +153,7 @@ arguments:
   holds: [functional-choice-r, modal-well-ordering-r, boolean-completeness-r, weak-rigid-comprehension-r, necessary-weakly-inextensible-comprehension-r, rigid-power-r]
   fails: [tame-rigidity-r, inextensible-comprehension-r, barcan-t]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: principal-entrances-with-generic-returns
   text: >-
@@ -168,7 +168,7 @@ arguments:
   holds: [self-atoms-are-atoms-r, necessary-truth-implies-two-hat-necessity, necessity-of-arithmetic]
   fails: [strong-actuality, self-atomicity-t, self-atoms-are-strong-atoms-t, necessary-self-atoms-are-atoms-t, necessary-atomicity-t, necessary-countable-boolean-completeness-r, two-hat-implies-nd-necessity, arithmetic-necessitism, analytic-necessitism]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: principal-entrances-with-generic-returns
   text: >-
@@ -181,7 +181,7 @@ arguments:
   when: {return: finite-ideal, setting: [single, sequence]}
   holds: [atomicity-r, necessity-of-second-order-analysis]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: principal-entrances-with-generic-returns
   text: >-
@@ -192,7 +192,7 @@ arguments:
   holds: [necessary-axiom-of-infinity-e, possible-infinity-t]
   fails: [axiom-of-infinity-t, forcing-possibilism]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: principal-entrances-with-generic-returns
   text: >-
@@ -203,7 +203,7 @@ arguments:
   holds: [forcing-possibilism, necessary-axiom-of-infinity-t, independence-signature-r]
   fails: [potential-infinity-e, possibly-witnessed-possibility-r]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: principal-entrances-with-generic-returns
   text: >-
@@ -214,7 +214,7 @@ arguments:
   when: {return: finite-ideal, setting: cohen}
   fails: [non-contingency-of-ch, necessity-of-analysis, atomicity-t]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: principal-entrances-with-generic-returns
   text: >-
@@ -226,7 +226,7 @@ arguments:
   holds: [functional-choice-r, modal-well-ordering-r, boolean-completeness-r, gallin-extensional-comprehension-r, weak-rigid-comprehension-r, necessary-weakly-inextensible-comprehension-r]
   fails: [tame-rigidity-r, inextensible-comprehension-r, necessary-weak-rigid-comprehension-r, barcan-t]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: principal-entrances-with-an-ultrafilter-return
   text: >-
@@ -236,7 +236,7 @@ arguments:
   holds: [necessary-rigid-power-r]
   fails: [rigid-rigidity-r, weakly-rigid-weak-rigidity-r]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: principal-entrances-with-an-ultrafilter-return
   text: >-
@@ -246,7 +246,7 @@ arguments:
   holds: [necessary-strong-actuality, necessary-self-atoms-are-strong-atoms-r, necessary-truth-implies-two-hat-necessity, necessity-of-arithmetic]
   fails: [atoms-are-self-atoms-t, self-atomicity-t, necessary-countable-boolean-completeness-r, two-hat-implies-nd-necessity, arithmetic-necessitism, analytic-necessitism]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: principal-entrances-with-an-ultrafilter-return
   text: >-
@@ -255,7 +255,7 @@ arguments:
   when: {return: ultrafilter, setting: [single, sequence]}
   holds: [necessary-atomicity-r, necessity-of-second-order-analysis]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: principal-entrances-with-an-ultrafilter-return
   text: >-
@@ -265,7 +265,7 @@ arguments:
   holds: [necessary-axiom-of-infinity-e, necessary-boolean-completeness-t]
   fails: [potential-infinity-t, forcing-possibilism]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: principal-entrances-with-an-ultrafilter-return
   text: >-
@@ -275,7 +275,7 @@ arguments:
   holds: [forcing-possibilism, necessary-axiom-of-infinity-t, independence-signature-r]
   fails: [potential-infinity-e, possibly-witnessed-possibility-r, necessary-boolean-completeness-t]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: principal-entrances-with-an-ultrafilter-return
   text: >-
@@ -284,7 +284,7 @@ arguments:
   when: {return: ultrafilter, setting: cohen}
   fails: [non-contingency-of-ch, necessity-of-analysis, atomicity-t]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: principal-entrances-with-an-ultrafilter-return
   text: >-
@@ -294,7 +294,7 @@ arguments:
   when: {return: cardinal-ideal}
   holds: [functional-choice-r, modal-well-ordering-r, boolean-completeness-r, necessary-countable-boolean-completeness-r, weak-rigid-comprehension-r, necessary-weakly-inextensible-comprehension-r]
   fails: [rigid-power-r, weakly-rigid-power-r, tame-rigidity-r, inextensible-comprehension-r, barcan-t]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: principal-entrances-over-cardinal-ideals
@@ -306,7 +306,7 @@ arguments:
   when: {return: cardinal-ideal}
   holds: [necessary-truth-implies-two-hat-necessity, self-atoms-are-atoms-r, forcing-possibilism, necessary-axiom-of-infinity-t, independence-signature-r, arithmetic-necessitism]
   fails: [potential-infinity-e, possibly-witnessed-possibility-r, strong-actuality, self-atomicity-t, self-atoms-are-strong-atoms-t, necessary-atomicity-t, two-hat-implies-nd-necessity]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: principal-entrances-over-cardinal-ideals
@@ -317,7 +317,7 @@ arguments:
 - id: elementary-stages
   when: {return: cardinal-ideal, setting: [countable, continuum, power-of-continuum]}
   holds: [atomicity-r, necessity-of-second-order-analysis]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: principal-entrances-over-cardinal-ideals
@@ -327,7 +327,7 @@ arguments:
 - id: countable-rigidity
   when: {return: cardinal-ideal, setting: countable}
   fails: [analytic-necessitism]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: principal-entrances-over-cardinal-ideals
@@ -336,7 +336,7 @@ arguments:
   when: {return: cardinal-ideal, setting: [continuum, collapse]}
   holds: [analytic-necessitism]
   fails: [second-order-analytic-necessitism]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: principal-entrances-over-cardinal-ideals
@@ -346,7 +346,7 @@ arguments:
 - id: higher-analysis
   when: {return: cardinal-ideal, setting: power-of-continuum}
   holds: [second-order-analytic-necessitism]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: principal-entrances-over-cardinal-ideals
@@ -354,7 +354,7 @@ arguments:
 - id: collapse-of-the-continuum
   when: {return: cardinal-ideal, setting: collapse}
   fails: [atomicity-t, non-contingency-of-ch]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: principal-entrances-over-cardinal-ideals

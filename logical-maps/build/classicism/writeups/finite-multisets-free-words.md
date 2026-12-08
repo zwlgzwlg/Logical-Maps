@@ -138,6 +138,6 @@ agree on the entire pin, both have total size one, and both arrows have the
 empty word. Their $L$-values must coincide, a contradiction. This gives
 failure of propositional Boolean Completeness and its necessary form.
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, developed this construction
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, developed this construction
 on 26 November 2026. Two additional OpenAI Codex agents independently
 checked the construction and the separation.

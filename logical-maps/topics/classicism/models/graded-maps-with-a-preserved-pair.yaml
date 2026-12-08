@@ -2,14 +2,14 @@ id: graded-maps-with-a-preserved-pair
 name: Graded maps preserving an individual pair
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
   checked_by:
-  - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, two independent reviews of the construction and its local verdicts, 26 November 2026
+  - OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, two independent reviews of the construction and its local verdicts, 26 November 2026
   date: '2026-11-26'
   lean: none
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026, preserving a pair at grade zero and sending all individuals into it at positive grades.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026, preserving a pair at grade zero and sending all individuals into it at positive grades.
 - The map's graded-maps-free-words-glued-constants and symmetric-surjection-products constructions for bounded pins and last-letter gluing.
 source_names:
 - Codex via Kodsi, 26 Nov
@@ -39,12 +39,12 @@ purpose: >-
   individual into it at positive grades, which also refutes Barcan.
 meets:
   pure-reduct-top-recorded: >-
-    Recorded as graded-maps-with-a-preserved-pair-top by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.
+    Recorded as graded-maps-with-a-preserved-pair-top by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.
 arguments:
 - id: inextensibility-with-moving-word-labels
   fails: [weakly-inextensible-comprehension-r, forcing-possibilism]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: graded-maps-with-a-preserved-pair
   text: >-

@@ -32,4 +32,4 @@ Take stage zero of the [symmetric integer stages](symmetric-integer-paired-stage
 
 At the paired stages every true proposition is 5-necessary. At $r$ this follows from the ND-necessity of every truth. Yet at stage zero the coordinate-one singleton test gives a 5-necessary proposition which is not two-hat necessary. The coordinate-zero test gives a two-hat-necessary proposition which is not ND-necessary. Both tests retain the original quantification over higher types because the old forward cone and all old domains are unchanged. The necessary forms of both implications consequently fail at $r$. Actuality also fails at the old stage by its atomlessness. Individual infinity holds at every stage and at $r$, where the current numeral cut is admitted and the individual carrier is infinite.
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.

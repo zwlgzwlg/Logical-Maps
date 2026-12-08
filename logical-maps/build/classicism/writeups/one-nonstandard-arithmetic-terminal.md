@@ -72,4 +72,4 @@ For a current-full root the lower bound on each disagreeing target is $2^{|N_r|}
 
 This restricts countermodels to the open implications from Actuality plus ND, Plenitude, and Functional Choice to Necessity of Arithmetic. A countable source with restricted Henkin extensions may have $\mathcal A_r$ countable, and a current-full source can have targets of at least continuum size. The argument leaves the general question open.
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Two other GPT-6 researchers independently checked the single-exit construction, the Frege-number calculation and the rigid lifts. Both also checked the singleton-individual group and the revised-small algebra argument. Two researchers also checked the trace and coding argument at an actual atom.
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026. Two other GPT-6 researchers independently checked the single-exit construction, the Frege-number calculation and the rigid lifts. Both also checked the singleton-individual group and the revised-small algebra argument. Two researchers also checked the trace and coding argument at an actual atom.

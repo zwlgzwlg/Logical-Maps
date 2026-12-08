@@ -2,14 +2,14 @@ id: stone-terminals-with-correlated-haecceities
 name: Stone terminals with correlated haecceities
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
   checked_by:
   - Two other OpenAI Codex (GPT-6) agents, prompted by Daniel Kodsi, audited the paired terminal calculations, signature transfer and Stone extension, 27 November 2026.
   date: '2026-11-27'
   lean: stated
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, correlated haecceity codes at a full and a supported terminal over a common Maximalist predecessor, 27 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, correlated haecceity codes at a full and a supported terminal over a common Maximalist predecessor, 27 November 2026.
 - Cian Dorr's finitely pinned substitution root supplies the signature Possibility+ and Barcan component.
 source_names:
 - Kodsi and Codex, 27 Nov

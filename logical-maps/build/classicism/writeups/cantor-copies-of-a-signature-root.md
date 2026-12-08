@@ -1,6 +1,6 @@
 # Cantor root loops with entrances to Cantor-many copies of an old model
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by An independent OpenAI Codex (GPT-6) researcher checked the locally constant whole-entity sections, signature transfer and atomless scalar order..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by An independent OpenAI Codex (GPT-6) researcher checked the locally constant whole-entity sections, signature transfer and atomless scalar order..</p>
 
 ## Package
 
@@ -25,12 +25,12 @@ The copies are of a fixed signature Possibility+ model, for instance the signatu
 
 Any nonzero loop patch or old section splits on two disjoint nonempty clopen subsets. The loop cylinders also have a countable family lacking a join. Full actual extensions admit well-orders, and the identity on individuals at each old entrance preserves every eligible named tuple.
 
-*Write-up: [strong-possibility-signature-and-finite-rigid-bounds](strong-possibility-signature-and-finite-rigid-bounds.html). Address: `cantor-copies-of-a-signature-root#two-clopen-splittings`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [strong-possibility-signature-and-finite-rigid-bounds](strong-possibility-signature-and-finite-rigid-bounds.html). Address: `cantor-copies-of-a-signature-root#two-clopen-splittings`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 
 ## Sources
 
-- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, independent Cantor parameters for loops and copies of a signature Possibility+ entrance, 27 November 2026.
+- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, independent Cantor parameters for loops and copies of a signature Possibility+ entrance, 27 November 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/cantor-copies-of-a-signature-root.yaml</code></p>
 

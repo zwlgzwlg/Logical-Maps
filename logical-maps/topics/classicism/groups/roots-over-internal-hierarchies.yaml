@@ -35,7 +35,7 @@ about: >-
 
 # Formed 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr) by merging the groups
 # entrances-to-one-nonstandard-arithmetic and free-word-roots-over-arithmetic-components (both formed
-# 1 December 2026 from models of OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26-27 November 2026),
+# 1 December 2026 from models of OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26-27 November 2026),
 # whose definitions are this one's at the settings of their members, texts unchanged: the old groups'
 # parameter `component` and `components` are the values of `components`, `root-loops` and the free-word
 # root the values of `root`; the sentence on the four Zermelo models now opens each four-component
@@ -206,7 +206,7 @@ arguments:
 - id: exact-images
   when: {root: none}
   holds: [necessary-barcan-r, necessary-tame-rigidity-r, necessary-rigid-power-r, necessary-weakly-rigid-power-r, necessary-inextensible-comprehension-r]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: one-nonstandard-arithmetic-terminal
@@ -219,7 +219,7 @@ arguments:
   when: {root: none}
   holds: [modal-well-ordering-r, necessary-strong-atomicity-r, necessary-atoms-are-strong-atoms-r, necessary-self-atoms-are-strong-atoms-r, necessary-strong-actuality, truths-are-nd-necessary, independence-signature-r]
   fails: [weak-rigid-comprehension-r, countable-boolean-completeness-r, possibly-witnessed-possibility-r, pure-b-r]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: one-nonstandard-arithmetic-terminal
@@ -232,7 +232,7 @@ arguments:
 - id: arithmetic
   when: {root: none}
   fails: [necessity-of-arithmetic, arithmetic-necessitism, necessity-of-analysis]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: one-nonstandard-arithmetic-terminal
@@ -244,7 +244,7 @@ arguments:
 - id: changed-continuum
   when: {continuum: changed}
   fails: [non-contingency-of-ch]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: one-nonstandard-arithmetic-terminal
@@ -254,7 +254,7 @@ arguments:
 - id: fixed-continuum
   when: {continuum: fixed}
   holds: [non-contingency-of-ch]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: one-nonstandard-arithmetic-terminal
@@ -265,7 +265,7 @@ arguments:
   when: {components: classical}
   holds: [necessary-axiom-of-infinity-e, necessary-boolean-completeness-t, necessary-truths-are-nd-necessary]
   fails: [possible-infinity-t, forcing-possibilism]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: one-nonstandard-arithmetic-terminal
@@ -276,7 +276,7 @@ arguments:
   when: {components: group}
   holds: [necessary-axiom-of-infinity-t, forcing-possibilism]
   fails: [potential-infinity-e, boolean-completeness-t, necessary-truth-implies-five-necessity]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: one-nonstandard-arithmetic-terminal
@@ -289,7 +289,7 @@ arguments:
 - id: isolated-root-signature
   when: {root: none}
   fails: [witnessed-possibility-r]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: free
   writeup: witnessed-possibility-before-diagonal-ultrapowers

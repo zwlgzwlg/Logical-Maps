@@ -1,6 +1,6 @@
 # Coalesced root over two disagreeing arithmetical group models and a full countable S5 model
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Independent OpenAI Codex (GPT-6) researchers, prompted by Daniel Kodsi, checked the interpreted incompleteness argument, source semantics and analytical guards..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by Independent OpenAI Codex (GPT-6) researchers, prompted by Daniel Kodsi, checked the interpreted incompleteness argument, source semantics and analytical guards..</p>
 
 ## Package
 
@@ -44,19 +44,19 @@ Interpretation of Σ, fixed for this record: every constant of Σ is relational,
 
 Every real structure is either at the full-current root or in the full S5 component and has standard numbers, reals and higher relations. Such structures exist at propositional type. The other components have no possible real structures and disagree on one arithmetical consistency sentence. One has a nonstandard Frege number omitted by a tester necessarily accepting every source number. Surjective projections and internal bijections give necessary Barcan. The source has full current well-order graphs and the current-only true atom.
 
-*Write-up: [analysis-with-disagreeing-arithmetic](analysis-with-disagreeing-arithmetic.html). Address: `coalesced-analytic-agreement-disagreeing-arithmetic#nonvacuous-analysis`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [analysis-with-disagreeing-arithmetic](analysis-with-disagreeing-arithmetic.html). Address: `coalesced-analytic-agreement-disagreeing-arithmetic#nonvacuous-analysis`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Mathematical Possibilism.
 
 With a singleton individual throughout, uniform extensional order and field tables give the finite ordinal bound. Free actual extensions make any countably infinite subset of a carrier power-closed. Each finite Boolean algebra occurs below a finite union of single-world atoms in the S5 coordinate with the other coordinates bottom.
 
-*Write-up: [analysis-with-disagreeing-arithmetic](analysis-with-disagreeing-arithmetic.html). Address: `coalesced-analytic-agreement-disagreeing-arithmetic#finite-boolean-intervals`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [analysis-with-disagreeing-arithmetic](analysis-with-disagreeing-arithmetic.html). Address: `coalesced-analytic-agreement-disagreeing-arithmetic#finite-boolean-intervals`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails □Relational Choice, Modalized Relational Choice.
 
 Its first generic-class component has a serial scalar relation asking for a different classmate. A transposition fixing a selector pin and its input exchanges the chosen output with a fresh member. The unrestricted actual extension at the outer source gives local choice. The accessible failure prevents both boxed and modalized Relational Choice.
 
-*Write-up: [analysis-with-disagreeing-arithmetic](analysis-with-disagreeing-arithmetic.html). Address: `coalesced-analytic-agreement-disagreeing-arithmetic#generic-classmate-choice`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [analysis-with-disagreeing-arithmetic](analysis-with-disagreeing-arithmetic.html). Address: `coalesced-analytic-agreement-disagreeing-arithmetic#generic-classmate-choice`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Relational Choice.
 
@@ -93,7 +93,7 @@ Let $c\in\Sigma$ have relational type $\tau$, so $c=\top_\tau$ necessarily. Witn
 
 ## Sources
 
-- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, two arithmetically disagreeing components without real structures, 27 November 2026.
+- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, two arithmetically disagreeing components without real structures, 27 November 2026.
 - **Generic classes and coalesced sums** — The symmetric Cohen-class construction and Cian Dorr's coalesced arithmetic models.
 
 <p class='cert'>Record: <code>topics/classicism/models/coalesced-analytic-agreement-disagreeing-arithmetic.yaml</code></p>

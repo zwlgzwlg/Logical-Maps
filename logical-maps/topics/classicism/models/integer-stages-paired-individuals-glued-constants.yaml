@@ -2,14 +2,14 @@ id: integer-stages-paired-individuals-glued-constants
 name: Integer stages of paired individuals with glued constants
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
   checked_by:
   - Independently reviewed by two further OpenAI Codex (GPT-6) agents, prompted by Daniel Kodsi, 26 November 2026
   date: '2026-11-26'
   lean: stated
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, translated stages, countable pins and free-word gluing, 26 November 2026; see the write-up.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, translated stages, countable pins and free-word gluing, 26 November 2026; see the write-up.
 - Cian Dorr and Claude Fable 5.1 (Anthropic), the block-respecting two-object separation of two-hat necessity and 5-necessity, 14 October 2026; see paired-individuals-two-object.
 - The earlier free-word gluing of typed constants in supported-product-free-monoids-glued-constants.
 source_names:
@@ -45,7 +45,7 @@ purpose: >-
 # singleton tests are now the group's shared arguments logical-necessity and modal-separations.
 meets:
   pure-reduct-top-recorded: >-
-    Recorded as integer-stages-paired-individuals-glued-constants-top by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.
+    Recorded as integer-stages-paired-individuals-glued-constants-top by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.
   unrestricted-block-maps-at-paired-stages: >-
     All coordinate-preserving block-respecting maps with any word are available as ordinary arrows.
   integer-stages-with-countably-pinned-pair-profiles: >-
@@ -67,7 +67,7 @@ arguments:
   when: {sigma: top}
   holds: [no-pure-contingency-r]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   text: >-
     Translated stages agree on pure sentences, and the return maps for the paired coordinate give the same

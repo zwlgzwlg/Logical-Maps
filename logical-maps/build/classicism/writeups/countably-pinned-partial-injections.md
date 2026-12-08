@@ -1,6 +1,6 @@
 # Countably pinned partial injections with rank cutoffs
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Two other OpenAI Codex (GPT-6) researchers independently checked the countable-support extension, the ordinal threshold, the represented finite intervals and the obstruction to a transversal..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by Two other OpenAI Codex (GPT-6) researchers independently checked the countable-support extension, the ordinal threshold, the represented finite intervals and the obstruction to a transversal..</p>
 
 ## Package
 
@@ -33,36 +33,36 @@ Varies [[bounded-partial-injections-logical-necessity]]: the auxiliary sites for
 
 Countably many entities are fixed pointwise by one pin stabilizer. Every set of tuples invariant under that stabilizer is an admitted actual extension, by extending its images on coefficient restrictions matching a permutation. Every infinite algebra carrier therefore contains a countable power-closed set exceeding the finite singleton-individual ordinal bound. Every finite Boolean algebra occurs in the interval of a finite union of word-specific zero-tag atoms. The pointwise graph of the isomorphism has a common pin.
 
-*Write-up: [bounded-partial-injections](bounded-partial-injections.html). Address: `countably-pinned-partial-injections#finite-small-algebras`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [bounded-partial-injections](bounded-partial-injections.html). Address: `countably-pinned-partial-injections#finite-small-algebras`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □Axiom of Infinity (type t), Arithmetic Necessitism, Second-Order Analytic Necessitism. Fails Infinity Schema (type e), Transversal, Transversal Choice, Relational Choice, Boolean Completeness (type t), Countable Boolean Completeness.
 
 Each equivalence class has enough sites to move a countable pin off itself outside the classifier's pin. A partial identity with infinite tag preserves its first pin and erases the moved pin. The word labels give the rigid continuum and its powers as before. Finite tag bounds still preclude the join of the countable family of exact even tags.
 
-*Write-up: [bounded-partial-injections](bounded-partial-injections.html). Address: `countably-pinned-partial-injections#class-and-word-tests`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [bounded-partial-injections](bounded-partial-injections.html). Address: `countably-pinned-partial-injections#class-and-word-tests`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □5-necessities are ND-necessary. Fails Truths are 5-necessary.
 
 Quantifying over the entire subgroup of permutation units gives an admitted S5 operator. The guard requiring a live injective restriction to the pin, the empty word and, when present, a sufficiently high tag ensures agreement on the pin with a permutation. This makes every 5-necessity ND-necessary. An invertible change of the class pattern of two outputs refutes 5-necessity of their original pattern.
 
-*Write-up: [partial-embeddings-of-infinite-classes](partial-embeddings-of-infinite-classes.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#modal-comparison-on-permutation-units`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [partial-embeddings-of-infinite-classes](partial-embeddings-of-infinite-classes.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#modal-comparison-on-permutation-units`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails Potential Infinity (type e).
 
 Exactly one individual exists at every stage.
 
-*Write-up: [partial-embeddings-of-infinite-classes](partial-embeddings-of-infinite-classes.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#singleton-individuals`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [partial-embeddings-of-infinite-classes](partial-embeddings-of-infinite-classes.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#singleton-individuals`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Logical Necessity.
 
 At finitely many distinct final letters prescribe whole witnessing profiles and pass to a Henkin model by compactness.
 
-*Write-up: [partial-embeddings-of-infinite-classes](partial-embeddings-of-infinite-classes.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#logical-necessity`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [partial-embeddings-of-infinite-classes](partial-embeddings-of-infinite-classes.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#logical-necessity`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 
 ## Sources
 
-- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, countable pins and the singleton-individual ordinal test on the partial-injection model, 27 November 2026.
+- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, countable pins and the singleton-individual ordinal test on the partial-injection model, 27 November 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/countably-pinned-partial-injections.yaml</code></p>
 

@@ -1,6 +1,6 @@
 # Revised Mathematical Possibilism in the singular lottery
 
-The [specified lottery cloud](modalized-lottery-cloud.html) fails the revised Mathematical Possibilism schema at its isolated root, both at $t$ and at $t\to t$. This concerns the strong-limit lottery of Definition 6.4 in the draft of 20 October 2026. Theorem 6.8 there proves representation for the earlier smallness test. OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026. [Dated construction](https://github.com/andrew-bacon/andrew-bacon.github.io/blob/375a5ff722162471ca081197ba8ff5b2f79da9c0/techdoc/modalized-domains.pdf)
+The [specified lottery cloud](modalized-lottery-cloud.html) fails the revised Mathematical Possibilism schema at its isolated root, both at $t$ and at $t\to t$. This concerns the strong-limit lottery of Definition 6.4 in the draft of 20 October 2026. Theorem 6.8 there proves representation for the earlier smallness test. OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026. [Dated construction](https://github.com/andrew-bacon/andrew-bacon.github.io/blob/375a5ff722162471ca081197ba8ff5b2f79da9c0/techdoc/modalized-domains.pdf)
 
 ## The ordinal benchmark has size at least $\mu$
 

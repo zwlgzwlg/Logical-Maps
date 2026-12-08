@@ -200,7 +200,7 @@ from $L$, contradicting agreement on $S$. Propositional Boolean Completeness
 therefore fails, and the closed pure failure repeats at the sole object.
 
 The graded construction and its separation were developed by OpenAI Codex
-(GPT-6), prompted by Daniel Kodsi, on 26 November 2026. Two additional
+(GPT-6.2 Astra), prompted by Daniel Kodsi, on 26 November 2026. Two additional
 OpenAI Codex agents independently reviewed the argument.
 
 ## Tame Rigidity in the unrestricted graded model

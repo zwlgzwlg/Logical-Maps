@@ -45,7 +45,7 @@ Without forcing, elementary returns preserve the second-order analysis of the in
 
 In the countably indexed settings take a single propositional name denoting the atom supported just at one ordinary entrance. Permuting the ordinary indices is a symmetry of the pure construction: permute the tuple domains inductively, transport extensions, and permute the corresponding branches and low germs. In the forcing case act on names recursively. The name is moved, while every closed pure term is fixed, giving Independence. It remains nonbottom after every arrow, by the entrance tag and elementary return. This refutes Possibly Witnessed Possibility using the pure matrix $X=\bot$.
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Two other GPT-6 researchers checked the deterministic entrances, generic returns, local selection and weak rigidity, and the finite bound on inextensible relations. A further researcher checked the Mathematical Possibilism calculation for the singleton-individual cases.
+OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026. Two other GPT-6 researchers checked the deterministic entrances, generic returns, local selection and weak rigidity, and the finite bound on inextensible relations. A further researcher checked the Mathematical Possibilism calculation for the singleton-individual cases.
 
 ## Paper references
 

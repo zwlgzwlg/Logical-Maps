@@ -1,6 +1,6 @@
 # Paired sites with finite-descriptor entrances and Stone terminals
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Two independent GPT-6 researchers checked the core factorizations, finite descriptor and terminal lifts, the modal guards, and the atomicity claims..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by Two independent GPT-6 researchers checked the core factorizations, finite descriptor and terminal lifts, the modal guards, and the atomicity claims..</p>
 
 ## Package
 
@@ -30,54 +30,54 @@ The core and Stone terminals of [[stone-terminals-paired-sites]], with the singl
 
 The complete old components witness each eligible individual tuple. Core extensions are unrestricted at the identity. The old descriptor bound precedes the choice of catalogue and the ordinal testers have full old values, so each revised-small algebra occurs as a principal interval.
 
-*Write-up: [paired-sites-with-finite-descriptor-support](paired-sites-with-finite-descriptor-support.html). Address: `paired-descriptor-sites#possible-mathematics`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [paired-sites-with-finite-descriptor-support](paired-sites-with-finite-descriptor-support.html). Address: `paired-descriptor-sites#possible-mathematics`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Tame Rigidity, Rigid Power, Weakly Rigid Power.
 
 Weak bounds have finite old descriptor support, extensions at core arrows given by their finite-pin hulls and clopen terminal fibres given by the closure of the realized tuples. Core transports preserve all exit projections. A suitable surjection lifts the core rigid subrelations. Finite unions of haecceities and the finite intersection of dense open tuple fibres cover the old and terminal subrelations.
 
-*Write-up: [paired-sites-with-finite-descriptor-support](paired-sites-with-finite-descriptor-support.html). Address: `paired-descriptor-sites#lifting-powers`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [paired-sites-with-finite-descriptor-support](paired-sites-with-finite-descriptor-support.html). Address: `paired-descriptor-sites#lifting-powers`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Atoms are strong atoms.
 
 The core and old factors are atomless; every atom is a singleton terminal tuple on an isolated Stone point and is strong.
 
-*Write-up: [paired-sites-with-finite-descriptor-support](paired-sites-with-finite-descriptor-support.html). Address: `paired-descriptor-sites#atom-transport`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [paired-sites-with-finite-descriptor-support](paired-sites-with-finite-descriptor-support.html). Address: `paired-descriptor-sites#atom-transport`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Possibility+ (signature Σ).
 
 At the entrance to the signature-definable point the individual carrier and named individual values are preserved. Every eligible tuple retains its old possibility witness by composition, including the empty-tuple instances. With the descriptor family, the complete old components witness each eligible individual tuple; with the Cantor copies, each old entrance preserves the individual tuple and public signature interpretation.
 
-*Write-up: [stone-terminals-paired-sites](stone-terminals-paired-sites.html). From the group *Paired index points with absorbing entrances*, shared argument `paired-sites-with-absorbing-exits#inherited-possibilities`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminals-paired-sites](stone-terminals-paired-sites.html). From the group *Paired index points with absorbing entrances*, shared argument `paired-sites-with-absorbing-exits#inherited-possibilities`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Holds Well-Ordering.
 
 Every current graph is admitted: choose it as the extension on every core arrow into the current target and empty extensions elsewhere. Apply this to an external well-order of the current domain.
 
-*Write-up: [stone-terminals-paired-sites](stone-terminals-paired-sites.html). From the group *Paired index points with absorbing entrances*, shared argument `paired-sites-with-absorbing-exits#current-graphs`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminals-paired-sites](stone-terminals-paired-sites.html). From the group *Paired index points with absorbing entrances*, shared argument `paired-sites-with-absorbing-exits#current-graphs`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Fails 5-necessities are two-hat necessary.
 
 Use the proposition true on exits and at core targets with no first-coordinate singleton. Inclusion into a target with that singleton defeats every two-hat guard, by returning the singleton to a fresh pair outside the next test's pin. Every current proposition two-hat necessarily admits a pin omitting that singleton wherever it exists, because a return fixing both partners prevents collapse onto the singleton. The Barcan formula for 5-necessity gives the desired universal. The paired-site tests and their decisive returns use only core arrows, while their guards vanish at every exit.
 
-*Write-up: [stone-terminals-paired-sites](stone-terminals-paired-sites.html). From the group *Paired index points with absorbing entrances*, shared argument `paired-sites-with-absorbing-exits#five-and-two-hat`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminals-paired-sites](stone-terminals-paired-sites.html). From the group *Paired index points with absorbing entrances*, shared argument `paired-sites-with-absorbing-exits#five-and-two-hat`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Fails Two-hat necessities are ND-necessary.
 
 Use the proposition true on exits and at targets with a second-coordinate singleton. A loop guard fixes that singleton. If it maps into a pair, returning it collapses the pair, so a true test fixing both members defeats distinctness-preserving possibility of the guard. To defeat any ND guard, send the singleton into a fresh pair outside its pin and collapse the pair back. These tests and returns use core arrows only.
 
-*Write-up: [stone-terminals-paired-sites](stone-terminals-paired-sites.html). From the group *Paired index points with absorbing entrances*, shared argument `paired-sites-with-absorbing-exits#two-hat-and-nd`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminals-paired-sites](stone-terminals-paired-sites.html). From the group *Paired index points with absorbing entrances*, shared argument `paired-sites-with-absorbing-exits#two-hat-and-nd`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 ### Fails Self-atoms are atoms (type t), Atomicity (type t).
 
 The isolated unit of the complete atomless regular-open Cantor algebra factor has no atom below it. Wherever it holds it is top at a full two-valued terminal, so it gives a nonzero self-atom interval without any atom below its unit.
 
-*Write-up: [stone-terminals-paired-sites](stone-terminals-paired-sites.html). From the group *Paired index points with absorbing entrances*, shared argument `paired-sites-with-absorbing-exits#terminal-self-atom`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+*Write-up: [stone-terminals-paired-sites](stone-terminals-paired-sites.html). From the group *Paired index points with absorbing entrances*, shared argument `paired-sites-with-absorbing-exits#terminal-self-atom`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 
 ## Sources
 
-- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, paired-site lifting with finite descriptor support and a Stone catalogue, 27 November 2026.
+- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, paired-site lifting with finite descriptor support and a Stone catalogue, 27 November 2026.
 - **Dorr and Astra, Oct** — Cian Dorr's paired-individuals model and the lifting proof of GPT-6 Astra, prompted by Cian Dorr, October 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/paired-descriptor-sites.yaml</code></p>

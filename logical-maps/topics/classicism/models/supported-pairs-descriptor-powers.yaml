@@ -2,18 +2,18 @@ id: supported-pairs-descriptor-powers
 name: 'Coalesced sum: supported pairs with finite descriptor support for weakly rigid bounds'
 certificate:
   source_id: misc
-  produced_by: OpenAI GPT-6, prompted by Daniel Kodsi, 27 November 2026
-  recorded_by: OpenAI GPT-6, prompted by Daniel Kodsi, 27 November 2026
+  produced_by: OpenAI GPT-6.2 Astra, prompted by Daniel Kodsi, 27 November 2026
+  recorded_by: OpenAI GPT-6.2 Astra, prompted by Daniel Kodsi, 27 November 2026
   checked_by: []
   date: '2026-11-27'
   lean: none
 sources:
-- OpenAI GPT-6, prompted by Daniel Kodsi, original construction and independent AI review, 27 November 2026.
+- OpenAI GPT-6.2 Astra, prompted by Daniel Kodsi, original construction and independent AI review, 27 November 2026.
 - The finite descriptor support construction of 26 November 2026 and the swappable-pairs Henkin model of 26 October 2026.
 - Andrew Bacon and Cian Dorr, Classicism, draft of 16 May 2023, §3.6 and Appendix E.
 source_names:
-- GPT-6 27 Nov
-- GPT-6 26 Nov and Astra 26 Oct
+- GPT-6.2 Astra 27 Nov
+- GPT-6.2 Astra 26 Nov and Astra 26 Oct
 - Classicism
 references:
 - paper: bacon-dorr-classicism
@@ -54,7 +54,7 @@ sigma_scope: "any Σ"
 arguments:
 - id: signature-possibility
   holds: [possibility-plus-signature-r]
-  by: OpenAI GPT-6, prompted by Daniel Kodsi
+  by: OpenAI GPT-6.2 Astra, prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: supported-pairs-descriptor-powers
   text: >-
@@ -62,7 +62,7 @@ arguments:
     public matrix preserves consistency, and a witness expands with all auxiliary predicates bottom.
 - id: finite-descriptor-powers
   holds: [weakly-rigid-power-r]
-  by: OpenAI GPT-6, prompted by Daniel Kodsi
+  by: OpenAI GPT-6.2 Astra, prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: supported-pairs-descriptor-powers
   text: >-
@@ -73,7 +73,7 @@ arguments:
 - id: pairs-and-representatives
   holds: [axiom-of-infinity-e]
   fails: [relational-choice-r]
-  by: OpenAI GPT-6, prompted by Daniel Kodsi
+  by: OpenAI GPT-6.2 Astra, prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: supported-pairs-descriptor-powers
   text: >-
@@ -83,7 +83,7 @@ arguments:
     numerals form an invariant inductive actual extension and none counts all current individuals.
 - id: missing-non-fregean-join
   fails: [boolean-completeness-t]
-  by: OpenAI GPT-6, prompted by Daniel Kodsi
+  by: OpenAI GPT-6.2 Astra, prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: supported-pairs-descriptor-powers
   text: >-
@@ -94,7 +94,7 @@ arguments:
 - id: isolated-atoms
   holds: [atoms-are-strong-atoms-r]
   fails: [forcing-possibilism]
-  by: OpenAI GPT-6, prompted by Daniel Kodsi
+  by: OpenAI GPT-6.2 Astra, prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: supported-pairs-descriptor-powers
   text: >-

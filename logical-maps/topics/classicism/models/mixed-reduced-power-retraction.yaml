@@ -2,14 +2,14 @@ id: mixed-reduced-power-retraction
 name: Reduced-power retraction with principal and free entrances
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   checked_by:
   - Two additional GPT-6 agents independently reviewed the reduced construction and finite-ordinal argument.
   date: '2026-11-26'
   lean: none
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, mixed reduced-power retraction, 26 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, mixed reduced-power retraction, 26 November 2026.
 - The map's reduced-power retraction and retraction with countably many sections.
 source_names:
 - Codex via Kodsi, 26 Nov

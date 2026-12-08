@@ -2,14 +2,14 @@ id: free-words-supported-pair-flips
 name: Free words with supported flips of individual pairs
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
   checked_by:
   - Independently reviewed by a second OpenAI Codex (GPT-6) agent, prompted by Daniel Kodsi, 26 November 2026
   date: '2026-11-26'
   lean: none
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, combination of free-word gluing with supported individual pairs and direct-image rigidification, 26 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, combination of free-word gluing with supported individual pairs and direct-image rigidification, 26 November 2026.
 - The map's full-free-monoid-glued-constants model for the single-object word action and gluing; the relational choice conjecture write-up for supported reversals of pairs.
 source_names:
 - Codex via Kodsi, 26 Nov

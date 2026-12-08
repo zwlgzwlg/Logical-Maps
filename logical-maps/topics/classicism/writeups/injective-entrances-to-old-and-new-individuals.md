@@ -315,6 +315,6 @@ of the root proposition algebra is atomic, since that algebra is
 atomic. None is isomorphic to this nontrivial atomless algebra.
 [Ordinal benchmarks and power coding](singular-lottery-ordinal-thresholds.html)
 
-The new root and its proof are by OpenAI Codex (GPT-6), prompted by
+The new root and its proof are by OpenAI Codex (GPT-6.2 Astra), prompted by
 Daniel Kodsi, 26 November 2026. Two further GPT-6 research agents
 independently checked the construction and the core separation.

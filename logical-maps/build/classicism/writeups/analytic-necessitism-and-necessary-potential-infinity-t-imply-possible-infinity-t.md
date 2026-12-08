@@ -1,6 +1,6 @@
 # Analytic Necessitism ∧ □Potential Infinity (type t) ⇒ Possible Infinity (type t)
 
-<p class='cert'>Result — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; checked by A second OpenAI Codex (GPT-6) researcher independently checked the finite-family induction and the modal scopes, 27 November 2026..</p>
+<p class='cert'>Result — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026; checked by A second OpenAI Codex (GPT-6) researcher independently checked the finite-family induction and the modal scopes, 27 November 2026..</p>
 
 ## Premises
 
@@ -21,7 +21,7 @@ The model [[increasing-hyperfinite-stages]] separates necessary Potential Infini
 
 ## Sources
 
-- **Kodsi and Codex, 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, applying finite conjunctions at an accessible point to the possible-Actuality criterion for Arithmetic Necessitism.
+- **Kodsi and Codex, 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, applying finite conjunctions at an accessible point to the possible-Actuality criterion for Arithmetic Necessitism.
 - **Goodsell, 24–25 Nov** — Zachary Goodsell's implication from Potential Infinity with weakly inextensible numbers to Possible Infinity at propositional type.
 
 <p class='cert'>Record: <code>topics/classicism/results/analytic-necessitism-and-necessary-potential-infinity-t-imply-possible-infinity-t.yaml</code></p>

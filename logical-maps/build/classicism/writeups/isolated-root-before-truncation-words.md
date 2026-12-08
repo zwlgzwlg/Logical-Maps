@@ -1,6 +1,6 @@
 # An isolated root before truncations with words
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Two independent OpenAI Codex (GPT-6) reviews of the truncation guard, the entrance and the rigid power lifts..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by Two independent OpenAI Codex (GPT-6) reviews of the truncation guard, the entrance and the rigid power lifts..</p>
 
 ## Package
 
@@ -44,25 +44,25 @@ Interpretation of Σ, fixed for this record: every constant of Σ is relational,
 
 The identity-only truth is a true strong atom and guards the ND-necessity of each present truth. Every current well-order is available. A relation with all exit values bottom is inextensible.
 
-*Write-up: [isolated-entrances-to-existing-components](isolated-entrances-to-existing-components.html). From the group *Coalesced sums*, shared argument `coalesced-sums#isolated-root`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [isolated-entrances-to-existing-components](isolated-entrances-to-existing-components.html). From the group *Coalesced sums*, shared argument `coalesced-sums#isolated-root`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Strong Actuality, □Atomicity, □Truths are ND-necessary. Fails □Actuality.
 
 The true root-only atom disappears at all proper futures and guards each root truth. An old true proposition holds at all high truncations with empty word. The possibility of this pinned guard forces membership in it by coefficient minimum and word concatenation. The old algebras are atomic and so are their products with the root current power sets. Every old true proposition contains several distinct truncation atoms.
 
-*Write-up: [isolated-entrances-and-modal-necessities](isolated-entrances-and-modal-necessities.html). From the group *Coalesced sums*, shared argument `coalesced-sums#truncation-words-true-guards-and-atoms`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [isolated-entrances-and-modal-necessities](isolated-entrances-and-modal-necessities.html). From the group *Coalesced sums*, shared argument `coalesced-sums#truncation-words-true-guards-and-atoms`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □Countable Boolean Completeness, Mathematical Possibilism, Modal Well-Ordering, Inextensible Comprehension. Fails Boolean Completeness (type t).
 
 Countably many old pins have a joint pin. Full current numeral cuts turn represented countability into external countability. Projection of a join of the lifted cofinal truncation family would give an old join. Constant old well-order extensions and any present root well-order yield Modal Well-Ordering. Singleton individuals bound the ordinal benchmark, so finite unions of old atoms suffice for the revised Mathematical Possibilism test. An extension at the root with empty exit is inextensible.
 
-*Write-up: [isolated-entrances-and-modal-necessities](isolated-entrances-and-modal-necessities.html). From the group *Coalesced sums*, shared argument `coalesced-sums#truncation-words-countability-and-choice`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [isolated-entrances-and-modal-necessities](isolated-entrances-and-modal-necessities.html). From the group *Coalesced sums*, shared argument `coalesced-sums#truncation-words-countability-and-choice`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □Tame Rigidity, □Weakly Rigid Power, □Rigid Power. Fails Rigid Comprehension.
 
 A root weakly rigid relation projects to an old weakly rigid relation, whose current members are all fixed by a common truncation. A tester on the high empty-word tail forces the projected current root members to exhaust this extension. Its subcollections share that fixing truncation and their exact-image profiles lift old power members. The whole old proposition carrier has no common fixing truncation.
 
-*Write-up: [isolated-entrances-and-modal-necessities](isolated-entrances-and-modal-necessities.html). From the group *Coalesced sums*, shared argument `coalesced-sums#truncation-words-both-powers`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [isolated-entrances-and-modal-necessities](isolated-entrances-and-modal-necessities.html). From the group *Coalesced sums*, shared argument `coalesced-sums#truncation-words-both-powers`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails Witnessed Possibility, Separated Structure, Independence (signature Σ), Maximalism (signature Σ).
 
@@ -76,7 +76,7 @@ Let $c\in\Sigma$ have relational type $\tau$, so $c=\top_\tau$ necessarily. Witn
 ## Sources
 
 - **Classicism** — The truncation-word model extends Proposition D.5(6) of Bacon and Dorr.
-- **Codex via Kodsi** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.
+- **Codex via Kodsi** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/isolated-root-before-truncation-words.yaml</code></p>
 

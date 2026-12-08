@@ -2,14 +2,14 @@ id: symmetric-integer-paired-stages
 name: Symmetric integer stages of paired individuals
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
   checked_by:
-  - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, two independent reviews of the construction and its local verdicts, 26 November 2026
+  - OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, two independent reviews of the construction and its local verdicts, 26 November 2026
   date: '2026-11-26'
   lean: none
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, symmetric integer-stage construction, 26 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, symmetric integer-stage construction, 26 November 2026.
 - The stages, word gluing and doublet return arguments of integer-stages-paired-individuals-glued-constants, adapting the two-object model of Cian Dorr and Claude Fable 5.1.
 - The Boolean join proof of symmetric-surjection-products, based on Cian Dorr's symmetric surjection model.
 source_names:
@@ -42,7 +42,7 @@ purpose: >-
 # singleton tests are now the group's shared arguments logical-necessity and modal-separations.
 meets:
   pure-reduct-top-recorded: >-
-    Recorded as symmetric-integer-paired-stages-top by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.
+    Recorded as symmetric-integer-paired-stages-top by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.
   infinitely-many-individuals-everywhere: Each stage contains infinitely many doublets in every coordinate.
   infinitely-many-propositions-everywhere: For every word the proposition true at exactly the arrows bearing that word has empty pin; these propositions are all distinct.
   finite-extension-properties-everywhere: >-
@@ -60,7 +60,7 @@ arguments:
   when: {sigma: top}
   holds: [no-pure-contingency-r]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   text: >-
     The coordinate inclusion and partial returns separate 5-necessity from two-hat necessity, and two-hat
@@ -149,7 +149,7 @@ arguments:
 - id: necessary-individual-infinity
   holds: [necessary-axiom-of-infinity-e]
   choice: free
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi; independently reviewed by a second OpenAI Codex (GPT-6) agent
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; independently reviewed by a second OpenAI Codex (GPT-6) agent
   date: '2026-11-27'
   text: >-
     At each target stage take the set of the denotations of the standard
@@ -163,7 +163,7 @@ arguments:
 - id: all-truths-five
   holds: [necessary-truth-implies-five-necessity]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   text: >-
     At stage $n$, the two modal tests in the write-up give 5-necessity of both
@@ -186,7 +186,7 @@ arguments:
 - id: canonical-transversal
   holds: [necessary-transversal-r]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: transversals-from-intersecting-supports
   text: >-

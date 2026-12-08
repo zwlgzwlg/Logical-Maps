@@ -2,14 +2,14 @@ id: descriptor-entrance-to-two-returns
 name: Descriptor entrance to the two-return category
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026
   checked_by:
   - Two other OpenAI Codex (GPT-6) agents, prompted by Daniel Kodsi, independently checked the fresh-symbol self-atom argument and the loss of Strong Actuality at the old point, 26 November 2026.
   date: '2026-11-26'
   lean: stated
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, local self-atoms over two distinct return arrows, 26 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, local self-atoms over two distinct return arrows, 26 November 2026.
 - The map's coalesced definable roots and its implication from Actuality with two-hat-to-ND necessity to Strong Actuality.
 source_names:
 - Kodsi and Codex, 26 Nov

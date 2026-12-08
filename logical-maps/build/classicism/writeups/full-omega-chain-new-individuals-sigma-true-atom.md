@@ -83,7 +83,7 @@ The closed pure sentence saying that there is exactly one individual, $\exists x
 
 Each external finite size occurs as the size of a well-ordered individual field somewhere in the chain. Thus the finite ordinal thresholds are all distinct at its root. Full actual extensions give a revised-small Cantor regular-open algebra, while every nontrivial principal interval in the powerset of the outgoing arrows is atomic.
 
-*Write-up: [mathematical-possibilism-in-full-action-models](mathematical-possibilism-in-full-action-models.html). Address: `full-omega-chain-new-individuals-sigma-true-atom#unbounded-finite-individuals-exclude-possibilism`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [mathematical-possibilism-in-full-action-models](mathematical-possibilism-in-full-action-models.html). Address: `full-omega-chain-new-individuals-sigma-true-atom#unbounded-finite-individuals-exclude-possibilism`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Analytic Necessitism, Second-Order Analytic Necessitism.
 

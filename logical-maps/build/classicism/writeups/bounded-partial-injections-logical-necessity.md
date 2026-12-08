@@ -1,6 +1,6 @@
 # Logical Necessity over bounded partial injections
 
-<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Independent OpenAI Codex (GPT-6) reviewers, prompted by Daniel Kodsi, checked the atomic profile model and its classifier obstruction. A further review checked scalar coding and finite gluing for compactness..</p>
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by Independent OpenAI Codex (GPT-6) reviewers, prompted by Daniel Kodsi, checked the atomic profile model and its classifier obstruction. A further review checked scalar coding and finite gluing for compactness..</p>
 
 ## Package
 
@@ -34,48 +34,48 @@ Built from [[bounded-partial-injections]] by making the sites auxiliary, with a 
 
 The scalar testing whether an arrow is defined at a site represents that site. The class argument therefore refutes a transversal even for properties of propositions, and the class and classmate choices fail. Saturated bounded arrows still supply atoms. For any finite list of witnessed pure matrices install the witnesses as named values after distinct last letters. The union of their pins and maximum of their cutoffs are finite. Possible named truth already implies some current witness in the one-object model. Compactness gives all instances together with every pure sentence used here.
 
-*Write-up: [bounded-partial-injections](bounded-partial-injections.html). Address: `bounded-partial-injections-logical-necessity#finite-signature-obligations`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [bounded-partial-injections](bounded-partial-injections.html). Address: `bounded-partial-injections-logical-necessity#finite-signature-obligations`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □5-necessities are ND-necessary. Fails Truths are 5-necessary.
 
 Quantifying over the entire subgroup of permutation units gives an admitted S5 operator. The guard requiring a live injective restriction to the pin, the empty word and, when present, a sufficiently high tag ensures agreement on the pin with a permutation. This makes every 5-necessity ND-necessary. An invertible change of the class pattern of two outputs refutes 5-necessity of their original pattern.
 
-*Write-up: [partial-embeddings-of-infinite-classes](partial-embeddings-of-infinite-classes.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#modal-comparison-on-permutation-units`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [partial-embeddings-of-infinite-classes](partial-embeddings-of-infinite-classes.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#modal-comparison-on-permutation-units`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □Atomicity. Fails Boolean Completeness (type t), Countable Boolean Completeness, Mathematical Possibilism.
 
 A saturated finite-rank orbit supplies an atom below every nonzero extension. The even-tag family has no join and the represented Dedekind-finite clopen algebra has no atomic principal interval as its representative.
 
-*Write-up: [partial-embeddings-of-infinite-classes](partial-embeddings-of-infinite-classes.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#finite-rank`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [partial-embeddings-of-infinite-classes](partial-embeddings-of-infinite-classes.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#finite-rank`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Second-Order Analytic Necessitism, Arithmetic Necessitism. Fails Countable Boolean Completeness, Boolean Completeness (type t).
 
 Distinct sets of initial letters label propositions, or full-or-empty higher-type extensions, that stay distinct after every suffix shift. Arbitrary relations on these labels and their represented powers have exact image extensions depending only on the word. At individual type a finite group pin cannot fix infinitely many distinct successor iterates. The invariant numeral extension makes all Frege numbers standard. In contrast, the internally countable family of exact even tags has no join, since no scalar can alternate indefinitely at a fixed coefficient and word.
 
-*Write-up: [bounded-partial-injections](bounded-partial-injections.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#word-labels-and-even-tags`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [bounded-partial-injections](bounded-partial-injections.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#word-labels-and-even-tags`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails Mathematical Possibilism.
 
 The finite-coordinate clopens on auxiliary sites form a represented internally complete atomless algebra. It is Dedekind finite because a fixed finite pin fixes only finitely many clopens. Every Dedekind-finite carrier is revised-small, and no principal scalar interval is atomless and nontrivial. The assertion is a single pure instance at type t.
 
-*Write-up: [dedekind-finite-small-algebras-at-bounded-partial-injections](dedekind-finite-small-algebras-at-bounded-partial-injections.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#internally-finite-clopens`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [dedekind-finite-small-algebras-at-bounded-partial-injections](dedekind-finite-small-algebras-at-bounded-partial-injections.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#internally-finite-clopens`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails Potential Infinity (type e).
 
 Exactly one individual exists at every stage.
 
-*Write-up: [partial-embeddings-of-infinite-classes](partial-embeddings-of-infinite-classes.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#singleton-individuals`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [partial-embeddings-of-infinite-classes](partial-embeddings-of-infinite-classes.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#singleton-individuals`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Logical Necessity.
 
 At finitely many distinct final letters prescribe whole witnessing profiles and pass to a Henkin model by compactness.
 
-*Write-up: [partial-embeddings-of-infinite-classes](partial-embeddings-of-infinite-classes.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#logical-necessity`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+*Write-up: [partial-embeddings-of-infinite-classes](partial-embeddings-of-infinite-classes.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#logical-necessity`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
 
 ## Sources
 
-- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, coding the sites by propositions and realizing finite fragments of Logical Necessity, 27 November 2026.
+- **Codex via Kodsi, 27 Nov** — OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, coding the sites by propositions and realizing finite fragments of Logical Necessity, 27 November 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/bounded-partial-injections-logical-necessity.yaml</code></p>
 

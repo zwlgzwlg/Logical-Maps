@@ -2,20 +2,20 @@ id: coalesced-finite-support-rigid-root
 name: 'Coalesced sum: finite descriptor support for weakly rigid bounds'
 certificate:
   source_id: misc
-  produced_by: OpenAI GPT-6, prompted by Daniel Kodsi, 26 November 2026
-  recorded_by: OpenAI GPT-6, prompted by Daniel Kodsi, 26 November 2026
+  produced_by: OpenAI GPT-6.2 Astra, prompted by Daniel Kodsi, 26 November 2026
+  recorded_by: OpenAI GPT-6.2 Astra, prompted by Daniel Kodsi, 26 November 2026
   checked_by: []
   date: '2026-11-26'
   lean: none
 sources:
-- OpenAI GPT-6, prompted by Daniel Kodsi, original ordinary mathematical argument and independent
+- OpenAI GPT-6.2 Astra, prompted by Daniel Kodsi, original ordinary mathematical argument and independent
   AI reviews, 26 November 2026.
 - Cian Dorr's definable coalesced root of 20 October 2026 and the signature version recorded in
   coalesced-definable-root-signature on 22 November 2026.
 - Andrew Bacon and Cian Dorr, Classicism, draft of 16 May 2023, Appendix E, Definition E.2, and
   Theorem 3.26 on Henkin completeness for action models.
 source_names:
-- GPT-6 26 Nov
+- GPT-6.2 Astra 26 Nov
 - Dorr, Astra, Fable 22 Nov
 - Classicism
 references:
@@ -54,7 +54,7 @@ arguments:
 - id: public-maximalism
   holds:
   - possibility-plus-signature-r
-  by: OpenAI GPT-6, prompted by Daniel Kodsi
+  by: OpenAI GPT-6.2 Astra, prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: coalesced-finite-support-rigid-root
   text: >-
@@ -65,7 +65,7 @@ arguments:
 - id: finite-support-powers
   holds:
   - weakly-rigid-power-r
-  by: OpenAI GPT-6, prompted by Daniel Kodsi
+  by: OpenAI GPT-6.2 Astra, prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: coalesced-finite-support-rigid-root
   text: >-
@@ -78,7 +78,7 @@ arguments:
 - id: barcan-fails-at-propositions
   fails:
   - barcan-t
-  by: OpenAI GPT-6, prompted by Daniel Kodsi
+  by: OpenAI GPT-6.2 Astra, prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: coalesced-finite-support-rigid-root
   text: >-

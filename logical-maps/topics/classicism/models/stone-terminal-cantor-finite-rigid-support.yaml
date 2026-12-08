@@ -2,13 +2,13 @@ id: stone-terminal-cantor-finite-rigid-support
 name: 'Cantor root loops over the finite descriptor support point'
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   checked_by: []
   date: '2026-11-26'
   lean: stated
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, homogeneous Stone-terminal construction and verification of this variant, 26 November 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, homogeneous Stone-terminal construction and verification of this variant, 26 November 2026.
 source_names:
 - Kodsi and Codex, 26 Nov
 references:
@@ -30,7 +30,7 @@ purpose: >-
   Weakly Rigid Power, local Rigid Power and Vicinity while Actuality fails.
 meets:
   pure-reduct-top-recorded: >-
-    Recorded as stone-terminal-cantor-finite-rigid-support-top by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.
+    Recorded as stone-terminal-cantor-finite-rigid-support-top by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.
 arguments:
 # Kept on 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr) from the pure-reduct argument of
 # stone-terminal-cantor-finite-rigid-support-top, now this member's variant at `names: top`, restricted to the verdicts the variant would
@@ -40,7 +40,7 @@ arguments:
   when: {names: top}
   holds: [possibility-plus-r]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
   text: >-
     The original signature interpretations still determine the chosen components and their available entities.
@@ -50,7 +50,7 @@ arguments:
 - id: both-local-powers
   holds: [weakly-rigid-power-r]
   choice: uses
-  by: OpenAI GPT-6, prompted by Daniel Kodsi
+  by: OpenAI GPT-6.2 Astra, prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: stone-terminal-cantor-finite-rigid-support
   text: >-
@@ -60,7 +60,7 @@ arguments:
     are finite. These tests give full rigidity of both canonical powers at the root.
 - id: old-barcan-tester
   fails: [barcan-t]
-  by: OpenAI GPT-6, prompted by Daniel Kodsi
+  by: OpenAI GPT-6.2 Astra, prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: stone-terminal-cantor-finite-rigid-support
   text: >-

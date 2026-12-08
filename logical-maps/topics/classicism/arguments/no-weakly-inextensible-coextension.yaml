@@ -2,7 +2,7 @@ id: no-weakly-inextensible-coextension
 requires: [integer-stages-with-countably-pinned-pair-profiles]
 fails: [weakly-inextensible-comprehension-r]
 choice: uses
-by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
 date: '2026-11-27'
 writeup: weak-inextensibility-at-the-paired-stages
 text: >-

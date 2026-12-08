@@ -265,7 +265,7 @@ arguments:
   when: {assembly: cloud}
   fails: [analytic-necessitism, second-order-analytic-necessitism]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, independently checked by a second GPT-6 agent
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, independently checked by a second GPT-6 agent
   date: '2026-11-26'
   writeup: modalized-cloud-analysis
   text: >-
@@ -281,7 +281,7 @@ arguments:
   requires: [cohen-factor]
   fails: [necessity-of-analysis]
   choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, independently checked by a second GPT-6 agent
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, independently checked by a second GPT-6 agent
   date: '2026-11-26'
   writeup: modalized-cloud-analysis
   text: >-
