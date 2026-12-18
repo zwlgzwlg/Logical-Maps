@@ -112,6 +112,7 @@ $\neg A$. $\square$
   Power, □Rigid Power and Arithmetic Necessitism, and refutes the Non-contingency of CH.
 - **Rigid Power is needed.** Barton and Goodsell's stitched models satisfy □Rigid Comprehension, their
   Infinity and Arithmetic Necessitism, and refute it, as they must.
-- **The infinity premise may not be.** Whether it can be dropped is open. Bacon's Theorem 5.2 gets the
+- **The infinity premise.** The question left open here is answered by the subsequent
+  [proof without infinity](necessary-rigid-comprehension-and-rigid-power-imply-necessity-of-second-order-analysis.html). Bacon's Theorem 5.2 gets the
   same conclusion from Atomicity and □Rigid Comprehension with no infinity premise, by relativizing to
   worlds with a natural number structure, and its use of Atomicity is essentially to get Rigid Power.

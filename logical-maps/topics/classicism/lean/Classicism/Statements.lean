@@ -3993,6 +3993,15 @@ def necessary_relational_choice_r_implies_relational_choice_r : Prop :=
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.NecRelationalChoice.schemaIn →
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.RelationalChoice.schemaIn
 
+/-- `necessary-rigid-comprehension-and-rigid-power-imply-necessity-of-second-order-analysis`
+
+□Rigid Comprehension ∧ Rigid Power ⇒ Necessity of Second-Order Analysis -/
+def necessary_rigid_comprehension_and_rigid_power_imply_necessity_of_second_order_analysis : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} (_ : Sig.Admitted) (Ax : Classicism.Meta.AxiomSet Sig),
+    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.NecRigidComprehension.schemaIn →
+    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.RigidPower.schemaIn →
+    Classicism.Meta.AxiomSet.Entails Ax (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `necessary-rigid-comprehension-implies-arithmetic-necessitism`
 
 □Rigid Comprehension ⇒ Arithmetic Necessitism -/

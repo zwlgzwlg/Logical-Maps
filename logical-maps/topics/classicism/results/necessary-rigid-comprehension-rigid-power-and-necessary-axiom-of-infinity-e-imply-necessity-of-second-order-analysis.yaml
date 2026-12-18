@@ -43,8 +43,8 @@ notes: >-
   has Rigid Comprehension, Rigid Power and Arithmetic Necessitism but refutes the Non-contingency of CH. Without
   Rigid Power, □Rigid Comprehension and infinity do not suffice: Barton and Goodsell's stitched models refute
   it. The same holds with the Axiom of Infinity at $t$ ([[necessary-rigid-comprehension-rigid-power-and-necessary-axiom-of-infinity-t-imply-necessity-of-second-order-analysis]]);
-  one type that is necessarily infinite is all the argument needs. Whether the infinity premise can be dropped
-  is open; Bacon's Theorem 5.2 ([[atomicity-and-necessary-rigid-comprehension-imply-necessity-of-second-order-analysis]])
+  one type that is necessarily infinite is all the argument needs. The [[necessary-rigid-comprehension-and-rigid-power-imply-necessity-of-second-order-analysis|proof without infinity]]
+  answers the question left open here. Bacon's Theorem 5.2 ([[atomicity-and-necessary-rigid-comprehension-imply-necessity-of-second-order-analysis]])
   avoids one by relativizing to worlds with a natural number structure.
 changes:
 - date: '2026-11-26'
@@ -52,3 +52,7 @@ changes:
   summary: Reworded for real number structures as numbers and reals with a membership relation
     (Background, Analysis), in place of complete ordered fields. The rigid properties of the numbers are
     the reals of the structure, with no field to define on them.
+- date: '2026-12-18'
+  by: GPT-6.3 Astra (OpenAI), prompted by Andrew Bacon
+  summary: Linked the subsequent proof dropping the infinity premise in the notes and write-up.
+  minor: true

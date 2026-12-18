@@ -1,0 +1,47 @@
+id: necessary-rigid-comprehension-and-rigid-power-imply-necessity-of-second-order-analysis
+premises:
+- necessary-rigid-comprehension-r
+- rigid-power-r
+conclusion: necessity-of-second-order-analysis
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Andrew Bacon, 18 December 2026
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Andrew Bacon, 18 December 2026
+  checked_by: []
+  date: '2026-12-18'
+  lean: none
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Andrew Bacon, Rigid Power and the necessity of second-order
+  analysis, 18 December 2026, §§1–4. The accompanying write-up gives the proof without infinity.
+- Cian Dorr, 30 October 2026, the argument with a boxed infinity premise, using Neil Barton and
+  Zachary Goodsell, Continuum Contingency, §§5.6–5.9, Theorems 3–7.
+- Andrew Bacon, Could the truths of mathematics have been different?, draft of 9 October 2025,
+  Appendix C.2, Theorem C.2 and Lemmas C.3–C.7, pp. 11–16 of the appendix.
+source_names:
+- GPT-6.3 Astra via Bacon, 18 Dec
+- Dorr 30 Oct
+- Bacon, Appendix C.2
+references:
+- paper: bacon-mathematical-contingency
+  role: background
+  locator: Appendix C.2, Theorem C.2, Lemmas C.3–C.7
+  note: Restricting the worlds at which distinctness is required. Here the powers retain ordinary rigidity.
+- paper: barton-goodsell-continuum-contingency
+  role: background
+  locator: §§5.6–5.9, Theorems 3–7
+  note: The representation of reals by rigid properties of numbers and the induction on analytical formulas.
+proof: >-
+  Fix $\sigma$ and put $G=I^*_\sigma$. Rigid Comprehension makes $\mathbb N_\sigma$ rigid without
+  infinity. Induction on $m$ shows that distinct numbers $m,n$ satisfy $\Box(G\to m\ne n)$.
+  Rigid Power gives rigid domains of reals and of relations on the two sorts. Inextensibility
+  applied with the test $G\to\varphi$ preserves both truth and falsity under $G$ through bounded
+  quantifiers. Each real number structure at $\sigma$ implies $G$ there. By □Rigid Comprehension
+  all local relations are represented, so [[real-structures-isomorphic|categoricity]] transfers
+  the resulting common verdict to every possible structure. See the write-up.
+notes: >-
+  Removes the infinity premise of [[necessary-rigid-comprehension-rigid-power-and-necessary-axiom-of-infinity-e-imply-necessity-of-second-order-analysis|Dorr's argument]]
+  and of its [[necessary-rigid-comprehension-rigid-power-and-necessary-potential-infinity-e-imply-necessity-of-second-order-analysis|Potential Infinity variant]].
+  Section 4 shows that for each fixed $\sigma$ one application of unboxed Rigid Power suffices.
+  The [[necessity-of-second-order-analysis-implies-non-contingency-of-ch|non-contingency of CH]]
+  follows immediately.
