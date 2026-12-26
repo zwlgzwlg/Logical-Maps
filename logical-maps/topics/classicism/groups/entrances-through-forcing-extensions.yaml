@@ -1,0 +1,70 @@
+id: entrances-through-forcing-extensions
+name: Entrances through forcing extensions
+about: The root keeps names for later extensions. The action specifies how these names are evaluated
+  after forcing and along further arrows.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+    generate: true
+    values:
+      terminal:
+        label: terminal extensions
+        requires: [free-two-level]
+        text: >-
+          Use the two-level Cohen model with countably many self-edges of the
+          ground and edges to each extension. Extensions have no return.
+      constructible:
+        label: constructible ground
+        requires: [split]
+        text: >-
+          Use the split ground and forcing evaluations in L, adding ℵ₂
+          Cohen reals and taking the large ground ordinal of the main
+          construction for individuals.
+      single:
+        label: one return
+        requires: [root-with-site-rows]
+        text: >-
+          Use one site per Cohen extension. Its relations have one
+          unrestricted current row and one ground return coordinate.
+      double:
+        label: two returns
+        requires: [root-with-site-rows]
+        text: >-
+          Use one site per Cohen extension with two independent ground
+          return coordinates. Both returns undo the entrance.
+      distant:
+        label: two returns beyond the entrance
+        requires: [root-with-site-rows]
+        text: >-
+          In each Cohen extension use a full two-object action with
+          two left inverses of the arrow between the objects.
+          Neither object returns to the ground.
+      fork:
+        label: a fork with a common return
+        requires: [root-with-site-rows]
+        text: >-
+          Read a Boolean-valued current table at every ground generic.
+          In each extension a site branches to two others. All three
+          have one common return to the ground.
+conditions:
+- id: root-with-site-rows
+  text: >-
+    A ground relation has a current table and one name for all the
+    direct extension rows. An entrance puts the whole original relation
+    in each available return coordinate.
+- id: split
+  text: >-
+    The ground domain uses invariant names for forcing-side extensions
+    and each projected object retains a whole ground component.
+- id: free-two-level
+  text: >-
+    Use the free paths between the ground and its Cohen extensions, with
+    domains of represented behaviours given by the greatest closed system
+    of finite truncations and names for the extension-side data.
+order:
+- cohen-blocks
+- cohen-only-retraction
+- ground-with-terminal-cohen-extensions
+- split-forcing-evaluations-with-finite-proposition-algebras
+arguments: []

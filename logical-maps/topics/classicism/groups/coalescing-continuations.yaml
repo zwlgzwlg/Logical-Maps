@@ -1,0 +1,16 @@
+id: coalescing-continuations
+name: Coalescing continuations
+about: Two paths out of a later site can have equal composites with an entrance. A relation that distinguishes
+  those paths at the later site need not be the image of a relation at the source.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+order:
+- finite-collapsed-entrance
+- parallel-arrows-over-a-zero-object
+- infinite-collapsed-fork
+- atomic-two-returns
+- cantor-entrances-with-common-continuations
+- ideal-arrows-and-indistinguishable-exits
+arguments: []

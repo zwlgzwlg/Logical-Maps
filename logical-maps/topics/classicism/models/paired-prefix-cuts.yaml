@@ -1,0 +1,72 @@
+id: paired-prefix-cuts
+name: Paired sites with comparable cuts at W
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Paired sites with comparable cuts at W, 24 December 2026.
+- Cian Dorr and Claude Fable 5.1, paired individuals, 14 October 2026.
+source_names:
+- Codex via Kodsi, 24 Dec
+- Dorr and Fable, 14 Oct
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+group: cuts-on-indexed-pairs
+settings:
+  construction: >-
+    Use [[paired-individuals-two-object]] with auxiliary sites. Keep identities, the inclusion
+    and just those cuts that fix a finite prefix of pairs and collapse everything else
+    to a single point beyond the prefix. Add one absorbing terminal. Evaluate at $W$.
+purpose: >-
+  Combines necessary .3 and necessary McKinsey with failure of [[five-implies-two-hat-necessity]].
+sigma_scope: "any Σ"
+arguments:
+- id: cuts
+  choice: uses
+  holds: [necessary-modal-dot-three, necessary-mckinsey]
+  fails: [five-implies-two-hat-necessity]
+  writeup: paired-prefix-cuts
+  text: >-
+    Any two arrows from one source are comparable by factorization. Every arrow can
+    be followed by a visit to the terminal.
+    At the inclusion the singleton can defeat two hats. Every pinned proposition of the
+    source can still be recognized by a test excluding dependence on that singleton.
+    Apply Barcan for 5-necessity to this test.
+- id: rigidity-at-the-idempotent-cut
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  fails: [rigid-rigidity-r]
+  text: >-
+    At $W$ put $c=T_{0,b_0}$.
+    Take $p$ true just on core arrows to $W$ fixing $b'_0$ and
+    let $Y$ be its haecceity. At every arrow the sole member of
+    the transported $Y$ is the transported $p$. This gives persistence
+    and proves weak inextensibility at every arrow, since necessary
+    acceptance of that member covers all its further images. So $Y$
+    is rigid. But $c_*Y\ne Y$ since $c_*p\ne p$. At $c$ test on
+    $tt$ for being fixed by $c_*$, and use full rows elsewhere.
+    The zeroth pair isolates $c$ among endomorphisms, so the tester
+    is admitted. It necessarily accepts every original argument by
+    idempotence. Yet it rejects the local rigid $Y$ at $c$. Thus
+    the property of rigidity fails weak inextensibility and hence
+    rigidity. The same tester defeats the weak inextensibility of
+    the property of weak rigidity, since that property too includes
+    $Y$ at $c$.
+- id: recovering-pairs-at-w
+  by: OpenAI API researchers and OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  holds: [two-hat-implies-nd-necessity]
+  writeup: paired-prefix-cuts
+  text: >-
+    Enlarge the pin of a two-hat witness to whole pairs. The test for fixing them stays possible
+    only at arrows fixing them. There an arbitrarily late cut restores the initial witness, and
+    if the local pin includes $*$ the next cut restores that point too. This supplies an ND
+    witness at $W$.

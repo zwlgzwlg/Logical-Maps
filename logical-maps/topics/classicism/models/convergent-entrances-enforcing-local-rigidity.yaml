@@ -1,0 +1,39 @@
+id: convergent-entrances-enforcing-local-rigidity
+name: Convergent entrances enforcing local rigidity
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Composite limits and the local character of tame
+  rigidity, 25 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Convergent families of entrances force every weakly rigid extension at the source to propagate
+  by exact images. The word action at the second site still admits a weakly rigid property that loses
+  weak rigidity, separating Tame Rigidity from its necessity.
+group: converging-words-and-entrances
+settings:
+  construction: A pointed two-object category with a composite-limit word monoid at the second object, reductions
+    ab_n=a, and recursively attached convergent families of entrances satisfying r_n z_{y,n}=b_n y. The
+    first object has only its identity as an endomorphism.
+sigma_scope: Every fixed set-sized signature Σ; singleton individuals and top relational names at the
+  distinguished first object.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - necessary-strong-atomicity-r
+  - tame-rigidity-r
+  fails:
+  - necessary-tame-rigidity-r
+  writeup: settling-words-with-a-composite-limit
+  text: The entrance families force exact propagation of every initially weakly rigid extension along
+    the second object's generators, although that object itself admits a nonrigid weakly rigid property.

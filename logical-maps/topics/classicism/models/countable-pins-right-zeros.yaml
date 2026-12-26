@@ -1,0 +1,37 @@
+id: countable-pins-right-zeros
+name: Countable supports on right zeros
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical check, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Countable supports on right zeros, 24 December 2026.
+source_names:
+- GPT-6.3 Astra via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+group: actions-on-coordinates-with-pins
+settings:
+  construction: >-
+    Use an identity and a right zero for each point of $2^{\omega_1}$. A relation has an
+    arbitrary current extension and its remaining extensions depend on countably many
+    coordinates.
+purpose: >-
+  Separates countable Boolean completeness at every relational type from Boolean completeness
+  at the propositional type, even under necessary Grz.
+sigma_scope: "Σ has one proposition constant interpreted as top"
+arguments:
+- id: construction
+  choice: uses
+  holds: [necessary-countable-boolean-completeness-r, necessary-grz]
+  fails: [boolean-completeness-t]
+  writeup: countable-pins-right-zeros
+  text: >-
+    Countable unions of supports give the required joins. Each move away from the identity makes
+    all propositions permanent. A family of cylinders with one extra coordinate per branch has no
+    meet.

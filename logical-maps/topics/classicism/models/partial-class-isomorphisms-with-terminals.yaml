@@ -59,17 +59,12 @@ arguments:
     preimage.
 - id: selection-and-atoms
   holds: [necessary-atoms-are-strong-atoms-r]
-  fails: [transversal-r, relational-choice-r, actuality]
   choice: free
   writeup: partial-class-isomorphisms-with-terminals
   text: >-
-    The liveness codes for a fresh class would have a canonical
-    representative carrying two almost disjoint pins outside a selector
-    pin. Preserve one and erase the other on a surjective partial map;
-    swapping classes then contradicts equivariance. Fresh transpositions
-    prevent selecting a classmate. Every occupied ordinary extension splits on
-    a fresh liveness bit, so all atoms are terminal tuple singletons and
-    no scalar atom is true at the source.
+    Every occupied ordinary extension splits on a fresh liveness bit.
+    So all atoms are terminal tuple singletons, which transport only
+    to singletons or bottom.
 - id: finite-intervals
   holds: [forcing-possibilism]
   choice: uses

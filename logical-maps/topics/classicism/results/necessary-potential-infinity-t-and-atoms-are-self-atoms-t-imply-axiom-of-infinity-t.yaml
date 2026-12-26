@@ -1,0 +1,25 @@
+id: necessary-potential-infinity-t-and-atoms-are-self-atoms-t-imply-axiom-of-infinity-t
+premises:
+- necessary-potential-infinity-t
+- atoms-are-self-atoms-t
+conclusion: axiom-of-infinity-t
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 25 December 2026
+  checked_by: []
+  date: '2026-12-25'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, A finite cover by self-atoms, 25 December 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, Simultaneous bounds for self-atoms, 24 December 2026.
+source_names:
+- Codex via Kodsi, 25 Dec
+- OpenAI via Kodsi, 24 Dec
+references: []
+proof: >-
+  If there are only finitely many propositions, their atoms give a
+  finite cover of top by self-atoms. This cover lets us reach a point
+  where B holds necessarily. There the cover yields a finite cover by
+  strong atoms, giving a bound on possible counts contrary to Potential
+  Infinity at that point. See the write-up.

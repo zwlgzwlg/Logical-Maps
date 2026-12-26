@@ -1,0 +1,25 @@
+id: analytic-necessitism-and-potential-infinity-t-imply-possible-infinity-t
+premises:
+- analytic-necessitism
+- potential-infinity-t
+conclusion: possible-infinity-t
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex (New R-to-T), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-25'
+sources:
+- OpenAI Codex (New R-to-T), prompted by Daniel Kodsi, A necessary Peano system in the pure propositional types, 25 December 2026.
+source_names:
+- New R-to-T via Kodsi, 25 Dec
+references: []
+proof: >-
+  A necessary rigid real structure at a type built from propositions forces necessary
+  Potential Infinity at propositional type. Otherwise its numbers would bound the number
+  of propositions throughout some region. Counting extensions at the finitely many
+  propositional atoms then gives finite bounds at successive types, even for the carrier
+  of these same numbers. If Possible Infinity failed, a true atom and the local Peano
+  condition would give a real structure at such a type. Apply Analytic Necessitism and
+  [[analytic-necessitism-and-necessary-potential-infinity-t-imply-possible-infinity-t|the earlier theorem]].

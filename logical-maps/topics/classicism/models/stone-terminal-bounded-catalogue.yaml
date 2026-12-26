@@ -35,11 +35,10 @@ arguments:
   choice: uses
   writeup: stone-terminal-maximalist
   text: >-
-    The old entrance preserves signature and pure Maximalism. Native rigidity bounds the actual
-    inexact ordinals independently of the terminal space. Each current set of size at least μ contains
-    a power-closed subcarrier of size μ, using full actual extensions for its membership graphs. Hence
-    each revised-small complete Boolean algebra occurs in the catalogue. The interval below the unit of
-    its factor has precisely its order and the root admits the graph of the representing bijection.
+    The canonical entrance transfers both Maximalism schemas. The group's small-algebra
+    argument uses the bounded catalogue here. All three verdicts below are certified for
+    this particular construction.
+
 lean:
   model: Classicism.Meta.Coalesced.StoneFan.CatalogueModel.model
   is_model: Classicism.Meta.Coalesced.StoneFan.CatalogueModel.isModel

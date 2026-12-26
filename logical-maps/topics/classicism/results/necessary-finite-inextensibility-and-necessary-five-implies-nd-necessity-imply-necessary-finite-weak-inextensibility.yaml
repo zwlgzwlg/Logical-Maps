@@ -1,0 +1,24 @@
+id: necessary-finite-inextensibility-and-necessary-five-implies-nd-necessity-imply-necessary-finite-weak-inextensibility
+premises:
+- necessary-finite-inextensibility-r
+- necessary-five-implies-nd-necessity
+conclusion: necessary-finite-weak-inextensibility-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, the necessary form of the finitude implication for weakly inextensible relations, 24 December 2026.
+source_names:
+- Codex via Kodsi, 24 Dec
+references: []
+proof: >-
+  For each tuple of types necessitate the conditional theorem proved in
+  [[finite-inextensibility-and-five-implies-nd-necessity-imply-finite-weak-inextensibility]]. Apply K to the boxed premise instances to obtain necessary
+  finiteness of every weakly inextensible relation, with the universal quantifier
+  inside the box.
+notes: ''

@@ -1,0 +1,98 @@
+id: return-settled-unpaired
+name: Settlement by returns with paired and unpaired points
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026.
+source_names:
+- Codex via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+sigma_scope: any Σ
+purpose: The unpaired points give an infinite inextensible relation, while reflection of mates and omissions
+  on pairs keep every weakly rigid extension finite. The variants change how names are assigned and
+  whether marker symmetries obstruct choice.
+group: settlement-by-returns
+settings:
+  individuals: pairs
+  presentation: glued
+arguments:
+- id: shared-construction
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: return-settled-unpaired
+  holds:
+  - necessary-atomlessness
+  - necessary-axiom-of-infinity-t
+  - necessary-axiom-of-infinity-e
+  - necessary-atoms-are-strong-atoms-r
+  - necessary-self-atoms-are-strong-atoms-r
+  - necessity-of-arithmetic
+  - necessity-of-second-order-analysis
+  - necessary-mckinsey
+  - necessary-finite-weak-rigidity-r
+  fails:
+  - countable-boolean-completeness-t
+  - analytic-necessitism
+  - two-hat-implies-nd-necessity
+  - modal-dot-two
+  - vicinity
+  - irrecoverability
+  - finite-inextensibility-r
+  text: The unpaired field while a stack lives yields an infinite inextensible relation. Reflection of
+    mates, together with the omission test on pairs, prevents an infinite weakly rigid relation. The bound
+    on successive zero returns supplies settlement.
+- id: case-glued-full
+  when:
+    presentation:
+    - glued
+    - full
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: return-settled-unpaired
+  holds:
+  - logical-necessity-r
+- id: case-full
+  when:
+    presentation:
+    - full
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: return-settled-unpaired
+  holds:
+  - modal-well-ordering-r
+- id: case-uniform
+  when:
+    presentation:
+    - uniform
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: return-settled-unpaired
+  holds:
+  - no-contingency-signature-r
+  fails:
+  - independence-signature-r
+- id: case-glued-uniform
+  when:
+    presentation:
+    - glued
+    - uniform
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: return-settled-unpaired
+  fails:
+  - relational-choice-r
+  - transversal-r
+  - intensional-choice-r

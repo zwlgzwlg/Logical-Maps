@@ -1,0 +1,47 @@
+id: recurrent-priorities
+name: Recurrent arithmetic with ordinal priorities
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Recurrent arithmetic with ordinal priorities, 24 December
+  2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Repeating a selected priority row settles witness choices at the positive site without forcing
+  Intensional Choice at the negative one. Both sites remain atomless and retain their conflicting arithmetic
+  and continuum verdicts.
+group: recurrent-arithmetic-and-returns
+meets:
+  mixed-return: >-
+    The priority action leaves the numerical arguments unchanged. The
+    mixed witness lemma applies throughout a row, and constant extensions
+    with empty projections satisfy the stabilization and filter conditions.
+settings:
+  construction:
+    text: Use the positive point of the two-universe priority model with the cofinite filter on columns
+      at each point. Priorities are two successive copies of the local first uncountable ordinal. A
+      shift retains earlier rows and repeats its chosen entry thereafter.
+sigma_scope: any Σ
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - necessary-atomlessness
+  - necessary-finite-weak-inextensibility-r
+  fails:
+  - necessary-intensional-choice-r
+  writeup: recurrent-priorities
+  text: >-
+    Priorities above a countable set of cutoffs permit the moving omission
+    test. Cofinite rows split on infinite subsets. At negative, one future
+    table cannot supply distinct singleton choices on the real-indexed
+    requests of the first copy of the priority order.

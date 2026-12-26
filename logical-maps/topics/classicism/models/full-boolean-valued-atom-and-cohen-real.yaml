@@ -31,46 +31,15 @@ purpose: >-
   C5, Functional Choice, Intensional and Transversal Choice, both Axioms of Infinity and
   Non-contingency of CH do not give Necessity of Analysis.
 meets:
-  sigma-top: This is the interpretation the definition fixes.
-  infinitely-many-individuals: $D_e=\omega$.
-  adds-a-real: Forcing with $A$ adds a Cohen real.
   new-in-zfc: No other record of the group has the algebra adding one Cohen real.
   new-in-l: No other record of the group has the algebra adding one Cohen real.
 group: full-boolean-valued
 settings:
-  construction: >-
-    The construction of [[full-boolean-valued-atom-and-atomless]], with infinitely many individuals and
-    a fixed algebra: Bacon's full Boolean-valued construction of §B.2 with $A:=\operatorname{RO}(\operatorname{Add}(\omega,1))$,
-    the algebra adding one Cohen real. Set $B=\mathbf 2\times A$, $D_e=\omega$, $D_t=B$, and
-    $D_{\sigma\to\tau}=D_\tau^{D_\sigma}$ for every admitted function type. Use ordinary application and
-    abstraction, Boolean connectives, quantifiers given by meets and joins, and crisp equality. Evaluation
-    point: the atom $a=(1,0_A)$; a proposition is true iff its first coordinate is $1$.
-
-
-    Interpretation of Σ, fixed for this record: every constant of Σ is relational, and each denotes the
-    top element of its type.
+  algebra: one-cohen-real
+  individuals: natural-numbers
+  signature: relational
 sigma_scope: "any Σ all of whose constants are relational"
 arguments:
-- holds: [barcan-r]
-  choice: free
-  text: >-
-    As in full-boolean-valued-atom-and-atomless: $\Box p$ is $p=\top$, identity is crisp, and the full
-    function domains with complete meets and joins validate C, □BF and □ND.
-- holds: [functional-choice-r]
-  choice: uses
-  text: >-
-    At the atom, metatheoretic choice selects an output in each nonempty fibre of a serial relation's
-    first-coordinate extension, and the full function domains contain the resulting function.
-- fails: [atomicity-t]
-  choice: free
-  text: >-
-    $(0,1_A)$ is nonzero with no atom below it, $A$ being atomless.
-- holds: [necessary-intensional-choice-r, necessary-transversal-choice-r]
-  choice: uses
-  text: >-
-    As in full-boolean-valued-atom-and-atomless, whose arguments use only fullness, crisp identity and a
-    well-ordering of each domain: disjointify a necessarily instantiated property along a well-order, and
-    take least elements of classes.
 - holds: [axiom-of-infinity-e, axiom-of-infinity-t, arithmetic-necessitism]
   choice: free
   text: >-
@@ -78,24 +47,20 @@ arguments:
     standard numerals at a type is inductive, so the numerals are crisply the standard ones, rigid with
     necessarily distinct instances, and the $n$th holds of a universal property with the value of "the
     domain has exactly $n$ elements", $0_B$.
-- fails: [necessary-boolean-completeness-t, necessary-countable-boolean-completeness-r, analytic-necessitism]
+- fails: [necessary-boolean-completeness-t, necessary-countable-boolean-completeness-r]
   choice: free
   text: >-
     The arguments of full-boolean-valued-atom-and-atomless for these verdicts use only that forcing with
     $A$ adds a Cohen real and that $B$ has at least continuum many elements, both true here.
-- fails: [forcing-possibilism]
-  choice: free
-  text: >-
-    As in full-boolean-valued-atom-and-atomless: no proposition has exactly four propositions entailing
-    it, $A$ being atomless.
 - id: ch-non-contingent
   holds: [non-contingency-of-ch]
   choice: uses
   writeup: full-boolean-valued-atom-and-cohen-real
   text: >-
     At every type. Write $\pi,\rho$ for the projections of $B$ onto its coordinates. As in the argument
-    ch-contingent of full-boolean-valued-atom-and-atomless, the $\pi$-coordinate of a box-free sentence
-    about real number structures is its truth in $V$ and its $\rho$-coordinate its value in $V^A$, real
+    ch-contingent of full-boolean-valued-atom-and-atomless, the real-structure and CH formulas
+    use relations only by application and equality only on carrier elements. Their $\pi$-coordinate
+    gives ground truth and their $\rho$-coordinate gives their value in $V^A$, real
     number structures being unique up to isomorphism in each. Adding one Cohen real preserves cardinals
     and the value of $2^{\aleph_0}$, there being $(2^{\aleph_0})^{\aleph_0}=2^{\aleph_0}$ nice names for
     reals; so CH has the same truth value in $V$ and $V^A$. Hence whichever of $\forall\mathfrak R\,

@@ -1,0 +1,39 @@
+id: cantor-sections-with-unique-retraction
+name: Cantor sections with a unique retraction
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Unique retractions and decorated branching, 24 December
+  2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: A unique return makes membership and nonmembership persist, giving Gallin Extensional Comprehension.
+  Two incomparable maps between the Cantor bases defeat .3 at a later point even though Vicinity holds
+  throughout.
+group: retractions-with-varying-entrance-data
+settings:
+  construction:
+    text: Evaluate at 0 in the three-object category with constant maps and two additional maps between
+      Cantor bases. Rows on the constant maps have finite bit dependence.
+sigma_scope: any Σ
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - atoms-are-self-atoms-t
+  - gallin-extensional-comprehension-r
+  - necessary-vicinity
+  fails:
+  - necessary-modal-dot-three
+  writeup: cantor-sections-with-unique-retraction
+  text: The construction verifies Atoms are self-atoms (type t), Gallin Extensional Comprehension, □Vicinity.
+    It refutes □.3.

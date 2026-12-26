@@ -27,7 +27,19 @@ purpose: >-
   embeddings makes every truth ND-necessary, with Necessary Atomicity and Logical Necessity kept. Its variants
   trade atomicity for Countable Boolean Completeness, Mathematical Possibilism or a complete atomless scalar algebra.
 sigma_scope: "Σ consisting of a single propositional constant"
-arguments: []
+arguments:
+- id: avoiding-undefined-points
+  when: {observations: untagged}
+  by: OpenAI API researchers, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  holds: [weakly-inextensible-comprehension-r]
+  writeup: partial-embeddings-of-infinite-classes
+  text: >-
+    Keep a copy of the current extension just on empty-word arrows live on its whole pin,
+    transporting by an automorphism agreeing there. To test a tuple in that copy, extend the live
+    observations on the tester's pin as well and move its undefined points off the tuple pin.
+    Deleting those points now preserves the transported tuple and reproduces the tester's row.
 # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026 (agent M6), for the general
 # argument finite-rigidity-invariant-proposition-classes; true at every observation value.
 meets:

@@ -1,0 +1,23 @@
+id: rigid-comprehension-and-self-atomicity-t-imply-necessary-self-atomicity-t
+premises:
+- rigid-comprehension-r
+- self-atomicity-t
+conclusion: necessary-self-atomicity-t
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, the propositional case of the rigid cover by self-atoms, 24 December 2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+references: []
+proof: >-
+  Use the empty argument tuple in [[rigid-comprehension-and-self-atomicity-imply-necessary-self-atomicity]]. That argument at type $t$ uses
+  only Self-Atomicity at $t$ and a rigid property currently coextensive with the propositional
+  self-atoms. The latter is supplied by Rigid Comprehension at $tt$.
+notes: ''

@@ -72,6 +72,17 @@ arguments:
     $p=c(a)$ for some $a\in C$; so $\{a:(A_{[a]},c(a))\in E^S_0\}$ would be a transversal of $E_0$.
     Under DC every set with the Baire property admits no such transversal (write-up). So Relational
     Choice fails at the types $(tt)$ and $t$, and with it Transversal Choice.
+- id: propositional-self-atoms
+  choice: free
+  holds: [self-atoms-are-strong-atoms-t]
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  writeup: baire-property-reduced-power-stack
+  text: >-
+    A true atom has only the layer-zero bit and zero forecasts. Any nonzero
+    forecast of a self-atom would yield such a true atom after entrances.
+    Undoing them would then give bottom. Thus just one extension bit remains,
+    and every image of this stack decides every proposition.
 notes: >-
   Intensional Choice, which [[reduced-power-stack]] verifies by choosing a member of each layer, is
   not settled here.

@@ -1,0 +1,50 @@
+id: entrance-profiles-and-stabilizers
+name: Entrance profiles and stabilizers
+about: The target action and the restrictions on incoming profiles determine which target rows a source
+  relation can prescribe.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The construction and its parameters at the designated point.
+    generate: true
+    values:
+      permutations:
+        label: permutations
+        text: Use finite pins and all zero-fixing permutations of a countable individual domain, with
+          symmetries preserving the partition.
+        requires:
+        - permutations
+        sigma_scope: any Σ
+      functions:
+        label: all functions
+        text: Keep the finite pins and symmetries and allow all zero-fixing functions.
+        requires:
+        - permutations
+        sigma_scope: any Σ
+      pins:
+        label: countable pins
+        text: Use the word-free permutation site with a single individual, countable pins and all permutations
+          of the auxiliary points. The symmetries preserve their equivalence relation. Use bottom for
+          relational names.
+        requires:
+        - permutations
+        sigma_scope: Every set-sized signature Σ of the indicated simple types; interpret individual
+          constants by the unique individual and relational constants by bottom.
+      repeated:
+        label: alternating chain
+        text: Repeat the permutation entrance with finite pins along the natural numbers, alternating
+          singleton and class sites. Use one arrow between any two strictly ordered sites and assign
+          top to relational names. Evaluate at the first singleton.
+        requires:
+        - permutations
+        sigma_scope: any Σ
+order:
+- a-group-entrance-with-rigid-continuum-sized-fields
+- symmetric-permutation-entrance-without-return
+- permutation-loops-with-stone-exits
+- central-entrance
+arguments: []
+conditions:
+- id: permutations
+  text: Enter a site with one fixed individual and a designated group of symmetries among the loops.
+    The entrance is fixed by every loop.

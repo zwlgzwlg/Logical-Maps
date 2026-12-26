@@ -1,0 +1,61 @@
+id: tower-of-paired-observations
+name: A tower of paired observations
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, for the sequence and predecessor.
+    OpenAI Codex, prompted by Daniel Kodsi, for the Cantor version.
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review of the sequence and predecessor, 24 December 2026
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review of the Cantor version, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Paired observations and restoration of Barcan, 24
+  December 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, Paired observations over a Cantor set, 24 December 2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+- OpenAI via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: >-
+  A repeated child obstructs propositional Barcan without obstructing
+  Weakly Rigid Power. Independent copies restore Barcan one step earlier.
+  Replacing the simple limit by a Cantor base keeps Strong Atomicity at
+  the root while allowing an atomless interval at the intermediate site.
+group: paired-observations-at-a-limit
+meets:
+  ordinary: The terminal and shift sites have unrestricted rows and no return.
+settings: {construction: sequence}
+sigma_scope: any Σ
+arguments:
+- id: finite-trees
+  when: {construction: [sequence, predecessor]}
+  choice: uses
+  holds: [necessary-strong-atomicity-r]
+  fails: [necessary-barcan-t]
+  writeup: tower-of-paired-observations
+  text: >-
+    In the tower and its independent copies all lower sites have dense
+    single entries with single or empty residuals. The tower remains
+    accessible with its repeated-child obstruction to Barcan.
+- id: restoration
+  when: {construction: predecessor}
+  choice: uses
+  holds: [barcan-r]
+  writeup: tower-of-paired-observations
+  text: >-
+    Every independent copy is surjective by a single edit. A predicate
+    necessarily accepting all current arguments is full there and hence
+    full at the copied observation by convergence of whole values.
+- id: cantor-component
+  when: {construction: cantor}
+  choice: uses
+  fails: [necessary-atoms-are-self-atoms-t, necessary-atomicity-t]
+  writeup: paired-cantor
+  text: >-
+    At S the Cantor summand has no minimal nonempty clopen subset.
+    An atom on the other summand becomes the constantly true sequence
+    at the shift site, where a single time splits it.

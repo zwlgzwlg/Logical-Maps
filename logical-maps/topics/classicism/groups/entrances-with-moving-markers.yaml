@@ -1,0 +1,37 @@
+id: entrances-with-moving-markers
+name: Entrances with moving markers
+about: A marked point affects the extension at a later site. The arrows determine whether a given source
+  parameter can see this point.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+    generate: true
+    values:
+      split:
+        label: split entrances
+        text: Use one entrance to each upper site and a return from each. Include the constant arrows
+          through the singleton root.
+        requires:
+        - intermediate
+        sigma_scope: Every purely relational signature Σ, also allowing individual constants.
+      forward:
+        label: one-way entrances
+        text: Keep the entrances and omit the returns and their constant composites. Use the distinguished
+          individual and top for the names.
+        requires:
+        - intermediate
+        sigma_scope: Any signature Σ of the indicated types, with individual constants denoting the
+          distinguished point and relational constants denoting top.
+order:
+- split-entrances-and-an-intermediate-marker
+- marker-reserves
+- moving-marker
+- symmetric-entrances
+- the-anterior-site-of-the-shifting-markers
+- witnessed-entrances-with-a-terminal-detector
+arguments: []
+conditions:
+- id: intermediate
+  text: Use three successive sites with a distinguished marker at the middle site only. All ordinary
+    endomorphisms interpolate by permutations on finite sets.

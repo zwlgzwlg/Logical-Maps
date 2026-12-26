@@ -1,0 +1,13 @@
+id: small-algebras-and-internal-universes
+name: Small algebras and internal universes
+about: These models use separate internal interpretations to compare the mathematics seen from different
+  stages. Each construction specifies the available projections.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+order:
+- strong-covers-with-finite-algebra-exits
+- nested-small-algebras
+- disagreeing-atomic-stacks
+arguments: []

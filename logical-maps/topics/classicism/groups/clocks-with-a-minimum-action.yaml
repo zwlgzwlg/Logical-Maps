@@ -1,0 +1,27 @@
+id: clocks-with-a-minimum-action
+name: Clocks with a minimum action
+about: Labels for time compose by taking a minimum. The action on the remaining coordinates determines
+  which names can follow a change of time.
+definition: Use the minimum clock on eventually constant streams, with the action of eventually constant
+  sequences of permutations. {{entrance}}
+parameters:
+  entrance:
+    text: The current point and the allowed exit extensions.
+    generate: true
+    values:
+      clock:
+        label: clock alone
+        text: At the sole clock point use eventually constant streams, minimum truncations and finite
+          symbol supports with the permutation action truncated at each row. Interpret relation constants
+          by top and individuals by the dummy stream.
+      free:
+        label: free entrance
+        text: Use the free entrance r, pairing arbitrary current extensions with constant supported
+          clock tables.
+      invariant:
+        label: invariant entrance
+        text: Use the invariant entrance of the final section, requiring each exit row to be invariant
+          under every time-dependent permutation.
+order:
+- twisted-minimum-clock
+arguments: []

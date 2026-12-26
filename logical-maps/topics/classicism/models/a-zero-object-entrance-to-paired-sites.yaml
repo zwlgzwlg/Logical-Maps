@@ -1,0 +1,42 @@
+id: a-zero-object-entrance-to-paired-sites
+name: A zero-object entrance to paired sites
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, A zero-object entrance to paired sites, 25 December
+  2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: The unique return to the zero object gives Gallin Extensional Comprehension there. Away from
+  it, a new singleton among the paired blocks separates 5-necessity from two-hat necessity, with Boolean
+  Completeness at every site.
+group: absorbing-maps-and-changes-of-orbit
+settings:
+  construction: A three-site profile model with a zero object R and two paired-individual sites 0 and 1.
+    Ordinary arrows preserve blocks, while zero arrows factor through R. Profiles are finitely pinned
+    on ordinary arrows and equivariant on all arrows. Evaluate at R.
+sigma_scope: All relational types, including t, for the comprehension and completeness schemas; every
+  type, including e, for transversal choice. Arbitrary signatures of the indicated types, with constants
+  interpreted at R and transported along arrows.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - gallin-extensional-comprehension-r
+  - necessary-boolean-completeness-r
+  - transversal-choice-r
+  fails:
+  - necessary-five-implies-two-hat-necessity
+  writeup: a-zero-object-entrance-to-paired-sites
+  text: Unique returns to the entrance give Gallin extensional comprehension, while the two ordinary
+    sites retain the modal separation under necessary Boolean completeness and necessary weakly inextensible
+    comprehension.

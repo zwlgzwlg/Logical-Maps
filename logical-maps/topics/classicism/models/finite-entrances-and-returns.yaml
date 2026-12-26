@@ -1,0 +1,81 @@
+id: finite-entrances-and-returns
+name: Finite approximations at the entrance
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex (New R-to-T), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (New R-to-T), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-26'
+sources:
+- OpenAI Codex (New R-to-T), prompted by Daniel Kodsi, Finite entrances and returns, Possibility+ with
+  restricted rigidity and comprehension, and Rigidity under returns, 26 December 2026.
+source_names:
+- New R-to-T via Kodsi, 26 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+sigma_scope: Any set-sized signature Σ.
+purpose: Each fixed object returns correctly on a large set, but one type is finite at each destination.
+  The three choices of approximation distinguish operations, rigid copies and atomlessness.
+group: ultrapower-entrances-and-limit-stages
+settings:
+  construction: individuals
+arguments:
+- id: individuals
+  by: OpenAI Codex (New R-to-T), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  choice: uses
+  holds:
+  - distinctness-necessary-r
+  - gallin-extensional-comprehension-r
+  - functional-choice-r
+  - plenitude-r
+  - signature-b-r
+  - axiom-of-infinity-e
+  fails:
+  - necessary-axiom-of-infinity-e
+  writeup: finite-entrances-and-returns
+  text: Each fixed individual returns correctly eventually. Chosen output sections therefore agree on
+    almost all indices. The site has just i individuals.
+  when:
+    construction: individuals
+- id: labels
+  by: OpenAI Codex (New R-to-T), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  choice: uses
+  holds:
+  - distinctness-necessary-r
+  - gallin-extensional-comprehension-r
+  - plenitude-r
+  - signature-b-r
+  - axiom-of-infinity-t
+  fails:
+  - necessary-axiom-of-infinity-t
+  writeup: finite-entrances-and-returns
+  text: Each site has finitely many scalar labels. Orbit representatives for a functional graph can be
+    corrected to respect their stabilizers, which gives Plenitude at the root.
+  when:
+    construction: labels
+- id: translations
+  by: OpenAI Codex (New R-to-T), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  choice: uses
+  holds:
+  - distinctness-necessary-r
+  - atomlessness
+  - signature-b-r
+  fails:
+  - necessary-axiom-of-infinity-t
+  writeup: finite-entrances-and-returns
+  text: A fresh bit splits any nonzero root scalar. A finite initial segment supports only finitely many
+    scalar values, and the return recovers each fixed observation eventually.
+  when:
+    construction: translations
+meets:
+  individuals: Take a reduced product of the entrance extensions alongside the current extension. At
+    each site give an object a local extension and a permissible root value as its return tag. Evaluate
+    at the root.
+definition: Take a reduced product of the entrance extensions alongside the current extension. At each
+  site give an object a local extension and a permissible root value as its return tag. Evaluate at the
+  root.

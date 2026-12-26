@@ -1,0 +1,37 @@
+id: ordered-tree-exits
+name: Ordered exits with dense marks
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Dense exits and their marks, 24 December 2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Ordering the exits makes arrows comparable by continuation, and the terminal settles every
+  proposition. A mark at an exit can escape any given finite pin, separating 5-necessity from two-hat
+  necessity even with necessary Barcan, .3 and McKinsey.
+definition: Use three dense classes of rationals and the marked exits, evaluated at W.
+sigma_scope: any Σ
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - necessary-barcan-r
+  - necessary-modal-dot-three
+  - necessary-mckinsey
+  - modal-well-ordering-r
+  - necessary-axiom-of-infinity-e
+  fails:
+  - five-implies-two-hat-necessity
+  writeup: ordered-tree-exits
+  text: Compare witnesses along the dense classes of marked exits. The order of the exits permits the
+    necessary Barcan and McKinsey arguments while the marks defeat one of the necessity comparisons
+    at the entrance.

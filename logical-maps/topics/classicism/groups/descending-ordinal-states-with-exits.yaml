@@ -1,0 +1,80 @@
+id: descending-ordinal-states-with-exits
+name: Ordinal descent with cofinite exit sequences
+about: An effective entrance lowers the current ordinal in a broad tree, limiting recovery after a loss.
+definition: Equip each state in the descending ordinal construction with sequences of whole values in
+  specified exit systems. Compare these values cofinitely at each node of a broad tree. Evaluate at the
+  source. {{target}}
+parameters:
+  target:
+    text: The choice of target.
+    generate: true
+    values:
+      finite:
+        label: finite
+        text: Use the two-element idempotent monoid on a singleton individual domain. Reserve separate
+          reset letters for its witnesses. Glue the names at sentence resets.
+      mixed:
+        label: mixed
+        text: Alongside the finite target include additive natural-number time and the paired integer
+          stages, restricting the incoming profiles as in the proof. Glue the names at sentence resets.
+order:
+- ordinal-exits-finite
+arguments:
+- id: case-finite
+  when:
+    target:
+    - finite
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: ordinal-exits
+  holds:
+  - necessary-finite-weak-inextensibility-r
+  - necessary-grz
+  - possibly-witnessed-possibility-r
+- id: shared-construction
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: ordinal-exits
+  holds:
+  - axiom-of-infinity-e
+  - axiom-of-infinity-t
+  - atomlessness
+  - necessity-of-second-order-analysis
+  fails:
+  - necessary-axiom-of-infinity-e
+  - necessary-axiom-of-infinity-t
+  - necessary-atomlessness
+  - necessary-atoms-are-self-atoms-t
+  - necessary-atoms-are-strong-atoms-t
+  - self-atoms-are-atoms-t
+  - self-atoms-are-strong-atoms-t
+  - analytic-necessitism
+  - modal-dot-two
+  - countable-boolean-completeness-t
+  - transversal-r
+  - relational-choice-r
+  - intensional-choice-r
+  text: Terms use the old state products and evaluate the exit coordinates in their own full domains.
+    The exit images are closed under those evaluations. A necessary assertion must hold throughout the
+    appropriate cofinite sets of exits, allowing local finiteness and infinity tests to separate.
+- id: case-mixed
+  when:
+    target:
+    - mixed
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: ordinal-exits
+  holds:
+  - grz
+  - finite-weak-inextensibility-r
+  - witnessed-possibility-r
+  fails:
+  - possibly-witnessed-possibility-r
+  - necessary-grz
+  - necessary-mckinsey
+  - necessary-irrecoverability
+  - necessary-finite-rigidity-r
+  - necessary-five-implies-two-hat-necessity

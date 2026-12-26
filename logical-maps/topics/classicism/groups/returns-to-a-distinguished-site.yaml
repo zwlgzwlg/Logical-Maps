@@ -1,0 +1,118 @@
+id: returns-to-a-distinguished-site
+name: Returns to a distinguished site
+about: At every entrance the return recovers the entire root value. This lets the root prescribe whole
+  outputs to a choice function. With comparison modulo a free filter on the natural numbers a different
+  omission at each index can still prevent any infinite extension from being weakly rigid.
+definition: Evaluate at a root with a single individual. A root relation has any current extension and
+  a family of entrance rows, compared as whole rows modulo a filter. At each stage a relation has its
+  ordinary data and a separate whole root value. Return reads this last value, which ordinary moves
+  preserve. The entrance puts the original root value there, using the designated rows for its ordinary
+  data. {{construction}}
+parameters:
+  construction:
+    text: The construction and its parameters at the designated point.
+    generate: true
+    values:
+      identity:
+        label: identity loops
+        text: One individual at the root enters finite stages of unbounded sizes along a free ultrafilter.
+          Each stage has a return to the root. At each stage allow just the identity loop.
+        requires:
+        - identity
+      cyclic:
+        label: cyclic loops
+        text: One individual at the root enters finite stages of unbounded sizes along a free ultrafilter.
+          Each stage has a return to the root. Allow all tables on the cyclic group of order n at stage
+          n.
+        requires:
+        - identity
+      priority:
+        label: ordinal priorities
+        text: One individual at the root enters finite stages of unbounded sizes along a free ultrafilter.
+          Each stage has a return to the root. Use ordinal priority tables with trivial group at every
+          stage.
+        requires:
+        - identity
+      symmetric:
+        label: symmetric pairs
+        requires:
+        - paired-return
+        text: Use a single index with its principal ultrafilter. The ordinary sites are countably many
+          auxiliary pairs at W with one extra singleton at V. Use all block maps, finitely pinned target-equivariant
+          tables and invariant entrance rows.
+        sigma_scope: Any signature Σ, with all applicable types and relational arities including zero.
+      columns:
+        label: paired cuts
+        requires:
+        - paired-return
+        meets:
+          free-return: The two rows at W and V are taken together modulo a free ultrafilter on the natural
+            numbers.
+        text: Use the paired ordinal cuts of [[paired-cuts-with-hidden-real-coordinates]] at W and V,
+          with no exit, two-valued rows and trivial groups. Compare the two entrance rows together by
+          the same free ultrafilter as for the columns at each tagged cut.
+        sigma_scope: Any signature Σ, with all applicable types and relational arities including zero.
+      cofinite:
+        label: cofinite comparison
+        requires:
+        - paired-return
+        meets:
+          free-return: Compare both target rows together up to eventual equality.
+        sigma_scope: any Σ
+        text: Use the same symmetric pairs and block maps as with one index, but allow a sequence of
+          invariant entrance rows, comparing whole rows modulo the cofinite filter.
+order:
+- trivial-returns
+- nested-returns
+- new-rigid-parts
+- paired-returns
+arguments:
+- id: returned-sections
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  holds:
+  - functional-choice-r
+  - gallin-extensional-comprehension-r
+  writeup: paired-returns
+  text: After choosing whole outputs at the root, use on every stage input the corresponding row of
+    the output prescribed for its return. The return ignores all ordinary symmetries, so these joint
+    sections satisfy even the invariance conditions. Pulling back a current extension along each return
+    gives persistence of both signs.
+- id: omissions-at-entrances
+  requires:
+  - free-return
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  holds:
+  - finite-weak-rigidity-r
+  writeup: paired-returns
+  text: For an infinite weakly persistent field, at each index omit all tuples returning to a selected
+    member. Select later and later members modulo the filter. Each fixed tuple passes necessarily, yet
+    the proposed relation fails inclusion. The same test works for inextensible fields.
+- id: omissions-at-stages
+  when:
+    construction:
+    - priority
+    - columns
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  holds:
+  - necessary-finite-inextensibility-r
+  - necessary-finite-weak-rigidity-r
+  writeup: paired-returns
+  text: These settings also force every weakly inextensible relation at an ordinary site to be finite.
+    A second, lower priority erases the column of the first move while fixing all the omitted tuples.
+    The root bounds therefore hold throughout.
+conditions:
+- id: identity
+  text: Use an ultrafilter on the positive integers to join a singleton root to stages with n individuals,
+    retaining the root value as the return coordinate.
+- id: free-return
+  text: The entrance rows are compared on a numerical index set modulo a proper filter containing every
+    cofinite set.
+- id: paired-return
+  text: The two ordinary stages are W and V with pairs of auxiliary points and an extra singleton at
+    V.

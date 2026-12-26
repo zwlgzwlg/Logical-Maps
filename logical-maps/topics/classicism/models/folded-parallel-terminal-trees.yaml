@@ -1,0 +1,94 @@
+id: folded-parallel-terminal-trees
+name: Binary trees with identifications below the leaves
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Three variants of witnessing in trees, 24 December 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, Sharp signature boundary of the Barcan argument, 24 December
+  2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+- OpenAI via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Folding two arrows into one composite hides a relational witness. Merging two individuals hides
+  an individual witness even when every relational value lifts. Either way, current witnesses can still
+  be installed on separate branches.
+group: trees-for-simultaneous-witnessing
+settings:
+  construction: singleton
+sigma_scope: any Σ
+arguments:
+- id: leaf-tests
+  choice: uses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  text: A last occurrence gives Grz and an identity singleton gives Vanishing Actuality. Copy current
+    witnesses onto disjoint branches. A terminal identification hides a possible witness, using a relational
+    name for parallel exits and an individual name for the single exit.
+  writeup: barcan-r-and-witnessed-possibility-r-imply-possibly-witnessed-possibility-r
+  holds:
+  - necessary-vanishing-actuality
+  - necessary-grz
+  - witnessed-possibility-r
+  fails:
+  - possibly-witnessed-possibility-r
+- id: folded
+  choice: uses
+  writeup: barcan-r-and-witnessed-possibility-r-imply-possibly-witnessed-possibility-r
+  text: Witnesses can be installed on disjoint subtrees. The two terminal arrows are indistinguishable
+    from above, so possible witnesses can be hidden. A singleton at the common composite acquires two
+    occurrences under transport.
+  holds:
+  - necessary-atoms-are-self-atoms-r
+  fails:
+  - atoms-are-strong-atoms-t
+  when:
+    construction:
+    - singleton
+    - naturals
+- id: singleton
+  choice: uses
+  holds:
+  - finitude-r
+  writeup: barcan-r-and-witnessed-possibility-r-imply-possibly-witnessed-possibility-r
+  text: With finite individual domains all types are finite in each factor. The finiteness sentences
+    pass to the limit.
+  when:
+    construction:
+    - singleton
+    - collision
+- id: naturals
+  choice: uses
+  holds:
+  - necessary-axiom-of-infinity-e
+  writeup: barcan-r-and-witnessed-possibility-r-imply-possibly-witnessed-possibility-r
+  text: The two projections let individual names realize all branch assignments simultaneously. All individual
+    domains are infinite.
+  when:
+    construction: naturals
+- id: collision
+  choice: uses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  text: Restriction to a descendant can be reversed by filling unused rows. No two descendant rows are
+    identified with one another, even though the individual map merges two values.
+  writeup: finite-branch-individual-collision
+  holds:
+  - necessary-strong-atomicity-r
+  - necessary-barcan-relational
+  when:
+    construction: collision
+meets:
+  leaf-diagram: The leaf maps to Y, with one common composite to Z for all arrows from Y.
+definition: Use full tables on finite perfect binary trees. Add an arrow from each leaf to a private
+  Y and then one or two arrows to a private terminal Z. All arrows to Z from the same ordinary vertex
+  through that leaf coincide. Choose witnesses on disjoint subtrees, evaluating at the root, and take
+  the ultraproduct over finite requests.

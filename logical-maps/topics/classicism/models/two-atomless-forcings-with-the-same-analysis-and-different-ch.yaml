@@ -1,0 +1,88 @@
+id: two-atomless-forcings-with-the-same-analysis-and-different-ch
+name: Two Boolean coordinates with different CH
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two atomless forcings with the same analysis and
+  different CH, 25 December 2026.
+- OpenAI Codex (New R-to-T), prompted by Daniel Kodsi, Reusing the analysis models, 25 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+- Codex via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: >-
+  One forcing adds many Cohen reals. Pairing it with a subsequent
+  collapse keeps analysis fixed while CH changes. A countably closed
+  alternative changes analysis too. Replacing that alternative by
+  isolated points gives finite Boolean intervals and a point at which
+  arbitrary functions can be selected.
+group: boolean-valued-extension-tables
+meets:
+  full-product: Both factors use the same ground domains with all functions available before the elementary restriction.
+settings:
+  construction:
+    text: >-
+      Put κ = 2^{ℵ₁}, P = Add(ω,κ), and let Q in the P-extension be the countably closed collapse
+      of κ onto ω₁ by countable partial functions. Use the full ground Boolean-valued type hierarchy with
+      D_e = κ and D_t = RO(P) × RO(P*Q). Take a countable elementary restriction of its typed evaluation
+      algebra and the site of ultrafilters realizing all its quantified joins and meets, with universal
+      accessibility and identity transports.
+sigma_scope: All admissible types and all instances of the indicated schemas. The CH disagreement occurs
+  at every carrier type. The pure interpretation admits expansions by arbitrary signature constants
+  assigned retained typed denotations.
+arguments:
+- id: labels
+  choice: uses
+  holds: [necessary-distinctness-necessary-r]
+  fails: [non-contingency-of-ch]
+  writeup: two-atomless-forcings-with-the-same-analysis-and-different-ch
+  text: >-
+    Identity is crisp throughout. Membership values of names on the
+    ground labels supply every relation needed in the two interpretations
+    of CH. Both coordinates admit real structures, at least at $t$.
+- id: atomless-factors
+  when: {construction: [own, changing]}
+  choice: uses
+  holds: [necessary-atomlessness, necessary-potential-infinity-e]
+  writeup: two-atomless-forcings-with-the-same-analysis-and-different-ch
+  text: >-
+    Both completions are atomless. The infinite individual domain
+    supplies a set of each finite size with Boolean value one.
+- id: construction
+  when: {construction: own}
+  choice: uses
+  holds: [necessity-of-analysis]
+  writeup: two-atomless-forcings-with-the-same-analysis-and-different-ch
+  text: >-
+    The common Cohen step decides analytical sentences by homogeneity.
+    The collapse in that extension leaves its reals unchanged.
+- id: changing-analysis
+  choice: uses
+  by: OpenAI Codex (New R-to-T), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  writeup: two-atomless-forcings-with-the-same-analysis-and-different-ch
+  when: {construction: [changing, isolated]}
+  fails: [necessity-of-analysis]
+  text: >-
+    Only the Cohen coordinate adds a real. The same structures as for
+    CH disagree on whether every real is constructible.
+- id: isolated-points
+  choice: uses
+  by: OpenAI Codex, prompted by Daniel Kodsi, applying elementary restriction to the isolated coordinates of OpenAI Codex (New R-to-T), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  writeup: two-atomless-forcings-with-the-same-analysis-and-different-ch
+  when: {construction: isolated}
+  holds: [functional-choice-r, forcing-possibilism]
+  text: >-
+    Before restriction, a principal atom admits every actual choice
+    function. With one individual the ordinal benchmark is finite,
+    so finite intervals suffice. Keeping this atom in the elementary
+    restriction preserves both conclusions.

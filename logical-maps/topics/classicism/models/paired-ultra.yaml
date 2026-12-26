@@ -1,0 +1,36 @@
+id: paired-ultra
+name: Paired observations over an ultrafilter retraction
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Paired observations over an ultrafilter retraction, 24 December
+  2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Joint finite observations let weakly rigid subrelations lift while preserving the common return.
+  The ultrafilter permits a varying omission at the retract, so necessary Weakly Rigid Power coexists
+  with failure of necessary Inextensible Comprehension.
+group: paired-observations-at-a-limit
+meets:
+  common-return: All internal diagrams over the paired and joint observations project to the same diagonal return.
+settings: {construction: internal}
+sigma_scope: any Σ
+arguments:
+- id: return
+  choice: uses
+  fails: [necessary-inextensible-comprehension-r, necessary-two-hat-implies-nd-necessity]
+  writeup: paired-ultra
+  text: >-
+    An internal forecast containing images of infinitely many different
+    returned tuples also contains a fresh one, allowing an omission.
+    At the retract the current-only truth is two-hat necessary, but each
+    true guard is possible at the entrance, where this truth fails.

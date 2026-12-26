@@ -4,7 +4,7 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: §3.5, pp. 58–61
-  note: Full action models; the factors are full action models on small categories.
+  note: Full action models and their variants with restricted entrances to terminal groups.
 
 # GPT-6 Astra's ultraproducts (prompted by Daniel Kodsi, research note of 23 October 2026): an
 # ultraproduct over a nonprincipal ultrafilter of full S5 models with n individuals, n = 1, 2, ..., a
@@ -24,8 +24,9 @@ references:
 # `factors`. iterated-ultrafilter-fronts was examined and left out: its local sorts are ultrapowers of an
 # infinite set along well-founded trees of ultrafilters, not internal to an ultraproduct of models.
 about: >-
-  These models are built by transfer from simple full models. Take a family of [[full-action-models|full
-  action models]] $M_i$, usually finite, regard each as a many-sorted first-order structure, and form the
+  The starting points are [[full-action-models|full action models]], usually finite. In the
+  witness trees one may also attach terminal groups, limiting what can be transported to them.
+  Regard each resulting factor $M_i$ as a many-sorted first-order structure and form the
   ultraproduct over an ultrafilter $U$ on the index set. By Łoś's theorem a sentence of the object language,
   and each condition a model of C must meet, holds in the ultraproduct just when it holds in $U$-many
   factors. The result is a Henkin model of C that is not full: its domains are the *internal* entities,
@@ -36,11 +37,12 @@ about: >-
 
   The members vary the factors (full S5 models of growing size, finite binary trees, cyclic groups, a split
   retraction) and the way the model is assembled: the ultraproduct itself, a root with an
-  [[roots-and-entrances|entrance]] into it, or a chain of [[core-and-stages|stages]] built inside elementary
-  extensions of the set-theoretic universe. The first members are GPT-6 Astra's ultraproducts of finite full
+  [[roots-and-entrances|entrance]] into it, or, in the related [[increasing-hyperfinite-stages]], a
+  chain of [[core-and-stages|stages]] built inside elementary extensions of the set-theoretic universe.
+  The first members are GPT-6 Astra's ultraproducts of finite full
   S5 models ([[ultraproduct-finite-full-s5]]).
 definition: >-
-  {{factors}} Regard each factor as a many-sorted first-order structure, with sorts for the arrows and for
+  {{factors}} {{exits}}, with sorts for the arrows and for
   each type, composition, transport, application, the logical constants, the constants of Σ, and a predicate
   on the sort of $t$ for truth at the evaluation point. By Łoś's theorem a first-order sentence holds in the
   ultraproduct of the factors over $U$ iff it holds in $U$-many factors. The conditions on a model of C
@@ -72,6 +74,33 @@ parameters:
           object. $U$ is a nonprincipal ultrafilter on the positive integers.
         label: countably many worlds
         brief: full S5 models with countably many worlds and n individuals
+  exits:
+    text: Optional group exits from the leaves before taking the ultraproduct.
+    generate: true
+    default: bare
+    values:
+      bare:
+        label: no additional exits
+        text: Regard each factor as a many-sorted first-order structure
+      periodic:
+        label: periodic exits
+        requires: [finite-witness-tree]
+        text: >-
+          Give each leaf a copy of the periodic integer
+          action of [[witness-tree-with-collapsed-periodic-leaves]]. Use entrances labelled by
+          $\mathbb Z/k\mathbb Z$, where $k$ is a common period of the chosen terminal witness
+          tuples for the finite list. An ancestor carries a terminal table fixed by
+          $k\mathbb Z$. Regard each enlarged factor as a many-sorted first-order structure
+      hyperfinite:
+        label: hyperfinite and finite cyclic exits
+        requires: [finite-witness-tree]
+        text: >-
+          Give each leaf the ultraproduct of finite cyclic actions from
+          [[absorbing-entrance-hyperfinite-group]] with a single entrance, requiring an
+          invariant terminal value. For each listed matrix realized there, also attach a
+          finite cyclic factor realizing it. Label these latter entrances by the whole
+          finite group at that site, allowing arbitrary terminal values. Regard each enlarged
+          factor as a many-sorted first-order structure
   assembly:
     text: How the model is built from the ultraproduct, and where it is evaluated.
     values:
@@ -92,6 +121,13 @@ parameters:
         meets:
           sigma-top: This is the interpretation.
 
+conditions:
+- id: finite-witness-tree
+  text: >-
+    The factors have a finite perfect binary tree of ordinary sites with singleton
+    individuals. A finite list of signature requests is fixed before choosing tree
+    height and interpreting the names on disjoint subtrees.
+
 # Ordered 2 December 2026: Astra's finite-world ultraproduct first, then the countable-world variant; then
 # the Codex models of 26–27 November: the binary trees, the retracts (whose transfer follows the trees), the
 # absorbing entrance, and the stages built from it.
@@ -101,7 +137,6 @@ order:
 - ultraproduct-finite-binary-trees
 - hyperfinite-retracts-of-infinite-sites
 - absorbing-entrance-hyperfinite-group
-- increasing-hyperfinite-stages
 
 arguments:
 

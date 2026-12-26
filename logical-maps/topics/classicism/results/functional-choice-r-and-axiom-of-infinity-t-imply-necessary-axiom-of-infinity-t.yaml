@@ -1,0 +1,22 @@
+id: functional-choice-r-and-axiom-of-infinity-t-imply-necessary-axiom-of-infinity-t
+premises:
+- functional-choice-r
+- axiom-of-infinity-t
+conclusion: necessary-axiom-of-infinity-t
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex (New R-to-T), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (New R-to-T), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-26'
+sources:
+- OpenAI Codex (New R-to-T), prompted by Daniel Kodsi, When infinity of propositions persists, 26
+  December 2026.
+source_names:
+- New R-to-T via Kodsi, 26 Dec
+references: []
+proof: Represent a shift along a list of distinct propositions by an operation. Having a finite invariant
+  set containing the first proposition persists, since a finite set of whole objects has a finite
+  haecceity presentation throughout. Here no such set exists, so ND keeps that failure possible everywhere.
+  Hence the proposition sort is nowhere finite.

@@ -1,0 +1,40 @@
+id: the-anterior-site-of-the-shifting-markers
+name: The anterior site of the shifting markers
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Shifting markers, labelled entrances and split entrances,
+  25 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: The unique entrance hides all shifts of the marker sequence from root propositions. A shift
+  followed by a return defeats necessary Inextensible Comprehension even with necessary Boolean Completeness
+  and Actuality.
+group: entrances-with-moving-markers
+settings:
+  construction:
+    text: A singleton anterior site with a unique entrance into a site of ordinary individuals and
+      a countable sequence of markers. Upper injections act on the marker sequence by deleting a finite
+      prefix and shifting the remaining tail. Pins contain all markers and finitely many ordinary individuals.
+sigma_scope: Every purely relational signature Σ, also allowing individual constants.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - necessary-boolean-completeness-r
+  - grz
+  - necessary-actuality
+  fails:
+  - necessary-inextensible-comprehension-r
+  writeup: the-anterior-site-of-the-shifting-markers
+  text: The unique entrance conceals the upper shifts propositionally, while a shift and a return refute
+    necessary inextensible comprehension despite necessary Boolean completeness and necessary actuality.

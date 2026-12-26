@@ -1,0 +1,28 @@
+id: strong-actuality-and-b-imply-necessary-dot-two
+premises:
+- strong-actuality
+- modal-b
+conclusion: necessary-modal-dot-two
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, a recurrent deciding proposition, 24 December 2026.
+source_names:
+- Codex via Kodsi, 24 Dec
+references: []
+proof: >-
+  Take a true $a$ with $\Box\forall p\,((a\le p)\lor(a\le\neg p))$.
+  B at $a$ gives $\Box\Diamond a$ and thus $\Box\Box\Diamond a$.
+  Inside the box, consider any $p$ there. From $a\le p$ and $\Box\Diamond a$ we get
+  $\Box\Diamond p$. From $a\le\neg p$ we similarly get $\Box\Diamond\neg p$,
+  which excludes $\Diamond\Box p$. Thus necessarily every $p$ satisfies .2.
+  The quantifier is introduced inside the box, so the proof needs no Barcan principle.
+notes: >-
+  Applies to Gallin Extensional Comprehension via [[gallin-comprehension-implies-strong-actuality]]
+  and [[gallin-comprehension-implies-nd]], since ND at type $t$ gives 5 and hence B.

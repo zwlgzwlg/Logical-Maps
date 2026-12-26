@@ -1,0 +1,14 @@
+id: split-cycles
+name: Split cycles with finite support at the middle site
+about: A three-stage cycle allows unrestricted current extensions at the root, a finite
+  support condition at the middle site, and unrestricted extensions at the last site.
+  The return reads a root coordinate. An entrance followed by a full return recovers the
+  starting object, diagonally in the case of an ultrapower.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The action at the middle site and the transport around the cycle.
+order:
+- support-cycle
+- binary-string-returns
+arguments: []

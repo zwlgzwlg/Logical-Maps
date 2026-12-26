@@ -1,0 +1,40 @@
+id: profile-towers-with-a-continuum-collapse-entrance
+name: Profile towers with a continuum-collapse entrance
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Finiteness, atomlessness and the contingency of
+  CH, 25 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Forgetting a different tuple at each level keeps every weakly rigid extension finite. Return
+  coordinates preserve Gallin Extensional Comprehension at the base while a forcing entrance changes
+  the truth of CH.
+group: forcing-and-the-theory-of-analysis
+settings:
+  construction:
+    text: >-
+      The ground base of the two-mode profile tower with cofinally branching tree germs, prefix
+      returns, and a countably closed forcing entrance at the base.
+sigma_scope: Distinctness and Gallin comprehension at the designated base at every type; finite weak
+  rigidity necessarily at every relational signature; CH disagreement at σ=t.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - gallin-extensional-comprehension-r
+  - necessary-finite-weak-rigidity-r
+  fails:
+  - non-contingency-of-ch
+  writeup: finite-rigidity-excludes-a-necessary-real-structure
+  text: Moving omissions at every level bound weakly rigid extensions by internal finiteness, while
+    the retained base tags give both necessary distinctness of base entities and Gallin coextensions.

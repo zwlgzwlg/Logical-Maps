@@ -113,61 +113,175 @@ principle_categories:
   name: Background consequences
 default_tab: lattice
 abbreviate_results: false
-# The top-level list of models (groups and models in no group). Set 1 December 2026 (Claude Opus 5.5,
-# prompted by Cian Dorr): first what was on the map before Daniel Kodsi's pull request #31, then what
-# it added; within each, roughly simple before complex and earlier before later, a model in no group
-# next to its nearest relatives.
+# Groups are ordered by construction, starting with unrestricted actions.
 model_order:
-# Before pull request #31, roughly in historical order (Cian Dorr, 3 December 2026): Henkin and full
-# models, then models with restricted domains and roots, forcing, the ultralimit fork, modalized
-# domains and ultraproducts.
+# Full tables and their arrows.
 - henkin
 - full-action-models
-- glued-free-monoid
+- rectangular-bands
+- entrances-to-bicyclic-actions
+- symmetric-maps-between-two-bases
+- graded-loops
+# Restricted tables and symmetries.
 - finite-support-one-object
-- coalesced-sums
 - symmetry-constrained-full
+- actions-on-coordinates-with-pins
+- transformation-levels
 - symmetric-ideally-full
 - externally-supported-action-models
-- full-boolean-valued
-- stitched-forcing
-- ultralimit-fork
-- modalized-atomless-cloud
-- ultraproducts-and-hyperfinite-models
-# Added by pull request #31 (26-27 November 2026).
-# Free words and pinned coefficients.
-- pair-shift-with-an-ultrafilter-character
+- supported-tables-on-a-single-cluster
+- partial-maps-with-restricted-support
+- extensions-of-finite-defect-stages
+- maps-allowing-finite-exceptions
+- entrance-profiles-and-stabilizers
+- terminal-domains-with-symmetry-restrictions
+- embeddings-with-distinguished-points
+- sections-controlled-by-pins
+- surjective-column-actions-with-spare-isomorphic-preimages
+- injections-between-paired-blocks
+# Projections and exits.
+- coalesced-sums
+- old-and-new-individuals-with-a-terminal
+- shrinking-exits
+- entrances-with-fresh-parameters
+- expansions-of-pure-reducts
+- naming-at-exits-and-in-pure-reducts
+- supported-witness-cones-with-an-absorbing-exit
+- paired-sites-at-a-boundary-of-pure-theories
+- coalescing-continuations
+- doubled-passages
+- word-actions-with-terminal-fans
+# Words and witnessing.
+- glued-free-monoid
 - pinned-coefficients-with-free-words
-- homogeneous-forcing-with-free-words
-- roots-over-internal-hierarchies
-# Partial injections and split returns.
+- invariance-conditions-on-words
+- settling-words
+- entrances-into-periodic-actions
+- pair-shift-with-an-ultrafilter-character
+- trees-for-simultaneous-witnessing
+- ordered-tree-exits
+- freely-branching-returns
+- the-repeating-tree-model-with-an-atomic-terminal-object
+- a-witnessed-strongly-atomic-cover-with-rigid-represented-powers
+- an-atomless-witnessed-tower-with-vicinity
+# Returns and partial maps.
+- forks-and-split-returns
+- returns-on-three-point-stars
+- retractions-with-varying-entrance-data
+- split-cycles
+- suffix-observations-and-returns
+- returns-to-a-distinguished-site
 - partial-embeddings-of-infinite-classes
 - partial-class-isomorphisms-with-maximalist-exits
+- partial-block-isomorphisms-with-returns
 - atomic-partial-injection-and-multiset-returns
-# Integer stages.
+- returns-from-paired-sites
+- reversible-markers
+- erasable-clone-supports
+- forests-returning-to-a-root
+- partitions-in-return-systems
+# Markers, blocks and moving individuals.
 - integer-stages
 - periodic-integer-entrances
-- sequence-covers
-# Isolated roots, paired sites and separate exits.
 - paired-sites-with-absorbing-exits
-# Retractions and entrances over ideals and ultrafilters.
+- shifts-with-changing-individuals
+- switched-pairs-on-a-reverse-sequence
+- paired-sites-with-a-common-endpoint
+- absorbing-maps-and-changes-of-orbit
+- block-maps-and-their-images
+- entrances-with-moving-markers
+- marked-shifts-on-tails
+- pair-images-and-labels
+- reserve-markers
+- erasures-and-surviving-classes
+- shrinking-colours-on-pair-labels
+- cuts-and-initial-segments
+- cuts-on-indexed-pairs
+- delayed-labels-on-ordered-thresholds
+- filtered-copies-of-paired-prefix-cuts
+- shifted-pairs
+# Limits and Cantor space.
+- sequence-covers
+- converging-words-and-entrances
+- fans-with-a-limiting-observation
+- entrances-indexed-by-nonisolated-points
+- observations-of-a-settling-component
+- recurrent-finite-coordinate-entrances
+- returning-fans-over-cantor-space
+- cantor-entrances-and-symmetries
+- cantor-clusters-with-finite-exits
+- finite-diagrams-with-cantor-entrances
+- two-and-four-dense-colours
+- syntactic-vectors-on-cantor-space
+- diagonal-tails-with-maximalist-exits
+- stone-terminal-roots
+- stone-retract
+- stone-components-and-terminal-families
+# Time and ordinal order.
+- entrances-to-shifted-ordinal-cuts
+- grades-with-a-hidden-endpoint
+- clocks-with-a-minimum-action
+- graded-actions-and-delays
+- shifts-over-limits
+- stage-translations-at-an-entrance
+- truncation-and-agreement-at-the-limit
+- descending-ordinal-states-with-exits
+- exits-in-ordinal-descent
+- ordinal-switches
+# Priority actions.
+- well-ordered-priorities
+- priority-profiles-with-auxiliary-components
+- ordered-priorities-with-extra-data
+- ordinal-priorities-and-target-projections
+- ordinal-cuts-with-a-separate-filter
+- priorities-with-paired-or-tagged-coordinates
+- settlement-by-returns
+- tagged-terminal
+# Filters and quotients.
+- ultralimit-fork
 - reduced-power-retractions
 - reduced-power-stack
-- priority-profiles
 - sequence-cover-reduced-retraction
 - principal-entrances
-- iterated-ultrafilter-fronts
 - witnessed-diagonal-ultrapowers
-- diagonal-tails-with-maximalist-exits
-# Stone terminals.
-- stone-terminal-roots
-# Generic classes and contingent arithmetic.
+- a-stationary-floor-under-reduced-power-layers
+- ultrapower-entrances-and-limit-stages
+- well-founded-ultrafilter-fronts
+- filters-on-columns-and-return-trees
+- renewable-pins
+- shifts-with-observations-at-later-stages
+- forecasts-above-a-floor
+- paired-observations-at-a-limit
+- forecasts-and-stacks-with-returns
+# Arithmetic and elementary extensions.
+- ultraproducts-and-hyperfinite-models
+- finite-individuals-at-a-limit
+- constant-projections-to-arithmetic-components
+- elementary-growth-stages
+- growth-with-returns
+- invariant-tags-over-elementary-returns
+- opposite-continuum-verdicts-in-recurrent-arithmetic
+- arithmetic-comparisons-through-exits
+- recurrent-arithmetic-and-returns
+# Boolean values, forcing and universes.
+- full-boolean-valued
+- stitched-forcing
+- modalized-atomless-cloud
+- boolean-valued-extension-tables
+- free-identities-and-isolated-boolean-intervals
+- homogeneous-forcing-with-free-words
 - generic-labelled-classes
-- recurrent-worlds-with-disagreeing-arithmetic
+- entrances-through-forcing-extensions
+- generic-classes-with-additional-exits
+- symmetric-cohen-diagrams
+- roots-over-internal-hierarchies
+- small-complete-algebras-with-exits
+- forcing-and-the-theory-of-analysis
+- small-algebras-and-internal-universes
+- joining-an-ordinal-action-to-an-internal-model
 # Realizability.
 - realizability-two-stack-bottoms
-# Expansions and reinterpretations of other models.
-- expansions-of-pure-reducts
+- extensions-of-the-two-stack-construction
 background_presets:
 - id: c5
   name: C5

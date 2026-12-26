@@ -1,0 +1,82 @@
+id: terminal-finite-limit
+name: Unbounded finite individual domains by compactness
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Finite bounds by compactness and a shrink after infinity,
+  24 December 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, Finite retractions, a rectangular band, and an unbounded family,
+  24 December 2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+- OpenAI via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Compactness gives the Infinity Schema for individuals without Potential Infinity, alongside
+  Extensionality, Logical Necessity or necessary atomlessness. A two-site variant keeps the number of
+  propositions bounded while letting the individual bounds grow.
+group: finite-individuals-at-a-limit
+settings:
+  factors: terminal
+sigma_scope: any Σ
+arguments:
+- id: finite-bound
+  when:
+    factors:
+    - terminal
+    - free
+    - priorities
+  choice: uses
+  holds:
+  - infinity-e
+  fails:
+  - potential-infinity-e
+  writeup: finite-and-shrinking-limits
+  text: In each factor the numeral one greater than the bound counts no possible extension of individuals.
+    Thus the same denial of Potential Infinity persists while each standard finite lower bound can be
+    imposed at the source.
+- id: terminal
+  choice: uses
+  holds:
+  - extensionality-r
+  writeup: finite-and-shrinking-limits
+  text: A single point with relations interpreted as extensions gives Extensionality.
+  when:
+    factors: terminal
+- id: chain
+  choice: uses
+  holds:
+  - finitude-r
+  - infinity-e
+  fails:
+  - infinity-t
+  - pure-b-r
+  writeup: finite-actions-with-retractions
+  text: Each factor satisfies Finitude. There are four propositions at the source but two at its successor.
+    This separates the pure theories and supplies a fixed finite upper bound at $t$.
+  when:
+    factors: chain
+- id: free
+  choice: uses
+  holds:
+  - logical-necessity-r
+  writeup: finite-and-shrinking-limits
+  text: Distinct first letters install the finitely many counterassignments needed for Logical Necessity.
+  when:
+    factors: free
+- id: priorities
+  choice: uses
+  holds:
+  - necessary-atomlessness
+  writeup: finite-and-shrinking-limits
+  text: Splitting a cofinite row needs no increase in the number of individuals and gives necessary
+    Atomlessness.
+  when:
+    factors: priorities

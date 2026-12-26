@@ -1,0 +1,29 @@
+id: necessary-axiom-of-infinity-t-and-necessary-finite-weak-inextensibility-imply-necessary-self-atoms-are-strong-atoms
+premises:
+- necessary-axiom-of-infinity-t
+- necessary-finite-weak-inextensibility-r
+conclusion: necessary-self-atoms-are-strong-atoms-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, exclusion of self-atoms by a true-atom test at type t, 24 December 2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+references: []
+proof: >-
+  A true propositional atom $p$ makes $F=\lambda u^t.p$ weakly inextensible.
+  Indeed a qualifying test $Z$ holds of every proposition now by T. The atom $p$
+  entails the whole true proposition $\forall u\,Zu$, so $F\le Z$.
+  Finite Weak Inextensibility would make $F$ finite, and hence its current coextension
+  $\lambda u^t.\top$ finite by [[finite-relations]], contrary to the Axiom of Infinity at $t$.
+  Since both premises are boxed, no true atom is possible. Any self-atom is possibly
+  instantiated by [[intensionality-r]], and there its instance proposition would be a true
+  atom by [[atom-instance-proposition]]. By 4 this rules out self-atoms at every accessible
+  point and proves the necessary implication.
+notes: ''

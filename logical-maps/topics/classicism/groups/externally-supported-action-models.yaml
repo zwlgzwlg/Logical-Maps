@@ -262,6 +262,18 @@ arguments:
   lean:
   - holds: necessary-rigid-power-r
     ref: Classicism.Map.Arguments.externally_supported_action_models.rigid_power.necessary_rigid_power_r
+- id: weak-subrelations-at-words
+  when:
+    frame: free-words
+  holds:
+  - necessary-weakly-rigid-power-r
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: free
+  writeup: free-words-supported-pair-flips
+  text: The direct image and supported inverse image arguments for rigid subrelations also work for
+    weakly rigid ones. At each word uniqueness identifies each such subrelation with the exact profile
+    of its extension.
 - id: suffix-lift-barcan
   when: {frame: free-words}
   holds: [necessary-barcan-r]

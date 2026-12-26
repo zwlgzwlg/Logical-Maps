@@ -1,0 +1,64 @@
+id: block-maps-and-their-images
+name: Block maps and their images
+about: Partition the points on which the arrows act into blocks. Restrictions on the images of blocks
+  determine which prescriptions for an arrow can be extended.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The construction and its parameters at the designated point.
+    generate: true
+    values:
+      uniform:
+        label: uniform blocks
+        text: Evaluate at the object with only infinite ordinary blocks.
+        requires:
+        - uniform
+      mixed:
+        label: mixed blocks
+        text: Evaluate at the object with ordinary blocks of every positive finite size as well.
+        requires:
+        - uniform
+      chain:
+        label: with exits
+        text: Use countably pinned equivariant tables and exits to a chain. Evaluate at W.
+        requires:
+        - overlap
+        sigma_scope: any Σ
+      ranks:
+        label: finite approximations
+        text: Use non-equivariant tables without exits. At each finite rank require countable image
+          and at sufficiently high ranks require agreement with the limiting rows. Evaluate at W.
+        requires:
+        - overlap
+        sigma_scope: any Σ
+      dense:
+        label: dense surjections
+        text: At one site use full and restricted maps between blocks with distinguished pairs. A factor
+          of finite-to-one maps separates the assignments of names.
+        requires:
+        - collapse
+        sigma_scope: any Σ
+      split:
+        label: split return
+        text: At the root use a split entrance to a single block where positive arrows map the individuals
+          into a distinguished pair. Take a product with the group of binary sequences.
+        requires:
+        - collapse
+        sigma_scope: any Σ
+order:
+- dense-block-surjections
+- countably-supported-block-surjections
+- uniform-infinite-blocks-with-finite-bottlenecks
+- overlapping-block-maps
+arguments: []
+conditions:
+- id: uniform
+  text: Both countable objects have a distinguished singleton and infinitely many infinite blocks. The
+    mixed object also has infinitely many blocks of every finite positive size. Use all block-preserving
+    maps fixing the distinguished point, finitely pinned target-equivariant profiles, and names denoting
+    the distinguished point or empty relations.
+- id: overlap
+  text: Blocks can have overlapping images and every prescribed injection of finitely or countably many
+    pairs into pairs can be undone there.
+- id: collapse
+  text: An arrow sends a block into a prescribed pair and a further arrow collapses that pair.

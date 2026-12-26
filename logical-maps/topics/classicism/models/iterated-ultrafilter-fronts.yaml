@@ -24,15 +24,9 @@ references:
 - paper: bacon-2020
   role: background
   locator: Appendix A.3
-definition: >-
-  Objects are well-founded trees with deterministic labelled edges and countably branching
-  ultrafilter nodes. Arrows substitute arbitrary such trees at their leaves. At the trivial
-  tree local individuals form an infinite set, and raw relational profiles have arbitrary
-  extensions on finite paths. Identify two profiles when their extensions agree on almost all leaves
-  of every tree under its iterated ultrafilter. At each tree take the corresponding
-  ultrapower of the local sorts. Refinements transport relations by sections at leaf paths.
-  The designated point is the trivial tree with signature witnesses glued at deterministic
-  letters; arbitrary set-sized signatures are permitted.
+group: well-founded-ultrafilter-fronts
+settings:
+  paths: labelled
 purpose: >-
   Built to show that Logical Necessity does not imply Arithmetic Necessitism: for each admissible
   set-sized signature, $\Box I^*_e$ holds while the property of natural numbers is not weakly
@@ -49,16 +43,15 @@ arguments:
     pure theory. Glue realizing assignments below different deterministic first letters,
     whose individual actions realize the chosen assignments of individual names too.
 - id: arithmetic
-  fails: [arithmetic-necessitism]
   holds: [necessary-axiom-of-infinity-e, necessary-axiom-of-infinity-t]
   choice: uses
   writeup: iterated-ultrafilter-fronts
   text: >-
-    The root admits the standard numerals as an inductive actual extension, and both individual
-    and proposition domains are infinite. Hence $\Box I^*_e$. A root tester excludes the
-    $i$th numeral only at the one-edge branching path $i$. Every fixed numeral necessarily
-    satisfies it, while the ultrapower number $[i\mapsto i]$ fails it at the one-step front.
-    Thus $\mathbb N_e$ fails weak inextensibility.
+    At the root both counting domains are infinite. At $t$ the propositions
+    marking distinct deterministic letters are pairwise disjoint and nonzero.
+    At each sort the ordinary Frege numerals therefore count all finite
+    sizes distinctly. The front calculation transfers both infinity
+    assertions to every object.
 - id: relational-barcan
   holds: [necessary-barcan-relational]
   fails: [barcan-r]

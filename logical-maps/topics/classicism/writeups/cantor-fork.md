@@ -1,0 +1,19 @@
+# A split finite exit
+
+Keep the upper homogeneous Cantor model in [Cantor priorities](homogeneous-cantor-priorities.html). Append an independent coordinate for each relation. It is a locally constant map on a dense open part of one further Cantor space into the discrete set of whole lower values at D. Identify maps agreeing on a dense open set. This coordinate is fixed under upper shifts and group action. All upper argument domains include these coordinates. Individuals project unchanged.
+
+Below use full tables on the following finite category. D has three nonidentity arrows, one each to E, F and G. The first two targets are terminal sinks with identity loops only. At G allow one more loop z with z²=z, absorbing the entrance D→G by postcomposition. Use natural number individuals throughout. A lower relational object is any assignment of an extension to each outgoing arrow on all tuples at its target. Transport uses precomposition. Set constants to zero or top.
+
+The term argument in [constant projections](arithmetic-constant-projections.html) uses the full lower term on each common constant patch of the parameters, now with arbitrary lower values. In particular, in each abstract the bound arguments range over the full local domain at each lower arrow, including tuples not arising from projection. Precomposition commutes with all these operations. On upper shifts the unchanged projections also commute, and the upper term calculation and support bounds are as in Cantor priorities. Literal equality on the extra coordinate means equality on a dense open set as lower entities. Hence upper necessity tests, in addition to the upper rows, necessity below on a dense open set. The full-table argument at the lower sites and supported current singletons above give C.
+
+At D the scalar order is the powerset of its four arrows. Thus the new scalar coordinate is four independent regular open sets. Any four representatives can be combined on a common dense open set. Coordinatewise joins here and supported joins above give Boolean Completeness at t, also true at every lower site by finiteness. Nonzero upper scalars split on a Cantor patch, including ones occupied just on exit. Each upper shift still has the same domains, so the two-priority omission argument with the tester top below gives local Finite Weak Inextensibility. Infinity at e holds throughout by the numerical iteration argument for the upper site and fullness below.
+
+Every truth is ND-necessary. Above take the tail guard after stabilization, with zero exit. Any shift at a priority below the guard permanently loses the guard. Below take the identity-only guard, which cannot be regained after any nonidentity arrow. McKinsey holds throughout. Every lower scalar has some continuation settling it one way or the other, using z at G. An upper scalar with a lower value on a nonempty constant patch therefore has such a settlement accessible through that patch.
+
+At E both Potential Infinity and the Axiom of Infinity at t fail by finiteness and lack of further changes. At D the singleton of the G arrow is an atom becoming top at G, hence neither self nor strong. The union of the E and F arrows is a self-atom without being an atom. These failures refute the corresponding necessary implications already for propositions. D also witnesses failure of necessary atomlessness, while the upper point witnesses failure of necessary atomicity.
+
+### Cantor priorities with a split finite exit
+
+Above, the relation splitting argument works at every relational type, so both implications on atoms hold vacuously. Infinitely many priority indicators witness infinity at t as in Cantor priorities. The scalar with no upper occupancy projecting constantly to the union of the E and F arrows is itself a self-atom. Its only true occurrences are terminal. Its two exit pieces are nonzero and disjoint.
+
+OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026.

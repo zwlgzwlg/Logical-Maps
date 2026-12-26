@@ -1,0 +1,60 @@
+id: cantor-clusters-with-finite-exits
+name: Cantor clusters with finite exits
+about: A Cantor cluster sees a family of finite diagrams. Permutations preserving finite clopen partitions
+  control which rows can be combined.
+definition: '{{exit}}'
+parameters:
+  exit:
+    text: The last finite diagram.
+    generate: true
+    values:
+      merger:
+        label: merger
+        text: Place a Cantor family of finite diagrams above a Cantor cluster. Use finite clopen partitions
+          to support extensions and diagram assignments. Evaluate at any cluster point. Each diagram
+          has two arrows with the same composite after an initial arrow, and uses full tables.
+      switch:
+        label: switch
+        text: Place a Cantor family of finite diagrams above a Cantor cluster. Use finite clopen partitions
+          to support extensions and diagram assignments. Evaluate at any cluster point. Each finite diagram
+          has one arrow whose terminal extensions must respect a swap of two individuals.
+order:
+- cantor-cluster-with-mergers
+arguments:
+- id: case-merger
+  choice: uses
+  holds:
+  - atomlessness
+  - necessary-countable-boolean-completeness-r
+  - necessary-vicinity
+  - necessary-atoms-are-self-atoms-r
+  fails:
+  - necessary-potential-infinity-t
+  - necessary-atoms-are-strong-atoms-t
+  writeup: cantor-cluster-with-finite-exits
+  text: The cluster is atomless. Countable families have a common support by homogeneity in each partition
+    cell. Finite diagrams witness failure of necessary Potential Infinity and separate necessary selfhood
+    from necessary strength.
+  when:
+    exit: merger
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+- id: case-switch
+  choice: uses
+  holds:
+  - atomlessness
+  - necessary-countable-boolean-completeness-r
+  - necessary-vicinity
+  - necessary-barcan-t
+  - necessary-atoms-are-strong-atoms-t
+  fails:
+  - necessary-potential-infinity-t
+  - necessary-atoms-are-self-atoms-r
+  writeup: cantor-cluster-with-finite-exits
+  text: Partition symmetry ensures atomlessness at the cluster and countable joins throughout. Proposition
+    transports are onto and scalar atoms stay atoms or become bottom. A higher atom splits at a finite
+    terminal site.
+  when:
+    exit: switch
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'

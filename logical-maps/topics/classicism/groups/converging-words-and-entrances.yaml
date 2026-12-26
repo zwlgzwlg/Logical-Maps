@@ -1,0 +1,13 @@
+id: converging-words-and-entrances
+name: Converging words and entrances
+about: The whole value at a limit arrow is constrained by the values at earlier arrows. Composition determines
+  which isolated rows give strong atoms.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+order:
+- advances-and-labelled-jumps
+- two-terminal-actions-with-a-common-entrance-limit
+- convergent-entrances-enforcing-local-rigidity
+arguments: []

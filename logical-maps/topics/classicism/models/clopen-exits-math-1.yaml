@@ -1,0 +1,67 @@
+id: clopen-exits-math-1
+name: Clopen exits into two mathematical universes
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex and OpenAI API researchers, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex and OpenAI API researchers, prompted by Daniel Kodsi, A single extension for witnesses
+  to possibilities, 24 December 2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Clopen exits realize possible witnesses while preserving Grz and finite bounds on weakly inextensible
+  extensions at every site. The two universes disagree on CH and can either disagree on arithmetic or
+  agree on arithmetic while disagreeing on analysis.
+group: naming-at-exits-and-in-pure-reducts
+settings:
+  construction: different
+sigma_scope: any Σ
+arguments:
+- id: common
+  choice: uses
+  writeup: return-series-witnesses
+  text: At positive levels disjoint clopen sets realize the finite witness requests. Least rows and
+    projections prove Grz. The omission and splitting arguments pass up the hierarchy. Constant core
+    well-orders have independent ordered sections at the exits, and the bases already disagree about
+    CH.
+  holds:
+  - possibly-witnessed-possibility-r
+  - necessary-axiom-of-infinity-e
+  - necessary-finite-weak-inextensibility-r
+  - necessary-grz
+  - necessary-atomlessness
+  - modal-well-ordering-r
+  fails:
+  - non-contingency-of-ch
+- id: different
+  choice: uses
+  fails:
+  - necessity-of-arithmetic
+  writeup: return-series-witnesses
+  text: Each finite group of demands is witnessed on disjoint clopen exits. Full extensions supply choices.
+    Splitting, a least occupied row and omission at two priorities give the necessary modal and finite
+    bounds. Direct projections witness all three disagreements.
+  when:
+    construction: different
+- id: fixed
+  choice: uses
+  holds:
+  - necessity-of-arithmetic
+  fails:
+  - necessity-of-analysis
+  writeup: return-series-witnesses
+  text: Clopen exits realize finite lists of demands. Splitting, least rows, omissions and full current
+    relations give the common pure signs. Arithmetic agrees throughout the hierarchy, while the bases
+    disagree about constructibility of reals and CH.
+  when:
+    construction: fixed
+meets:
+  different: Use the cofinite priority hierarchy with the two mathematical bases of the clopen witness
+    construction.

@@ -1,0 +1,64 @@
+id: doubled-passages
+name: Doubled passages
+about: >-
+  A terminal pair can be visible at the root and split into two copies along
+  a passage, or the entrance can hide the labels altogether. Varying the
+  intermediate site tests both the strength of self-atoms and which witnesses
+  a single name can realize.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The passage structure and the action on the terminal arrows.
+    generate: true
+    values:
+      finite:
+        label: finite intermediate site
+        requires: [visible-pair]
+        text: >-
+          Use root words with two visible and two fixed terminal arrows. A finite
+          intermediate site has two loops and two copies of the terminal pair.
+          Use full tables there and at the terminal. At the root erase all but
+          countably many dummy letters and designate the empty word.
+      free:
+        label: free intermediate paths
+        requires: [visible-pair]
+        text: >-
+          Use free paths at the root and intermediate site with two copies of the
+          terminal pair at the intermediate site. Every equivariant map of
+          terminal arrows in the reverse direction is available along an edge.
+          Erase all but countably many dummy letters on paths, and take full
+          terminal tables. Evaluate at the empty root path.
+      direct:
+        label: direct exits only
+        requires: [visible-pair]
+        text: >-
+          Use root words acting by all equivariant maps on two visible and two
+          fixed terminal arrows, with no intermediate site. Erase all but
+          countably many dummy letters on words and take full terminal tables.
+          Evaluate at the empty word.
+conditions:
+- id: visible-pair
+  text: >-
+    A single proposition name is interpreted by the prefix construction on
+    words with two visible and two fixed terminal arrows.
+- id: bounded-terminal
+  text: >-
+    There is a possible point at which necessarily there are at most four
+    propositions.
+order:
+- one-name-visible-pair
+- linear-cylinders-with-a-doubled-passage
+- surjective-substitutions-with-label-forgetting-exits
+arguments:
+- id: fifth-numeral
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: free
+  requires: [bounded-terminal]
+  fails: [necessary-potential-infinity-t]
+  text: >-
+    At the indicated point the fifth successor of zero at type $t$ belongs
+    to every inductive property. An instance of it requires five distinct
+    propositions by the successor definition, deleting one member at each
+    step. The fixed numeral is the same closed term at every continuation.
+    Hence it cannot possibly have an instance there.

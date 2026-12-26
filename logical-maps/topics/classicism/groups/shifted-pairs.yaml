@@ -1,0 +1,92 @@
+id: shifted-pairs
+name: Shifted pairs
+about: An integer shift across paired coordinates can move the boundary where singleton blocks first
+  occur, while observations record only a pin of the array.
+definition: '{{entrance}}'
+parameters:
+  entrance:
+    text: The choice of entrance.
+    generate: true
+    values:
+      lower:
+        label: lower
+        text: Use the lower point with natural numbers as individuals, no extra letters and fixed names.
+      glued:
+        label: glued
+        text: Use the lower point with a singleton individual and a mandatory letter for each sentence.
+      ordinal:
+        label: ordinal
+        text: Use the upper point and the independent expansion preserving its pure theory.
+order:
+- shifted-pair-stack
+arguments:
+- id: shared-construction
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: shifted-pairs-and-ordinal-entrances
+  holds:
+  - necessary-finite-weak-inextensibility-r
+  - necessary-atomlessness
+  - modal-well-ordering-r
+  text: Use shifts at the paired site and compute the effect of any added letters or entrance on the
+    images. The ordinal expansion preserves the pure theory.
+- id: case-lower-ordinal
+  when:
+    entrance:
+    - lower
+    - ordinal
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: shifted-pairs-and-ordinal-entrances
+  holds:
+  - necessary-axiom-of-infinity-e
+- id: case-lower
+  when:
+    entrance:
+    - lower
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: shifted-pairs-and-ordinal-entrances
+  holds:
+  - no-contingency-signature-r
+- id: case-glued
+  when:
+    entrance:
+    - glued
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: shifted-pairs-and-ordinal-entrances
+  holds:
+  - logical-necessity-r
+- id: case-ordinal
+  when:
+    entrance:
+    - ordinal
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: shifted-pairs-and-ordinal-entrances
+  holds:
+  - grz
+  - independence-signature-r
+  fails:
+  - necessary-five-implies-two-hat-necessity
+  - necessary-truth-implies-five-necessity
+  - necessary-mckinsey
+- id: case-lower-glued
+  when:
+    entrance:
+    - lower
+    - glued
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: shifted-pairs-and-ordinal-entrances
+  fails:
+  - five-implies-two-hat-necessity
+  - truth-implies-five-necessity
+  - mckinsey

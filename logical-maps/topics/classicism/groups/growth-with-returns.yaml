@@ -1,0 +1,29 @@
+id: growth-with-returns
+name: Growth with returns
+about: Successive stages enlarge the available actions. A return has to recover a previous value, so
+  the construction specifies which earlier observations the larger stage retains.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+    generate: true
+    values:
+      propositions:
+        label: one proposition
+        text: Use a singleton root with free loops and an independent entrance to the ordered growth model after each word. Give one propositional constant witnesses at both levels.
+        sigma_scope: One nonlogical constant of type t.
+        requires: [free-arrival]
+      arbitrary:
+        label: arbitrary signature
+        text: Use a singleton root with free loops and an independent entrance to the ordered growth model after each word. Install simultaneous tuples of witnesses at the root.
+        sigma_scope: Any Σ.
+        requires: [free-arrival]
+conditions:
+- id: free-arrival
+  text: The root has independent first letters and a singleton individual domain.
+order:
+- growing-return
+- arrival-growth
+- ascending-tables-with-cofinite-returns
+- terminal-exits-over-growing-stages
+arguments: []

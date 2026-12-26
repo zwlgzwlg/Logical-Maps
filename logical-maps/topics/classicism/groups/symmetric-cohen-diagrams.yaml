@@ -1,0 +1,66 @@
+id: symmetric-cohen-diagrams
+name: Symmetric Cohen diagrams
+about: >-
+  There are two ways to exclude real structures. A fresh generic class
+  supplies a real outside any proposed common support. A conditional
+  flip forces a unique code to be fixed and moved by the very same map.
+  Vary the returns and exits to change the available choices and numbers.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The word operations or the individual domains of the two Boolean hierarchies.
+    generate: true
+    values:
+      priority:
+        label: priority stacks
+        requires: [partition-words]
+        text: >-
+          Use the broad stacks of [[priority-profiles]] with a single
+          individual and no exits. Give every relation name the top profile.
+      frames:
+        label: two restricted exits
+        requires: [partition-words]
+        text: >-
+          Use the priority stacks on natural-number individuals with one
+          whole coordinate for the hidden limit and one for the pair
+          injections and collapses. Map individuals to the sole individual
+          and to zero respectively. Use zero and top names.
+      satellite:
+        label: compulsory return
+        requires: [partition-words]
+        text: >-
+          Give each entrance the same satellite destination and each
+          satellite a compulsory return. An entrance followed by the
+          return restores the original object. Take a single individual
+          and top relation names.
+      free:
+        label: free exits
+        requires: [partition-words]
+        text: >-
+          With one individual use a single priority, and add compulsory
+          unindexed letters on whose sectors the names can realize prescribed
+          diagrams. Use compactness for arbitrary signatures.
+      infinite:
+        label: infinite individual domain
+        requires: [symmetric-clusters]
+        text: >-
+          Use the natural numbers of each ground, identified by a bijection
+          preserving zero. Interpret individual names by zero.
+      singleton:
+        label: singleton individual domain
+        requires: [symmetric-clusters]
+        text: Use the same singleton at both sites, including for individual names.
+conditions:
+- id: partition-words
+  text: >-
+    The generic partition uses countable carriers and finitely many assigned
+    bits. The word construction allows all countably supported current Boolean
+    tables with the stated entrance and return rules.
+- id: symmetric-clusters
+  text: >-
+    The two conditional-flip hierarchies have the same external number of
+    individuals. All relational types project onto the entire terminal sort.
+order:
+- cohen-classes-on-priority-profiles
+- symmetric-cohen-hierarchies-with-an-arithmetic-exit
+arguments: []

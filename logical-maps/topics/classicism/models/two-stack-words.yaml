@@ -1,0 +1,150 @@
+id: two-stack-words
+name: Two stack bottoms with word parameters
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical checks of the interpretation of
+    C, Barcan, modal choice, the transversal failures, the splitting argument and the transfer of Infinity,
+    the two signature interpretations and the modal tests, 24 December 2026
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical check of the guarded
+    interpretation, ND necessity, the code injection, Barcan and both signature arguments, 25 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Relational Choice and Barcan without Transversal Choice, 24
+  December 2026. The accompanying write-up includes the modal and all-type strengthenings and the argument
+  for Atomlessness.
+- Branden Fitelson, with Claude Opus 5.6 (Anthropic) and GPT-6.3 Astra (OpenAI), Relational Choice without
+  Transversal Choice in C, 23 December 2026. See sections 1–11 of the map's write-up of Realizability
+  with two stack bottoms.
+- Branden Fitelson, with Claude Opus 5.6 (Anthropic) and GPT-6.3 Astra (OpenAI), Modalized Relational
+  Choice without Transversal Choice in C, 23 December 2026.
+- Christopher Sun, Transversal and Relational Choice imply Transversal Choice, 26 September 2026.
+- Claude Opus 5.6 (Anthropic), prompted by Branden Fitelson, the argument for Infinity in section 12
+  of Realizability with two stack bottoms, 23 December 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, Two stacks with a code for a truth, 25 December 2026.
+source_names:
+- Codex via Kodsi, 24 Dec
+- Fitelson on RC, 23 Dec
+- Fitelson on modalized RC, 23 Dec
+- Sun 26 Sep
+- Claude via Fitelson, 23 Dec
+- Codex via Kodsi, 25 Dec
+references:
+- paper: fitelson-rc-without-tc
+  role: background
+  locator: Theorem 1
+  note: Supplies the auxiliary realizability construction and the obstruction to a definable transversal.
+    The word parameters and the Barcan argument are added here.
+- paper: fitelson-mrc-without-tc
+  role: background
+  locator: Theorem 2
+  note: The modal choice and transversal results for the original two-stack construction.
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §3.1, Definition 3.1
+group: extensions-of-the-two-stack-construction
+settings:
+  construction: fixed
+purpose: Even [[necessary-barcan-r]] and [[necessary-modalized-relational-choice-r]] together are compatible
+  with necessary failure of each instance of [[transversal-choice-r]] and [[transversal-r]], in a model
+  satisfying [[necessary-atomlessness]] and [[necessary-truths-are-nd-necessary]].
+sigma_scope: any Σ
+definition: >-
+  Use Fitelson's [[realizability-two-stack-bottoms|two-stack construction]] with the
+  program codes and decoder of the write-up. Guard the auxiliary box by the orientation
+  of the two Boolean atoms. Give each profile a finite word parameter with letters in
+  $\omega_1\times\omega\times\mathcal C$, where $\mathcal C$ is the ground set of bounded-set
+  codes. Require a bound below which the letters determine the value. Compare profiles
+  under the guarded box on all words and related arguments. Read truth at the empty
+  word and shift arguments by prefixing the word in application.
+arguments:
+- id: truth-codes
+  choice: uses
+  holds: [necessary-truths-are-nd-necessary]
+  writeup: two-stack-words
+  text: >-
+    A code for a realizer supplies a true witness whose continued possibility
+    suffices for the decoder. Requiring the word below the bound of the original
+    truth to be empty ensures the decoder still establishes that truth at the current word.
+- id: choice
+  choice: uses
+  holds:
+  - necessary-modalized-relational-choice-r
+  writeup: two-stack-words
+  text: Use the canonical representative of each property and the auxiliary listing lemma to select
+    a member whenever one exists. A single name for this graph is fixed by every word shift. Its membership
+    law holds in every auxiliary model, hence necessarily. Apply this selector to each row of a necessarily
+    serial relation and intersect with that relation. This proves Modalized Relational Choice in every
+    model and hence necessarily.
+- id: barcan
+  choice: uses
+  holds:
+  - necessary-barcan-r
+  writeup: two-stack-words
+  text: In the ground, choose one potential counterexample for each standard program. A marker above
+    the bounds of the property and all these candidates lets one object simulate every candidate after
+    a suitable prefix. Applying the premise to that object puts the whole list under one auxiliary box.
+    The program witnessing this box must also pass the unrestricted universal test. The resulting closed
+    instance holds in every auxiliary model and is fixed by all shifts, giving its necessitation.
+- id: transversal
+  choice: uses
+  fails:
+  - transversal-choice-r
+  writeup: two-stack-words
+  text: At each type embed the auxiliary codes, using singleton predicates
+    at $e$. At relational types read the code on the first letter of ordinal zero. A transversal
+    for equality of the coded bounded sets on this image would contradict section 10. By [[transversal-and-relational-choice-imply-transversal-choice]],
+    Transversal fails at each type as well. Both failures hold in every auxiliary model, so the negation
+    of each instance is necessary.
+- id: splitting
+  choice: uses
+  holds:
+  - necessary-atomlessness
+  writeup: two-stack-words
+  text: At a bound $a$ for a proposition, test for occurrence of the letter $(a,0)$. Filtering a word
+    below $a$ and then optionally appending this letter realizes both signs without changing the proposition.
+    Hence each nonzero proposition splits, in every auxiliary model.
+- id: infinity
+  choice: uses
+  holds:
+  - necessary-axiom-of-infinity-e
+  - necessary-axiom-of-infinity-t
+  writeup: two-stack-words
+  text: Transfer a nonsurjective injection on the auxiliary codes to their image in each domain,
+    fixing its complement. The graph has a name. By section 12 of the two-stack construction no finite
+    cardinality holds of the full domain. This works in every model and hence necessarily.
+- id: fixed-interpretation
+  choice: uses
+  when:
+    construction: fixed
+  holds:
+  - signature-b-r
+  writeup: two-stack-words
+  text: For each finite list maximize the number of decided sentences. A failure of B
+    would give a further decision preserving the others. Use compactness.
+- id: first-and-last
+  choice: uses
+  fails:
+  - modal-dot-two
+  - mckinsey
+  writeup: two-stack-words
+  text: The first marked bit can be settled either way, while the last marked bit can never be settled.
+    Both tests use only the pure interpretation.
+- id: simultaneous
+  choice: uses
+  holds:
+  - pure-b-r
+  - possibly-witnessed-possibility-r
+  writeup: two-stack-words
+  text: For each pure existential request use one potential counterexample to its denial per standard
+    program, as for Barcan. A single ordinal bounds the candidate lists for countably many requests.
+    An impossibility at the designated constants would rule out the full list inside one auxiliary box.
+    This would rule out the possibility of any witnesses. All pure conclusions of the word construction
+    carry over, including necessary failure of both transversal principles at every type.
+  when:
+    construction: witnesses
+meets:
+  fixed: The choice, Barcan and splitting arguments use the same interpretation before adding the nonlogical
+    constants.

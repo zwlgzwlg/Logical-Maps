@@ -1,0 +1,22 @@
+id: modal-dot-three-and-necessary-barcan-relational-imply-necessary-weakly-rigid-power-r
+premises:
+- modal-dot-three
+- necessary-barcan-relational
+conclusion: necessary-weakly-rigid-power-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Tame Rigidity and Rigid Power from .3 and necessary relational
+  Barcan, 24 December 2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+references: []
+proof: First propagate .3 by Barcan and prove Tame Rigidity. Then lift a proposed failure of weak inextensibility
+  for a power predicate. Distinguish separable occurrences of its witness from those that no proposition
+  separates. See the write-up.

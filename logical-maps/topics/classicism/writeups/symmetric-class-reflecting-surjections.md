@@ -190,8 +190,94 @@ For an internally countable current family of relations, take a common finite pi
 
 These two proofs are due to OpenAI Codex (GPT-6.2 Astra) at Daniel Kodsi's direction, 27 November 2026, with independent checks by two other Codex agents. The model construction and the earlier local Boolean refutation retain their original attributions.
 
-## Left open
-
-Rigid Power, Rigid Rigidity and their weak forms remain open in this model. The exact image criterion above reduces the powers question to lifting rigid subrelations of transported bounds.
-
 The truth-collapse argument above applies at the single object for every proposition parameter there. The box of the closed truth-collapse schema therefore holds too. Combined with necessary Tame Rigidity and the original failure of Transversal, this separates the conjunction of the two necessary schemata from Transversal.
+
+## Failure of Weakly Rigid Weak Rigidity
+
+GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026.
+The separate check by GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi,
+supplied the shorter lifting step using a finite pin.
+
+Take the individuals to be the moving base. The proof uses no signature
+constants, so it applies both to the independent pair and to the top
+interpretation. At type $\rho=eettt$ we show that
+$W=\lambda X^\rho\, .\,\operatorname{WeaklyRigid}(X)$ fails weak
+inextensibility at the identity.
+
+Write $M$ for the monoid. The proposition $[x=c]=\{h\in M:hx=hc\}$
+is symmetric and pinned by $\{x,c\}$, and $h[x=c]=[hx=hc]$. It is
+nonbottom exactly when $x\mathrel E c$. We use the finite extension
+fact above throughout. Every finite prescription reflecting $E$ extends
+to an arrow.
+
+**A weakly rigid relation.** For marks $c_0,c_1$ in different classes
+define $A(c_0,c_1)$ on tuples $(x,y,p,q)$ as follows. If
+$x\mathrel E c_i$, the label $p$ is either $\bot$ (bit $r=0$) or
+$[x=c_i]$ (bit $r=1$). Outside both classes $p$ must be $\bot$ and
+has no bit. Use the same rule for $y,q$ with index $j$ and bit $s$.
+Whenever both bits exist impose
+$$
+                        r+s=ij\pmod 2.
+$$
+For every $k\in M$ we have the direct-image identity
+$$
+                     kA(c_0,c_1)=A(kc_0,kc_1).
+$$
+Indeed reflection prevents a coordinate from entering a marked class
+from outside it. Leaving one sends its equality label to bottom.
+Surviving bits are preserved. Conversely take any preimages of the
+two target individuals. Retain every surviving bit. If the source
+equation applies but a bit is lost, choose the lost bits to solve
+the equation. This always works, even when the two individuals
+coincide, since their labels are separate arguments.
+
+Fix marks $a_0,a_1$ in different classes. Put $R_h=A(ha_0,ha_1)$.
+This is symmetric and pinned by the marks. The identity just proved
+gives $R_h=hR_1$. Hence $R$ is weakly persistent and any tester
+necessarily covering its actual members includes it at every arrow.
+Thus $R$ is weakly rigid.
+
+**A tester for $W$.** Write $U=W_1$. The closed pure term $W$ has
+$W_h=U$ at every arrow since the model has one object. For distinct
+$u_0,u_1$ in one class put $S=\{u_0,u_1\}$ and
+$$
+             Z_h=\{tF:F\in U,\ t\in M,\ t|_S=h|_S\}.
+$$
+This profile is pinned by $S$ and symmetric by left composition with
+automorphisms. It necessarily covers each actual member of $W$ by
+taking $t=h$. Extend $u_i\mapsto a_i$ to an arrow $f$. We show
+$R\notin Z_f$, although $R\in W_f$.
+
+Suppose $R=tF$ with $F\in U$ and $tu_i=a_i$. Enlarge a finite pin
+$N$ of $F$ to include $S$. Take distinct $x,y\in[a_0]$ outside $tN$.
+Then $(x,y,\bot,\bot)\in R_1=F_t$. Apply the earlier tester
+$B_N(F_1)$ to $F$. Weak inextensibility supplies an arrow $\ell$
+agreeing with $t$ on $N$ and a tuple $(v,w,P,Q)\in F_1$ mapping
+under $\ell$ to $(x,y,\bot,\bot)$. Thus $v,w$ are distinct, outside
+$N$ and in the class of $u_0,u_1$ by reflection.
+
+**The four equations.** Take $L$ to be $N\cup\{v,w\}$ together with
+finite pins of $P,Q$. Choose four distinct fresh points $x_i,y_i$
+in $[a_i]$ for $i=0,1$, all outside $\ell L$. For each $i,j$ extend
+the prescription agreeing with $\ell$ on $L\setminus\{v,w\}$ and
+sending $v,w$ to $x_i,y_j$ to an arrow $h_{ij}$. It reflects $E$
+because all prescribed values in the marked classes have sources
+in the class of $u_0,u_1$. Pinning gives $F_{h_{ij}}=F_t=R_1$.
+Weak persistence of $F$ therefore puts
+$(x_i,y_j,h_{ij}P,h_{ij}Q)$ in $A(a_0,a_1)$. Write its bits as
+$r_{ij},s_{ij}$.
+
+Fix $i$. For each $j$ choose a continuation $k_j$ fixing
+$\ell(L\setminus\{v,w\})$, sending $x_i$ to $a_i$ and $y_j$ to a
+common point $d$ in a fresh class. These prescriptions reflect $E$,
+even for $i=j$, since an arrow may split a class. The composites
+$k_0h_{i0}$ and $k_1h_{i1}$ agree on $L$, so their transports of
+$P$ agree. This reads out the bit, giving $\top$ for $1$ and $\bot$
+for $0$. Hence $r_{i0}=r_{i1}$. Fixing $j$ and sending $y_j$ to
+$a_j$ and $x_i$ to $d$ gives $s_{0j}=s_{1j}$. Thus the equations
+would read $r_i+s_j=ij$ for all four pairs. Adding them modulo two
+gives $0=1$.
+
+This proves $W\not\le Z$, refuting Weakly Rigid Weak Rigidity.
+The argument uses moving individuals and leaves the singleton
+variants untreated.

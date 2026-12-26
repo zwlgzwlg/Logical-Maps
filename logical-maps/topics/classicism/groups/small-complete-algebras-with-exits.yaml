@@ -1,0 +1,61 @@
+id: small-complete-algebras-with-exits
+name: Small complete algebras with exits
+about: Systems of small complete algebras retain a bounded supply of values through every entrance and
+  return.
+definition: '{{targets}}'
+parameters:
+  targets:
+    text: The choice of targets.
+    generate: true
+    values:
+      growing:
+        label: growing
+        text: Use the growing targets K alone in the small-algebra construction.
+      several:
+        label: several
+        text: Include the moving, nested and marker-cut exits in addition to the growing targets.
+order:
+- small-algebra-growth
+arguments:
+- id: shared-construction
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: small-algebras-with-growing-targets
+  holds:
+  - forcing-possibilism
+  - necessary-potential-infinity-e
+  fails:
+  - infinity-e
+  - truth-implies-five-necessity
+  - five-implies-two-hat-necessity
+  - two-hat-implies-nd-necessity
+  text: The growing targets supply all finite sizes. The small complete algebras and the specified return
+    maps control the available witnesses.
+- id: case-growing
+  when:
+    targets:
+    - growing
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: small-algebras-with-growing-targets
+  holds:
+  - necessary-finite-weak-inextensibility-r
+  fails:
+  - possible-infinity-e
+- id: case-several
+  when:
+    targets:
+    - several
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: small-algebras-with-growing-targets
+  holds:
+  - finite-weak-inextensibility-r
+  fails:
+  - necessary-tame-rigidity-r
+  - necessary-relational-choice-r
+  - necessary-transversal-r
+  - intensional-choice-r

@@ -1,0 +1,38 @@
+id: dense-strong-atoms-over-a-bicyclic-target
+name: Dense strong atoms over a bicyclic target
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Grz, witnessing and strong atomic refinements, 25
+  December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Fresh letters isolate strong atoms and separate word sectors supply possible witnesses. The
+  full bicyclic target retains a 5-necessary proposition that fails to be ND-necessary.
+group: entrances-to-bicyclic-actions
+settings:
+  construction: A free-word source acts into a full bicyclic target through integer-height sequences eventually
+    equal to one. Source profiles factor through countable alphabet collapses, and names are glued on
+    disjoint final-letter sites.
+sigma_scope: Any countable relational signature Σ, with all relational types admitted.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - strong-atomicity-r
+  - possibly-witnessed-possibility-r
+  - necessary-inextensible-comprehension-r
+  fails:
+  - necessary-five-implies-nd-necessity
+  writeup: an-absorbing-entrance-to-the-bicyclic-monoid
+  text: Fresh nonzero letters give strong atomic refinements of every nonempty source relation without
+    removing the noninvertible split monomorphism at the target.

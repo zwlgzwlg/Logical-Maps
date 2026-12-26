@@ -1,0 +1,22 @@
+id: rectangular-bands
+name: Rectangular bands
+about: Four nonidentity rectangular-band elements compose by preserving the outer two coordinates.
+definition: Adjoin an identity to the two-by-two rectangular band and use full action domains on one
+  individual. {{entrance}}
+parameters:
+  entrance:
+    text: Whether to evaluate on the band or add a root with a single entrance.
+    generate: true
+    values:
+      band:
+        label: band alone
+        text: Take construction 2, the four-element rectangular band with identity adjoined and fixed
+          names.
+      root:
+        label: folded entrance
+        text: Prepend a root R with no nonidentity loops and a unique arrow to the object of the two-by-two
+          rectangular band with identity. There is no arrow back. Use full action domains with one individual
+          throughout.
+order:
+- finite-rectangular-band
+arguments: []

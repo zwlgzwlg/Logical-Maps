@@ -1,0 +1,26 @@
+id: necessary-barcan-t-and-finite-rigidity-imply-finitude
+premises:
+- necessary-barcan-t
+- finite-rigidity-r
+conclusion: finitude-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, a finitude argument using necessary BF at type t and Finite Rigidity, 24 December 2026.
+source_names:
+- Codex via Kodsi, 24 Dec
+references: []
+proof: >-
+  Necessary BF at $t$ makes the universal property of propositions rigid.
+  By Finite Rigidity it is finite. BF at $t$ then makes it necessarily
+  finite by [[possible-infinity-t-and-bf-t-imply-axiom-of-infinity-t]].
+  A finite property of truths has a true common lower bound, giving
+  necessary Actuality. The write-up derives Inextensible Comprehension,
+  which together with Finite Rigidity gives Finitude.
+notes: ''

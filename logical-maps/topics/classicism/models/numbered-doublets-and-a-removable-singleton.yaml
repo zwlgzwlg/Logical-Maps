@@ -1,0 +1,43 @@
+id: numbered-doublets-and-a-removable-singleton
+name: Numbered doublets and a removable singleton
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Numbered doublets and proper retracts, 25 December
+  2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Fixing each intact doublet pointwise makes every truth 5-necessary and gives the implication
+  from two-hat necessity to ND-necessity. The removable singleton leaves a 5-necessary proposition that
+  is not ND-necessary.
+group: pair-images-and-labels
+settings:
+  construction: Two core objects have the same numbered doublets, with an extra singleton at the second
+    object only. Block maps may collapse freely but must preserve each uncollapsed doublet pointwise.
+    Use finitely pinned core tables and one absorbing entrance to a signature Possibility+ model. Evaluate
+    at the object without the singleton.
+sigma_scope: Fixed nonlogical signature Σ consisting of one proposition constant; all types of C, with
+  the schemas interpreted over their full indicated ranges.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - possibility-plus-r
+  - possibly-witnessed-possibility-r
+  - truth-implies-five-necessity
+  - two-hat-implies-nd-necessity
+  fails:
+  - five-implies-nd-necessity
+  writeup: numbered-doublets-and-a-removable-singleton
+  text: Preventing the movement of uncollapsed doublets makes every truth 5-necessary and identifies
+    the two local hat modalities, while the additional singleton still separates 5-necessity from two-hat
+    necessity.

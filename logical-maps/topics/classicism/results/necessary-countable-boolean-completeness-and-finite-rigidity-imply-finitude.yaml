@@ -1,0 +1,31 @@
+id: necessary-countable-boolean-completeness-and-finite-rigidity-imply-finitude
+premises:
+- necessary-countable-boolean-completeness-r
+- finite-rigidity-r
+conclusion: finitude-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, the rigidity of the numbers, 24 December 2026.
+source_names:
+- Codex via Kodsi, 24 Dec
+references: []
+proof: >-
+  Fix a type $\sigma$. Necessitate the implication of
+  [[weakly-inextensible-numbers]] for counting at $\sigma$ and taking joins at
+  $((\sigma t)t)t$. By K, necessary Countable Boolean Completeness gives
+  necessary weak inextensibility of $N=\mathbb N_\sigma$. This is
+  inextensibility, and numberhood is persistent in C. Thus $N$ is rigid,
+  so finite by local Finite Rigidity.
+  If $\sigma$ were infinite, successor would inject $N$ into itself omitting
+  zero by [[potential-infinity-forms]], contrary to Dedekind finiteness
+  ([[finite-subrelations-and-minimal-instances]]). Thus each single type is
+  finite. Each tuple domain injects by tuple haecceities into the single type
+  $\bar\sigma t$, so is finite too, by subrelation and bijection invariance of
+  finiteness ([[finite-relations]]).

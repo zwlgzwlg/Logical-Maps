@@ -1,0 +1,44 @@
+id: cohen-blocks
+name: Cohen exits with finite supports
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Boolean completeness and a change of analysis without atoms,
+  24 December 2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Permuting fresh coordinates permits both joins and the splitting of every nonzero proposition.
+  Cohen exits change the available reals, so necessary Boolean Completeness and Atomlessness coexist
+  with contingent analysis and CH.
+group: entrances-through-forcing-extensions
+settings:
+  construction:
+    text: >-
+      Use the ground site with transformation arrows and Cohen exits to the extension sites, without
+      a return.
+sigma_scope: any Σ
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - necessary-boolean-completeness-r
+  - necessary-atomlessness
+  - necessary-axiom-of-infinity-e
+  - necessary-modal-dot-two
+  - necessary-grz
+  fails:
+  - non-contingency-of-ch
+  - necessity-of-analysis
+  - pure-b-r
+  writeup: cohen-blocks
+  text: Use symmetry outside a support for the scalar operations. At the exits the available subsets
+    of the natural numbers change, allowing different conclusions about real structures.

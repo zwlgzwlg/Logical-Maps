@@ -1,0 +1,12 @@
+id: transformation-levels
+name: Transformation levels
+about: A transformation action on an equivalence space has a constant level and an integer translation
+  coordinate, with restricted supports at each level.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+order:
+- transformation-tables-with-constant-level
+- isolated-transformation-entrance
+arguments: []

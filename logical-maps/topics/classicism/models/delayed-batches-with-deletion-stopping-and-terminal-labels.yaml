@@ -1,0 +1,46 @@
+id: delayed-batches-with-deletion-stopping-and-terminal-labels
+name: Delayed batches with deletion, stopping and terminal labels
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Delayed batches and weakly rigid power, 25 December
+  2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: A stopping operation forces exact images of weakly rigid relations, and disjoint alphabets
+  let their subfamilies lift. This gives Weakly Rigid Power while distinct retractions prevent necessary
+  Strong Actuality.
+group: graded-actions-and-delays
+settings:
+  construction: A finite-pin action model evaluated at a countable source. Ordinary upper objects are nonempty
+    finite alphabets, with maps allowing deletion and an absorbing stop symbol. Source arrows introduce
+    distinct letters in delayed ordered batches. There are also countably many mutually accessible terminal
+    labels, with a unique arrow to each from every object.
+sigma_scope: All relational types and arities; both analysis schemas at every type and every finite
+  power bound. Arbitrary signature Σ, interpreting individual constants by the distinguished blank and
+  relational constants by bottom.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - self-atomicity-r
+  - weakly-rigid-power-r
+  - necessary-modal-dot-two
+  - second-order-analytic-necessitism
+  fails:
+  - necessary-strong-actuality
+  - necessary-atoms-are-self-atoms-r
+  writeup: delayed-batches-with-deletion-stopping-and-terminal-labels
+  text: Isolated full displays give self-atoms, stopping sections force exact images of weakly rigid
+    relations, and disjoint-alphabet pairing lifts arbitrary subimages; terminal labels supply both
+    necessary .2 and the represented real structures, while distinct retractions defeat necessary strong
+    actuality.

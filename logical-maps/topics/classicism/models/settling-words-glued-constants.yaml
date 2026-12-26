@@ -1,0 +1,111 @@
+id: settling-words-glued-constants
+name: Settling words with glued constants
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Settling words with glued constants, 24 December 2026.
+source_names:
+- Codex via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+group: settling-words
+settings:
+  construction:
+    text: Use the free monoid on the sentence letters with no further restriction.
+purpose: Logical Necessity together with necessary Grz, hence also necessary McKinsey and necessary Irrecoverability.
+sigma_scope: any Σ
+arguments:
+- id: settling
+  choice: uses
+  holds:
+  - necessary-grz
+  writeup: settling-words-glued-constants
+  text: Repeated loss and recovery would give an infinite branch without settlement.
+- id: empty-word
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  holds:
+  - actuality
+  writeup: settling-words-glued-constants
+  text: The proposition true exactly at the empty word settles to false after the first letter of every
+    branch. It is true now, and every current truth holds wherever it holds.
+- id: single-entries
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  holds:
+  - strong-atomicity-r
+  fails:
+  - self-atoms-are-atoms-t
+  writeup: settling-words-glued-constants
+  text: At any relational type a single occupied entry is a strong atom. Shifting it leaves either one
+    entry or none. A bit true at exactly two one-letter words splits, yet its residual at each true word
+    is the empty-word atom.
+- id: fixed-numerals
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  holds:
+  - arithmetic-necessitism
+  fails:
+  - infinity-e
+  writeup: settling-words-glued-constants
+  text: All current extensions are available, so the numbers are exactly the finite iterates of successor
+    on zero. Each is fixed under every shift, making their constant predicate rigid. There is one individual.
+- id: even-powers
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  fails:
+  - countable-boolean-completeness-t
+  writeup: settling-words-glued-constants
+  text: The singleton propositions at even powers of one letter are countable relative to $t$. Their
+    join would have to alternate forever along the branch repeating that letter.
+- id: settling-numbers
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  fails:
+  - analytic-necessitism
+  writeup: settling-words-glued-constants
+  text: Subsets of a countable set of letters give enough propositions for a real number structure. But
+    any three propositions have only two possible residuals at a common settling prefix, so two coincide
+    there.
+- id: lifting-rigid-relations
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  holds:
+  - weakly-rigid-weak-rigidity-r
+  writeup: settling-words-glued-constants
+  text: Weak rigidity says every row is the exact transported image of the initial extension. Any such
+    relation lifts through any shift by lifting its members on the corresponding cone and using empty
+    tables outside. Thus every shift maps the weakly rigid relations onto themselves.
+- id: incompatible-projections
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  fails:
+  - weakly-rigid-power-r
+  writeup: settling-words-glued-constants
+  text: A rigid predicate couples the residuals at two different letters. Each projection is full. Lifting
+    one specified rigid subrelation through the first would force the second projection to have an extension
+    whose images never settle.
+- id: finite-intervals
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  holds:
+  - forcing-possibilism
+  writeup: settling-words-glued-constants
+  text: The singleton individual domain bounds the inexact ordinal benchmark by finitely many truth tables.
+    Every infinite carrier then contains a power-closed countable field larger than the benchmark. Finite
+    Boolean algebras are realized below bits supported on finite sets of words.

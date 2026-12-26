@@ -1,0 +1,270 @@
+id: elementary-growth-stages
+name: Growing domains along elementary extensions
+about: >-
+  Each [[core-and-stages|stage]] has a size $k$ that is finite in its own set structure.
+  Passing to an elementary extension gives a size exceeding every integer of the earlier
+  structure. A [[reduced-returns|germ]] tells us which extension a relation acquires at
+  the new size. Thus a number too large to count any current set can count a set at the
+  very next stage, even though that domain has a finite count at every stage.
+
+
+  [[increasing-hyperfinite-stages]] replaces the terminal group of
+  [[absorbing-entrance-hyperfinite-group]] by this chain. Changing the loop action, the
+  individuals and the starting point separates the effects of growth from the properties
+  of the local arrows. With cofinite germs we branch to witness all possible disagreements.
+definition: >-
+  Use internal sets throughout, including at nonstandard sizes. {{stages}} {{individuals}}
+
+
+  Define the domains recursively on type for every positive size $y$. An extension at $y$
+  is any internal subset of the full product of the argument domains there. At size $k$ a
+  relation has a table of extensions at $k$ and future data given by germs $[f]$, where
+  $f(y)$ is an extension at $y$. Identify functions agreeing on a large set of sizes, comparing
+  whole extensions. {{loops}}
+
+
+  Read the current extension at the identity or the designated current position.
+  A strict move to size $l$ reads the departure germ, gives the constant table with extension
+  $f(l)$ and retains the same germ everywhere. Each later size lies in all earlier large sets,
+  so this is independent of the representative. To abstract, compute with the shifted parameters
+  for the table. For the germ compute the entire extension at variable size $y$ with the
+  parameters specialized as for a strict move. Elementarity evaluates this definition on
+  every new tuple. Further specialization uses the same data. An unequal pair of germs
+  differs on an infinite set of sizes, large in the ultrafilter case, so some next stage
+  detects the difference.
+conditions:
+- id: ultrafilter-chain
+  text: Departure germs are evaluated in a chain at a single ultrafilter.
+- id: cofinite-tree
+  text: The priority rows use a branching tree with cofinite germs.
+- id: fixed-singleton
+  text: The cyclic construction has no change of individuals.
+- id: ordered
+  text: The ordered loop action admits a constant infinite domain as well as finite segments.
+- id: variable-domain
+  text: The individual transport is defined for growing finite segments.
+- id: finite-start
+  text: At size one the individual domain has one element.
+parameters:
+  stages:
+    generate: true
+    text: The initial stage, the rule for enlarging it and the filter on sizes.
+    values:
+      generic:
+        label: generic start
+        requires: [ultrafilter-chain]
+        brief: a chain starting at the first generic size
+        text: >-
+          Fix a nonprincipal ultrafilter $U$ on the positive integers in $V_{\omega+\omega}$.
+          Take successive elementary extensions, each new size lying in every $U$-large set
+          of the preceding structure. Start at the first such new size.
+      one:
+        label: start at one
+        requires: [ordered, finite-start]
+        brief: the same chain preceded by size one
+        text: >-
+          Start at size one in $V_{\omega+\omega}$ with a nonprincipal ultrafilter $U$ on
+          the positive integers. Take successive elementary extensions, each new size lying
+          in every $U$-large set of the preceding structure.
+      branching:
+        label: branching
+        requires: [cofinite-tree]
+        brief: a tree starting at one, with cofinite germs
+        text: >-
+          Start at size one in $V_{\omega_1+\omega+\omega}$. Large means internally cofinite.
+          For each internally infinite set of positive integers take a child in an elementary
+          extension with size in that set and larger than every old integer. The elementary
+          diagram gives these extensions by compactness. Iterate over finite histories.
+  individuals:
+    generate: true
+    text: The domain of individuals.
+    values:
+      singleton:
+        text: There is just one individual.
+        requires: [fixed-singleton]
+      naturals:
+        text: The individuals are the internal natural numbers.
+        requires: [ordered]
+      segment:
+        label: growing individual domains
+        text: The individuals at size $y$ are the integers in $[0,y)$.
+        requires: [variable-domain]
+        meets:
+          finite-start: The segment at size one consists of zero alone.
+  loops:
+    text: Local actions, transports of individuals, and interpretation of the signature.
+    values:
+      cyclic:
+        meets:
+          ultrafilter-chain: Every loop preserves the single ultrafilter germ.
+          fixed-singleton: Group elements fix the one individual.
+        brief: cyclic group of order $k$
+        text: >-
+          Take all tables on the cyclic group of order $k$, read at the identity and shifted
+          by group translation, with one unchanged germ. There is one arrow to each later
+          stage. The individual is fixed. Relational constants denote top.
+      maximum:
+        meets:
+          ultrafilter-chain: Maximum changes only the loop table and leaves the ultrafilter germ fixed.
+          ordered: Maximum acts trivially on individuals at every stage.
+          variable-domain: Strict arrows include the earlier segment in the later one.
+        brief: ordered loops acting by maximum
+        text: >-
+          Take all tables on $[0,k)$ with composition by maximum, read at zero and shifted
+          by maximum, with one unchanged germ. Loops fix individuals and strict arrows are
+          unique, acting by inclusion. For specialization to $y$ retain each individual if
+          present and use zero otherwise. Individual constants denote zero and relational
+          constants top.
+      words:
+        meets:
+          ultrafilter-chain: Every departure word has a germ at the same ultrafilter.
+          variable-domain: Letters act by transformations of the segment and strict moves send it to zero.
+        brief: one germ for each departure word
+        text: >-
+          Use the internal free monoid on pairs of a natural number and a transformation
+          of $[0,k)$ fixing zero. Words act by successive transformations. Store a separate
+          extension and germ at each word, read at the empty word and shift by prefixing.
+          Strict moves are indexed by the departure word and send individuals to zero.
+          Give finitely many tests of the constants disjoint first letters, then use
+          compactness for the full signature.
+      priority:
+        meets:
+          cofinite-tree: Separate children witness disagreements on infinite sets of sizes.
+          variable-domain: The individual transport includes the segment at a parent in that at each child.
+        brief: cofinite priority rows
+        text: >-
+          Use a current extension and a row of extensions on positive integer columns for
+          each priority below $\omega_1$. Above some countable bound all entries equal the
+          current extension. Compare the current entries and require cofinite agreement
+          separately on each row. At a chosen column of row $i$ copy its entry to the
+          current position and all rows at or above $i$, keeping the lower rows and the
+          single germ. Use representatives, comparing the shifted results cofinitely
+          in each row. Individuals are fixed locally and included on descent to a child,
+          with zero as fallback when specializing to smaller sizes. Individual constants
+          denote zero and relational constants top.
+order:
+- increasing-hyperfinite-stages
+- growing-ordered-stages
+- free-growth
+- cofinite-priority-growth
+arguments:
+- id: finite-everywhere-unbounded-at-each-stage
+  when: {stages: [generic, one], loops: [cyclic, maximum]}
+  holds: [necessary-potential-infinity-t]
+  fails: [possible-infinity-t]
+  choice: uses
+  writeup: increasing-hyperfinite-stages
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, extended to ordered loops by OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-11-27'
+  text: >-
+    The scalar table has $k$ bits and its ultrafilter germ one bit, so the internal size is
+    $2^{k+1}$. For each internal $m$ repeat the test for $m$ current instances on every
+    loop and use that family of tests at variable sizes in the germ. Deletion realizes
+    successor on these whole records. Their internal collection is an admitted inductive
+    extension, and internal induction puts every record in every such extension. The germs
+    distinguish the counts at sufficiently large sizes. One number counts the entire
+    scalar domain here, yet every number here counts a property at the next stage.
+- id: unbounded-individual-counts
+  when: {individuals: segment}
+  holds: [necessary-potential-infinity-e]
+  fails: [possible-infinity-e]
+  choice: uses
+  writeup: growth-with-cyclic-and-priority-returns
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  text: >-
+    Repeat the count of $m$ current instances on every ordinary row and in each germ at
+    variable size. This specializes to the same count, even for word actions collapsing
+    individuals, since deletion tests the full local domain. The collection of counts
+    is an admitted inductive extension and internal induction forces every inductive
+    extension to contain it. Different counts differ at all sufficiently large sizes,
+    enough even for cofinite germs. The total is counted by $k$, and every old number
+    is realized on a child. For free words both pure verdicts pass to the compactness model.
+- id: homogeneous-signature
+  when: {stages: generic, loops: [cyclic, maximum]}
+  holds: [no-contingency-signature-r]
+  choice: free
+  writeup: increasing-hyperfinite-stages
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, extended to ordered loops by OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-11-27'
+  text: >-
+    The interpretations of the constants are uniform and preserved by all arrows.
+    Each fixed closed sentence defines a truth set of sizes in the starting universe.
+    The ultrafilter decides it once for all generic stages.
+- id: atomic-extensions
+  when: {stages: [generic, one], loops: [cyclic, maximum]}
+  holds: [necessary-atomicity-r, necessary-boolean-completeness-t]
+  choice: uses
+  writeup: increasing-hyperfinite-stages
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, extended to ordered loops by OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-11-27'
+  text: >-
+    At any stage take a tuple from an occupied loop entry and use it alone
+    at that loop, with everything else empty. This gives an atom.
+    In a nonzero germ choose one tuple at each occupied size by internal Choice. Every
+    subgerm of this singleton germ is zero or the whole germ by the ultrafilter law.
+    Every admitted current family of propositions is internal and has a join in the
+    internally finite scalar algebra.
+- id: inextensible-loop-extensions
+  when: {stages: [generic, one], loops: [cyclic, maximum]}
+  holds: [necessary-inextensible-comprehension-r]
+  choice: free
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, extended to ordered loops by OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-11-27'
+  writeup: hyperfinite-stage-rigid-powers
+  text: >-
+    For a given actual extension use its transported images at the loops
+    and an empty germ. At each loop the subsequent extensions at the loops are exact
+    images of the current members by composition of direct images, and every extension after a strict entrance
+    is empty. This gives inextensibility at every stage.
+- id: well-ordered-extensions
+  when: {stages: [generic, one], loops: [cyclic, maximum]}
+  holds: [modal-well-ordering-r]
+  choice: uses
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, extended to ordered loops by OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-11-27'
+  writeup: hyperfinite-stage-rigid-powers
+  text: >-
+    Internally choose a well-order of the given sort at every positive
+    integer. Use the selected order for the actual extensions at the loops and the
+    function of all these orders for the germ. At every subsequent stage
+    the extension well-orders the internal domain, and every admitted nonempty
+    property has an internal extension.
+- id: rigid-lifts-through-a-single-germ
+  when: {stages: [generic, one], loops: [cyclic, maximum]}
+  holds: [necessary-tame-rigidity-r, necessary-weakly-rigid-power-r, necessary-rigid-power-r]
+  choice: uses
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, extended to ordered loops by OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  writeup: hyperfinite-stage-rigid-powers
+  text: >-
+    In the internal ultrapower a tester can exclude any first-target tuple
+    outside the image of the current members of a weakly rigid relation.
+    Project the resulting exact image to the individuals and retained germs.
+    These data are diagonal and internal, hence come from an internally
+    finite family. They determine all strict images. Any internal subfamily
+    lifts, since subsets of an internally finite set stay diagonal.
+    For a subrelation after a loop take the full preimage within the current
+    members. Its strict data still lie in the same finite family, so its
+    exact images are admitted even when the loop has no inverse.
+- id: maximum-loops
+  when: {stages: [generic, one], loops: maximum}
+  holds: [necessary-truths-are-nd-necessary, necessary-modal-dot-three, necessary-irrecoverability,
+    necessary-grz, necessary-vanishing-actuality, necessary-mckinsey, necessary-self-atoms-are-strong-atoms-r]
+  fails: [atoms-are-self-atoms-t]
+  choice: uses
+  writeup: growing-ordered-stages
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  text: >-
+    The true proposition supported only at loop zero vanishes under each proper move.
+    Hence its possibility entails every current truth, witnessing ND-necessity. Any
+    two arrows from a stage compare by postcomposition, giving .3. A truth with germ
+    one becomes necessary on a strict move. With germ zero move to its last occupied
+    loop, which exists by internal finiteness. Any subsequent loss is permanent,
+    giving Grz and hence Irrecoverability throughout. Strict moves settle every
+    proposition. An occupied germ repeats its extension at every loop after a
+    strict move, and an occupied positive loop repeats its extension at zero
+    and there after shifting to it. A self-atom must therefore consist of one
+    tuple at zero, which is strong. The scalar atom confined to the germ
+    becomes top on a strict move.

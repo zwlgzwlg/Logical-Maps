@@ -1,0 +1,130 @@
+id: priority-profiles-maximalist-exit
+name: Priority profiles with two kinds of return
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 25 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 25 December 2026
+  checked_by: []
+  date: '2026-12-25'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Priority cuts with two kinds of return, 25 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Filtered cuts and a term coordinate and Universal Henkin coordinates on paired priority profiles, 25 December 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, Paired priority profiles, Priority profiles with finite terminals, with a maximalist exit and with an exit to paired and unpaired individuals, 24 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Cantor families of priority profiles, the two-hat comparisons and the Barcan test, 24 December 2026.
+- The omission method of [[priority-profiles]] and the singleton bound for [[forcing-possibilism]].
+source_names:
+- Codex via Kodsi, 25 Dec
+- Astra via Kodsi, 25 Dec
+- Codex via Kodsi, 24 Dec
+- Astra via Kodsi, 24 Dec
+- Priority omissions and the singleton bound
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+group: ordinal-cuts-with-a-separate-filter
+settings:
+  terms: signature
+purpose: >-
+  A recoverable mark separates 5-necessity from two hats, and an unrecoverable
+  mark separates two hats from ND-necessity. The same omissions force local
+  finiteness with signature witnesses, with atomless Cantor families or with
+  exits that change which finiteness principles hold necessarily.
+sigma_scope: Any fixed set-sized signature Σ. All relational arities, including zero.
+arguments:
+- id: two-priorities
+  choice: uses
+  holds: [finite-weak-inextensibility-r, finite-inextensibility-r]
+  fails: [necessary-barcan-relational]
+  writeup: filtered-cuts-with-a-signature-term-coordinate
+  text: >-
+    At one high priority omit a different member of an infinite extension
+    in each column. A lower priority restores the omitted members but erases
+    the column, so a fixed tuple can miss the test in at most one column.
+    Applied to the universal property at $t$ this refutes even the local
+    Barcan instance.
+- id: returns
+  choice: free
+  holds: [truth-implies-five-necessity]
+  fails: [five-implies-two-hat-necessity, two-hat-implies-nd-necessity]
+  writeup: filtered-cuts-with-a-signature-term-coordinate
+  text: >-
+    A truth surviving the inclusion into $V$ is two-hat necessary.
+    At $V$ the marked point forces every S5 operator to accept the
+    proposition that the site has a mark. B then gives 5-necessity of
+    every truth at $W$. A return from either marked site restores any
+    one truth at $W$, but only at $V$ can the return preserve the
+    possibility of each given local truth.
+- id: columns
+  choice: free
+  fails: [countable-boolean-completeness-t]
+  writeup: filtered-cuts-with-a-signature-term-coordinate
+  text: >-
+    Partition a priority row into infinite blocks. From any upper bound
+    of their indicators remove one accepted column per block. This makes
+    a strict change but preserves every separate upper-bound test.
+- id: terms
+  when: {terms: [signature, cantor]}
+  choice: uses
+  holds: [distinctness-signature-r]
+  writeup: filtered-cuts-with-a-signature-term-coordinate
+  text: A syntactic coordinate distinguishes every unprovable closed identity.
+- id: fresh-names
+  when: {terms: signature}
+  choice: uses
+  holds: [possibility-plus-signature-r, possibility-plus-r]
+  writeup: filtered-cuts-with-a-signature-term-coordinate
+  text: >-
+    An eligible tuple supplies distinct names absent from the formula.
+    Generalizing them would turn a syntactic proof of impossibility
+    into a refutation of the given consistent formula.
+- id: coalescence
+  when: {terms: cantor}
+  choice: uses
+  holds: [atomlessness]
+  fails: [possibility-plus-r]
+  writeup: filtered-cuts-with-a-signature-term-coordinate
+  text: >-
+    An occupied row splits by columns and a nonzero family splits on a
+    cylinder. Two spare individuals coincide in all extra data. So they
+    cannot possibly be distinct where a propositional atom exists.
+- id: finite-or-absent
+  when: {terms: [bare, terminals]}
+  choice: uses
+  holds: [necessary-finite-weak-inextensibility-r, axiom-of-infinity-t]
+  writeup: filtered-cuts-with-a-signature-term-coordinate
+  text: >-
+    Each type at a terminal is finite. Thus the omission argument on the
+    ordinary sites gives the boxed bound. Distinct rows give infinitely
+    many propositions at every ordinary site.
+- id: naked-rows
+  when: {terms: bare}
+  choice: uses
+  holds: [necessary-axiom-of-infinity-t, self-atoms-are-strong-atoms-t, necessary-atomlessness]
+  fails: [infinity-e, potential-infinity-e]
+  writeup: filtered-cuts-with-a-signature-term-coordinate
+  text: >-
+    Only ordinary sites occur. Each has one individual and infinitely
+    many propositions. Every occupied row splits, so no self-atom exists.
+- id: terminal-intervals
+  when: {terms: terminals}
+  choice: uses
+  holds: [forcing-possibilism, arithmetic-necessitism, atoms-are-self-atoms-t]
+  fails: [necessary-potential-infinity-t]
+  writeup: filtered-cuts-with-a-signature-term-coordinate
+  text: >-
+    Terminal bits are the only atoms and are self-atoms. Their finite
+    intervals represent the algebras allowed by the singleton ordinal
+    bound. Finite terminals defeat the boxed Peano guard and have only
+    two propositions, so the third numeral cannot be instantiated there.
+- id: unpaired-exit
+  when: {terms: mates}
+  choice: uses
+  holds: [necessary-finite-weak-rigidity-r]
+  fails: [necessary-finite-inextensibility-r]
+  writeup: paired-and-unpaired-priorities
+  text: >-
+    The exit forces one finite pin for all members of each weakly rigid
+    relation. Priority omissions there give the finite bound, yet the
+    unpaired individuals form an infinite inextensible property. The
+    whole exit coordinate transfers both conclusions to the box tests.

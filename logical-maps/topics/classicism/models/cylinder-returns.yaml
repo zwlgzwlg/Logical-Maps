@@ -1,0 +1,58 @@
+id: cylinder-returns
+name: "Finite-coordinate entrance to two returns"
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, construction and initial proof, 24 December 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, extensions and exposition, 24 December 2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+- Codex via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: A spare coordinate allows any tester to keep its value while an identity projection lifts a
+  witness for Barcan. Finite support still prevents Relational Choice, and an atom at a later site splits
+  under transport despite self-atomicity at the root.
+group: sections-controlled-by-pins
+settings:
+  construction: >-
+    Enter the full two-return diagram $w\to v\rightrightarrows w$ along sequences of incoming arrows.
+    At the new root $r$ use finitely supported extensions and traces depending on finitely many
+    coordinates. Take one individual and one propositional name for top.
+sigma_scope: "Σ consisting of a single propositional constant"
+arguments:
+- id: construction
+  choice: uses
+  holds: [necessary-boolean-completeness-r, self-atomicity-r]
+  fails: [necessary-atoms-are-self-atoms-t]
+  writeup: cylinder-returns
+  text: >-
+    Permuting the finite dependence set away from a proposed lower bound produces a largest
+    cylinder in each intersection. An unused coordinate isolates an identity on further occupation,
+    giving self-atoms at the root. At the target the atom at the forward arrow splits on transport.
+- id: further-properties
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  holds: [barcan-r, necessary-inextensible-comprehension-r, necessary-intensional-choice-r,
+    necessary-rigid-power-r, atoms-are-strong-atoms-r, vanishing-actuality,
+    necessary-truth-implies-two-hat-necessity, necessity-of-second-order-analysis,
+    axiom-of-infinity-t]
+  fails: [necessary-strong-actuality, atomicity-t, self-atoms-are-atoms-t, relational-choice-r,
+    modal-dot-two, possible-infinity-e, necessary-axiom-of-infinity-t, analytic-necessitism,
+    pure-b-r, forcing-possibilism, infinity-e, irrecoverability, mckinsey,
+    necessary-potential-infinity-t, independence-signature-r, witnessed-possibility-r,
+    possibly-witnessed-possibility-r, separated-structure-r]
+  writeup: cylinder-returns
+  text: >-
+    Changing a spare coordinate to an identity preserves the tester and makes its projection
+    surjective, giving Barcan. A finite pin cannot break the symmetry of a fresh pair of coordinate
+    propositions. Rigid Power follows by lifting on cylinders and using finite unions of tuple
+    haecceities at the two targets.

@@ -230,7 +230,7 @@ $E:=X_1$.
      - on $s\in S$ it gives $k(h(s))=m'(s)$;
      - on $T\setminus S$ it gives $m'$ by construction.
 
-     Since $\bar c$ is pinned down by $T$, $k''\cdot\bar q=m'\cdot\bar c=\bar r$.
+   Since $\bar c$ is pinned down by $T$, $k''\cdot\bar q=m'\cdot\bar c=\bar r$.
 
 So $Y$ is inextensible and coextensive with $X$.
 

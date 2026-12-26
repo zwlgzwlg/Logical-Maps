@@ -1,0 +1,62 @@
+id: forecasts-and-stacks-with-returns
+name: Forecasts and stacks with returns
+about: >-
+  Omit a different tuple on each entrance. Returning determines which
+  original tuple could see the omission, so every fixed tuple may still
+  pass necessarily. Compare a root with its own forecasts to one that
+  projects constantly to a forecast site.
+definition: >-
+  Use current extensions and forecast rows indexed by natural numbers,
+  comparing forecasts on a large set of indices. A return recovers
+  the argument sent along an entrance. On a stack this works at any
+  depth, using a tree retaining large sets of children. At a retract
+  first project to a point with such entrances. {{construction}}
+conditions:
+- id: direct
+  text: >-
+    At the designated point one can omit a single chosen tuple in each
+    first forecast row, with other tests full. A tuple passes necessarily
+    if its possible omission indices are negligible.
+- id: retract
+  text: >-
+    An entrance to the forecast site has a return. Testers there can edit
+    the original current row alone and make individual omissions in
+    separate forecast rows.
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+order:
+- folded-return-atom
+- stack-retract-with-finite-exits
+- linear-atomic-stack
+- ground-forecasts-with-frozen-stack-returns
+- constant-forecasts-with-a-free-symbol
+arguments:
+- id: single-omission
+  requires: [direct]
+  choice: uses
+  by: OpenAI Codex and OpenAI API researchers, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  holds: [finite-weak-rigidity-r]
+  writeup: return-series-forecasts
+  text: >-
+    Each of a list of distinct members of a weakly rigid relation
+    persists on a large set of indices. At index $n$ take the last
+    successful one among the first $n$, if any, and omit its image.
+    The positions tend to infinity modulo the filter. By returning,
+    a fixed tuple can be omitted only on a negligible set. Yet inclusion
+    fails at a large set of first entrances.
+- id: finite-image-under-return
+  requires: [retract]
+  choice: uses
+  by: GPT-6.3 Astra (OpenAI) and OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  holds: [finite-inextensibility-r]
+  writeup: return-series-forecasts
+  text: >-
+    Inextensibility requires coverage by returns of forecast members
+    at almost every entrance. A missing tuple could be deleted on
+    return alone. Varying the deletion in the entrance rows therefore
+    rules out an infinite extension at the forecast site. The same
+    return test bounds the original extension by the image of this
+    finite one.

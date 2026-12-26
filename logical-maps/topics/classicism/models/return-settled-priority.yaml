@@ -1,0 +1,91 @@
+id: return-settled-priority
+name: Settlement by returns
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026.
+source_names:
+- Codex via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+sigma_scope: any Σ
+purpose: Repeated returns followed by the empty cut settle every proposition, while earlier priority
+  rows separate two-hat from ND-necessity. Gluing names gives Logical Necessity, fixing them gives signature
+  noncontingency, and removing the marker symmetry permits Modal Well-Ordering.
+group: settlement-by-returns
+settings:
+  individuals: tables
+  presentation: glued
+arguments:
+- id: shared-construction
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: return-settled-priority
+  holds:
+  - necessary-finite-weak-inextensibility-r
+  - necessary-atomlessness
+  - necessary-axiom-of-infinity-e
+  - necessary-mckinsey
+  - truth-implies-two-hat-necessity
+  fails:
+  - countable-boolean-completeness-t
+  - two-hat-implies-nd-necessity
+  text: A product of finitely many systems uses the largest of their return bounds, so the restriction
+    survives term formation. A sufficiently long run of returns followed by the empty cut settles any
+    proposition. The omission stacks and the test for loss followed by recovery still operate before settlement.
+- id: case-glued-full
+  when:
+    presentation:
+    - glued
+    - full
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: return-settled-priority
+  holds:
+  - logical-necessity-r
+- id: case-full
+  when:
+    presentation:
+    - full
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: return-settled-priority
+  holds:
+  - modal-well-ordering-r
+- id: case-uniform
+  when:
+    presentation:
+    - uniform
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: return-settled-priority
+  holds:
+  - no-contingency-signature-r
+  fails:
+  - modal-dot-two
+  - independence-signature-r
+- id: case-glued-uniform
+  when:
+    presentation:
+    - glued
+    - uniform
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: return-settled-priority
+  fails:
+  - analytic-necessitism
+  - relational-choice-r
+  - transversal-r
+  - intensional-choice-r

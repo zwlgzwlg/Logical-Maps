@@ -1,0 +1,56 @@
+id: ordinal-switches
+name: Ordinal switches
+about: A switch carries the entire continuation through a local ordinal descent system and resets all
+  individuals to the designated one at the next site.
+definition: '{{exits}}'
+parameters:
+  exits:
+    text: The choice of exits.
+    generate: true
+    values:
+      double:
+        label: double
+        text: Start at the singleton R and allow switches to the copy with the natural numbers.
+      mixed:
+        label: mixed
+        text: Start at the singleton R in the system with the other sites D and L.
+order:
+- recurrent-ordinal-double
+arguments:
+- id: shared-construction
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: recurrent-ordinal-switches
+  holds:
+  - signature-b-r
+  - modal-well-ordering-r
+  - necessary-potential-infinity-e
+  fails:
+  - infinity-e
+  text: Compare the singleton stage with its return after the indicated switch. Recurrent truth does
+    not guarantee preservation of a large rigid field.
+- id: case-double
+  when:
+    exits:
+    - double
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: recurrent-ordinal-switches
+  holds:
+  - necessary-atomlessness
+  - necessary-finite-weak-inextensibility-r
+- id: case-mixed
+  when:
+    exits:
+    - mixed
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: recurrent-ordinal-switches
+  holds:
+  - finite-weak-inextensibility-r
+  fails:
+  - necessary-tame-rigidity-r
+  - necessary-rigid-power-r

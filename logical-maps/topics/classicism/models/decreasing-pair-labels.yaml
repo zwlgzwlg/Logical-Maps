@@ -1,0 +1,45 @@
+id: decreasing-pair-labels
+name: Finite pins with decreasing pair labels
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Finite pins with decreasing pair labels, 24 December 2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Pair labels can decrease only finitely often on a pin, giving Grz. Freely chosen large labels
+  between pins permit Boolean joins, while moving a pin within its equivalence class defeats Transversal.
+group: pair-images-and-labels
+settings:
+  construction: Use the countable homogeneous set with symmetric positive integer labels on distinct points,
+    even exactly within equivalence classes. Arrows are all surjections nonincreasing on labels. Relations
+    are finitely pinned tables equivariant under isometries.
+sigma_scope: any Σ
+meets:
+  pin-amalgamation: >-
+    Copy the second pin over the common part with cross labels large enough for both
+    prescriptions and of the required parity.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - necessary-grz
+  - necessary-rigid-rigidity-r
+  - necessary-modal-dot-two
+  - necessary-atomlessness
+  fails:
+  - transversal-r
+  - intensional-choice-r
+  - tame-rigidity-r
+  - rigid-power-r
+  writeup: decreasing-pair-labels
+  text: Decreasing labels control successive restrictions. Use a permutation off the finite pin to test
+    a proposed transversal.

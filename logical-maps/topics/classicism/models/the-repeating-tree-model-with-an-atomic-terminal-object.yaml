@@ -1,0 +1,43 @@
+id: the-repeating-tree-model-with-an-atomic-terminal-object
+name: The repeating-tree model with an atomic terminal object
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Boolean completeness on a repeating tree, 25 December
+  2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Repetition and tree symmetries preserve Boolean Completeness and Inextensible Comprehension
+  throughout. The crossing arrows give a self-atom that splits at the root, while a terminal atom splits
+  when transported along an idempotent and so is no self-atom.
+definition: A two-object action model with free-word loops at the root and a full terminal object with
+  monoid $(\mathbb R,+)\times\{1,d\}$, $d^2=d$. Root intensions repeat at cofinitely many children of
+  every word and have hereditary tree-symmetry supports, with the two conditions governed by a common
+  finite-set labelling of the tree. Evaluate at the root identity, with singleton individual domains
+  and empty relational constants.
+sigma_scope: The fixed countable relational signature $\Sigma$; all relational types, all countability
+  parameters, and every finite represented-power arity.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - atomlessness
+  - necessary-boolean-completeness-r
+  - necessary-inextensible-comprehension-r
+  - second-order-analytic-necessitism
+  fails:
+  - self-atoms-are-atoms-r
+  - necessary-atoms-are-self-atoms-t
+  writeup: the-repeating-tree-model-with-an-atomic-terminal-object
+  text: Hereditary tree symmetries give necessary Boolean completeness and inextensible comprehension
+    without root atoms, while terminal arrows supply both a divisible self-atom and a failure of preservation
+    of atoms.

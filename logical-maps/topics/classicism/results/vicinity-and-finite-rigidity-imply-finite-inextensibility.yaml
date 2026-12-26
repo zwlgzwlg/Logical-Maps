@@ -1,0 +1,27 @@
+id: vicinity-and-finite-rigidity-imply-finite-inextensibility
+premises:
+- vicinity
+- finite-rigidity-r
+conclusion: finite-inextensibility-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, a rigid copy of the current instances of an inextensible relation under Vicinity, 24 December 2026.
+source_names:
+- Codex via Kodsi, 24 Dec
+references: []
+proof: >-
+  See the write-up. For a truth $s$ witnessing Vicinity, label each instance $x$
+  of $X$ by $L_x=\lambda y.\,s\land Xx\land y=x$. The property of being such a
+  label or the empty relation is inextensible by pulling tests back to $X$.
+  Vicinity and weak inextensibility allow the decisions of equality to a fixed
+  current instance on $s$ to pass to later instances. This gives weak persistence
+  of the property of labels, hence rigidity by [[weakly-rigid-persistent]].
+  The labels are currently injective, so Finite Rigidity gives finiteness of $X$.
+notes: ''

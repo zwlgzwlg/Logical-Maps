@@ -1,0 +1,78 @@
+id: invariant-return-pair
+name: Invariant extensions with a common return
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026.
+source_names:
+- Codex via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: The root realizes Functional Choice by recovering its inputs on return. Symmetry at a paired
+  site prevents an invariant singleton, defeating Intensional Choice. The number of components controls
+  propositional infinity independently of the number of individuals.
+group: atomic-partial-injection-and-multiset-returns
+settings:
+  stages: recurrent
+  coefficients:
+    text: No additional coefficient parameter is used.
+  returns: one
+  point: root
+  case: one
+sigma_scope: any Σ
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - necessary-modal-dot-three
+  - necessary-finite-inextensibility-r
+  - necessary-atomicity-r
+  - necessity-of-second-order-analysis
+  - necessary-truth-implies-five-necessity
+  - truth-implies-two-hat-necessity
+  fails:
+  - necessary-transversal-r
+  - intensional-choice-r
+  - necessary-relational-choice-r
+  - necessary-boolean-completeness-t
+  - necessary-five-implies-two-hat-necessity
+  - atoms-are-self-atoms-t
+  - analytic-necessitism
+  - arithmetic-necessitism
+  writeup: invariant-return
+  text: Invariance of the incoming extensions still prevents some necessary
+    choices. The paired sites supply the accessible counterexamples to the stronger modal and choice claims.
+- id: case-one
+  when:
+    case: one
+  choice: uses
+  writeup: invariant-return
+  holds:
+  - necessary-axiom-of-infinity-e
+  fails:
+  - axiom-of-infinity-t
+- id: case-singleton
+  when:
+    case: singleton
+  choice: uses
+  writeup: invariant-return
+  holds:
+  - forcing-possibilism
+  - necessary-axiom-of-infinity-t
+  fails:
+  - possible-infinity-e
+- id: case-many
+  when:
+    case: many
+  choice: uses
+  writeup: invariant-return
+  holds:
+  - necessary-axiom-of-infinity-e
+  - necessary-axiom-of-infinity-t

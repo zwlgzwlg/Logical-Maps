@@ -1,0 +1,13 @@
+id: full-sections-choice
+requires: [full-model, retractions]
+choice: uses
+holds: [functional-choice-r]
+by: OpenAI Codex, prompted by Daniel Kodsi
+date: '2026-12-25'
+text: >-
+  Given a serial relation, choose a whole output $Y_x$ for each current input $x$.
+  At an arrow $u$ prescribe the extension of $uY_x$ on the slice with first argument
+  $ux$. A left inverse makes transport injective at the input type, so these
+  prescriptions agree. Leave other slices empty. Fullness admits the operation.
+  At $x$ its value agrees with $Y_x$ on every arrow and every target tuple,
+  hence is $Y_x$. The left inverses need not be coherent or chosen simultaneously.

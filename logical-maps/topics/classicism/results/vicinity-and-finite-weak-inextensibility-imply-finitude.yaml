@@ -1,0 +1,34 @@
+id: vicinity-and-finite-weak-inextensibility-imply-finitude
+premises:
+- vicinity
+- finite-weak-inextensibility-r
+conclusion: finitude-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Sun collection applied to the constant relation, 24 December 2026.
+source_names:
+- Codex via Kodsi, 24 Dec
+references: []
+proof: >-
+  Take $v$ witnessing Vicinity and put $A=\forall r\,(r\to v\le\Diamond r)$,
+  $s=v\land A$. By Sun's collection argument (Lemma 2 in
+  [[vicinity-and-relational-choice-imply-transversal-choice]]), if
+  $s\le X[\bar x]$ for every current tuple, then $s\le\forall\bar x\,X[\bar x]$.
+  Indeed let $T=\forall\bar x\,(s\le X[\bar x])$. Since $v\land T$ is true,
+  $E=(v\le\Diamond(v\land T))$ holds and persists. Wherever $s$ holds and
+  $X[\bar x]$ fails, $A$ there gives $v\le\Diamond(s\land\neg X[\bar x])$,
+  which persists too. But there $E$ and $v$ give a possibility of $v\land T$,
+  where this last inequality conflicts with $T$ instantiated at $\bar x$.
+  This proves collection, including for tuples first encountered under $s$.
+
+  Now $\lambda\bar x.s$ is weakly inextensible. A test necessary of all its
+  current members is necessary of every current tuple since $s$ is true.
+  Collection puts the relation below the test. Finite Weak Inextensibility
+  therefore makes it finite, and it is coextensive with the universal relation.

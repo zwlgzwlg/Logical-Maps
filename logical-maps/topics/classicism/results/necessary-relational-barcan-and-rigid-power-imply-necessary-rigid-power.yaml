@@ -1,0 +1,31 @@
+id: necessary-relational-barcan-and-rigid-power-imply-necessary-rigid-power
+premises:
+- necessary-barcan-relational
+- rigid-power-r
+conclusion: necessary-rigid-power-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex (New R-to-T), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-25'
+sources:
+- OpenAI Codex (New R-to-T), prompted by Daniel Kodsi, Necessary relational Barcan promotes Rigid Power, 25 December 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, Carrying powers through tuple codes, 25 December 2026.
+source_names:
+- New R-to-T via Kodsi, 25 Dec
+- Codex via Kodsi, 25 Dec
+references: []
+proof: >-
+  At a single relational argument type, necessary BF makes the full property rigid,
+  so Rigid Power makes the property of being rigid inextensible. The power of every
+  rigid bound is rigid, hence necessarily so. Inextensibility therefore carries the
+  power law into the box at this type. For an arbitrary tuple, including individuals,
+  take its evaluation functional. The direct image commutes with taking powers,
+  since each part of a coded bound is itself coded. See
+  [[relational-barcan-and-weakly-rigid-power-imply-necessary-weakly-rigid-power|the common proof]].
+notes: >-
+  The unary step uses the arguments of [[necessary-barcan-and-rigid-power-imply-rigid-rigidity]]
+  and [[rigid-rigidity-and-rigid-power-imply-necessary-rigid-power]] at just the coded type.
+  No instance of BF at individual type is used.

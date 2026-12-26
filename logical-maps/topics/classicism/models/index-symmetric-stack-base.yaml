@@ -95,3 +95,49 @@ arguments:
     symmetric entities is the actual extension of a symmetric relation (all its other entries
     empty), since its members are fixed by the permutations. So a transversal chosen in the
     metatheory is the extension of a relation of the model.
+- id: atoms-of-the-base
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  holds: [atomicity-r]
+  text: >-
+    At each layer record every occupied extension tuple and every occupied
+    forecast pair $(s,a)$, with $s$ a nonempty injective index sequence
+    and $a$ a tuple at depth $|s|$. Include the layer and the kind of
+    coordinate in the record. These sets of coordinates are invariant
+    under the finitary permutations. On equivariant forecasts, agreement
+    on a broad tree implies agreement on all injective sequences, since
+    such a tree contains one of each length and permutations act transitively
+    at each length. The same holds for inclusion. Conversely the injective
+    sequences with the root form a broad tree, and every invariant set
+    defines an admissible entity by taking its indicated fibres and empty
+    forecasts elsewhere. Hence the order is inclusion, with bottom the
+    empty set. Any occupied coordinate gives an atom below the entity
+    by taking its single orbit. For propositions the tuple is empty.
+- id: local-head-bits
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  holds: [necessary-vicinity]
+  text: >-
+    At every depth, including the base, take $w$ with bit one at layer
+    zero and every other bit and forecast zero. For any locally true $q$,
+    $\Diamond q$ holds there. Positive numbers of returns kill $w$, and
+    after any number of returns followed by nonempty entrance sequences
+    its present bit is zero almost everywhere. The necessity lemma gives
+    $\Box(w\to\Diamond q)$, proving Vicinity for the entire local domain.
+    Applying the lemma again gives its necessity at the base.
+- id: retained-nonconstant-tail
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  fails: [necessary-mckinsey]
+  text: >-
+    Use the same layer at every return depth, with current bit zero
+    and forecast true exactly on words of length one. This forecast
+    is invariant, and each broad tree meets its true level. The resulting
+    proposition $p$ is neither top nor bottom, and returns fix it.
+    After any sequence of entrances the same number of returns recovers
+    it. Thus no such image is top or bottom, since returns preserve both.
+    The necessity lemma gives $\Box\Diamond p$ and $\Box\neg\Box p$.
+    Hence $\Diamond\Box p$ fails, refuting McKinsey already at the base.

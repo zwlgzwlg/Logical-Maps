@@ -1,0 +1,55 @@
+id: ultrapower-entrances-and-limit-stages
+name: Ultrapower entrances and limit stages
+about: An entrance uses an ultraproduct of observations, or a site returns to an ultrapower. The large
+  sets witnessing agreement can depend on each fixed argument.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+    generate: true
+    values:
+      individuals:
+        label: finite individuals
+        text: Enter the first i individuals and return by inclusion. Keep extensions modulo a free ultrafilter
+          on the positive indices.
+        requires:
+        - individuals
+      labels:
+        label: finite labels
+        text: Use finitely supported labels. For each label take a large finite set containing it. At
+          that site keep only return tags fixed over this finite set.
+        requires:
+        - individuals
+      translations:
+        label: translations
+        text: Translate by binary sequences before the finite entrance. Use the first i bits for both
+          the current records and returned tags at that entrance.
+        requires:
+        - individuals
+      signature:
+        label: signature exit
+        text: Add a principal entrance to the initial point, with an ultrapower return and a separate
+          branch to the original maximalist point.
+        requires:
+        - signature
+      limit:
+        label: limit exit
+        text: Use the same principal entrance with the single limit fan as the separate branch.
+        requires:
+        - signature
+order:
+- cocountable-entrances-with-ultrapower-return
+- atomless-substitution-tables-with-terminal-compression
+- ultrapower-branches-with-signature-gluing
+- finite-entrances-and-returns
+- principal-return-with-a-separate-branch
+- diagonal-return-and-boolean-terminals
+arguments: []
+conditions:
+- id: individuals
+  text: Take a reduced product of the entrance extensions alongside the current extension. At each site
+    give an object a local extension and a permissible root value as its return tag. Evaluate at the
+    root.
+- id: signature
+  text: At the root keep the current extension, its entrance row and an independent value on the separate
+    branch. The site returns through an ultrapower of the root. Evaluate at the root.

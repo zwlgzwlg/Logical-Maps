@@ -1,0 +1,152 @@
+id: opposite-continuum-verdicts-in-recurrent-arithmetic
+name: Recurrent worlds with changing arithmetic
+about: >-
+  A positive world sees a negative world that disagrees with it on an arithmetic
+  sentence, then returns by an elementary map. Changing one axiom in the theory
+  used for the negative world makes CH change with the arithmetic verdict.
+  The point of evaluation matters for choice and modal principles.
+definition: >-
+  Start with a sufficiently large regular set universe $H_\lambda$ and the recursive
+  theory $S$ of the arithmetic excursion. {{theory}}
+  Let $\theta$ assert the consistency of the chosen theory with all true
+  universal arithmetic sentences with recursive tests. The negative universe
+  satisfies that augmented theory and denies $\theta$. It presents a positive
+  return that it regards as countably saturated. Require the return to satisfy
+  the theory of $H_\lambda$. After elementary enlargement of the diagram,
+  fold the positive return onto the origin by an isomorphism. The two worlds
+  see each other. Their local numbers are the individuals. Relations at the
+  positive world have a current extension and a program for testing arguments
+  at the negative world. A table in the positive return supplies the numerical
+  answers the program uses. Interpret individual names by zero and relational
+  names by the everywhere-true relations. {{site}}
+parameters:
+  theory:
+    generate: true
+    text: The theory used in the consistency sentence and at the negative world.
+    values:
+      original:
+        text: Use $S$ itself.
+      opposite:
+        label: opposite continua
+        text: >-
+          Use $S+\chi$, where $\chi$ is the opposite of the CH verdict in $H_\lambda$.
+        meets:
+          opposite-continua: >-
+            The negative universe satisfies $\chi$ and the positive return
+            satisfies the theory of $H_\lambda$.
+  site:
+    text: The world of evaluation.
+    generate: true
+    values:
+      positive:
+        label: positive
+        text: Evaluate at the positive world.
+      negative:
+        label: negative
+        requires: [opposite-continua]
+        text: Evaluate at the negative world.
+conditions:
+- id: opposite-continua
+  text: The two set universes give opposite answers to the continuum hypothesis.
+order:
+- recurrent-worlds-with-disagreeing-arithmetic
+arguments:
+- id: recurrent-arithmetic-disagreement
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  date: '2026-11-28'
+  choice: uses
+  writeup: recurrent-worlds-with-disagreeing-arithmetic
+  fails: [necessity-of-arithmetic]
+  text: >-
+    The consistency of each finite fragment of the positive theory is a true
+    universal arithmetic assertion available at negative. At both worlds
+    local induction holds for every admitted numerical extension. The mixed
+    successor relation identifies each local Peano presentation with Frege
+    arithmetic at counting type $e$. Both guards hold, and either verdict
+    on $\theta$ remains reachable after every move.
+- id: well-ordering-at-the-positive-world
+  when: {site: positive}
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  date: '2026-11-28'
+  choice: uses
+  writeup: recurrent-worlds-with-disagreeing-arithmetic
+  holds: [well-ordering-r]
+  text: >-
+    In the positive set universe well-order the quotient of admissible
+    representatives by whole identity at each type. Pull the order back
+    to the representatives for its actual extension and use a constantly false
+    outgoing program. Every inhabited admitted extension has a least member.
+- id: no-operation-for-the-truth-tests
+  when: {site: positive}
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  date: '2026-11-28'
+  choice: uses
+  writeup: recurrent-worlds-with-disagreeing-arithmetic
+  fails: [plenitude-r]
+  text: >-
+    An admitted local graph assigns each numerical formula code its
+    higher-type test on the current numerical extension of a predicate.
+    On fresh negative predicates one operation representing the graph
+    would uniformly evaluate these tests from a single program and a real
+    parameter. Diagonal substitution contradicts its value at that real.
+- id: alternating-bits
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: recurrent-opposite-continua
+  holds:
+  - necessary-atomicity-t
+  - necessary-boolean-completeness-t
+  - necessary-modal-dot-three
+  - necessary-truth-implies-five-necessity
+  - necessary-axiom-of-infinity-e
+  - necessary-weakly-inextensible-comprehension-r
+  - necessary-self-atoms-are-strong-atoms-t
+  - signature-b-r
+  fails:
+  - necessary-two-hat-implies-nd-necessity
+  - necessary-irrecoverability
+  text: >-
+    In either theory the two recurrent bits at positive acquire one
+    independent initial bit at negative. Thus the scalar algebras have
+    four and eight elements respectively. A true atom masks a current
+    extension for weak inextensibility. Recurrence gives Signature B.
+    At positive the current atom returns unchanged and fails ND necessity,
+    while at negative the initial atom dies on departure. Neither test
+    uses a continuum verdict.
+- id: opposite-continua
+  when: {theory: opposite}
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: recurrent-opposite-continua
+  fails: [non-contingency-of-ch]
+  text: >-
+    Adding $\chi$ changes the negative theory without changing the finite
+    consistency tests for the positive return. Local sets of numbers and
+    relations on their reals have admitted presentations in each universe,
+    so the CH disagreement survives.
+- id: case-positive
+  when: {site: positive}
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: recurrent-opposite-continua
+  holds:
+  - modal-five
+  text: Both positive and negative readings of any current proposition recur indefinitely.
+- id: case-negative
+  when: {theory: opposite, site: negative}
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: recurrent-opposite-continua
+  holds:
+  - truths-are-nd-necessary
+  - inextensible-comprehension-r
+  fails:
+  - irrecoverability
+  text: >-
+    Every negative extension has a copy with empty positive return.
+    A proposition true precisely on the negative visits recurs, but each
+    new initial atom there disappears permanently.

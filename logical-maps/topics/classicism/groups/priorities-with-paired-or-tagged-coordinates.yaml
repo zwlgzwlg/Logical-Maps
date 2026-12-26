@@ -1,0 +1,44 @@
+id: priorities-with-paired-or-tagged-coordinates
+name: Priority rows on mate-reflecting maps
+about: >-
+  A pair of outputs can be mates only if the inputs are mates. The resulting
+  deletion maps bound the pins of weakly rigid families, while the unpaired
+  points support an infinite inextensible property.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+    generate: true
+    values:
+      henkin:
+        label: universal Henkin coordinates
+        requires: [unpaired-maps]
+        text: >-
+          Use the priority words and mate-reflecting ordinary maps of the paired
+          and unpaired construction. Enlarge the set of unpaired points to name the
+          individuals and carry a vector of Henkin values for every signature request
+          in each row. Compare the entire vectors on the same broad tree as the rows.
+      terminals:
+        label: moving labels and finite terminals
+        requires: [unpaired-maps]
+        text: >-
+          Keep the paired and unpaired points as labels. Use one individual,
+          and compare the ordinary maps simultaneously over a broad tree of
+          priority words. Add countably many full one-world coordinates over
+          that individual with relation names top, fixed under ordinary shifts.
+      homogeneous:
+        label: homogeneous priorities
+        requires: [unpaired-maps]
+        text: >-
+          Combine the mate-reflecting maps with the least-priority rule of
+          [[homogeneous-priority-tables]]. At each priority compare entire functions
+          of the ordinary map modulo one free ultrafilter. Impose finite pins and
+          equivariance for permutations of the target blocks. Use the distinguished
+          fixed individual and top relation names.
+conditions:
+- id: unpaired-maps
+  text: >-
+    The ordinary maps fix a distinguished unpaired point and reflect the mate relation.
+order:
+- priority-rows-on-mate-reflecting-maps
+arguments: []

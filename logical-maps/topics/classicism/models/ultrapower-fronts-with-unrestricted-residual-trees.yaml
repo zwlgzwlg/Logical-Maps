@@ -1,0 +1,59 @@
+id: ultrapower-fronts-with-unrestricted-residual-trees
+name: Ultrapower fronts with unrestricted residual trees
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Numerical rigidity can fail under invariant signature
+  theory or necessary intensional choice, 25 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Ultrafilter columns and the canonical numbers, 25
+  December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Grafting whole trees below the leaves of a front lifts relational witnesses, giving necessary
+  Barcan with a singleton individual domain. A diagonal ultrapower number escapes all transported numerals,
+  defeating Arithmetic Necessitism at the propositional counting type.
+group: well-founded-ultrafilter-fronts
+settings:
+  paths: branching
+sigma_scope: All finite relational types, including propositions; a singleton individual domain. Any
+  standing signature, with individual constants at the unique individual and relational constants at
+  top. Arithmetic Necessitism fails at t.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - necessary-weakly-rigid-weak-rigidity-r
+  - modal-freedom-signature-r
+  - signature-b-r
+  writeup: ultrapower-fronts-with-unrestricted-residual-trees
+  text: >-
+    Taking residuals fixes every name. For a weakly rigid relation at a front,
+    install its leaf representatives and use inverse images at earlier nodes.
+    Since all nonleaves branch, two fronts can be compared by stopping at
+    the first leaf of either. Surjectivity then gives exact images for the
+    lift even at other fronts.
+- id: grafting
+  choice: uses
+  holds:
+  - necessary-barcan-r
+  - no-contingency-signature-r
+  writeup: ultrafilter-trees-with-grafting
+  text: >-
+    With the same ultrafilter the two presentations agree by induction on types. Whole rows
+    agreeing on a prefix tree with large branching agree almost everywhere on each front by
+    induction on the front. Conversely, call a node good if every front below it has agreement
+    almost everywhere. A good node has agreeing rows by the trivial front and almost all its
+    children are good, since otherwise grafting failing fronts at the bad children would refute
+    goodness. Thus the nodes with only good prefixes, including themselves, give the required
+    tree. The quotients, residual computations and current applications coincide. Grafting gives
+    Barcan at every front, and the signature names are fixed under every shift.

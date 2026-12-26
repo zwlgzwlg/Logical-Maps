@@ -1,0 +1,218 @@
+id: ultrafilter-retraction
+name: Retraction with an optional stack or Stone exit
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, retraction with an atomic forecast, 24 December 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, the reduced-power retraction, 26 November 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, An entrance that hides a stack, 25 December 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, unrestricted Stone exit, 25 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Relational Choice, maximalist exits and tagged returns,
+  25 December 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, Symmetries of the stack and retraction, 25 December 2026.
+- OpenAI Codex (New R-to-T), prompted by Daniel Kodsi, Inverse images on the stack, 26 December 2026.
+source_names:
+- Codex via Kodsi, 24 Dec
+- Codex via Kodsi, 26 Nov
+- Codex via Kodsi, 25 Dec
+- Codex via Kodsi, 25 Dec (Stone exit)
+- Astra via Kodsi, 25 Dec
+- Codex via Kodsi, 25 Dec
+- New R-to-T via Kodsi, 26 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+group: filters-on-columns-and-return-trees
+settings:
+  construction: plain
+purpose: Adding a stack gives both finiteness tests at both sites. The return recovers an input, so we
+  can distinguish representing a function from choosing its values. With reversible moves, distinctness
+  persists while names for equivalent properties cannot be selected. An independent Stone exit tests
+  rigid powers.
+sigma_scope: any Σ
+arguments:
+- id: return
+  choice: uses
+  holds:
+  - finite-weak-rigidity-r
+  - finite-inextensibility-r
+  writeup: ultrafilter-stack
+  text: The return sends the entrance extension onto a set containing each fixed current member on almost
+    all columns. In an infinite extension, omit one preimage per column with return indices tending to
+    infinity along the ultrafilter. Each fixed tuple passes necessarily. Both omission tests can be full
+    at any independent exit.
+  when:
+    construction:
+    - plain
+    - fixed
+    - growing
+    - stone-exit
+- id: retraction-alone
+  when:
+    construction:
+    - plain
+    - fixed
+    - growing
+  choice: uses
+  holds:
+  - necessary-atomicity-r
+  - functional-choice-r
+  - boolean-completeness-t
+  writeup: ultrafilter-stack
+  text: The return recovers the original input to a selector. The root scalar product has four elements.
+    The ordinary stack and retraction factors are atomic.
+  fails:
+  - infinity-t
+  - finitude-r
+- id: individuals
+  choice: uses
+  holds:
+  - necessary-axiom-of-infinity-e
+  writeup: ultrafilter-stack
+  text: All individual domains are the natural numbers with all current extensions admitted.
+  when:
+    construction:
+    - plain
+    - fixed
+- id: atomic-retraction
+  choice: uses
+  holds:
+  - necessary-boolean-completeness-t
+  fails:
+  - potential-infinity-t
+  writeup: ultrafilter-stack
+  text: There are only four propositions at the root and eight at the site, so all scalar joins exist
+    but no ninth count can be realized.
+  when:
+    construction: plain
+- id: infinite-rigid-site-property
+  choice: free
+  fails:
+  - necessary-finite-rigidity-r
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  writeup: ultrafilter-stack
+  text: At the site take infinitely many individual properties with distinct singleton extensions and
+    the same return $a$. Their collection with return coordinate the haecceity of $a$ is rigid. Every
+    proper continuation factors through the return, where a single member suffices to test necessary
+    inclusion.
+  when:
+    construction: plain
+- id: weakly-inextensible-individuals
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  fails:
+  - finite-weak-inextensibility-r
+  text: At $r$ take the individual property with full present extension $\omega$ and constantly empty
+    forecast. A tester necessarily accepting each original member already has full present extension.
+    On the only other reduced words $H_n$ the property has empty extension. Hence inclusion holds necessarily
+    and the property is weakly inextensible. It is infinite, since the set of standard iterates of successor
+    from zero is itself admitted as a current inductive predicate, and the $n$th iterate counts just
+    the extensions with $n$ elements.
+  when:
+    construction: plain
+- id: inverse-image-at-the-stack
+  by: OpenAI Codex (New R-to-T), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  choice: uses
+  holds:
+  - gallin-extensional-comprehension-r
+  writeup: ultrafilter-stack
+  text: On entering, test membership after return. Every stack move leaves the return unchanged, even
+    on arguments first available at the site.
+  when:
+    construction:
+    - fixed
+    - growing
+- id: stack
+  choice: uses
+  holds:
+  - necessary-finite-weak-rigidity-r
+  - necessary-finite-inextensibility-r
+  - necessary-potential-infinity-t
+  - possible-infinity-t
+  writeup: ultrafilter-stack
+  text: Each point has its own entrances and return, so the two finiteness tests apply everywhere. Iterated
+    returns inside the stack give arbitrarily many site propositions.
+  when:
+    construction:
+    - fixed
+    - growing
+    - swaps
+    - reversible
+- id: growing
+  choice: uses
+  holds:
+  - necessary-potential-infinity-e
+  - possible-infinity-e
+  writeup: ultrafilter-stack
+  text: Every finite count of individuals occurs at the site. At the root even a pair is impossible to
+    realize locally.
+  when:
+    construction: growing
+  fails:
+  - infinity-e
+- id: stone-exit
+  when:
+    construction: stone-exit
+  choice: uses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  holds:
+  - atomicity-r
+  - modal-well-ordering-r
+  - necessary-boolean-completeness-t
+  - necessary-strong-actuality
+  fails:
+  - necessary-atomicity-t
+  - necessary-rigid-power-r
+  - necessary-tame-rigidity-r
+  - necessary-weakly-rigid-power-r
+  writeup: ultrafilter-retraction-with-stone-exit
+  text: A truth confined to the present row stays atomic on return. The extra coordinate contributes
+    an atomic root factor with complete scalar joins. Its intermediate site has an atomless interval
+    and the Stone retraction obstructs lifting a rigid subrelation.
+- id: swaps
+  choice: uses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  text: Average representatives over their finite orbits to realize the values of any given function.
+    No finite support permits choosing from all pairs.
+  writeup: ultrafilter-stack
+  holds:
+  - plenitude-r
+  fails:
+  - relational-choice-r
+  - functional-choice-r
+  - transversal-choice-r
+  when:
+    construction: swaps
+- id: reversible
+  choice: uses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  text: Returns and inverse words recover distinctions. A selected name would have to respect the flip
+    of a block and distinguish its two colours.
+  writeup: ultrafilter-stack
+  holds:
+  - distinctness-necessary-r
+  fails:
+  - transversal-r
+  when:
+    construction: reversible
+meets:
+  split-columns: Within the retraction each entrance followed by the return is the identity. A stack
+    has no effect after an entrance. The Stone coordinate, when present, is unchanged along these paths.
+  reversible-columns: Use the free product of the indicated two-element groups, with an entrance after
+    any reduced word.
+definition: Use [[reduced-power-retraction]] with one free ultrafilter on the natural numbers. Compare
+  whole rows on a broad tree of paths, retaining all returns and reversible moves and a large set of
+  entrances at each node. Use unrestricted tables unless a support restriction is specified. Evaluate
+  at the root.

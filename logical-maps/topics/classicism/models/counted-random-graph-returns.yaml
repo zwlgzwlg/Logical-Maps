@@ -1,0 +1,100 @@
+id: counted-random-graph-returns
+name: The random graph with one forbidden vertex
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  - Original construction (Random graph embeddings with a terminal). GPT-6.3 Astra (OpenAI), prompted
+    by Daniel Kodsi, independent mathematical review, 24 December 2026
+  - Original construction (Random graph embeddings with a marker). GPT-6.3 Astra (OpenAI), prompted
+    by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Counted random graph returns and failure of Inextensible
+  Comprehension, 24 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Strong atomhood without Tame Rigidity, 24 December
+  2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+- Astra via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Induced embeddings can copy the cross-edges between two finite sets of pins. This gives joins
+  and weakly rigid spellings even where the missing vertex prevents Inextensible Comprehension. Counted
+  returns give B for sentences of the signature, a common terminal gives McKinsey, and using the graph
+  just for pins gives necessary distinctness at the unmarked site.
+group: embeddings-with-distinguished-points
+settings:
+  construction: counted
+arguments:
+- id: finite-patterns
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: counted-random-graph-returns
+  text: Copy the induced graph on two sets of images back into the source, fixing the common pattern.
+    Interpolation gives the least accepting persistent table and the join of each admitted family.
+  holds:
+  - necessary-weak-rigid-comprehension-r
+  - necessary-boolean-completeness-r
+- id: root
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: counted-random-graph-returns
+  text: Completing an embedding to hit a tuple pin and the marker gives a singleton pattern. Every nonzero
+    residual of this pattern is again an atom. At the accessible unmarked site an entrance misses a
+    vertex that a continuation can display.
+  when:
+    construction:
+    - counted
+    - terminal
+  holds:
+  - strong-atomicity-r
+  - necessary-atoms-are-self-atoms-t
+  fails:
+  - necessary-inextensible-comprehension-r
+- id: returns
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: counted-random-graph-returns
+  text: Positive counts give a return on which the signature is unchanged. Integer translations carry
+    the codes of the numbers and their subsets throughout.
+  when:
+    construction: counted
+  holds:
+  - signature-b-r
+  - analytic-necessitism
+- id: terminal
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: counted-random-graph-returns
+  text: All sites reach the terminal, where possible propositions hold necessarily.
+  when:
+    construction: terminal
+  holds:
+  - necessary-mckinsey
+- id: vertex-codes
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: random-graph-embeddings-with-marker
+  text: The extension property preserves any distinguishing row and splits every old entrance into two
+    patterns. The remaining atom rows stay singletons when they survive. Adjacency to the marked vertex
+    codes the missing point even with only one individual.
+  when:
+    construction: auxiliary
+  holds:
+  - distinctness-necessary-r
+  - necessary-atoms-are-strong-atoms-r
+  fails:
+  - inextensible-comprehension-r
+meets:
+  graph: The two ordinary sites carry the countable random graph. At zero count every ordinary arrow
+    into the marked site avoids the marker except for its symmetries.

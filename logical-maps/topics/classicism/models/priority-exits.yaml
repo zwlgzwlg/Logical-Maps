@@ -1,0 +1,46 @@
+id: priority-exits
+name: Recurrent priorities with finite exits
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Recurrent priorities with finite exits, 24 December 2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Finite terminal points settle propositions and prevent the antecedent of Arithmetic Necessitism
+  from persisting. The recurrent points still disagree about arithmetic, analysis and the continuum
+  hypothesis.
+group: priority-profiles-with-auxiliary-components
+settings:
+  stack: recurrent
+  construction: Take the positive point of the cofinite priority construction with singleton individuals
+    and a separate full finite terminal for every positive-site numerical index. All priority shifts preserve
+    the entire sequence of terminal tags.
+sigma_scope: any Σ
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - arithmetic-necessitism
+  - necessary-finite-weak-inextensibility-r
+  - forcing-possibilism
+  - necessary-mckinsey
+  - well-ordering-r
+  - intensional-choice-r
+  fails:
+  - necessity-of-arithmetic
+  - necessity-of-analysis
+  - non-contingency-of-ch
+  - necessary-intensional-choice-r
+  - modal-dot-two
+  writeup: priority-exits
+  text: A terminal defeats the persistence of a number structure. The two readings at the other points
+    still disagree on arithmetic.

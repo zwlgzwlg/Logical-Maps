@@ -1,0 +1,64 @@
+id: indistinguishable-pairs-at-an-exit
+name: Indistinguishable pairs at an exit
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-25'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Indistinguishable pairs at an exit, 25 December 2026.
+source_names:
+- Codex via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: An indivisible pair at the root splits at an exit. One exchange allows propositional Barcan with
+  signature Possibility+. Infinitely many independent exchanges preserve strong atoms for propositions
+  but leave a property with no self-atom below it.
+group: terminal-domains-with-symmetry-restrictions
+settings:
+  construction: basis
+sigma_scope: any Σ
+arguments:
+- id: pair
+  choice: uses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  fails:
+  - atoms-are-self-atoms-r
+  - atoms-are-strong-atoms-r
+  writeup: indistinguishable-pairs-at-an-exit
+  text: The only occupied row contains a pair. Every admissible part has a symmetry interchanging the
+    pair and fixing the row. At the exit the row can be split.
+- id: basis
+  choice: uses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  holds:
+  - forcing-possibilism
+  - necessary-strong-atomicity-t
+  fails:
+  - atomicity-r
+  - self-atomicity-r
+  - strong-atomicity-r
+  writeup: indistinguishable-pairs-at-an-exit
+  text: Each vector is finitely supported, while no finite support decides one vector from every pair.
+  when:
+    construction: basis
+- id: exchange
+  choice: uses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  holds:
+  - barcan-t
+  - possibility-plus-signature-r
+  writeup: indistinguishable-pairs-at-an-exit
+  text: Every scalar lifts. At the unrestricted exit the individual assignments and all name interpretations
+    still witness each required possibility.
+  when:
+    construction: exchange
+meets:
+  pair-at-an-exit: Use the two parity classes of the orbit under basis swaps, or the exchanged pair of
+    individuals.

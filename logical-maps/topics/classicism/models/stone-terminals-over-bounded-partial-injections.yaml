@@ -27,24 +27,18 @@ purpose: >-
   properties of propositions, Transversal Choice, Relational Choice, Actuality and both forms of Boolean Completeness.
 arguments:
 - id: ordinal-bound-and-exits
-  holds: [forcing-possibilism, possibility-plus-signature-r]
+  holds: [possibility-plus-signature-r]
   choice: uses
   writeup: stone-terminals-over-bounded-partial-injections
   text: >-
-    One extensional ordinal table works at every core arrow, with a single
-    old coordinate and constant terminal value. Its profiles are fixed by every
-    core transport, and a test for any set of them controls rigid limits.
-    One common pin admits all small comparison and coding graphs. Stone factors
-    supply all small complete algebras, and the old exit preserves the eligible
-    individual tuples of every signature Possibility+ instance.
+    The old entrance is the identity on individuals, including the
+    named individuals. Eligible tuples remain eligible and old witnesses
+    remain possible.
 - id: class-tests-and-rank-tags
-  fails: [transversal-r, transversal-choice-r, relational-choice-r, boolean-completeness-t, countable-boolean-completeness-r, actuality]
+  fails: [boolean-completeness-t, countable-boolean-completeness-r]
   choice: uses
   writeup: stone-terminals-over-bounded-partial-injections
   text: >-
-    A selected representative of a fresh class of site codes has two pins
-    disjoint off the classifier's pin. A partial identity and a class
-    exchange give incompatible extensions. The same classes preclude relational
-    and transversal choice. Finite cutoffs preclude the join of the even
-    tag tests. A partial identity erases a fresh live site while preserving
-    any proposed actualizing truth.
+    Even and odd tags cannot be distinguished eventually by any
+    one profile. But a join of the even-tag tests would have to make
+    that distinction at the empty map and word.

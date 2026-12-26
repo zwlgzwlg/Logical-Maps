@@ -237,6 +237,52 @@ arguments:
     The signature contains a relational name. Its assigned entity is the
     value of the closed pure top of that type, contrary to Independence
     with no auxiliary names.
+- id: token-swap
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  fails: [necessary-truths-are-nd-necessary]
+  text: >-
+    Write $U$ for $\forall p\,.\,p\to\Box_{\ne}p$. Let $A_j=\mathbf T(P_j)$ for the ground token
+    propositions $P_j=\{[t_j]\pi:\pi\in\Pi\}$, $j=0,1$. Swap indices $0,1$ on tokens and testers
+    throughout programs and stacks, including saved stacks. This preserves success by section 1 and
+    fixes every standard program. For each fixed ground proposition $Q$, the tests of
+    $\Box\neg\mathbf T(Q)$ are therefore invariant. Indeed in section 6 they are determined by a set
+    of standard programs, each fixed individually. Thus the tests of
+    $D(Q)=\neg\Box\neg\mathbf T(Q)$ are invariant too. The swap exchanges the tests of
+    $D(Q)\to A_0$ and $D(Q)\to A_1$, so the two implications have the same standard realizers.
+    Their boxes have identical tests. Section 2 gives their valid equivalence uniformly in $Q$,
+    covering every witness in every auxiliary model. Hence if $U$ and $A_0$ hold, an ND witness
+    for $P_0$ also works for $P_1$, giving $A_1$ by reflexivity. But no standard program realizes
+    $A_0\to A_1$. The tester $e_1$ realizes $A_0$, and success on both $[e_1,t_1]b_l$ contradicts
+    change of bottoms. By completeness for validity the auxiliary clause for $U$ therefore has no
+    standard realizer. Its realizability characteristic function is identically zero, also at
+    nonstandard indices by section 2. Equation (1) of section 6 gives $\neg\Box U$ in every model.
+- id: frege-test
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  fails: [arithmetic-necessitism]
+  writeup: two-stack-frege-numbers
+  text: >-
+    At each counting type the Frege numbers fail weak inextensibility despite necessary Infinity.
+    Pair them by a persistent definable correspondence with an inductive field of indices in
+    $D(\omega)$. A binary sequence missed by the standard programs gives a single test that
+    necessarily accepts each current number but fails necessary inclusion. This is compatible
+    with [[necessity-of-arithmetic]], which concerns the truth of sentences.
+- id: ordinal-splitting
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  holds: [necessary-atomlessness]
+  writeup: two-stack-atomlessness
+  text: >-
+    For each nonzero proposition the countably many standard programs leave a final
+    segment in which no bounded interval can be forced to contain an accessible
+    ordinal. If the proposition were an atom, two subset tests on the coordinates
+    of the least accessible ordinal in this segment would force just such a bound.
+    The program comparisons transfer to every auxiliary model, including witnesses
+    with nonstandard indices. Section 7 therefore gives necessity.
 notes: >-
   The [Isabelle/HOL development](https://github.com/fitelson/hom-isabelle/tree/ae95a56/Applications/relational-choice)
   verifies the four choice claims with a variant of the ground sets.

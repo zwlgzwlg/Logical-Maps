@@ -1,0 +1,45 @@
+id: erasures-and-surviving-classes
+name: Erasures and surviving classes
+about: An arrow can forget part of an ordered or partitioned input. A prescription on its surviving
+  part determines which further tests are possible.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The construction and its parameters at the designated point.
+    generate: true
+    values:
+      plain:
+        label: plain order
+        text: At a single object use isomorphisms from final segments of the rationals onto the whole
+          order, with cuts having no endpoints. Relation tables have finite pins and are equivariant
+          under postcomposition by order automorphisms.
+        requires:
+        - plain
+      pivots:
+        label: predecessor classes
+        text: Use the ordered erasure construction on a countable homogeneous order with an equivalence
+          relation on the predecessors of each point. Arrows and symmetries preserve the extra relations.
+        requires:
+        - plain
+      centre:
+        label: centre
+        text: Evaluate at S on the ordered-erasure fan, where a sequence of terminal tables need only
+          be eventually constant.
+        requires:
+        - centre
+      entrance:
+        label: entrance
+        text: Evaluate at R on a three-site fan multiplied by rational ordered erasures. The terminal
+          coordinates of an entrance profile are identical.
+        requires:
+        - centre
+order:
+- ordered-erasures
+- ordered-erasures-at-the-fan-centre
+- class-erasures
+arguments: []
+conditions:
+- id: plain
+  text: Arrows identify final segments without an endpoint with the entire countable homogeneous order.
+- id: centre
+  text: Use the same rational erasures on all three sites of the fan.

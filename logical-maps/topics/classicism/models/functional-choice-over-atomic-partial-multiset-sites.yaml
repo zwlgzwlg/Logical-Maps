@@ -17,9 +17,25 @@ references:
   role: background
   locator: Appendix D, action models.
 group: atomic-partial-injection-and-multiset-returns
-settings: {stages: atomic-multiset, point: root, returns: one}
+settings: {case: {text: Individuals form a singleton throughout.}, stages: atomic-multiset, point: root, returns: one}
 purpose: >-
   Built to show Functional Choice and Mathematical Possibilism where every accessible relation algebra is atomic,
   while the three choice principles and both rigid powers fail at one accessible site; self-atoms are necessarily
   strong. Its sites combine [[bounded-partial-injections]] with [[finite-multisets-free-words]].
-arguments: []
+arguments:
+- id: missing-even-tag-join-after-entrance
+  when: {coefficients: classes}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  fails: [necessary-countable-boolean-completeness-t]
+  writeup: atomic-partial-injection-and-multiset-returns
+  text: >-
+    At $s_0$ take the exact even finite tags at zero multiset and empty
+    word, with bottom return. The family and its indexing by Frege
+    numerals at $t$ are invariant constant tables, and the finite initial
+    segments distinguish the numerals. A join must contain each even tag
+    and lie below the complement of each odd tag. At the empty partial
+    map all sufficiently large finite tags give the same observation
+    for the join's fixed control. This contradiction at $s_0$ is visible
+    from the root along $h_0$.

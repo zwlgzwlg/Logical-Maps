@@ -1,0 +1,35 @@
+id: partial-maps-with-restricted-support
+name: Partial maps with restricted support
+about: Prescriptions concern a restricted part of a partial map. The completion and composition rules
+  determine which of those prescriptions can be realized together.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The construction and its parameters at the designated point.
+    generate: true
+    values:
+      fixed:
+        label: fixed constants
+        text: At the single sparse object use constant individuals and top for all relational names.
+        requires:
+        - fixed
+      independent:
+        label: independent constants
+        text: Apply the finite assignment argument at the sparse object, retaining the complete pure
+          theory.
+        requires:
+        - fixed
+      entrance:
+        label: independent constants at an entrance
+        text: Attach a root with unrestricted current extensions and one exit for every old arrow. Use
+          the finite assignment argument at this root.
+        requires:
+        - fixed
+order:
+- sparse-injections-with-tail
+- partial-filtered-linear-isomorphisms-with-sink-exits
+arguments: []
+conditions:
+- id: fixed
+  text: At the sparse object, injections translate integer positions and preserve doublets below a cut.
+    Ideal arrows absorb subsequent core maps.

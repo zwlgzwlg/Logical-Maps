@@ -1,0 +1,68 @@
+id: observations-of-a-settling-component
+name: Observations of a settling component
+about: Locally constant traces on Cantor space are compared with the images of eventually constant sequences
+  at the preceding site.
+definition: At $K$ take eventually constant sequences. A component $S$ carries locally constant traces
+  of constant sequences on Cantor space with one isolated point. Put exact observations at the root $R$
+  along a dense sequence, allowing finitely many exceptions. Individuals have cardinality continuum.
+  {{observations}}
+parameters:
+  observations:
+    text: The choice of observations.
+    generate: true
+    values:
+      dense:
+        label: dense
+        text: Use only $S$ and the exact observations. Use one fixed individual and top relations as
+          names.
+      gap:
+        label: gap
+        text: Add a component admitting arbitrary exit sequences, but require the root image there to
+          have a constant exit. Use one fixed individual and top relations as names.
+order:
+- trace-cover
+arguments:
+- id: shared-construction
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: trace-cover
+  holds:
+  - strong-atomicity-r
+  - necessary-grz
+  - modal-well-ordering-r
+  - necessary-axiom-of-infinity-t
+  - necessity-of-second-order-analysis
+  - necessary-axiom-of-infinity-e
+  - second-order-analytic-necessitism
+  - arithmetic-necessitism
+  - necessary-inextensible-comprehension-r
+  fails:
+  - necessary-atoms-are-self-atoms-t
+  - necessary-atomicity-t
+  - necessary-barcan-t
+  - countable-boolean-completeness-t
+  - modal-dot-two
+  text: Every occupied trace repeats at an exact observation where a single argument at one time gives
+    a strong atom. At $S$ the Cantor part splits and an isolated bit becomes top at $K$. Thus the source
+    atom conclusions need not be necessary.
+- id: case-dense
+  when:
+    observations:
+    - dense
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: trace-cover
+  holds:
+  - barcan-r
+- id: case-gap
+  when:
+    observations:
+    - gap
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: trace-cover
+  fails:
+  - barcan-t

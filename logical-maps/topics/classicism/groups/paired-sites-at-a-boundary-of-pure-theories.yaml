@@ -1,0 +1,12 @@
+id: paired-sites-at-a-boundary-of-pure-theories
+name: Retracts and paired sites with theory boundaries
+about: Additional observations use a free theory or its possible extensions. The paired sites determine
+  which distinctions between individuals survive these observations.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+order:
+- strong-actuality-with-a-free-theory-boundary
+- paired-sites-with-possibility-cones
+arguments: []

@@ -1,0 +1,37 @@
+id: priority-profiles-maximalist-exit-top
+name: Maximalist exit with a top name
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, One observation about B and four reinterpretations, 24 December
+  2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Interpreting the single symbol by top makes it identical to a pure term and defeats signature
+  Independence. The underlying priority construction still gives pure Possibility+ and Finite Weak Inextensibility.
+group: naming-at-exits-and-in-pure-reducts
+settings:
+  construction:
+    text: Use the pure reduct of the priority profiles with a maximalist exit, interpreting the single
+      relational symbol as top.
+sigma_scope: One relational constant.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - finite-weak-inextensibility-r
+  - possibility-plus-r
+  fails:
+  - independence-signature-r
+  writeup: signature-b-r-and-mckinsey-imply-no-contingency-signature-r
+  text: The pure principles hold in the same reduct, while the constant equals a pure term, refuting
+    Independence.

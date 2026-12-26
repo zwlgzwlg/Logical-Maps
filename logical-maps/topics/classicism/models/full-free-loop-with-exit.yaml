@@ -31,6 +31,12 @@ purpose: >-
   the powers of $s$ form an ascending chain along which a proposition can be lost and regained forever.
   McKinsey and .2 hold necessarily, and Irrecoverability fails, and with it Grz.
 meets:
+  # OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026.
+  epic-arrows: >-
+    Precomposing with $s^n$ sends $s^m$ to $s^{m+n}$ and fixes the exit, which remains
+    distinct from every loop. Only the terminal identity follows the exit.
+    Every arrow acts identically on the individuals.
+    Thus each singleton tagged tuple transports to a singleton or the empty relation.
   comparable-arrows: >-
     Out of $R$, $s^n=s^{n-m}\circ s^m$ for $m\le n$, and $f=f\circ s^n$.
   comparable-arrows-everywhere: >-

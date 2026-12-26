@@ -1,0 +1,20 @@
+id: finitude-r-and-no-pure-contingency-r-imply-necessary-two-hat-implies-nd-necessity
+premises:
+- finitude-r
+- no-pure-contingency-r
+conclusion: necessary-two-hat-implies-nd-necessity
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Growth from a recurrent failure, 24 December 2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+references: []
+proof: At any return count transported propositions and use a further scalar to force strict growth
+  if the conclusion fails. Recurrence of the failure contradicts the finite bound. See the write-up.

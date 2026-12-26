@@ -1,0 +1,62 @@
+id: uniform-infinite-blocks-with-finite-bottlenecks
+name: Block maps between the uniform and mixed partitions
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Equivariant block models for Boolean completeness
+  and comprehension, 25 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+group: block-maps-and-their-images
+settings:
+  construction: uniform
+sigma_scope: Every signature Σ with the specified interpretation, at all finite relational types including
+  propositions.
+arguments:
+- id: common
+  choice: uses
+  writeup: uniform-infinite-blocks-with-finite-bottlenecks
+  text: At both objects, spare infinite blocks allow a map on a finite pin to extend to a split surjection.
+    This lifts possible witnesses. The same supply of blocks lets pins be amalgamated for joins. The
+    obstruction to inextensibility uses the finite blocks at the mixed target.
+  holds:
+  - necessary-boolean-completeness-r
+  - necessary-barcan-r
+  fails:
+  - inextensible-comprehension-r
+- id: uniform
+  choice: uses
+  holds:
+  - two-hat-implies-nd-necessity
+  writeup: uniform-infinite-blocks-with-finite-bottlenecks
+  text: Matching a partial inverse on a pin by a split injection back into the uniform object gives
+    the implication.
+  when:
+    construction: uniform
+- id: mixed
+  choice: uses
+  fails:
+  - two-hat-implies-nd-necessity
+  writeup: uniform-infinite-blocks-with-finite-bottlenecks
+  text: Enlarge an ordinary singleton by mapping it into an infinite block at the uniform object. A
+    left inverse keeps every old truth possible.
+  when:
+    construction: mixed
+meets:
+  uniform: The member uses this construction throughout its variants.
+purpose: Moving the evaluation point in a single category changes whether two-hat necessity implies
+  ND-necessity. Both points still have necessary Boolean Completeness and Barcan, and both fail Inextensible
+  Comprehension.
+definition: Both countable objects have a distinguished singleton and infinitely many infinite blocks.
+  The mixed object also has infinitely many blocks of every finite positive size. Use all block-preserving
+  maps fixing the distinguished point, finitely pinned target-equivariant profiles, and names denoting
+  the distinguished point or empty relations.

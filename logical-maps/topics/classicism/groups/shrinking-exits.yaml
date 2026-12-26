@@ -1,0 +1,11 @@
+id: shrinking-exits
+name: Shrinking exits
+about: The initial infinite individuals can shrink at an exit with finite individuals.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+order:
+- shrinking-priorities
+- shrinking-analysis
+arguments: []

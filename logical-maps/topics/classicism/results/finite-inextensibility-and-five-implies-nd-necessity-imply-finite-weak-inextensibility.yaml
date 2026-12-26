@@ -1,0 +1,28 @@
+id: finite-inextensibility-and-five-implies-nd-necessity-imply-finite-weak-inextensibility
+premises:
+- finite-inextensibility-r
+- five-implies-nd-necessity
+conclusion: finite-weak-inextensibility-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, inextensible coextensions under the implication from 5-necessity to ND-necessity, 24 December 2026.
+source_names:
+- Codex via Kodsi, 24 Dec
+references: []
+proof: >-
+  See the write-up for this implication and the corresponding arguments for
+  Weakly Inextensible Comprehension and Finite Rigidity. Given weakly inextensible
+  $X$, its enlargement $U=\lambda x.\Diamond_5 Xx$ is weakly inextensible and
+  invariant under 5-necessity. By [[box5-barcan]] its weak inextensibility is
+  5-necessary. Hence some truth $s$ makes $U$ weakly inextensible wherever $s$
+  is possible. There use $X$ if weakly inextensible and $U$ otherwise, and take
+  the empty relation where $s$ is impossible. This gives an inextensible relation
+  currently coextensive with $X$, so Finite Inextensibility makes $X$ finite.
+notes: ''

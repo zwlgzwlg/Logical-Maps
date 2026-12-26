@@ -1,0 +1,173 @@
+id: priority-handoff
+name: Priorities before a terminal model
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, The algebra visible before an exit, 25 December 2026.
+source_names:
+- Codex via Kodsi, 24 Dec
+- Codex via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Two high priorities bound weakly inextensible extensions. A single exit separates power and rigidity
+  laws under .3 or Grz. With several exits one can separate self-atoms from atoms and distinguish Atomicity
+  from its necessity.
+group: ordinal-priorities-and-target-projections
+settings:
+  construction: At the source use ordinal priorities with a free ultrafilter and unrestricted current
+    extensions. Add the indicated exits, independent of priority history. Each source relation carries
+    a whole entity for each exit, subject to any stated restriction. Use top relation names and a fixed
+    individual. Evaluate at the source.
+  target: stationary
+sigma_scope: any Σ
+meets:
+  terminal-handoff: Every priority history admits each listed exit to its designated terminal site.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - finite-weak-inextensibility-r
+  - axiom-of-infinity-t
+  - transversal-choice-r
+  fails:
+  - analytic-necessitism
+  - self-atomicity-t
+  - functional-choice-r
+  - countable-boolean-completeness-r
+  writeup: priority-handoff
+  text: The two-priority test uses a full extension at every exit. Current fullness supplies Transversal
+    Choice. Equal exit values rule out the required functional selection.
+- id: single-exit
+  choice: uses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  holds:
+  - necessary-modal-dot-two
+  fails:
+  - necessary-finite-rigidity-r
+  - necessary-weakly-rigid-power-r
+  writeup: priority-handoff
+  text: The compulsory exit transfers the modal law and transmits the two failures of necessity.
+  when:
+    target:
+    - stationary
+    - new-individual
+    - range-gap
+    - finite-image
+- id: case-stationary
+  when:
+    target: stationary
+  choice: uses
+  writeup: priority-handoff
+  holds:
+  - necessary-modal-dot-three
+  - necessary-atomicity-r
+  - necessary-axiom-of-infinity-t
+  - modal-well-ordering-r
+  - forcing-possibilism
+  fails:
+  - necessary-rigid-power-r
+  - necessary-axiom-of-infinity-e
+  - countable-boolean-completeness-t
+- id: case-new-individual
+  when:
+    target: new-individual
+  choice: uses
+  writeup: priority-handoff
+  holds:
+  - necessary-modal-dot-three
+  - necessary-atomicity-r
+  - necessary-axiom-of-infinity-e
+  - countable-boolean-completeness-t
+  fails:
+  - necessary-tame-rigidity-r
+  - necessary-two-hat-implies-nd-necessity
+  - necessary-atoms-are-self-atoms-t
+  - necessary-relational-choice-r
+- id: case-range-gap
+  when:
+    target: range-gap
+  choice: uses
+  writeup: priority-handoff
+  holds:
+  - necessary-grz
+  - necessary-axiom-of-infinity-t
+  - forcing-possibilism
+  fails:
+  - necessary-rigid-power-r
+  - necessary-atomicity-t
+  - necessary-axiom-of-infinity-e
+  - countable-boolean-completeness-t
+- id: full-relations-on-the-two-sorts
+  when:
+    target: range-gap
+  by: OpenAI API researchers, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  holds:
+  - necessity-of-second-order-analysis
+  writeup: priority-handoff
+  text: At the exit a common finite pin of a real number structure fixes its standard numbers and then
+    its reals pointwise. Every invariant relation on these sorts has a spelling using its translates on
+    the permutation arrows and empty rows elsewhere. This gives the same full second-order theory as unrestricted
+    current extensions at the priority site.
+- id: case-finite-image
+  when:
+    target: finite-image
+  choice: uses
+  writeup: priority-handoff
+  holds:
+  - necessary-grz
+  - forcing-possibilism
+  fails:
+  - necessary-tame-rigidity-r
+  - necessary-axiom-of-infinity-e
+  - countable-boolean-completeness-t
+- id: pair
+  choice: uses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  holds:
+  - atomicity-r
+  - modal-well-ordering-r
+  - forcing-possibilism
+  fails:
+  - necessary-atomicity-t
+  - self-atoms-are-atoms-t
+  - self-atoms-are-strong-atoms-t
+  writeup: priority-handoff
+  text: The constant tables visible at the first exit form a powerset, though the scalar algebra there
+    is atomless. A self-atom supported on the two other exits splits between them.
+  when:
+    target:
+    - finite-pair
+    - infinite-pair
+- id: finite-pair
+  choice: uses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  holds:
+  - necessary-finite-weak-inextensibility-r
+  writeup: priority-handoff
+  text: At the cofinite exit the two-priority proof applies. Every type at either of the two remaining
+    exits is finite.
+  when:
+    target: finite-pair
+- id: infinite-pair
+  choice: uses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  holds:
+  - necessary-axiom-of-infinity-t
+  writeup: priority-handoff
+  text: The group exits have a distinct proposition for each subset of the integers.
+  when:
+    target: infinite-pair

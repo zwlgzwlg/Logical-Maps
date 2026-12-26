@@ -1,0 +1,57 @@
+id: a-pointed-singleton-with-an-infinite-retracting-extension
+name: Symmetric maps between finite and infinite bases
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Entrance constructions for atomicity, choice and
+  narrower modalities, 25 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Finite proposition domains accessible from infinite
+  ones, 24 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+- Astra via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+sigma_scope: Any set-sized signature Σ; Functional Choice for every permitted input and output type and
+  Inextensible Comprehension at every relational type.
+arguments:
+- id: pointed
+  choice: uses
+  holds:
+  - functional-choice-r
+  - necessary-inextensible-comprehension-r
+  fails:
+  - necessary-vicinity
+  writeup: bicyclic-stages-with-branching-entrances
+  text: The split entrance permits arbitrary current functional selections, but at the infinite object
+    every true finitely pinned proposition admits a fresh collapse.
+  when:
+    maps: pointed
+- id: all
+  choice: uses
+  holds:
+  - atomlessness
+  - necessary-boolean-completeness-r
+  - second-order-analytic-necessitism
+  - pure-b-r
+  fails:
+  - necessary-axiom-of-infinity-t
+  writeup: symmetric-maps-to-a-doubleton
+  text: The construction verifies Atomlessness, □Boolean Completeness, Second-Order Analytic Necessitism,
+    B for pure sentences. It refutes □Axiom of Infinity (type t).
+  when:
+    maps: all
+purpose: With pointed maps the return gives Functional Choice at the singleton, while fresh collapses
+  defeat Vicinity at the infinite site. With all maps and a doubleton base, an atomless site can reach
+  a site with only finitely many propositions.
+group: symmetric-maps-between-two-bases
+settings:
+  maps: pointed

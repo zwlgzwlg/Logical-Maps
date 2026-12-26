@@ -1,0 +1,46 @@
+id: entrances-into-periodic-actions
+name: Entrances into periodic actions
+about: A common period for a whole extension table obstructs weak inextensibility. The entrance may transmit all translates or identify them.
+definition: '{{diagram}} At a periodic site use integer loops, requiring a finite period for the whole sequence of local extensions.'
+parameters:
+  diagram:
+    text: The diagram of ordinary and periodic sites.
+    generate: true
+    values:
+      free:
+        label: distinct translates
+        requires: [growing]
+        text: Keep all integer translates of each entrance separate. Use the same arbitrary periodic value at every untranslated entrance.
+      collapsed:
+        label: collapsed translates
+        requires: [growing]
+        text: Let the translations fix each entrance. Give each its own translation-invariant value depending only on the finite pin.
+      tree:
+        requires: [ordinary-base]
+        label: witness tree
+        text: Take finite perfect binary trees with singleton individuals and one
+          periodic terminal below each leaf, with collapsed entrances. Evaluate at the
+          root and take the indicated ultraproduct over finite lists of witness requests.
+      chain:
+        requires: [ordinary-base]
+        label: alternating chain
+        text: Evaluate at the ordinary root of a chain alternating ordinary and periodic sites with
+          collapsed strict entrances. Use natural-number individuals with identity transport. Interpret
+          individual constants by zero and relational constants by top. All even sites have the same
+          pointed signature structure.
+conditions:
+- id: ordinary-base
+  text: An ordinary root has no nonidentity loop and no return after a strict move.
+- id: growing
+  text: The base uses all maps of a countably infinite set with finite pins. Its one individual enters a countably infinite terminal domain.
+order:
+- periodic-entrances-and-individual-growth
+- witness-tree-with-collapsed-periodic-leaves
+arguments:
+- id: periodic-test
+  choice: free
+  fails: [necessary-weakly-inextensible-comprehension-r]
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  writeup: witness-tree-with-collapsed-periodic-leaves
+  text: A copy of the truths would have a whole-row period. A test excluding one argument on a congruence class forces inclusion in each shifted image, contradicted by a proposition of larger period.

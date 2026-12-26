@@ -84,3 +84,28 @@ $E_0$ transported by $c$, together with the identity elsewhere, has no transvers
 The model has Finite Weak Rigidity and Finite Inextensibility, both necessary, and has infinitely
 many propositions. So neither Finite Weak Rigidity nor □Finite Inextensibility (nor □Finite
 Weak Rigidity) implies Relational Choice or Transversal Choice, or Well-Ordering and its relatives.
+
+## Self-atoms at type $t$
+
+GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026.
+
+Let $d_i$ have just the extension bit at layer $i$ true and all forecasts
+zero. By the necessity lemma applied to implication, entailment orders the
+bits layer by layer and compares each pair of forecasts on a broad tree.
+Thus $d_0$ lies below every truth, so every true atom equals $d_0$.
+
+Suppose $p\ne\bot$ and $\Box(p\to\operatorname{Atom}_t(p))$. Fix $m$ and
+put $x=j^m p$. If its top forecast is nonzero, a representative takes value
+one at some nonempty node $s$ of the broad tree witnessing the conditional
+after these returns. Otherwise that tree would witness a zero forecast.
+Hence $h_s x$ is a true atom, so $h_s x=d_0$. But
+$x=j^{|s|}h_s x=j^{|s|}d_0=\bot$, a contradiction. This argument treats one
+layer at a time and requires no simultaneous choice of representatives.
+
+All forecasts therefore vanish. Some bit $i$ is true since $p\ne\bot$.
+At any such bit $j^i p=d_0$, ruling out a second true bit later. Hence
+$p=d_i$. Returns send $d_i$ to bottom or another $d_k$. With zero forecast
+representatives, entrances preserve bottom and send $d_k$ to $d_{k+|s|}$.
+Bottom entails everything, and $d_k$ decides each local proposition by its
+bit at $k$. The necessity lemma gives $\Box\forall q.\,(p\le q\lor p\le\neg q)$,
+as required for a strong atom.

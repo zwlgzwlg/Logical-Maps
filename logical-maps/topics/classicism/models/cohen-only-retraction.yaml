@@ -1,0 +1,99 @@
+id: cohen-only-retraction
+name: Cohen entrances, atoms and rigid images
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review of the single-return case, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Rigid power with new reals and changing analysis, 24 December
+  2026.
+- OpenAI Codex, prompted by Daniel Kodsi, Two returns from a Cohen site,
+  A Cohen entrance to a two-return category and Atomless grounds with a fork
+  before return, 25 December 2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+- Codex via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: >-
+  One return makes rigid powers lift even when analysis changes. Two
+  returns split a transported atom without disturbing its self-atom
+  property. Putting both returns beyond the entrance preserves strong
+  atoms at the root, while a fork with a common return lets self-atoms
+  split even though all root distinctions persist.
+group: entrances-through-forcing-extensions
+settings:
+  construction: single
+meets:
+  root-with-site-rows: Each site has one row per direct continuation and one whole ground value per return.
+definition: >-
+  Add ℵ₂ Cohen reals over the countable constructible ground.
+  Give each relation at the ground a table there and a name modulo
+  forced equality for its rows in the extension. At each site keep
+  independent ground values for the returns.
+sigma_scope: Any Σ, with natural number individuals and all relational arities, including zero.
+arguments:
+- id: construction
+  when: {construction: single}
+  choice: uses
+  holds: [necessary-strong-actuality, necessary-atoms-are-strong-atoms-r,
+    necessary-modal-dot-three, necessary-weakly-rigid-power-r,
+    necessary-modalized-relational-choice-r]
+  writeup: cohen-only-retraction
+  text: >-
+    The unique return controls the images of rigid subrelations.
+    An atom transports to an atom or to bottom.
+- id: ground-images
+  when: {construction: [single, double, distant]}
+  choice: uses
+  holds: [rigid-comprehension-r, necessary-inextensible-comprehension-r]
+  writeup: cohen-only-retraction
+  text: >-
+    Send each current field to its exact image through the unique direct
+    entrance to each site. A return to the ground restores every member.
+    Fresh site extensions can use empty return coordinates for
+    Inextensible Comprehension.
+- id: recoverable
+  when: {construction: [single, double]}
+  choice: uses
+  holds: [functional-choice-r, necessary-axiom-of-infinity-e,
+    necessary-axiom-of-infinity-t, necessary-atoms-are-self-atoms-r]
+  fails: [necessary-countable-boolean-completeness-t, necessity-of-analysis, non-contingency-of-ch]
+  writeup: cohen-only-retraction
+  text: >-
+    Either return recovers each input, so chosen ground outputs can be
+    prescribed on its entrance images. Ground atoms can be instantiated only at
+    the ground. A new real picks a family with no join in the ground
+    coordinate, and forcing changes both analysis and CH.
+- id: independent-returns
+  when: {construction: double}
+  choice: uses
+  fails: [strong-actuality]
+  writeup: cohen-only-retraction
+  text: >-
+    The only true scalar atom acquires two independently restrictable
+    return coordinates at the entrance.
+- id: distant-returns
+  when: {construction: distant}
+  choice: uses
+  holds: [necessary-rigid-comprehension-r, atoms-are-strong-atoms-r]
+  fails: [necessary-strong-actuality]
+  writeup: cohen-only-retraction
+  text: >-
+    Full site tables permit all direct images. Root atoms vanish at the
+    entrance. The true atom there splits along the next arrow.
+- id: fork
+  when: {construction: fork}
+  choice: uses
+  holds: [atomlessness, distinctness-necessary-r]
+  fails: [necessary-self-atoms-are-atoms-r]
+  writeup: cohen-only-retraction
+  text: >-
+    Either ground coordinate splits over a Boolean condition. The tag
+    keeps all the ground objects distinct. The two branches support
+    separate parts of a single self-atom at the intervening site.

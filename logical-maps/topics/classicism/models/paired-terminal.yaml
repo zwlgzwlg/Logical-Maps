@@ -1,0 +1,50 @@
+id: paired-terminal
+name: Paired sites with a common endpoint
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Paired sites with a common terminal or final cluster, 24 December
+  2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+sigma_scope: any Σ
+purpose: The common end gives directedness. Countably many immediate predecessors realize all small Boolean
+  algebras. At an invariant entrance Transversal Choice holds and Intensional Choice fails, even with
+  a common end.
+group: paired-sites-with-a-common-endpoint
+settings:
+  exit: terminal
+meets:
+  pin-amalgamation: Match shared intact images before separating doublets. Only finitely many defects
+    remain. At the invariant predecessor and on terminal or cluster rows, pointwise unions and intersections
+    suffice.
+arguments:
+- id: terminal-intervals
+  choice: uses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  text: Use one immediate predecessor of T per atom of the finite algebra.
+  writeup: paired-terminal
+  holds:
+  - forcing-possibilism
+  when:
+    exit: terminal
+- id: guard-loss
+  choice: uses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  text: The stage-zero truth that fails ND-necessity has an invariant spelling at R.
+  writeup: paired-terminal
+  fails:
+  - everything-entails-its-nd-necessity
+  when:
+    exit: invariant-terminal

@@ -1,0 +1,49 @@
+id: pair-return
+name: Folded return with an extra pair
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, One extra pair after a folded return, 24 December 2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Adding an interchangeable pair after the fold leaves propositional atoms strong throughout.
+  The pair splits a higher-type atom and obstructs Intensional Choice, although the return still gives
+  Functional Choice at the root.
+group: returns-from-paired-sites
+settings:
+  construction: Evaluate at R in the three-site cofinite return construction. At K add two individuals
+    interchanged by an involution and sent back to zero. The K rows projected from S are invariant under
+    this involution.
+sigma_scope: any Σ
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - necessary-strong-actuality
+  - necessary-atoms-are-strong-atoms-t
+  fails:
+  - necessary-atoms-are-strong-atoms-r
+  - intensional-choice-r
+  - necessary-finite-inextensibility-r
+  writeup: pair-return
+  text: Compare the persistent propositional observations with the additional pair in the higher-type
+    test. The two members of that pair can be distinguished separately.
+- id: return-tests
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: pair-return
+  text: The exit preserves the return and the swap fixes it. Use both upper rows to lift choice operations
+    and just the first row for diagonal omission.
+  holds:
+  - functional-choice-r
+  - finite-weak-rigidity-r

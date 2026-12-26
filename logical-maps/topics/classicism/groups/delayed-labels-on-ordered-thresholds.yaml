@@ -1,0 +1,138 @@
+id: delayed-labels-on-ordered-thresholds
+name: Delayed labels on ordered thresholds
+about: The minimum threshold in a product preserves its first winning column and last winning label,
+  with columns identified by an ultrafilter.
+definition: Take a homogeneous line of thresholds with plain and tagged ranks. Compose by least rank,
+  retaining the first winning column and the last winning label. Use bounded tables with countable support
+  and agreement on an ultrafilter of columns at each threshold. Individuals form a singleton. {{sites}}
+parameters:
+  sites:
+    text: The choice of sites.
+    generate: true
+    values:
+      paired:
+        label: paired
+        text: Use the paired sites with a terminal exit and evaluate at $W$. Use top relation names.
+      line:
+        label: line
+        text: Use the one-site line with an absorbing bottom. Use top relation names.
+      recurrent:
+        label: recurrent
+        text: Use the paired sites without an exit and evaluate at $W$. Use top relation names.
+      singleton:
+        label: singleton
+        text: Use the paired sites with exit and evaluate at $V$, which has an extra singleton block.
+          Use top relation names.
+order:
+- delayed-labels
+arguments:
+- id: shared-construction
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: delayed-labels
+  holds:
+  - necessary-finite-weak-inextensibility-r
+  - necessary-axiom-of-infinity-t
+  - necessity-of-second-order-analysis
+  - necessary-modal-dot-three
+  - necessary-atomicity-r
+  - necessary-truth-implies-five-necessity
+  - forcing-possibilism
+  fails:
+  - possible-infinity-e
+  - intensional-choice-r
+  - relational-choice-r
+  - transversal-r
+  - self-atomicity-t
+  - analytic-necessitism
+  text: A bounded support cannot select one spelling from every pair reached by changing a late label.
+    Two thresholds above the bounds of a countable sequence of parameters allow a tester to omit a different
+    argument in each column. This defeats weak inextensibility for infinite extensions.
+- id: case-paired-line-singleton
+  when:
+    sites:
+    - paired
+    - line
+    - singleton
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: delayed-labels
+  holds:
+  - necessary-mckinsey
+- id: case-line
+  when:
+    sites:
+    - line
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: delayed-labels
+  holds:
+  - no-contingency-signature-r
+  - everything-entails-its-nd-necessity
+  - necessary-countable-boolean-completeness-t
+  fails:
+  - independence-signature-r
+  - boolean-completeness-t
+- id: case-recurrent
+  when:
+    sites:
+    - recurrent
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: delayed-labels
+  holds:
+  - signature-b-r
+  fails:
+  - mckinsey
+- id: case-singleton
+  when:
+    sites:
+    - singleton
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: delayed-labels
+  holds:
+  - truth-implies-two-hat-necessity
+  fails:
+  - two-hat-implies-nd-necessity
+  - necessary-five-implies-two-hat-necessity
+- id: case-paired-recurrent-singleton
+  when:
+    sites:
+    - paired
+    - recurrent
+    - singleton
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: delayed-labels
+  fails:
+  - countable-boolean-completeness-t
+  - irrecoverability
+- id: case-paired-singleton
+  when:
+    sites:
+    - paired
+    - singleton
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: delayed-labels
+  fails:
+  - pure-b-r
+- id: case-paired-recurrent
+  when:
+    sites:
+    - paired
+    - recurrent
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: delayed-labels
+  fails:
+  - five-implies-two-hat-necessity

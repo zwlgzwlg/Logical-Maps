@@ -1,0 +1,13 @@
+id: graded-actions-and-delays
+name: Graded actions and delays
+about: An arrow carries a grade or a delay that controls when its action on the underlying data can take
+  effect.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+order:
+- graded-maps-with-delayed-site-copies
+- lexicographic-integral-delays
+- delayed-batches-with-deletion-stopping-and-terminal-labels
+arguments: []

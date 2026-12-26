@@ -1,0 +1,71 @@
+id: symmetric-class-return
+name: A common return over symmetric classes
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Functional Choice with necessary Boolean Completeness and
+  a missing transversal, 24 December 2026.
+- OpenAI Codex (New R-to-T), prompted by Daniel Kodsi, Class-preserving symmetries at a splitting entrance,
+  25 December 2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+- Codex via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: A return recovers the root inputs for Functional Choice, yet the symmetry of a fresh class
+  obstructs a transversal at the stage. All zero-fixing maps give inextensible spellings by combining
+  finite prescriptions. Restricting to permutations gives Vicinity there by inversion.
+group: atomic-partial-injection-and-multiset-returns
+settings:
+  stages: classes
+  coefficients:
+    text: No additional coefficient parameter is used.
+  returns: one
+  point: root
+  case: transformations
+sigma_scope: any Σ
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - strong-actuality
+  fails:
+  - necessary-transversal-r
+  - intensional-choice-r
+  writeup: symmetric-class-return
+  text: After entry the root-only true atom occupies just the return coordinate. At the stage a fresh
+    block cannot have a selected spelling, and a nonempty invariant set of nonzero individuals has no
+    invariant singleton.
+- id: unrestricted
+  by: OpenAI Codex (New R-to-T), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: symmetric-class-return
+  text: Finite maps fixing zero can meet two prescriptions on pins moved apart outside their common
+    part. This both computes joins and makes the ordinary spelling inextensible after every loop.
+  when:
+    case: transformations
+  holds:
+  - necessary-inextensible-comprehension-r
+  - necessary-boolean-completeness-r
+- id: invertible
+  by: OpenAI Codex (New R-to-T), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: symmetric-class-return
+  text: A scalar supported on the ordinary loops sees every present truth again by inversion. The root-only
+    true atom witnesses Vicinity at the root.
+  when:
+    case: permutations
+  holds:
+  - necessary-vicinity
+meets:
+  symmetric-classes: The other individuals form countably many infinite blocks, and the designated symmetries
+    permute these blocks and their members.

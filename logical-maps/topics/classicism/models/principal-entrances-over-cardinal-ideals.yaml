@@ -10,7 +10,8 @@ certificate:
   lean: stated
 sources:
 - OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, principal entrances with generic returns and retractions over cardinal ideals, 27 November 2026.
-source_names: [Codex via Kodsi]
+- OpenAI Codex (New R-to-T), prompted by Daniel Kodsi, Cantor rotations on both sides of a return, 25 December 2026.
+source_names: [Codex via Kodsi, Codex via Kodsi 25 Dec]
 references:
 - paper: bacon-dorr-classicism
   role: background
@@ -22,5 +23,6 @@ purpose: >-
   ideal of sets of size at most $\lambda$, so that both rigid powers and Tame Rigidity fail
   while Boolean Completeness and Weak Rigid Comprehension hold; its variants at larger $\lambda$
   settle Analytic Necessitism and its second-order form, and the collapse variant makes CH
-  contingent.
+  contingent. With Cantor rotations, splitting on a fresh bit gives necessary Atomlessness
+  while the same power failures persist on the individuals.
 arguments: []

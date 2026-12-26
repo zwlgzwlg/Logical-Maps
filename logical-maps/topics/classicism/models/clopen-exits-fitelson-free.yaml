@@ -1,0 +1,68 @@
+id: clopen-exits-fitelson-free
+name: Clopen exits to Fitelson bases
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex and OpenAI API researchers, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex and OpenAI API researchers, prompted by Daniel Kodsi, A single extension for witnesses
+  to possibilities, 24 December 2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+- paper: fitelson-rc-without-tc
+  role: background
+  locator: Theorem 1
+purpose: Disjoint clopen sets realize possible witnesses while the Fitelson bases retain necessary Modalized
+  Relational Choice and preclude Modal Well-Ordering. A free current extension gives Vanishing Actuality,
+  while priority rows give necessary atomlessness.
+group: naming-at-exits-and-in-pure-reducts
+settings:
+  construction: free
+sigma_scope: any Σ
+arguments:
+- id: common
+  choice: uses
+  writeup: return-series-witnesses
+  text: The clopen prescriptions realize finite witness demands. Combine the choices on the ordinary
+    rows and on the whole exit components. The bases retain individual infinity and prevent a
+    modal well-order.
+  holds:
+  - possibly-witnessed-possibility-r
+  - necessary-modalized-relational-choice-r
+  - necessary-axiom-of-infinity-e
+  fails:
+  - modal-well-ordering-r
+- id: free
+  choice: uses
+  holds:
+  - necessary-axiom-of-infinity-t
+  - vanishing-actuality
+  - necessary-atoms-are-strong-atoms-r
+  writeup: return-series-witnesses
+  text: Clopen patches witness each finite list of possible existential demands. Modalized choices are
+    made on constant pieces and on the current extension. Current-only singletons are strong self-atoms.
+    The bases prevent necessary transversals and modal well-orders.
+  when:
+    construction: free
+- id: priorities
+  choice: uses
+  holds:
+  - well-ordering-r
+  - truths-are-nd-necessary
+  - finite-weak-inextensibility-r
+  - necessary-atomlessness
+  writeup: return-series-witnesses
+  text: Clopen patches realize finite witness demands. Rowwise and componentwise selection gives necessary
+    modalized choice. Splitting removes atoms, and high-priority omissions bound weakly inextensible
+    relations locally. Transversal obstructions persist at the bases.
+  when:
+    construction: priorities
+meets:
+  free: Keep the two-stack bases fixed and vary the action at the positive levels.

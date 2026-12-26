@@ -1,0 +1,37 @@
+id: mckinsey-and-pure-b-imply-no-pure-contingency
+premises:
+- mckinsey
+- pure-b-r
+conclusion: no-pure-contingency-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 25 December 2026
+  checked_by: []
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Pure recurrence and the McKinsey principle, 25 December
+  2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Barcan across converging entrances and converse
+  witnessing under Grz, 24 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two sufficient conditions for Necessity of Second-Order
+  Analysis, 24 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Supported action models and modal regularization
+  in Classicism, 25 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+- Astra via Kodsi, Grz, 24 Dec
+- Astra via Kodsi, analysis, 24 Dec
+- Astra via Kodsi, modal regularization, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+proof: >-
+  Let $P$ be any closed pure sentence. If $P$ is true but could be false,
+  apply B to $P$ and to the closed pure sentence $\Diamond\neg P$.
+  These give $\Box\Diamond P$ and $\Box\Diamond\Diamond\neg P$.
+  By McKinsey the former implies $\Diamond\Box P$, whereas the latter
+  implies $\Box\Diamond\neg P$ by transitivity. This is a contradiction.
+  Both instances of B and the one instance of McKinsey are local.

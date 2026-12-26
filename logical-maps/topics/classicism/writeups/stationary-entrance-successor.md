@@ -88,3 +88,17 @@ arrow, so $S$ fixes it. Let $E_\tau$ at $r$ have target part $L_\tau$. Then:
 So the Barcan Formula fails at $\tau$.
 
 **At $e$** it holds necessarily, there being one individual.
+
+## The axiom .3
+
+GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026.
+
+Order the arrows out of $r$ by continuation. The identity comes first and
+$h_i\preceq h_j$ exactly when $i\le j$. At each arrow $u$, $\Box p$ holds
+exactly when $p$ holds at every $v\succeq u$. At the identity this tests the
+whole pair against top, and at $h_i$ it tests the target profile from $i$ on.
+
+Take any root propositions $p,q$. If $\Box(\Box p\to q)$ fails, some $u$
+satisfies $\Box p$ and falsifies $q$. For every $v\succeq u$, $p$ holds at
+$v$. For every other $v$, $u$ is a continuation of $v$, so $\Box q$ fails
+at $v$. Thus $\Box(\Box q\to p)$ holds at $1_r$, proving the disjunction.

@@ -41,6 +41,9 @@ purpose: >-
 # its definition is the group's at these settings; its Logical Necessity argument and its two
 # singleton tests are now the group's shared arguments logical-necessity and modal-separations.
 meets:
+  pin-amalgamation: >-
+    Close countable pins under partners and add every singleton. Separate the extra doublets by
+    a permutation and extend blockwise with the word unchanged.
   pure-reduct-top-recorded: >-
     Recorded as symmetric-integer-paired-stages-top by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.
   infinitely-many-individuals-everywhere: Each stage contains infinitely many doublets in every coordinate.
@@ -67,19 +70,6 @@ arguments:
     necessity from ND-necessity. Simultaneous translation of stages and labels preserves pure truth. The pure
     verdicts below are those of the source or consequences of its recorded verdicts over C. They transfer by
     the pure term induction in the group definition.
-- id: boolean-joins
-  holds: [necessary-boolean-completeness-r]
-  choice: uses
-  writeup: symmetric-integer-paired-stages
-  text: >-
-    Pin a current family by a countable block-closed set $N$ containing all
-    source singletons. At each target, word and map take the union of the
-    members' extensions over maps agreeing there on $N$. The union is pinned and
-    equivariant. For any upper bound, move the additional pin doublets of a
-    chosen member off the upper bound's pin by an automorphism fixing $N$,
-    then amalgamate the two prescribed restrictions on whole blocks. The
-    moved member remains in the family and the upper bound contains the
-    original contribution. The constructed union is least at each type.
 - id: barcan
   holds: [necessary-barcan-r]
   choice: uses

@@ -1,0 +1,36 @@
+id: new-rigid-parts
+name: Growing returns with new rigid parts
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, New rigid parts after one step, 24 December 2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: A later site admits a rigid subrelation selecting one point from each pair. No earlier finite
+  support can choose those points, so Rigid Power fails there even though the return gives Functional
+  Choice at the root.
+group: returns-to-a-distinguished-site
+settings:
+  construction:
+    text: Add the ordinary step at each target in the returning family, allowing the new subrelation
+      in the proof.
+sigma_scope: any Σ
+meets:
+  free-return: Use one free ultrafilter on the positive integers for the two invariant entrance rows before and after the ordinary step.
+arguments:
+- id: construction
+  choice: uses
+  fails:
+  - necessary-rigid-power-r
+  writeup: new-rigid-parts
+  text: At the later site choose one point of every pair. Its lack of finite support prevents the resulting
+    rigid part from coming from the earlier domain.

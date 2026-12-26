@@ -1,0 +1,13 @@
+id: sections-controlled-by-pins
+name: Sections controlled by pins
+about: Prescribing a row on a cylinder limits the possible sections of a transported relation. The members
+  vary how these prescriptions interact with returns.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+order:
+- countably-pinned-one-hot-sections
+- cylinder-returns
+- tree-of-approximated-retraction-entrances
+arguments: []

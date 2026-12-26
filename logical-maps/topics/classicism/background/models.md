@@ -5,6 +5,33 @@ Most of the map's models are *action models*, the models of C introduced in *Cla
 definition in the form the model records use, and fixes the vocabulary their descriptions share.
 A model's or group's description that uses one of the terms defined here links to it.
 
+## Choosing a construction
+
+The catalogue starts with the freedom to prescribe tables, then varies what an observation
+can remember. A useful first question is whether one needs to restrict the arrows, the
+available tables, or both. These examples mark the main changes of method.
+
+| To control | Start with | What varies |
+|---|---|---|
+| Which observations merge | [[full-action-models]] | Equations between arrows alone, with all tables available |
+| Which choices are possible | [[supported-tables-on-a-single-cluster]] | The stabilizer of a world, even with identity transport |
+| Independent witnesses | [[coalescing-continuations]] | Which coordinates of a name can be prescribed independently |
+| Simultaneous possibility | [[trees-for-simultaneous-witnessing]] | Assignments on disjoint branches of one tree |
+| Recovery on return | [[forks-and-split-returns]] | Whether a section has one inverse or several |
+| Newly available arguments | [[integer-stages]] | Which individuals appear as the stage changes |
+| Joins and atoms | [[cantor-entrances-and-symmetries]] | Whether observations split inside a clopen cell |
+| Persistence over time | [[entrances-to-shifted-ordinal-cuts]] | How a move truncates an ordered history |
+| Which move wins | [[well-ordered-priorities]] | The first move of least priority in a word |
+| Agreement without a uniform bound | [[ultrapower-entrances-and-limit-stages]] | The large set of correct indices can depend on the argument |
+| Change of arithmetic | [[arithmetic-comparisons-through-exits]] | Which arithmetic components can be compared at the same point |
+| New sets and their names | [[symmetric-cohen-diagrams]] | Support and interpretation of names after forcing |
+| Choice without transversals | [[realizability-two-stack-bottoms]] | A realizability interpretation in place of arrow tables |
+
+The same device can occur in several families. For example, a return may recover
+each old tuple exactly, or it may recover each tuple on a large set depending on
+the tuple. The latter does not justify interchanging a universal quantifier with
+the large-set test. For each variant the arguments describe which form is available.
+
 ## Action models
 
 ::: definition {#action-model}

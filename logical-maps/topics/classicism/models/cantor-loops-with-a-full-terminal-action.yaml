@@ -1,0 +1,41 @@
+id: cantor-loops-with-a-full-terminal-action
+name: Cantor loops with a full terminal action
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-25'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Cantor loops with a full terminal action, 25 December 2026.
+source_names:
+- Codex via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: >-
+  Root translations preserve the finite support needed for rigid copies. The
+  exit rows split on a fresh bit, defeating propositional Atomicity even
+  with necessary .3 and necessary Rigid Comprehension.
+group: cantor-entrances-and-symmetries
+settings:
+  construction: >-
+    Take the Cantor group as the loops at two sites and as the arrows from
+    the first to the second. Use finite coordinate dependence at the first,
+    with equivariance only on its loop rows, and full tables at the second.
+    Use singleton individuals and designate the identity at the first site.
+sigma_scope: any Σ
+arguments:
+- id: translations
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: free
+  holds: [necessary-modal-dot-three, necessary-rigid-comprehension-r]
+  fails: [atomicity-t]
+  writeup: cantor-loops-with-a-full-terminal-action
+  text: >-
+    Postcomposition compares any two arrows from the same site. The exact
+    direct images of a current extension depend on the coordinates of its
+    defining table, since loops zero on those coordinates preserve the
+    extension. A proposition supported on exits has no atom below it.

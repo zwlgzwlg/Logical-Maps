@@ -1,0 +1,51 @@
+id: paired-cuts-with-hidden-real-coordinates
+name: Paired cuts with hidden real coordinates
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Paired cuts with hidden real coordinates, 25 December
+  2026.
+- OpenAI Codex, prompted by Daniel Kodsi, Two hats and finite inextensibility, 25 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+- Codex via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Hiding the Cohen coordinates rules out real number structures, making Second-Order Analytic
+  Necessitism vacuous. A compulsory exit gives McKinsey while the paired cuts still separate 5-necessity
+  from two-hat necessity.
+group: cuts-on-indexed-pairs
+settings:
+  construction: The lower paired site W with tagged ordinal cuts, a compulsory exit to a tagged one-site
+    line, and symmetric Boolean-valued rows obtained from countably specified assignments of labels to
+    hidden Cohen reals. The individual domain is a singleton and the signature is uniform.
+sigma_scope: All simple types and relational arities, including propositions; both analytic schemas
+  at every sigma, with every finite represented-power bound.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - second-order-analytic-necessitism
+  - mckinsey
+  fails:
+  - five-implies-two-hat-necessity
+  writeup: paired-cuts-with-hidden-real-coordinates
+  text: Symmetry prevents real structures at every site, while tagged cuts exclude infinite weakly inextensible
+    relations and the compulsory exit gives McKinsey without eliminating the two-hat obstruction.
+- id: omissions-at-every-site
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  holds: [necessary-finite-weak-inextensibility-r]
+  writeup: paired-cuts-with-hidden-real-coordinates
+  text: >-
+    The two cuts above all the tuple bounds give the stronger finiteness
+    test on the full local domains at W, V and the exit. At V both cuts
+    must send the tail to the singleton to preserve a pin containing it.

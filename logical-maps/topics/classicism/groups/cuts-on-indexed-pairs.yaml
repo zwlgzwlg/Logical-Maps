@@ -1,0 +1,14 @@
+id: cuts-on-indexed-pairs
+name: Cuts on indexed pairs
+about: An initial segment of the indices is retained by a cut. Conditions on the pairs beyond it determine
+  the action on transported arguments.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+order:
+- paired-prefix-cuts
+- countable-pin-cuts
+- dense-paired-cuts
+- paired-cuts-with-hidden-real-coordinates
+arguments: []

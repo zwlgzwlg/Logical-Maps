@@ -1,0 +1,58 @@
+id: arithmetic-comparisons-through-exits
+name: Arithmetic comparisons through exits
+about: Arithmetic is interpreted at more than one site. The added coordinates specify what can be recovered
+  at the other site and what survives passage to a terminal.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The construction and its parameters at the designated point.
+    generate: true
+    values:
+      standard:
+        label: standard numbers at both main sites
+        requires: [finite-tags]
+        text: >-
+          Use the rank at $\omega\cdot3$ after adding $\aleph_2$ Cohen
+          reals over $L$, with the old rank at $\omega+\omega$ as the
+          successor universe. Its numerical indices label the finite exits.
+      ultra:
+        label: group exit
+        text: >-
+          Add one ultrafilter priority site with full current extensions
+          and a private factor of natural individuals. The exit is the
+          singleton-individual group model with different arithmetic.
+        requires: [consistency-test]
+      cofinite:
+        label: group exit with clopen projections
+        text: >-
+          Use the same group model as the base of a clopen hierarchy,
+          taking cofinite priority rows with full current extensions
+          and a private factor of natural individuals.
+        requires: [consistency-test]
+      direct:
+        label: Cohen classes
+        text: >-
+          Use countably supported Boolean-valued priority rows for the
+          new site and the exit theory. Project to one ground-coded
+          arithmetic model with no possible real structure.
+        requires: [consistency-test]
+      hierarchy:
+        label: Cohen classes with clopen projections
+        text: >-
+          Over the same coded exit use a hierarchy of clopen projections
+          with supported Boolean-valued priority rows. Evaluate all the
+          levels at a common generic.
+        requires: [consistency-test]
+order:
+- three-object-linear-terminus
+- cluster-exit-ultra
+- finite-exits-with-arithmetic-disagreement
+arguments: []
+conditions:
+- id: finite-tags
+  text: The successor has one isolated extensional singleton site per internal natural number.
+- id: consistency-test
+  text: >-
+    The base denies the consistency of the enumerated arithmetic consequences
+    of a recursive theory with a standard-arithmetic example. The added
+    stages have standard Frege arithmetic at propositional type.

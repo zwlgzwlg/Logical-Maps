@@ -1,0 +1,47 @@
+id: recurrent-fork
+name: A recurrent fork with cofinite agreement
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Persistent coextension and necessarily strong atoms
+  do not imply necessary .3, 25 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+sigma_scope: any Σ
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - functional-choice-r
+  - gallin-extensional-comprehension-r
+  - necessary-atoms-are-strong-atoms-r
+  - self-atoms-are-atoms-r
+  - modal-dot-three
+  fails:
+  - necessary-modal-dot-three
+  - necessary-self-atoms-are-atoms-t
+  - self-atomicity-t
+  writeup: recurrent-fork
+  text: Ground labels let us specify the sections of a selecting operation independently. Every atom
+    remains an atom or becomes bottom. The fork separates local from necessary .3 and has a self-atom
+    supported on its two tips, while no nonzero ground proposition supported only on the sequences contains
+    a self-atom.
+purpose: Retaining ground labels recovers the inputs needed for Functional Choice and persistent copies
+  of both signs. The recurrent fork validates .3 locally but refutes its necessity.
+group: forks-and-split-returns
+settings:
+  construction:
+    text: At the ground site take a current extension and three sequences of extensions modulo
+      eventual equality, one for each node of a fork. Enter ultrapower copies of the fork along all free
+      ultrafilters. Local values retain a ground label, recovered by a return. Evaluate at the initial
+      ground site with singleton individuals and all relational constants bottom.

@@ -1,0 +1,13 @@
+id: full-nonepic-barcan
+requires: [full-model, nonepic-arrow]
+choice: free
+fails: [barcan-t]
+by: OpenAI Codex, prompted by Daniel Kodsi
+date: '2026-12-25'
+text: >-
+  Let $k$ be an arrow out of the evaluation object with $jk=j'k$ for distinct
+  continuations $j,j'$. At every arrow take as extension of a single tester the
+  image of all current propositions. Fullness admits it. Every current proposition
+  necessarily passes. At $k$ every image has equal bits on $j,j'$, so the
+  proposition true just at $j$ fails the test. This also works at every other
+  relational type, with a full row at $j$ and empty rows elsewhere.

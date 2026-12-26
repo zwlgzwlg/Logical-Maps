@@ -1,0 +1,128 @@
+id: homogeneous-priority-tables-with-maximalist-exits
+name: Homogeneous priorities with delayed labels and exits
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review of the unlabelled construction, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Relational Choice, maximalist exits and tagged returns,
+  25 December 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, A splitting priority atom, 25 December 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, delayed labels on priority rows, 25 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+- Codex via Kodsi, 25 Dec
+- Codex via Kodsi, 25 Dec (labels)
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: >-
+  Delaying each label flip rules out a transversal even when weakly inextensible
+  extensions are finite and the exits realize every guarded signature request.
+  Restricting the requests to pure formulas allows one individual. Putting a full
+  current site first restores Transversal locally while preserving the finiteness
+  bound throughout.
+group: ordered-priorities-with-extra-data
+settings:
+  construction: signature-exits
+definition: >-
+  At the labelled site use $\omega_1\times\mathbb Q$ with bounded supports. Words
+  retain the first letter of least priority. Compare each address separately by
+  one free ultrafilter. Each table has two copies interchanged by a group of order two.
+  At $j$ add pairs of addresses indexed by $b<j$. For every $b$, the flip of all its pairs
+  must fix the whole residual at every letter through some $v>b$. Shifts preserve all
+  exit coordinates.
+sigma_scope: Any fixed set-sized nonlogical signature Σ, with the individual constants interpreted distinctly
+  at the current site.
+meets:
+  delayed-priority-labels: >-
+    Use this site directly with Henkin exits, or as the sole destination of a root
+    without labels or symmetries.
+arguments:
+- id: construction
+  when: {construction: [signature-exits, one-proposition]}
+  choice: uses
+  holds: [possibility-plus-signature-r]
+  writeup: homogeneous-priority-tables-with-maximalist-exits
+  text: >-
+    The guard makes the prescribed images of the free tuple and named individuals
+    compatible. Independent exit coordinates secure signature Possibility+ already
+    in the simpler unlabelled construction.
+- id: countable-exits
+  when: {construction: [signature-exits, one-proposition]}
+  choice: uses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  fails: [forcing-possibilism]
+  writeup: homogeneous-priority-tables-with-maximalist-exits
+  text: >-
+    Use countable Henkin models in the vocabulary of each request. Every nonzero
+    scalar has a nonzero part with countable interval. The finite ordinal thresholds
+    code the regular open algebra of Cantor space, which passes the smallness test
+    yet has no such part.
+- id: pure
+  when: {construction: [pure-exits, one-proposition]}
+  choice: uses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  holds: [possibility-plus-r]
+  fails: [infinity-e]
+  writeup: homogeneous-priority-tables-with-maximalist-exits
+  text: >-
+    With one individual only the empty and one-variable pure requests can meet
+    the distinctness guard. Both have witnesses at their exits.
+- id: fresh-row
+  choice: uses
+  holds: [finite-weak-inextensibility-r]
+  writeup: homogeneous-priority-tables-with-maximalist-exits
+  text: >-
+    Omit distinct current members on one fresh ordinary row. At a lower fresh
+    priority every fixed tuple forgets the column of entry, so it can meet only
+    one omission. At a labelled site the omitted tuples are supported below the row.
+- id: later-priority
+  when: {construction: [signature-exits, pure-exits, one-proposition]}
+  choice: uses
+  fails: [relational-choice-r]
+  writeup: homogeneous-priority-tables-with-maximalist-exits
+  text: >-
+    On propositions marking a single ordinary priority, request a later one.
+    Above any support, order symmetries fixing the input can move every output.
+    This works already without labels.
+- id: split
+  choice: uses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  fails: [atoms-are-self-atoms-t]
+  writeup: homogeneous-priority-tables-with-maximalist-exits
+  text: >-
+    The ultrafilter makes a single ordinary row an atom, using just one group bit
+    when there are two. Shifting to its own row makes it true and divisible.
+- id: labels
+  when: {construction: [signature-exits, pure-exits, one-proposition]}
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  fails: [transversal-r, truth-implies-five-necessity]
+  writeup: homogeneous-priority-tables-with-maximalist-exits
+  text: >-
+    A transversal would supply an order-invariant name at a fresh base. Move a
+    priority fixing the name into its delay interval. This forces invariance under
+    the flip that moves the named set. Testing both group bits gives an S5 operator
+    that rejects a current truth.
+- id: single-destination
+  when: {construction: single-destination}
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  holds: [necessary-finite-weak-inextensibility-r, well-ordering-r, transversal-choice-r, transversal-r,
+    possible-infinity-e]
+  fails: [infinity-e, necessary-transversal-r]
+  writeup: homogeneous-priority-tables-with-maximalist-exits
+  text: >-
+    All current relations are available at the singleton root, so actual well-orders
+    and transversals exist. The labelled exit has infinitely many individuals and no
+    transversal. The omission argument works at both sites.

@@ -1,0 +1,63 @@
+id: finite-exits-with-arithmetic-disagreement
+name: Finite exits with arithmetic or analytical disagreement
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Finite exits with arithmetic or higher-order disagreement,
+  24 December 2026.
+- OpenAI Codex (New R-to-T), prompted by Daniel Kodsi, Reusing the analysis models, 25 December 2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+- Codex via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: >-
+  Isolated finite exits preserve Strong Atomicity and defeat the boxed
+  infinity guard. The main sites can disagree on arithmetic and CH.
+  Giving both standard numbers instead fixes arithmetic while changing
+  CH and whether every real is constructible.
+group: arithmetic-comparisons-through-exits
+meets:
+  finite-tags: The terminal tag at each number can be varied alone and the terminal domains are finite.
+settings:
+  construction:
+    text: At P use a transitive set universe with a presented successor universe disagreeing on a Gödel
+      sentence. The successor has isolated finite exits indexed by its natural numbers.
+sigma_scope: any Σ
+arguments:
+- id: construction
+  choice: uses
+  holds: [arithmetic-necessitism, necessary-strong-atomicity-r]
+  fails: [non-contingency-of-ch]
+  writeup: finite-exits-with-arithmetic-disagreement
+  text: >-
+    A singleton at one terminal index remains a singleton or becomes
+    empty. Every main site sees a finite terminal, defeating the boxed
+    guard for Arithmetic Necessitism. The main sites disagree on CH.
+- id: nonstandard
+  when: {construction: own}
+  choice: uses
+  fails: [necessity-of-arithmetic]
+  writeup: finite-exits-with-arithmetic-disagreement
+  text: >-
+    A countable presentation at the successor denies a Gödel sentence
+    true at the root. Numerical tags give the local arithmetic guards.
+- id: standard
+  choice: uses
+  by: OpenAI Codex (New R-to-T), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  writeup: finite-exits-with-arithmetic-disagreement
+  when: {construction: standard}
+  holds: [necessity-of-arithmetic]
+  fails: [necessity-of-analysis]
+  text: >-
+    Both transitive universes have only the standard numeral orbit
+    at every type. The ground and its Cohen extension disagree on
+    constructibility in the real structures at $tt$.

@@ -1,0 +1,39 @@
+id: independent-truncated-shifts
+name: Independent truncated shifts
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Inextensibility, maximality and weak rigidity, 25
+  December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Independent shifts on unused coordinates lift weakly rigid relations. A shift outside any proposed
+  finite support defeats Inextensible Comprehension despite necessary Transversal Choice and Grzegorczyk’s
+  axiom.
+group: truncation-and-agreement-at-the-limit
+settings:
+  construction:
+    text: The one-object additive action of ℕ^ℕ on ℕ×ℕ by independent truncated shifts, with relational
+      extension tables determined by finitely many capped coordinates.
+sigma_scope: Every fixed signature Σ, with designated interpretations at the evaluation site.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - necessary-grz
+  - necessary-weakly-rigid-weak-rigidity-r
+  - necessary-transversal-choice-r
+  fails:
+  - inextensible-comprehension-r
+  writeup: maximalist-truncation-root
+  text: Disjoint-coordinate lifting makes weak rigidity itself necessarily weakly rigid, while fresh-coordinate
+    tests obstruct comprehension despite necessary transversal choice and necessary Grz.

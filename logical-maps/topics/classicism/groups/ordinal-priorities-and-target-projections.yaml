@@ -1,0 +1,57 @@
+id: ordinal-priorities-and-target-projections
+name: Ordinal priorities and target projections
+about: A lower ordinal priority overrides a higher one. An exit can lead to a different model, or a reset
+  can start a fresh priority history at the same site.
+definition: '{{construction}} {{target}}'
+parameters:
+  construction:
+    text: The common construction at the designated point.
+  target:
+    text: The choice of terminal model or the local interpretation of the constants.
+    generate: true
+    values:
+      stationary:
+        label: stationary entrance
+        text: Take [[stationary-entrance-successor]] as the terminal model. Take top relation names and
+          transport one chosen individual.
+        requires:
+        - terminal-handoff
+      new-individual:
+        label: one new individual
+        text: Take [[one-new-individual-upper-point]] as the terminal model. Take top relation names and
+          transport one chosen individual.
+        requires:
+        - terminal-handoff
+      range-gap:
+        label: range gap
+        text: Take the singleton-individual variant of [[symmetric-range-gap]] as the terminal model.
+          Take top relation names and transport one chosen individual.
+        requires:
+        - terminal-handoff
+      finite-image:
+        label: finite-image target
+        text: Take the singleton-individual variant of [[symmetric-finite-image-target]] as the terminal
+          model. Take top relation names and transport one chosen individual.
+        requires:
+        - terminal-handoff
+      finite-pair:
+        label: two finite exits
+        text: Use one exit to cofinite priorities restricted to constant tables and two full exits to
+          the trivial group. Use one individual throughout.
+        requires:
+        - terminal-handoff
+      infinite-pair:
+        label: two integer exits
+        text: Use the same restricted exit to cofinite priorities and two full exits to the action of
+          $\mathbb Z$ by translation. Use one individual throughout.
+        requires:
+        - terminal-handoff
+order:
+- ranked-ultrafilter-cuts-with-a-finite-sink
+- priorities-with-sentence-resets
+- ordinal-resets
+- priority-handoff
+arguments: []
+conditions:
+- id: terminal-handoff
+  text: A compulsory exit carries a whole entity of a separate terminal model.

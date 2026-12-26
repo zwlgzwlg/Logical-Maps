@@ -91,19 +91,6 @@ arguments:
     contains a countable power-closed subset above the benchmark. Every small
     algebra is finite, and the powerset of the arrows out of $r$ realizes one
     with $k$ atoms below a proposition consisting of $k$ arrows.
-- id: choice-without-barcan
-  holds: [functional-choice-r]
-  fails: [barcan-t]
-  choice: uses
-  writeup: countably-many-sections
-  text: >-
-    The common left inverse makes each section injective on all types.
-    Choose outputs and splice their whole transported extensions on the distinct
-    transported inputs at each section. This represents the selector.
-    A tester containing exactly the images at each section necessarily holds
-    of every old input. The new individual, or at a relational sort a
-    target with unequal identity and $e_i$ extensions, falsifies the future universal.
-    Thus Barcan fails at every input type.
 - id: independent-name
   when: {sigma: own}
   holds: [independence-signature-r]

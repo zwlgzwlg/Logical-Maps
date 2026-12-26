@@ -1,0 +1,46 @@
+id: an-atomic-entrance-to-a-tower-of-split-retractions
+name: An atomic entrance to a tower of split retractions
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Atomic entrances, rigidity and recovery, 25 December
+  2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Approximation by extra entrances lets each occupied row yield a self-atom at the root. Two
+  distinct returns split the image of the only true atom at level zero, so Strong Actuality fails there.
+group: retractions-with-varying-entrance-data
+settings:
+  construction:
+    text: Designate the free entrance to an infinite tower of Cantor-indexed split retractions with
+      a common integer-group exit. Require local constancy of whole transports in each Cantor index.
+      At the entrance approximate every upward composite by a sequence of additional arrows with the
+      same two returns.
+sigma_scope: C, at every relational type and every admitted carrier type for Mathematical Possibilism.
+  Arbitrary signature Σ, interpreting individual constants by the unique individual and relational constants
+  by top.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - necessary-atoms-are-self-atoms-r
+  - self-atomicity-r
+  - atomicity-t
+  - forcing-possibilism
+  - necessary-tame-rigidity-r
+  - necessary-modal-dot-two
+  - necessary-potential-infinity-t
+  fails:
+  - necessary-strong-actuality
+  writeup: an-atomic-entrance-to-a-tower-of-split-retractions
+  text: The entrance is self-atomic and satisfies Mathematical Possibilism, while the tower gives necessary
+    self-atomicity of atoms, Tame Rigidity, .2 and potential infinity without necessary Strong Actuality.

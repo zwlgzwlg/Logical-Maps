@@ -1,0 +1,24 @@
+id: weakly-inextensible-comprehension-and-five-implies-nd-necessity-imply-inextensible-comprehension
+premises:
+- weakly-inextensible-comprehension-r
+- five-implies-nd-necessity
+conclusion: inextensible-comprehension-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, inextensible representatives from weakly inextensible representatives, 24 December 2026.
+source_names:
+- Codex via Kodsi, 24 Dec
+references: []
+proof: >-
+  The coextension construction in [[finite-inextensibility-and-five-implies-nd-necessity-imply-finite-weak-inextensibility]] uses only the implication
+  from 5-necessity to ND-necessity to give each weakly inextensible relation an
+  inextensible coextension. Apply this to each witness of Weakly Inextensible
+  Comprehension. Transitivity of current coextension gives Inextensible Comprehension.
+notes: ''

@@ -1,0 +1,12 @@
+id: necessary-transversal-diagonal-tails
+requires: [reachable-diagonal-tail-point]
+fails: [necessary-transversal-r]
+choice: free
+writeup: supported-diagonal-tail-permutations
+by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+date: '2026-11-26'
+text: >-
+  At the accessible point apply the diagonal tail argument of GPT-6 Astra, prompted
+  by Cian Dorr, to properties of propositions. A representative of evaluation at the
+  flipped point cannot be selected. The closed Transversal instance at $t$ therefore
+  fails there, which rules out its necessity at the evaluation point.

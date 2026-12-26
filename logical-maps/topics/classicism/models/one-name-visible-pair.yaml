@@ -1,0 +1,87 @@
+id: one-name-visible-pair
+name: One proposition name and a visible pair
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review of the original finite intermediate site, 25 December 2026
+  date: '2026-12-25'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, one-name modification of the doubled passage in
+  Self-atoms, invisible passages, and witnessed possibility, 25 December 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, direct exits and free paths realizing possible witnesses,
+  25 December 2026.
+source_names:
+- Codex via Kodsi, 25 Dec
+- Codex via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: Appendix D, action models
+purpose: >-
+  A single proposition name realizes current witnesses by using a different word
+  prefix for each. With free paths it also realizes possible witnesses. A doubled
+  passage splits a visible atom, while direct exits keep every self-atom strong.
+group: doubled-passages
+settings:
+  construction: finite
+meets:
+  visible-pair: >-
+    The two exchanged arrows carry different bits, and the two fixed arrows
+    also carry different bits. Reserve a separate word prefix for each request.
+  bounded-terminal: >-
+    The terminal has full tables on its two-element loop group and no further
+    exits, so it has exactly four propositions throughout.
+sigma_scope: A single nonlogical constant of type t.
+arguments:
+- id: construction
+  when: {construction: [finite, free]}
+  choice: free
+  holds: [self-atoms-are-atoms-r]
+  fails: [self-atoms-are-strong-atoms-t]
+  writeup: one-name-visible-pair
+  text: >-
+    Only the two visible terminal singletons can be root propositional
+    self-atoms. Each is an atom, but its transport to the intermediate
+    site can split into two singletons. Their union there is a self-atom,
+    so necessary Self-atoms are atoms fails already at type $t$.
+- id: current-witnesses
+  when: {construction: finite}
+  choice: uses
+  holds: [witnessed-possibility-r]
+  writeup: one-name-visible-pair
+  text: >-
+    Reserve a word prefix for each pure existential request with a witness
+    at the root, and realize it by the single name.
+- id: inaccessible-loop-bits
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: free
+  when: {construction: finite}
+  fails: [possibly-witnessed-possibility-r]
+  writeup: one-name-visible-pair
+  text: >-
+    Only the middle site has exactly 64 propositions. Its identity singleton
+    changes truth at the other loop, but both loops leave every incoming
+    arrow fixed. No transport of the name realizes this possible pattern.
+- id: possible-witnesses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  when: {construction: [free, direct]}
+  holds: [possibly-witnessed-possibility-r]
+  writeup: one-name-visible-pair
+  text: >-
+    Reserve prefixes also for witnesses at any other site with free paths.
+    The four terminal arrows already give all four possible terminal values.
+- id: preservation-on-direct-exits
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: free
+  when: {construction: direct}
+  holds: [necessary-self-atoms-are-strong-atoms-r]
+  writeup: one-name-visible-pair
+  text: >-
+    Under an equivariant map the inverse image of a visible singleton is empty
+    or a visible singleton. The terminal loops permute their singletons.

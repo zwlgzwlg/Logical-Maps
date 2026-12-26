@@ -1,0 +1,41 @@
+id: countably-pinned-one-hot-sections
+name: Countably pinned one-hot sections
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Supported action models and modal regularization
+  in Classicism, 25 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: The common projection gives Gallin Extensional Comprehension and countable supports allow countable
+  joins. Permuting the sections would require an operation with more than countable support, so Plenitude
+  fails.
+group: sections-controlled-by-pins
+settings:
+  construction: Take an uncountable set I, individuals I at A and I×2 at B, all one-hot sections from A
+    to B, their common projection, and countably supported intensions. Evaluate at 1_A with empty
+    intensions for relational constants and a fixed member of I for any individual constants.
+sigma_scope: The fixed relational signature Σ, all relational types, and every countability benchmark
+  type.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - atomicity-r
+  - gallin-extensional-comprehension-r
+  - necessary-countable-boolean-completeness-r
+  fails:
+  - plenitude-r
+  writeup: settled-representatives-by-modal-regularization
+  text: Isolated arrows supply arbitrary current extensions, countable supports supply necessary countable
+    completeness, and a common projection supplies Gallin comprehension, but no operation can track
+    a suitable permutation of the sections.

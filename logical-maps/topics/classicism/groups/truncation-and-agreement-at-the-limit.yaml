@@ -1,0 +1,49 @@
+id: truncation-and-agreement-at-the-limit
+name: Truncation and agreement at the limit
+about: Agreement up to a bound on a word, cut or sequence controls the resulting whole profile. The
+  bound must work for all arguments of the relation.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The construction and its parameters at the designated point.
+    generate: true
+    values:
+      loops:
+        label: truncation loops
+        text: A root with truncation loops on countably many unnamed individuals, one maximalist entrance
+          indexed by each loop, and relational tables eventually equal to their identity values in both
+          coordinates.
+        requires:
+        - loops
+      sections:
+        label: converging sections
+        text: An isolated root W with a maximalist entrance and countably many sections into V of a
+          common retraction, with eventually constant section-extension tables.
+        requires:
+        - loops
+      empty:
+        label: trivial loops
+        text: Use the empty alphabet, so there is just one word.
+        requires:
+        - empty
+      letters:
+        label: witness letters
+        text: Use a separate letter for each witness demand and assign names on the corresponding final-letter
+          sectors.
+        requires:
+        - empty
+        sigma_scope: Every set-sized signature Σ, including individual constants; all instances of the
+          indicated schemas.
+order:
+- independent-truncated-shifts
+- invariant-truncation-entrance
+- maximalist-truncation-root
+arguments: []
+conditions:
+- id: loops
+  text: The new root has the old individual domain and an entrance acting identically on individuals
+    to the signature-definable point.
+- id: empty
+  text: At the one-individual root use the free monoid on the given alphabet. For each word give the
+    root an exit to each integer-indexed truncation site and to the terminal site. Require translation
+    covariance of exit extensions at each word.

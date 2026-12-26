@@ -1,0 +1,38 @@
+id: embeddings-with-distinguished-points
+name: Embeddings with distinguished points
+about: The target has a distinguished point or marked part. The admissible embeddings and their action
+  on parameters control which tests can isolate it.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+    generate: true
+    values:
+      counted:
+        label: counted returns
+        text: Count passages back to the root and add an integer translation. At positive count allow
+          all embeddings. Use the moving vertices and a fixed core as individuals. Evaluate at the root.
+        requires:
+        - graph
+        sigma_scope: any Σ
+      terminal:
+        label: common terminal
+        text: Keep only the zero label, with a root and a common terminal. Use the moving vertices and
+          a fixed core as individuals. Evaluate at the root.
+        requires:
+        - graph
+        sigma_scope: any Σ
+      auxiliary:
+        label: auxiliary vertices
+        text: Use just the two ordinary sites with the zero label and a single individual. Encode the
+          vertices by propositions and evaluate at the unmarked graph.
+        requires:
+        - graph
+        sigma_scope: any Σ
+order:
+- isolated-singleton-entrance
+- counted-random-graph-returns
+arguments: []
+conditions:
+- id: graph
+  text: At zero count the unmarked graph enters the marked graph only through the old vertices.

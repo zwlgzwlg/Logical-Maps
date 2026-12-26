@@ -1,0 +1,21 @@
+id: signature-b-r-and-mckinsey-imply-no-contingency-signature-r
+premises:
+- signature-b-r
+- mckinsey
+conclusion: no-contingency-signature-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, One observation about B and four reinterpretations, 24 December
+  2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+references: []
+proof: For closed P, possibility and signature B give necessary possibility by 4. McKinsey gives possible
+  necessity, incompatible with signature B on the contrary truth. See the write-up.

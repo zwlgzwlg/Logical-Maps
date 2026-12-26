@@ -1,0 +1,13 @@
+id: actions-on-coordinates-with-pins
+name: Actions on coordinates with pins
+about: The extension depends on a specified set of coordinates. Shifts or restrictions change the coordinates
+  needed to determine the transported extension.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+order:
+- countably-pinned-shift-group
+- countable-pins-right-zeros
+- finite-coordinate-reset-monoid
+arguments: []

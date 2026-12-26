@@ -1,0 +1,53 @@
+id: paired-entrances-to-a-cantor-family-of-exits
+name: Paired entrances to a Cantor family of exits
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - Original paired entrance construction, independent mathematical review by OpenAI Codex, prompted
+    by Daniel Kodsi, 25 December 2026
+  date: '2026-12-25'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Paired entrances to a Cantor family of exits, 25 December 2026.
+source_names:
+- Codex via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: Appendix D, action models
+purpose: Paired entrances give isolated coordinates for strong atoms at the root. Partition symmetry
+  forces weakly rigid relations to have exact images, yet leaves a nonzero proposition without any atom
+  below it at a successor.
+group: entrances-indexed-by-nonisolated-points
+settings:
+  construction: Take one individual and a full terminal. Give the terminal a Cantor family of arrows
+    from one site, with tables supported by finite clopen partitions, and a single arrow from another.
+    Pair the root entrances to the second site, identifying one terminal composite of each pair with
+    the corresponding Cantor exit and requiring the two whole projections to agree off a finite set.
+sigma_scope: All types, with singleton individuals and top relations as names.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - strong-atomicity-r
+  - necessary-weakly-rigid-weak-rigidity-r
+  - necessary-barcan-r
+  fails:
+  - necessary-atomicity-t
+  writeup: paired-entrances-to-a-cantor-family-of-exits
+  text: At each site weakly rigid relations lift along every incoming arrow to weakly rigid relations
+    and are preserved under transport. A successor has a nonzero proposition with no atom below it.
+- id: terminal-rows
+  choice: uses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  text: Each site isolates its identity. On a clopen patch with a fixed terminal tuple, each instantiation
+    of the restricted relation is an atom. Taking countably many exceptional copies would violate the
+    finite-exception condition on a least upper bound.
+  writeup: paired-entrances-to-a-cantor-family-of-exits
+  holds:
+  - necessary-strong-actuality
+  - necessary-self-atomicity-r
+  fails:
+  - countable-boolean-completeness-t

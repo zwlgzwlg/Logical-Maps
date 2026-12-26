@@ -1,0 +1,37 @@
+id: invariant-tags-over-elementary-returns
+name: Invariant tags over elementary returns
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Weak rigid comprehension with disagreement on analysis,
+  24 December 2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: An elementary return preserves the original membership tests, and invariant tags name the returning
+  relations. This gives Gallin Extensional Comprehension and necessary Weak Rigid Comprehension across
+  sites that disagree on analysis and CH.
+definition: Start at the recurring symmetric universe of an ordered family of Cohen reals with predecessor
+  enumerations. Intermediate tags name returning entities invariant under tail symmetries, and a round
+  trip acts by an elementary embedding.
+sigma_scope: any Σ
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - gallin-extensional-comprehension-r
+  - necessary-weak-rigid-comprehension-r
+  fails:
+  - necessity-of-analysis
+  - non-contingency-of-ch
+  writeup: invariant-tags-over-elementary-returns
+  text: The construction verifies Gallin Extensional Comprehension, □Weak Rigid Comprehension. It refutes
+    Necessity of Analysis, Non-contingency of the Continuum Hypothesis.

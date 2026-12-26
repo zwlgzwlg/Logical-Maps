@@ -1,0 +1,46 @@
+id: a-split-root-over-a-pointed-permutation-stage
+name: A split root over a pointed permutation stage
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Functional choice with strong actuality and inextensible
+  comprehension does not ensure necessary transversals, 25 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: A single return lets the root realize whole choice functions. At the next site the point stabilizer
+  gives strong atoms, but permutation symmetry prevents Relational Choice there and Intensional Choice
+  fails at the root.
+group: atomic-partial-injection-and-multiset-returns
+settings:
+  stages: pointed
+  coefficients:
+    text: No additional coefficient parameter is used.
+  returns: one
+  point: root
+  case:
+    text: There is just one individual throughout.
+sigma_scope: All relational types, including propositions; arbitrary signature Σ with relational constants
+  interpreted as top and individual constants, if present, as the unique individual. Evaluation at
+  the root.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - necessary-strong-actuality
+  - necessary-inextensible-comprehension-r
+  fails:
+  - necessary-relational-choice-r
+  - intensional-choice-r
+  writeup: a-split-root-over-a-pointed-permutation-stage
+  text: The cosets of a point stabilizer give strong atoms at the stage, while the permutation action
+    on those atoms obstructs transversals; the single split return preserves strong actuality at the
+    root and admits whole-entity functional choices there.

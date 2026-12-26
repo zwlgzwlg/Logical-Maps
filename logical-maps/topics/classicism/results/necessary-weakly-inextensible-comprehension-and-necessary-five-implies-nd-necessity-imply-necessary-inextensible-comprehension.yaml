@@ -1,0 +1,23 @@
+id: necessary-weakly-inextensible-comprehension-and-necessary-five-implies-nd-necessity-imply-necessary-inextensible-comprehension
+premises:
+- necessary-weakly-inextensible-comprehension-r
+- necessary-five-implies-nd-necessity
+conclusion: necessary-inextensible-comprehension-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, the necessary passage from weakly inextensible to inextensible representatives, 24 December 2026.
+source_names:
+- Codex via Kodsi, 24 Dec
+references: []
+proof: >-
+  Necessitate the conditional theorem of [[weakly-inextensible-comprehension-and-five-implies-nd-necessity-imply-inextensible-comprehension]] at each fixed
+  relational type and apply K to the boxed premises. The representative
+  is chosen within the box.
+notes: ''

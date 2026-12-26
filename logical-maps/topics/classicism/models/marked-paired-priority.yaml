@@ -1,0 +1,57 @@
+id: marked-paired-priority
+name: "Paired priority sites with marker cuts"
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026.
+source_names:
+- Codex via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Reset letters realize possible witnesses while marker permutations obstruct choice. An extra
+  singleton at the paired site separates 5-necessity from two-hat necessity, and the priority test bounds
+  weakly inextensible extensions throughout.
+group: ordered-priorities-with-extra-data
+settings:
+  construction:
+    text: >-
+      Evaluate at the paired site $W$ with an inclusion into $V$ carrying an extra singleton.
+      Add marker cuts and one reset per closed sentence. Use tables with finite pins and marker
+      cores, modulo agreement on broad trees. Give individuals bit tables as well. Glue the
+      names at resets.
+sigma_scope: "any Σ"
+arguments:
+- id: construction
+  choice: uses
+  holds: [necessary-finite-weak-inextensibility-r, necessary-atomlessness,
+    necessary-axiom-of-infinity-e, possibly-witnessed-possibility-r, necessity-of-arithmetic,
+    necessity-of-second-order-analysis]
+  fails: [countable-boolean-completeness-t, analytic-necessitism, two-hat-implies-nd-necessity,
+    mckinsey, relational-choice-r, transversal-r, intensional-choice-r,
+    five-implies-two-hat-necessity]
+  writeup: marked-paired-priority
+  text: >-
+    The omission test stores the action of ordinary arrows on a temporarily enlarged pin until a
+    matching return. Reset letters realize assignments for the names, while marker permutations
+    prevent invariant choices. At the inclusion, a new singleton separates 5-necessity from two-hat
+    necessity.
+- id: barcan-for-two-hats-varies
+  by: OpenAI API researchers, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  fails: [no-pure-contingency-r]
+  writeup: marked-paired-priority
+  text: >-
+    Barcan at $t$ for two-hat necessity fails at $W$ by the predicate excluding dependence on
+    $*$. At $V$ track the pin of an arbitrary predicate together with $*$, whole pairs and the
+    surviving markers. A reversible match on this pin lets one pull back every argument. A match
+    sending $*$ into a pair must collapse that pair before restoring $*$, giving a local test
+    that prevents ND-possibility. Thus Barcan holds at $V$, so its negation is true but not
+    necessary at $W$.

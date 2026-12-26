@@ -11,9 +11,11 @@ certificate:
 sources:
 - OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, finite binary subtrees realizing the signature witnesses under a Henkin ultraproduct, 26 November 2026.
 - The map's ultraproduct-finite-full-s5 model supplies the earlier Henkin ultraproduct separation of the Infinity Schema from the Axiom of Infinity.
+- OpenAI Codex, prompted by Daniel Kodsi, Finite trees with a periodic or a hyperfinite exit, 25 December 2026.
 source_names:
 - Kodsi and Codex, 26 Nov
 - Finite S5 ultraproduct
+- Codex via Kodsi, 25 Dec
 references:
 - paper: bacon-dorr-classicism
   role: background
@@ -31,24 +33,33 @@ group: ultraproducts-and-hyperfinite-models
 settings:
   factors:
     text: >-
-      Fix a set-sized signature. The index set is the set of finite lists of instances of Possibly Witnessed
-      Possibility for it. The factor for a list is the full action model on a finite perfect binary tree,
-      with an arrow from each vertex to each of its descendants (itself included), one individual
-      everywhere and full relations, tall enough to contain disjoint descendant subtrees realizing every
-      listed matrix that occurs anywhere in the family; it is evaluated at the root. $U$ is an ultrafilter
-      on the finite lists containing, for each instance, the cone of lists that include it.
+      Fix a set-sized signature. Index the factors by finite lists of instances of Possibly
+      Witnessed Possibility and take an ultrafilter $U$ containing each cone of lists that
+      include a given instance. Start each factor with a finite perfect binary tree, one
+      individual everywhere, one arrow to each descendant including the vertex itself,
+      and unrestricted extensions on the ordinary vertices. After fixing any exits,
+      take a height at least the list length and large enough for disjoint subtrees
+      witnessing the realizable demands. Evaluate at the root.
+  exits: bare
   assembly: ultraproduct
   sigma:
     text: >-
-      Interpretation of Σ: the constants are [[gluing|glued]]. In each factor the named constants of each
-      listed instance copy its witness tuple on the corresponding subtree; at all other extensions their
-      assignments are completed arbitrarily.
+      The names of Σ are [[gluing|glued]]. On each chosen subtree or terminal entrance,
+      the specified constants copy the witnessing tuple. Complete the assignments
+      arbitrarily elsewhere, respecting the entrance conditions.
 purpose: >-
-  Built to show that Possibly Witnessed Possibility, for any set-sized signature, is consistent with
-  an internal finite count of all propositions at every accessible point.
+  Disjoint subtrees realize named witnesses while the root internally counts all its
+  propositions. The bare tree bounds possible counts internally. Periodic exits
+  make an infinite domain accessible. A hyperfinite exit realizes every standard
+  numeral while still counting all its propositions as finite.
+meets:
+  finite-witness-tree: >-
+    The signature demands determine the terminal systems first. All leaves receive
+    the same attachments, so equal remaining heights give isomorphic pure subtrees.
 sigma_scope: "any set-sized Σ"
 arguments:
 - id: forking-factors-dot-two
+  when: {exits: bare}
   fails: [modal-dot-two]
   choice: uses
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
@@ -59,6 +70,7 @@ arguments:
     common later world, so .2 fails there by undirected-dot-two. These factors are $U$-many, and .2 is a
     sentence of the object language, so by Łoś's theorem it fails in the ultraproduct.
 - id: disjoint-witnesses
+  when: {exits: bare}
   holds: [possibly-witnessed-possibility-r]
   choice: uses
   writeup: ultraproduct-finite-binary-trees
@@ -69,6 +81,7 @@ arguments:
     relational witnesses on their disjoint subtrees. Each selected instance holds, and each fixed
     instance belongs to a large set of factors.
 - id: finite-carriers
+  when: {exits: bare}
   fails: [potential-infinity-t, possible-infinity-t, infinity-e]
   choice: free
   writeup: ultraproduct-finite-binary-trees
@@ -78,6 +91,7 @@ arguments:
     any successor. Both fixed assertions transfer, although the numeral witnessing them may vary
     across the factors. At individual type there is exactly one individual everywhere.
 - id: finitude
+  when: {exits: bare}
   holds: [finitude-r]
   choice: free
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
@@ -87,6 +101,7 @@ arguments:
     leave each vertex, and the topic argument finitely-many-arrows-and-individuals gives Finitude
     there. Each instance is a sentence true in every factor, so true in the ultraproduct.
 - id: subtree-restriction
+  when: {exits: bare}
   holds: [necessary-barcan-r, necessary-boolean-completeness-r]
   choice: free
   writeup: ultraproduct-finite-binary-trees
@@ -95,6 +110,7 @@ arguments:
     rest of the original subtree. Thus all typed transports are onto. Entailment is inclusion at
     every extension, with joins computed there by union. Both claims transfer instance by instance.
 - id: singleton-atoms
+  when: {exits: bare}
   holds: [necessary-strong-atomicity-r, necessary-strong-actuality]
   choice: free
   writeup: ultraproduct-finite-binary-trees
@@ -103,6 +119,7 @@ arguments:
     restriction gives another such singleton or bottom, so the singleton is strong. The
     proposition true only at the current vertex is a true strong atom. Transfer over the factors.
 - id: rigid-direct-images
+  when: {exits: bare}
   holds: [necessary-rigid-comprehension-r, necessary-rigid-power-r, necessary-weakly-rigid-power-r]
   choice: free
   writeup: ultraproduct-finite-binary-trees
@@ -113,6 +130,7 @@ arguments:
     restricted to the current bound, generates a rigid lift. The full power is therefore itself
     a direct-image profile, and weak and full rigidity agree.
 - id: choice-at-each-arrow
+  when: {exits: bare}
   holds: [necessary-intensional-choice-r, modal-well-ordering-r]
   choice: free
   writeup: ultraproduct-finite-binary-trees
@@ -121,6 +139,7 @@ arguments:
     These singleton extensions form one relation. Likewise the extensions of a single binary relation can
     independently well-order the finite carrier at each vertex. Transfer the typed sentences.
 - id: no-interval-large-enough
+  when: {exits: bare}
   fails: [forcing-possibilism]
   choice: free
   writeup: ultraproduct-finite-binary-trees
@@ -131,6 +150,7 @@ arguments:
     one member. The algebra is therefore revised-small, but it has more elements than the
     entire proposition domain. This gives a fixed type-$tt$ failure in every factor.
 - id: finite-peano-carriers
+  when: {exits: bare}
   holds: [second-order-analytic-necessitism]
   by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by two other GPT-6 agents
   date: '2026-11-27'
@@ -142,6 +162,7 @@ arguments:
     type the boxed assertion that none exists is one sentence and transfers to the ultraproduct.
     This makes the antecedent of each Second-Order Analytic Necessitism instance false.
 - id: singleton-guards-and-leaf-pairs
+  when: {exits: bare}
   holds: [necessary-truths-are-nd-necessary]
   fails: [self-atoms-are-atoms-t, pure-b-r]
   by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; checked by two other GPT-6 agents
@@ -155,8 +176,47 @@ arguments:
     into the two leaf singletons. At the root some true proposition might be false, while at a
     leaf this pure assertion is impossible. The negative sentences hold in a fine cone of
     factors of positive height.
+- id: terminal-witnesses
+  when: {exits: [periodic, hyperfinite]}
+  holds: [possibly-witnessed-possibility-r]
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: witness-trees-with-group-exits
+  text: >-
+    A common period allows each prescribed tuple to enter the periodic site. For
+    the hyperfinite site use Łoś to find finite copies with unrestricted entrances.
+    Reserve distinct branches for the terminal witnesses and the ordinary subtrees,
+    including demands first realized in the added finite copies.
+- id: periodic-counts
+  when: {exits: periodic}
+  holds: [necessary-potential-infinity-t, possible-infinity-t, boolean-completeness-t]
+  fails: [axiom-of-infinity-t]
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: witness-trees-with-group-exits
+  text: >-
+    Each periodic terminal contributes only finitely many bits at an ordinary
+    ancestor. The terminal itself has infinitely many periodic propositions and
+    realizes every ordinary numeral. All sites have unrestricted current extensions.
+- id: hyperfinite-counts
+  when: {exits: hyperfinite}
+  holds: [potential-infinity-t, necessary-boolean-completeness-t]
+  fails: [possible-infinity-t, necessary-potential-infinity-t]
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: witness-trees-with-group-exits
+  text: >-
+    Every root numeral is realized at the hyperfinite site. There a larger internal
+    numeral cannot be realized, since that site sees only its own internally finite
+    domain. The other sites have finite scalar algebras. Boolean Completeness at the
+    hyperfinite site follows by transfer.
 notes: >-
+  The 26 and 27 November checks concern the bare tree. The two additional settings use
+  the separate argument for entrances to groups.
   Compare the Henkin ultraproducts of full S5 models, [[ultraproduct-finite-full-s5]].
   The positive implication [[witnessed-possibility-implies-infinity-schema-t]] gives arbitrarily many
-  distinct propositions at the root. The uniform failures of the quantified principles do not
+  distinct propositions at the root. The internal finite count does not
   bound this external size by a standard integer.

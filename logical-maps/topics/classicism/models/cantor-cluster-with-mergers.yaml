@@ -1,0 +1,26 @@
+id: cantor-cluster-with-mergers
+name: Cantor clusters with finite exits
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review of the stated verdicts, 25
+    December 2026
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, A Cantor cluster with finite exits, 25 December 2026.
+source_names:
+- Codex via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+sigma_scope: any Σ
+arguments: []
+purpose: Clopen partition symmetries give an atomless cluster and countable joins throughout. Merging
+  continuations makes propositional atoms lose strength even though atoms remain self-atoms, while a
+  terminal swap preserves propositional strength but splits a higher-type atom.
+group: cantor-clusters-with-finite-exits
+settings:
+  exit: merger

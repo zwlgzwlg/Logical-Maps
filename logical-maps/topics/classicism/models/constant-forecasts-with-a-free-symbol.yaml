@@ -1,0 +1,49 @@
+id: constant-forecasts-with-a-free-symbol
+name: Constant forecasts with a free symbol
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI) and OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent check of the pure construction, 25
+    December 2026
+  - OpenAI Codex, prompted by Daniel Kodsi, independent review of the pure construction, 25 December
+    2026
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review of the stated verdicts, 25
+    December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Constant forecasts with a free syntactic coordinate,
+  25 December 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, signature expansion, finite inextensibility and atom instance,
+  25 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+- Codex via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+sigma_scope: One nonlogical symbol c of type t, with its own term as last coordinate and empty ordinary
+  extensions. All three individual domains are singletons.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - possibility-plus-signature-r
+  fails:
+  - finite-weak-rigidity-r
+  - atoms-are-self-atoms-t
+  writeup: constant-forecasts-with-a-free-symbol
+  text: The term coordinate realizes every consistent instance on the available tuples. Returns and a
+    moving omission bound every inextensible extension at R. The property recording all original propositions
+    and their images is weakly rigid and infinite. The atom supported only at V splits there.
+purpose: Constant forecasts preserve an infinite weakly rigid property at the root, but the return and
+  a varying omission force inextensible extensions to be finite. A term coordinate supplies Possibility+.
+group: forecasts-and-stacks-with-returns
+meets:
+  retract: The projection i has return r. At U edit the R current extension alone with all other data full. Forecast rows compare cofinitely.
+settings:
+  construction: Evaluate at R in a three-site interpretation. At U forecasts of extensions at V are taken
+    modulo eventual equality, but the forecasts of inputs from R are constant. The last coordinate at
+    R is a term modulo provable identity.

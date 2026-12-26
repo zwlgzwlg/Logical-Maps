@@ -1,0 +1,59 @@
+id: trees-for-simultaneous-witnessing
+name: Trees for simultaneous witnessing
+about: >-
+  Use branches for simultaneous witnesses. Some constructions realize finite fragments
+  and then use compactness. The trees of clusters instead fit all requests into
+  disjoint child cones, with an independent support level at each node.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The construction and its parameters at the designated point.
+    generate: true
+    values:
+      collision:
+        label: one terminal arrow merging individuals
+        text: >-
+          Use one arrow from Y to Z. At the ordinary vertices the only individual is a.
+          At Y add b and c, both sent to one new individual at Z. Every map fixes a.
+          Every individual name starts at a.
+        sigma_scope: Σ includes an individual constant and a relational constant.
+        requires: [leaf-diagram]
+      singleton:
+        label: one individual
+        text: Use two parallel arrows from Y to Z and one individual throughout.
+        requires:
+        - leaf-diagram
+      naturals:
+        label: natural numbers
+        text: Use two parallel arrows from Y to Z. Give each vertex natural numbers, with the
+          two child maps the projections of a bijection onto pairs and identity maps at the leaves and beyond.
+        requires:
+        - leaf-diagram
+      mixed:
+        label: singleton root and two kinds of cluster
+        text: >-
+          Start with a singleton root. Give every node both singleton children and
+          Cantor children, $\kappa$ of each kind.
+        requires: [independent-clusters]
+      homogeneous:
+        label: homogeneous Cantor tree
+        text: >-
+          Use a Cantor cluster at every node, with $\kappa$ children at each node.
+          Evaluate at the all-zero point of the root cluster.
+        requires: [independent-clusters]
+order:
+- involutions-throughout-binary-trees
+- folded-parallel-terminal-trees
+- split-map-trees
+- independent-diagonal-witness-root
+- coalesced-trees-over-a-countably-closed-collapse
+arguments: []
+conditions:
+- id: leaf-diagram
+  text: Every leaf has its own two further sites Y and Z. There is a single arrow to each from any ancestor.
+- id: independent-clusters
+  text: >-
+    Relations are clopen on each cluster of a tree of finite sequences, with
+    independent diagonal tail supports and transport by restriction to subtrees.
+    The tree allows either a singleton root with both kinds of children or Cantor
+    clusters throughout.

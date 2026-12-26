@@ -1,0 +1,43 @@
+id: partial-filtered-linear-isomorphisms-with-sink-exits
+name: Partial filtered linear isomorphisms with sink exits
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Partial filtered linear isomorphisms without Transversal,
+  25 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Minimizing the surviving dimension of a finite pin gives Grzegorczyk’s axiom. Shears preserving
+  the distinguished subspace prevent a uniform choice of names for cosets even with necessary Rigid
+  Rigidity.
+group: partial-maps-with-restricted-support
+settings:
+  construction:
+    text: One source with countably many absorbing extensionalist sinks and singleton individuals throughout.
+      On a countably infinite-dimensional rational vector space V with a subspace W of infinite dimension
+      and codimension, the source loops are filtered linear isomorphisms from subspaces of V onto V.
+      Profiles have finite-dimensional pins and are equivariant under the linear automorphisms preserving
+      W.
+sigma_scope: Every admitted carrier type for forcing-possibilism; every relational arity, including
+  propositions, for necessary rigid rigidity. Transversal fails already at σ=t.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - forcing-possibilism
+  - grz
+  - necessary-rigid-rigidity-r
+  fails:
+  - transversal-r
+  writeup: partial-filtered-linear-isomorphisms-with-sink-exits
+  text: Finite-dimensional survival gives Grzegorczyk's axiom, local sections lift rigid relations,
+    and rational shears supply the smallness argument while preventing a transversal of movable cosets.

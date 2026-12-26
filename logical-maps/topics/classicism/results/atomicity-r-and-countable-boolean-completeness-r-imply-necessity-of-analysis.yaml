@@ -1,0 +1,26 @@
+id: atomicity-r-and-countable-boolean-completeness-r-imply-necessity-of-analysis
+premises:
+- atomicity-r
+- countable-boolean-completeness-r
+conclusion: necessity-of-analysis
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Moving analysis through one propositional atom, 24 December
+  2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+references:
+- paper: bacon-mathematical-contingency
+  role: background
+  note: The comparison with Atomicity and necessary Rigid Comprehension. The present argument uses local
+    assumptions.
+proof: Lift subsets of the numbers using joins or weak rigidity. At any propositional atom supporting
+  a structure, use a relational atom to extract the trace of a possible witness. Weak inextensibility
+  of the numbers rules out discrepancies at new arguments. See the write-up.

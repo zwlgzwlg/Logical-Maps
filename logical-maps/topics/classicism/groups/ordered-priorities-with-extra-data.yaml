@@ -1,0 +1,100 @@
+id: ordered-priorities-with-extra-data
+name: Ordered priorities with extra data
+about: The least priority encountered determines which observations survive. The models vary the markers
+  and names, the comparison filter and the data visible before entering the priority site.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+    generate: true
+    values:
+      strings:
+        label: finite binary strings
+        requires:
+        - homogeneous-tails
+        text: Take priorities in the lexicographic order on $\omega_1\times\mathbb Q$ with bounded order
+          support. Use finite binary strings for individuals. Require every entry of a raw table to be
+          invariant under the simultaneous bit flips fixing a single finite set of positions. Individual
+          names denote the empty string.
+      mate-label-exit:
+        label: constant entrance to paired and unpaired priorities
+        requires:
+        - constant-exits
+        text: Take homogeneous priorities $\omega_1\times\mathbb Q$ with bounded order support. At the
+          one-site exit use paired and unpaired labels, keeping the action on them separate from the
+          sole individual.
+      bare-priority-exit:
+        label: constant entrance to bare priorities
+        requires:
+        - constant-exits
+        text: Take homogeneous priorities $\omega_1\times\mathbb Q$ with bounded order support. At the
+          one-site exit use the bare priority profiles without labels.
+      protected-shift-exit:
+        label: constant entrance to a protected shift
+        requires:
+        - constant-exits
+        text: Use the ordinal $\omega_1$ as priority order with trivial group. At the one-site exit use
+          the letters version of the protected shift.
+      linked-exits:
+        label: a finite scalar layer before infinitely many propositions
+        requires:
+        - constant-exits
+        text: Use ordinal priorities $\omega_1$ with trivial symmetry. Add a site with an unrestricted
+          current row and a single entrance to the full integer group action, fixed by every translation.
+          At the priority root give each relation an independent value at that site.
+      signature-exits:
+        label: Henkin exits for the signature
+        requires:
+        - delayed-priority-labels
+        text: At the labelled site use distinct tokens for the individual names and one extra individual.
+          For every guarded signature request, including a closed sentence, add an independent countable
+          Henkin exit witnessing that request. Interpret unused names after constructing the exit in
+          the vocabulary of the request.
+      pure-exits:
+        label: pure Henkin exits and one individual
+        requires:
+        - delayed-priority-labels
+        sigma_scope: Any fixed set-sized nonlogical signature Σ. At the current site every individual
+          name denotes the sole individual. The exits realize pure requests.
+        text: At the labelled site take a single individual. Give each guarded pure request its own Henkin
+          exit. Interpret the relation names by top and send all individual names to the image of the
+          sole individual.
+      one-proposition:
+        label: signature exits with one individual
+        requires:
+        - delayed-priority-labels
+        sigma_scope: One propositional name and no other nonlogical names.
+        text: Use the signature exits with a singleton individual domain at the labelled site. The propositional
+          name has its prescribed value at each witness.
+      single-destination:
+        label: a single exit to the labelled site
+        requires:
+        - delayed-priority-labels
+        sigma_scope: Any fixed set-sized nonlogical signature Σ. Every individual name denotes the sole
+          root individual, and every relation name denotes top.
+        text: Give the labelled site countably infinitely many individuals and no exits. Start instead
+          at an unlabelled root with priorities $\omega_1$, unrestricted current rows and a single individual
+          sent to a fixed individual at the labelled site. Give every relation an independent whole coordinate
+          there, unchanged by priority shifts.
+conditions:
+- id: delayed-priority-labels
+  text: The model uses a site with an ordinary address at each priority and paired addresses whose labels
+    refer to earlier priorities. The flip at each base fixes every residual through some larger priority
+    depending on the table. A separate two-element group acts on the two copies of the table.
+- id: constant-exits
+  text: A singleton-individual root using the first letter of least priority and the same free ultrafilter
+    on each row admits two independent extra coordinates fixed by every root shift. One gives any current
+    extension at the extra site. The other ranges over constant tables of a one-site model with unrestricted
+    current extensions on all its local argument domains.
+- id: homogeneous-tails
+  text: Priorities have homogeneous tails, with columns compared by a single free ultrafilter.
+order:
+- homogeneous-priority-tables
+- marked-priority-profiles
+- homogeneous-two-fixed-pins
+- homogeneous-priority-tables-with-maximalist-exits
+- homogeneous-cantor-priorities
+- marked-paired-priority
+- exact-entrance-to-homogeneous-priorities
+- return-from-homogeneous-priorities
+arguments: []

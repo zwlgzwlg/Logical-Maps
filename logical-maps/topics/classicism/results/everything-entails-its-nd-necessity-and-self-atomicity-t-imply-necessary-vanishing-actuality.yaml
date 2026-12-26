@@ -1,0 +1,20 @@
+id: everything-entails-its-nd-necessity-and-self-atomicity-t-imply-necessary-vanishing-actuality
+premises:
+- everything-entails-its-nd-necessity
+- self-atomicity-t
+conclusion: necessary-vanishing-actuality
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Self-Atomicity at type t and Everything Entails Its ND-Necessity
+  imply necessary Vanishing Actuality, 24 December 2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+references: []
+proof: Each current self-atom entails Vanishing Actuality. Apply Self-Atomicity to a possible failure.

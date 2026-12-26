@@ -10,7 +10,8 @@ certificate:
   lean: stated
 sources:
 - OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, the principal-entrance construction and its single-ultrafilter specialization, 27 November 2026.
-source_names: [Codex via Kodsi]
+- OpenAI Codex (New R-to-T), prompted by Daniel Kodsi, Principal entrances through every height, 25 December 2026.
+source_names: [Codex via Kodsi, Codex via Kodsi 25 Dec]
 references:
 - paper: bacon-dorr-classicism
   role: background
@@ -18,7 +19,42 @@ references:
 group: principal-entrances
 settings: {return: ultrafilter, setting: single}
 purpose: >-
-  Fixes one ultrafilter for the returns of [[principal-entrances-with-generic-returns]], so that
-  each site has a unique return: Rigid Power then holds necessarily, while Rigid Rigidity and
-  Weakly Rigid Weak Rigidity fail.
-arguments: []
+  A unique ultrapower return in [[principal-entrances-with-generic-returns]] gives
+  necessary Rigid Power while Rigid Rigidity and Weakly Rigid Weak Rigidity fail.
+  Adding forecasts makes every site detect infinite extensions through its children,
+  so Finite Inextensibility holds necessarily even when the continuum changes.
+arguments:
+- id: diagonal-in-the-site-ultrapower
+  when: {setting: cohen}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  fails: [necessary-countable-boolean-completeness-t]
+  text: >-
+    At an ordinary site work in the ground with scalar algebra
+    $2\times R_t^\omega/U$. Let $a_n$ be the root proposition supported
+    just on ordinary entrance $n$, false now with bottom Cohen coordinate.
+    The $a_n$ are nonzero and pairwise disjoint. Take
+    $d_n=(0,[\mathrm{const}\ a_n]_U)$. The range and the graph sending
+    $d_n$ to the $n$th Frege numeral at $t$ are admitted actual tables
+    with bottom return. The numerals count finite extensions by induction,
+    and initial segments of this range distinguish them.
+    If $(b,[z_i]_U)$ bounds the family above, take $k(i)$ largest
+    $m\le i$ with $a_n\le z_i$ for all $n\le m$, defaulting to zero.
+    For every fixed $m$ this test succeeds on a $U$-large set by finite
+    intersection and nonprincipality. Thus $(0,[a_{k(i)}]_U)$ is nonzero,
+    below the bound and disjoint from every $d_n$. Removing it strictly
+    lowers the bound. The principal entrance sees this failure of a join.
+
+- id: finite-throughout
+  when: {setting: forecasts}
+  by: OpenAI Codex (New R-to-T), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  holds: [necessary-finite-inextensibility-r]
+  writeup: principal-entrances-with-an-ultrafilter-return
+  text: >-
+    At a site the current members of an inextensible relation must lift to almost
+    every child. Omit one lift at each such child with distinct returns. Every
+    fixed tuple necessarily passes this test but the relation fails inclusion.
+    At the root the moving tuple in the ordinary ultrapower gives the same bound.

@@ -21,6 +21,7 @@ references:
   note: Two-hat necessity and the Barcan formula for 5-necessity.
 group: atomic-partial-injection-and-multiset-returns
 settings:
+  case: {text: Individuals form a singleton throughout.}
   stages: integer
   coefficients: {text: The stages have no partial-injection coefficients.}
   returns: one

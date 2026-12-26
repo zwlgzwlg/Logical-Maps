@@ -5,6 +5,16 @@ model of Logical Necessity in which $\Box I^*_e$ holds and the property
 $\mathbb N_e$ is not weakly inextensible at the designated point.
 Consequently Logical Necessity does not imply Arithmetic Necessitism.
 
+**Scope of the front argument.** The construction through the numerical
+counterexample also gives the [branching-only model](ultrapower-fronts-with-unrestricted-residual-trees.html).
+There one drops the deterministic letters, takes a single individual
+and counts at $t$. The proofs of separation, abstraction and Łoś only
+require closure under arbitrary grafting. The numerical argument uses
+just an infinite counting domain with all current subsets available,
+and the one-step branching front. The signature argument for Logical
+Necessity below uses the extra letters. The branching-only application
+is due to GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 25 December 2026.
+
 ## Worlds and ultrafilters
 
 Fix a nonprincipal ultrafilter $U$ on $\mathbb N$ and an infinite set $A$

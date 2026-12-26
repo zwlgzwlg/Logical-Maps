@@ -1,0 +1,41 @@
+id: erasable-clone-supports
+name: Erasable Cohen coordinates with a nonstandard terminal
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Boolean completeness and analytical agreement without
+  arithmetical agreement, 25 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Deleting a coordinate erases its contribution to the support of a name. This leaves the terminal
+  as the only site with real number structures, so second-order analysis is necessary even though the
+  two sites disagree on arithmetic.
+definition: A two-object action model. The first object has a monoid of cofinite injections of infinitely
+  cloned Cohen coordinates, with finite-support tables whose transported names lose the support of deleted
+  coordinates. It has one absorbing exit to a classical Henkin terminal with nonstandard arithmetic.
+  Individuals are constant, and the terminal component of a relational entity is part of its literal
+  identity.
+sigma_scope: All types and all instances of the positive schemas; arithmetic disagreement at e. Any
+  signature of relational constants, interpreted by tops.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - necessary-boolean-completeness-t
+  - necessity-of-second-order-analysis
+  fails:
+  - necessity-of-arithmetic
+  - plenitude-r
+  writeup: erasable-clone-supports
+  text: Finite clone supports give complete admitted propositional joins, while erasure prevents unique
+    representatives of all admitted sets of numbers at the source, leaving the terminal as the only
+    site of real number structures.

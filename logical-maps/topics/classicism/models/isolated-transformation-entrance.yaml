@@ -1,0 +1,38 @@
+id: isolated-transformation-entrance
+name: An isolated entrance to the transformation tables
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Complete transformation tables without transversals,
+  25 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: An isolated entrance admits rigid copies of real labels and their represented powers. The transformation
+  site still lacks a transversal, so Second-Order Analytic Necessitism does not force necessary Transversal.
+group: transformation-levels
+settings:
+  construction: Adjoin a new initial site to the transformation-table site, with one entrance followed by
+    all its composites. A relational entity at the initial site consists of an arbitrary current extension
+    and an entity at the target of the entrance.
+sigma_scope: Every structure carrier type and every finite represented-power arity in second-order-analytic-necessitism;
+  singleton individual domains; interpret the relational signature by top relations.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - second-order-analytic-necessitism
+  - vanishing-actuality
+  fails:
+  - necessary-transversal-r
+  writeup: transformation-tables-with-constant-level
+  text: The entrance has vanishing actuality and rigid represented powers built from integer-coordinate
+    codes, but its accessible transformation site has no transversal.

@@ -1,0 +1,13 @@
+id: entrances-indexed-by-nonisolated-points
+name: Entrances indexed by nonisolated points
+about: Neighbourhoods in the index space constrain the allowed entrance data. An occupied patch may split
+  even when some separate coordinates are isolated.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+order:
+- profinite-loops-with-zero-continuations
+- restricted-entrances-to-swapped-exits
+- paired-entrances-to-a-cantor-family-of-exits
+arguments: []
