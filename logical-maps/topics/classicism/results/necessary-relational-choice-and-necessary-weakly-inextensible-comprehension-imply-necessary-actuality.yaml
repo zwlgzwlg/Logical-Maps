@@ -1,0 +1,25 @@
+id: necessary-relational-choice-and-necessary-weakly-inextensible-comprehension-imply-necessary-actuality
+premises:
+- necessary-relational-choice-r
+- necessary-weakly-inextensible-comprehension-r
+conclusion: necessary-actuality
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, local choice investigations
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review of the two component implications, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Two ways of recovering Transversal Choice from Relational Choice, 24 December 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, Well-ordering of propositions and weak inextensibility give Actuality, 24 December 2026.
+source_names:
+- Codex via Kodsi, 24 Dec
+- OpenAI via Kodsi, 24 Dec
+proof: >-
+  Discharge the finitely many instances used for the
+  [[relational-choice-and-weakly-inextensible-comprehension-imply-actuality|local theorem]],
+  necessitate the implication and apply K. In particular the weakly inextensible presentations
+  needed in the proof are only for fields of propositions.
+references: []
