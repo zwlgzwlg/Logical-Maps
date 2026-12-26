@@ -1,0 +1,34 @@
+id: partial-maps-with-restricted-support
+name: Sparse injections and an absorbing tail
+about: Spare doublets allow factorization through later cuts. Countably many threshold tests control
+  the absorbing tail independently of the pin on the core.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The construction and its parameters at the designated point.
+    generate: true
+    values:
+      fixed:
+        label: fixed constants
+        text: At the single sparse object use constant individuals and top for all relational names.
+        requires:
+        - fixed
+      independent:
+        label: independent constants
+        text: Apply the finite assignment argument at the sparse object, retaining the complete pure
+          theory.
+        requires:
+        - fixed
+      entrance:
+        label: independent constants at an entrance
+        text: Attach a root with unrestricted current extensions and one exit for every old arrow. Use
+          the finite assignment argument at this root.
+        requires:
+        - fixed
+order:
+- sparse-injections-with-tail
+arguments: []
+conditions:
+- id: fixed
+  text: At the sparse object, injections translate integer positions and preserve doublets below a cut.
+    Ideal arrows absorb subsequent core maps.

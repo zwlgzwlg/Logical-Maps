@@ -1,0 +1,14 @@
+id: coalescing-continuations
+name: Restricted tables on coalescing paths
+about: At a later site two paths can be distinguished even when an entrance identifies their composites.
+  Here the entrance rows must also satisfy convergence, local constancy or agreement conditions. Compare
+  the unrestricted [[infinite-collapsed-fork]] and [[finite-collapsed-entrance]].
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+order:
+- atomic-two-returns
+- cantor-entrances-with-common-continuations
+- ideal-arrows-and-indistinguishable-exits
+arguments: []

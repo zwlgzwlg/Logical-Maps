@@ -1,0 +1,73 @@
+id: truncation-and-agreement-at-the-limit
+name: Truncations, clocks and their entrances
+about: >-
+  A bound on observations must work for all arguments at once. The minimum clock and
+  maximalist loops stabilize whole rows by truncating the index. At an invariant
+  entrance the images of arbitrary extensions respect the symmetries of the exits,
+  both for clock permutations and for translations of the integer sites.
+definition: '{{construction}} {{entrance}}'
+parameters:
+  construction:
+    text: The construction and its parameters at the designated point.
+    generate: true
+    values:
+      loops:
+        label: truncation loops
+        text: A root with truncation loops on countably many unnamed individuals, one maximalist entrance
+          indexed by each loop, and relational tables eventually equal to their identity values in both
+          coordinates.
+        requires:
+        - loops
+      sections:
+        label: converging sections
+        text: An isolated root W with a maximalist entrance and countably many sections into V of a
+          common retraction, with eventually constant section-extension tables.
+        requires:
+        - loops
+      empty:
+        label: trivial loops
+        text: Use the empty alphabet, so there is just one word.
+        requires:
+        - empty
+      letters:
+        label: witness letters
+        text: Use a separate letter for each witness demand and assign names on the corresponding final-letter
+          sectors.
+        requires:
+        - empty
+        sigma_scope: Every set-sized signature Σ, including individual constants; all instances of the
+          indicated schemas.
+  entrance:
+    text: The current point and the allowed exit extensions.
+    generate: true
+    default: given
+    values:
+      given:
+        label: designated point
+        text: At each arrow transport the parameters before varying the bound arguments over the target domain.
+      free:
+        requires: [stream-clock]
+        label: free entrance
+        text: Use the free entrance r, pairing arbitrary current extensions with constant supported
+          clock tables.
+      invariant:
+        requires: [stream-clock]
+        label: invariant entrance
+        text: Use the invariant entrance of the final section, requiring each exit row to be invariant
+          under every time-dependent permutation.
+order:
+- twisted-minimum-clock
+- independent-truncated-shifts
+- invariant-truncation-entrance
+- maximalist-truncation-root
+arguments: []
+conditions:
+- id: loops
+  text: The new root has the old individual domain and an entrance acting identically on individuals
+    to the signature-definable point.
+- id: empty
+  text: At the one-individual root use the free monoid on the given alphabet. For each word give the
+    root an exit to each integer-indexed truncation site and to the terminal site. Require translation
+    covariance of exit extensions at each word.
+- id: stream-clock
+  text: The point has eventually constant streams with minimum truncation and time-dependent permutations.

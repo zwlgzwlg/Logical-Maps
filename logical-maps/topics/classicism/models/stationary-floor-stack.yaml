@@ -1,0 +1,33 @@
+id: stationary-floor-stack
+name: A stationary floor under reduced-power layers
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review of the partition setting, 25 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, A partition-valued stationary floor, 25 December 2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+sigma_scope: any Σ
+purpose: Predecessor returns and cofinite agreement of forecasts allow weakly rigid infinite fields at the
+  floor while all inextensible relations are finite throughout. Full extensions give Modal Well-Ordering,
+  whereas countable supports on individuals defeat Relational Choice. With supports on a generic partition the model is atomless and has no real
+  structure at any type. All settings allow finite argument lists, including the empty list.
+group: a-stationary-floor-under-reduced-power-layers
+settings:
+  extensions: supported
+  table:
+    text: At the floor store one extension per depth. Use the cofinite filter above it.
+meets:
+  stationary: Every word of a given length lifts the floor entry to the same object.
+arguments: []

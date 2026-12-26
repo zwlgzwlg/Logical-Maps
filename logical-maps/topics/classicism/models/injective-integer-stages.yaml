@@ -59,64 +59,8 @@ arguments:
     All the listed verdicts concern pure formulas on their unchanged domains and arrow actions. In particular
     the onto-range representatives still lift rigid subrelations, while admitting one new marker refutes
     inextensibility and Tame Rigidity.
-# Split on 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the last sentence of modal-and-boolean,
-# its argument for Logical Necessity, which uses the glued name, became the argument logical-necessity, gated to
-# the member's interpretation, so that the variant at `sigma: top` keeps the two pure verdicts. Texts unchanged.
-- id: modal-and-boolean
-  holds: [necessary-strong-actuality, necessary-boolean-completeness-r]
-  choice: uses
-  writeup: injective-integer-stages
-  text: >-
-    All countably many source markers fit into one pin. Each arrow kind,
-    word and target is a scalar atom; the kind preserving every current marker
-    becomes one return kind or bottom. For each kind choose a representative
-    bijective onto each local permitted range. Conjugating symmetries along
-    it preserves the source markers, so unions of representative extensions of any
-    current family have one common pin and give its least upper bound.
-- id: logical-necessity
-  when: {sigma: glued-name}
-  holds: [logical-necessity-r]
-  choice: uses
-  writeup: injective-integer-stages
-  text: >-
-    Translation identifies the pure theories and disjoint final words
-    realize the witnesses for the proposition name.
-- id: comprehension-and-tameness
-  fails: [inextensible-comprehension-r, tame-rigidity-r, barcan-t, relational-choice-r]
-  choice: free
-  writeup: injective-integer-stages
-  text: >-
-    At the coordinate about to gain a marker, ordinary individuals form a
-    weakly rigid predicate. Any possible ordinary member can be realized
-    without changing a tester's pin. At the next stage the new point is
-    missing. On a return its image lies in the extension, breaking weak
-    inextensibility there. The same return defeats every inextensible
-    coextension of the original coordinate. Roots cannot lift the proposition
-    testing preservation of that new marker. A fresh transposition prevents
-    selection from pairs of individuals.
-- id: arithmetic
-  holds: [necessary-axiom-of-infinity-e, necessary-axiom-of-infinity-t, arithmetic-necessitism, necessity-of-arithmetic]
-  choice: free
-  writeup: injective-integer-stages
-  text: >-
-    The standard numeral denotations give an admitted inductive extension at
-    each target and type. Each stage has infinite individual and proposition
-    carriers. At Peano types the arithmetic is standard, with exactly the
-    images of the same necessarily distinct numerals under the necessary
-    Peano guard.
-- id: atomicity-and-selections
-  holds: [necessary-atomicity-r, necessary-transversal-r, necessary-intensional-choice-r]
-  choice: uses
-  writeup: injective-integer-stages
-  text: >-
-    Each positive extension can be restricted to one orbit of a tuple and its
-    marked source preimages, an atom by interpolation on joint pins.
-    Supports of a current tuple set are closed under intersection, giving
-    an equivariant representative for every coextension class. For a
-    necessarily occupied profile, choose one target tuple per arrow kind.
-    Additional source probes carry its ordinary support to every arrow of
-    that kind. The number of kinds and the resulting common pin are at
-    most the chosen support bound.
+# Claude Opus 5.5, prompted by Cian Dorr, separated Logical Necessity from the
+# pure verdicts on 2 December. The shared marked-stage arguments retain this gate.
 - id: rigid-power
   holds: [necessary-rigid-power-r]
   choice: uses
@@ -134,29 +78,3 @@ arguments:
     also surjective on the supported subset. A future rigid subrelation
     therefore lifts by taking its inverse image within the current bound
     at a representative. The proof applies at every stage.
-- id: ordinal-benchmark-and-scalar-intervals
-  fails: [forcing-possibilism]
-  choice: uses
-  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
-  date: '2026-11-27'
-  writeup: countable-bases-and-mathematical-possibilism
-  text: >-
-    Every scalar is a union of injection kinds, invariant under source
-    symmetries. Word events provide real codes; arbitrary current graphs on
-    these and the pure ordinal thresholds are admitted. The resulting small
-    complete atomless algebra cannot occur in an atomic scalar interval.
-# Moved on 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr) from injective-integer-stages-top, now this
-# member's variant at `sigma: top`, where it had the id ordinal-benchmark-and-scalar-intervals. That record's
-# other argument listed only verdicts of this member and was dropped.
-- id: ordinal-benchmark-and-scalar-intervals-top
-  when: {sigma: top}
-  fails: [forcing-possibilism]
-  choice: uses
-  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
-  date: '2026-11-27'
-  writeup: countable-bases-and-mathematical-possibilism
-  text: >-
-    The word events and pure ordinal thresholds are invariant under every
-    stage symmetry, admitting all the current comparisons for the small
-    Cantor algebra. Every scalar is a union of injection kinds, so its
-    nonzero interval contains an atom.

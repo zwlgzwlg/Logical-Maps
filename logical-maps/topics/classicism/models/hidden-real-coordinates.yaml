@@ -1,0 +1,51 @@
+id: hidden-real-coordinates
+name: Hidden real coordinates
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical check of the paired terminal
+    settings, including support, the finite and arithmetic tests and the two-hat calculation, 26 December 2026
+  date: '2026-12-26'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Hidden real coordinates, 26 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Paired cuts with hidden real coordinates, 25 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Combined terminal settings, 26 December 2026.
+source_names:
+- Astra via Kodsi, 26 Dec
+- Astra via Kodsi, 25 Dec
+- Astra via Kodsi, 26 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: >-
+  The discrete terminals of the paired cuts give Mathematical Possibilism even as
+  arithmetic changes. Free words retain Mathematical Possibilism and make the
+  numbers nonrigid under Logical Necessity.
+sigma_scope: Any signature Σ, every type and finite represented-power bound.
+group: symmetric-cohen-diagrams
+settings: {construction: discrete}
+meets:
+  hidden-coordinates: Use the label assignment and hidden permutations of [[paired-cuts-with-hidden-real-coordinates]].
+  discrete-or-words: Single terminal indicators or reduced word positions are scalar atoms.
+arguments:
+- id: finite-intervals
+  choice: uses
+  holds: [forcing-possibilism]
+  writeup: hidden-real-coordinates
+  text: >-
+    Repeating labels with a common assignment gives a countable
+    subfield of every infinite field. Only finite algebras can be
+    small, and there are arbitrarily many disjoint scalar atoms.
+- id: obligatory-words
+  when: {construction: words}
+  choice: uses
+  holds: [logical-necessity-r]
+  fails: [arithmetic-necessitism]
+  writeup: hidden-real-coordinates
+  text: >-
+    Use separate first letters for the witnesses. Each numeral passes
+    a test except at one index, while the whole number predicate fails
+    inclusion at every index.

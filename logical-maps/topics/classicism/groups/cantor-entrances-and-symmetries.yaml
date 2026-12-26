@@ -1,0 +1,15 @@
+id: cantor-entrances-and-symmetries
+name: Cantor entrances and symmetries
+about: A Cantor space indexes entrances or sites. Compare restrictions from clopen neighbourhoods with
+  those imposed by symmetries preserving a partition.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+order:
+- cantor-loops-with-a-full-terminal-action
+- invariant-cantor
+- recurrent-cantor-retraction
+- cantor-fork
+- dyadic-stabilizers-over-a-terminal-site
+arguments: []

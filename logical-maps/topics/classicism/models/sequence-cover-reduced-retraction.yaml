@@ -148,3 +148,19 @@ arguments:
     old value at $b$. A current serial graph can require outputs top and bottom
     respectively. Any selecting operation would give the same output at their
     common image.
+- id: missing-join-at-the-old-root
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  fails: [necessary-countable-boolean-completeness-t]
+  text: >-
+    At the $b$-successor $r$ take the propositions $(0,[B_n])$ in
+    $2\times(\mathcal P(\mathbb N)/\mathrm{Fin})$, where
+    $B_n=\{2^n(2k+1)-1:k\in\mathbb N\}$. The family and its injection
+    sending the $n$th member to the $n$th Frege numeral at $t$ have
+    arbitrary actual tables and can take empty entrance germ. The numerals
+    count finite extensions by induction and finite initial segments
+    distinguish them. In an upper bound $(b',[U])$, $U$ contains all
+    but finitely many points of each block. Removing $\min(U\cap B_n)$
+    for every $n$ leaves an upper bound and strictly decreases it modulo
+    finite differences. Thus the family has no join at $r$.

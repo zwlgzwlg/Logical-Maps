@@ -1,0 +1,72 @@
+id: binary-observations-of-a-marked-point
+name: 'A marked point with binary observations'
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-26'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, A marked point with binary observations, 26 December 2026.
+source_names:
+- Astra via Kodsi, 26 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: >-
+  The old and new indices of [[one-new-individual-upper-point]] become propositions. This keeps
+  the failure of Inextensible Comprehension with just one individual. Countable supports make the
+  small Boolean algebras finite.
+group: symmetric-ideally-full
+settings:
+  frame: supported
+  individuals:
+    text: Use countable index pins. At the binary terminal the auxiliary base is a two-point set. Each
+      observation acts on indices by its binary function. The other terminal bases are singletons.
+  sigma:
+    text: Use a fixed individual and top relations for names.
+  construction:
+    text: >-
+      Take the old and new index sets with injections into the old part, the permutations fixing
+      the marker and countable pins. Give each site one individual, binary observations of the
+      indices at a terminal object and a sequence of fixed terminal exits. Evaluate at the
+      unmarked site.
+sigma_scope: Any set-sized signature Σ.
+arguments:
+- id: joins
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  choice: uses
+  holds: [necessary-boolean-completeness-r, necessary-weak-rigid-comprehension-r]
+  writeup: binary-observations-of-a-marked-point
+  text: >-
+    Compute joins on the representative main rows by taking unions. At a binary observation take
+    the union over all assignments agreeing on the family pin. Moving a member pin off a proposed
+    bound’s extra coordinates proves leastness.
+    The join of the present tuples’ haecceities has exactly the given extension, so gives a weakly
+    rigid copy.
+- id: two-visits
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  choice: uses
+  fails: [inextensible-comprehension-r]
+  writeup: binary-observations-of-a-marked-point
+  text: >-
+    An inextensible copy of the index propositions would first exclude the new index and then have
+    to exclude its image on return. The return can restore the entire pin.
+- id: finite-intervals
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  choice: uses
+  holds: [forcing-possibilism]
+  writeup: binary-observations-of-a-marked-point
+  text: >-
+    Every countable graph is admitted as a current extension. With one individual the ordinal
+    benchmark is finite, so an infinite algebra contains a countable power-closed witness. Finite
+    sets of fixed exits realize all the finite power algebras.
+
+meets:
+  fixed-maps: Use the maps specified here.
+  fixed-site: The construction specifies the evaluation point.
+  fixed-names: Use the stated interpretation.

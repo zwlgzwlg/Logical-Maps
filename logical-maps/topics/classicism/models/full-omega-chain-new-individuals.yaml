@@ -21,10 +21,11 @@ references:
   note: Full action models; the category is the natural numbers in their order.
 group: full-action-models
 settings:
-  construction: >-
-    The natural numbers in their order: objects $W_k$ for $k\in\mathbb N$, with exactly one arrow
-    $f_{jk}:W_j\to W_k$ when $j\le k$ and none otherwise. Evaluated at the identity of $W_0$. It
-    extends the category of [[full-two-object-chain-new-individual]] to an $\omega$-chain.
+  construction:
+    text: >-
+      The natural numbers in their order: objects $W_k$ for $k\in\mathbb N$, with exactly one arrow
+      $f_{jk}:W_j\to W_k$ when $j\le k$ and none otherwise. Evaluated at the identity of $W_0$. It
+      extends the category of [[full-two-object-chain-new-individual]] to an $\omega$-chain.
   individuals:
     text: >-
       Individuals, fixed for this record: the individuals at $W_k$ are $0,\ldots,k$, and $f_{jk}$

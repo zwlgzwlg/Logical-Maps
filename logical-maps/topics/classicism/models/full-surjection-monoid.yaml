@@ -32,8 +32,9 @@ group: full-action-models
 # the source's argument below uses. The `meets` for homogeneous-individuals, which concerned the
 # source's action, is now each individuals value's.
 settings:
-  construction: >-
-    Use the monoid of surjections of an infinite set, at its sole object.
+  construction:
+    text: >-
+      Use the monoid of surjections of an infinite set, at its sole object.
   individuals: singleton
   sigma: top
 # Purpose added 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr).

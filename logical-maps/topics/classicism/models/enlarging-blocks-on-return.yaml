@@ -1,0 +1,68 @@
+id: enlarging-blocks-on-return
+name: 'Enlarging a block of labels on return'
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-26'
+sources:
+- >-
+  GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Enlarging a block of labels on return, 26 December 2026.
+source_names:
+- Astra via Kodsi, 26 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: >-
+  Renaming protects old parameters while adding fresh individuals or fresh subsets of the numbers.
+  Immediate growth destroys Tame Rigidity. Delaying the new coordinates preserves atomicity at the
+  root but destroys Rigid Power.
+group: growth-with-returns
+settings:
+  construction: individuals
+meets:
+  merging-blocks: Renaming on a common support computes the composite return in both settings.
+definition: >-
+  Evaluate at the recurring site R. Use all permutations of the current block and a forecast
+  invariant under permutations of the fresh block. A round trip renames the old block onto the
+  enlarged one by a bijection fixing a finite support. Name a fixed individual and the top
+  relations.
+sigma_scope: >-
+  Any set-sized signature Σ.
+arguments:
+- id: return-tests
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  choice: uses
+  holds: [gallin-extensional-comprehension-r, plenitude-r]
+  writeup: enlarging-blocks-on-return
+  text: >-
+    Test the original row on returned tuples. For a functional graph prescribe the sections of its
+    values independently on every direct entrance. The common renaming on a finite parameter list
+    respects each section.
+- id: new-individuals
+  when: {construction: individuals}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  choice: uses
+  holds: [second-order-analytic-necessitism]
+  fails: [tame-rigidity-r]
+  writeup: enlarging-blocks-on-return
+  text: >-
+    Fixed labels give all required represented powers. A weakly rigid field of old individuals at
+    the root loses weak inextensibility at the intermediate point by a test missing one new label on
+    return.
+- id: new-reals
+  when: {construction: cohen}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  choice: uses
+  holds: [atomicity-r, necessary-atomicity-t, necessary-boolean-completeness-t]
+  fails: [rigid-power-r]
+  writeup: enlarging-blocks-on-return
+  text: >-
+    Whole comparison at the root reduces to three ordinary rows, and every scalar algebra has
+    finitely many independent bits. A test at the intermediate point excludes every new coordinate
+    real on enlargement but necessarily accepts every old rigid subpredicate of the numerical field.

@@ -63,15 +63,30 @@ about: >-
   [[externally-supported-action-models]]).
 
 
-  The members vary the category and its action. Most are one-object models of a monoid acting on
-  $\mathbb N$ with finite pinning sets, the eight models of Proposition D.5 among them; others have two
-  objects, among them the all-maps model on p. 79 of Appendix D and the map's models with
-  [[roots-and-entrances|entrances]], [[loops-and-returns|retractions]] or [[terminals|terminal]] worlds;
-  and the supported products of GPT-6 Astra pin by sets of at most $\kappa$
-  [[words-and-coefficients|index points]] of free-word coordinates, with the constants of Σ
-  [[gluing|glued]]. Each member is recorded with its own individuals, and its variant with a single
-  individual, the arrows still acting on the points, is generated, as is the variant with Σ denoting the
-  true atom where the actual world is pinned.
+  The finite supports of Proposition D.5, the two-site sections and the
+  [[words-and-coefficients|supported products]] exhibit the points directly.
+  One can equally specify what a pin observes. For instance it may see
+  a coset of the delay, or a finite set of coordinates at each
+  word. Two arrows indistinguishable on a pin must remain so after every
+  common continuation. If in addition the old tests can be read after
+  every prefix, use as points the cells of those tests, transported by
+  postcomposition. The proof for [[countably-pinned-one-hot-sections]]
+  explains why this gives exactly the stated domains. In the
+  [[positive-length-loops-at-a-full-site|graded monoids]] the tests are
+  cosets of successively smaller subgroups. One point at the target
+  distinguishes all its loops, so the very same finite pin rule gives
+  unrestricted tables there.
+
+
+  Compare [[finite-support-single-flip-sections|sections over the natural numbers]], where the all-zero
+  section is a limit of single flips, with [[countably-pinned-one-hot-sections]],
+  where every section is isolated. Enlarging the pins to countable sets
+  permits countable joins at every relation type. It still need not permit
+  a join of arbitrary propositions, as [[countably-pinned-shift-group]]
+  and [[countable-pins-right-zeros]] show. Compare the models with
+  [[roots-and-entrances|entrances]], [[loops-and-returns|retractions]]
+  or [[terminals|terminal]] worlds, and the products with constants
+  [[gluing|glued]] at free letters.
 
 definition: >-
   An ideally full action model in the sense of Classicism, Appendix D (Definitions D.1–D.3): the arrows
@@ -79,10 +94,10 @@ definition: >-
   an entity at an object is in the domain just when it is [[pinning|pinned down]] by a set in the ideal.
   A proposition is thus a set of arrows whose membership depends only on the arrows’ values on some
   pinning set, and an entity of a higher type is an applicative behaviour profile pinned down by one in
-  the same sense. By Proposition D.4 it is a model of C. {{frame}}
+  the same sense. {{frame}}
 
 
-  {{category}} {{individuals}}
+  {{category}} {{grading}} {{grades}} {{individuals}}
 
 
   {{sigma}}
@@ -101,6 +116,7 @@ parameters:
         label: one object, monoid on ℕ
         brief: one object, a monoid acting on ℕ, finite pinning sets
         meets:
+          vary-data: The singleton and signature variants are included for this frame.
           naturals-points: The points are the natural numbers, acted on by the monoid.
           one-object-action-model: >-
             Each such model is a one-object category acting on $\mathbb N$ (Appendix D, Definitions
@@ -132,6 +148,7 @@ parameters:
         label: several objects, finite pins
         brief: a category of sets and functions with several objects, finite pinning sets
         meets:
+          vary-data: The singleton and signature variants are included for this frame.
           # From finite-support-two-object's group meets (16 October 2026).
           finite-extension-properties-everywhere: >-
             At each object the domain holds every intension pinned down by a finite set, among them those
@@ -154,15 +171,26 @@ parameters:
         label: κ-supported product
         brief: one object; arrows carry free words at κ⁺ index points, and entities depend on at most κ of them
         meets:
+          vary-data: The singleton and signature variants are included for this frame.
           one-object-action-model: There is one object.
           no-actuality-anywhere: >-
             One object, so Actuality, a closed pure sentence, holds at every world iff at the identity,
             where it fails (recorded in the members' verdicts).
+      countable-pins:
+        label: countable pins
+        text: Use all countable subsets of the indicated points as pins.
+        meets:
+          countable-refinement: A countable union of countable sets is countable.
+      observations:
+        label: partitions of the arrows
+        text: >-
+          A pin specifies a partition of the arrows to each target. An arrow
+          sends the pin to its cell. Continue cells by postcomposition, as
+          in the observation lemma for [[countably-pinned-one-hot-sections]].
   category:
     text: The category and its action on the points, as the member's source gives them.
   individuals:
-    text: What the individuals are. Each member is recorded with its own individuals; its variant with a
-      single individual, the arrows still acting on the points, is generated.
+    text: What the individuals are. When specified, the singleton variant retains the action on points.
     generate: true
     default: naturals
     values:
@@ -182,6 +210,7 @@ parameters:
           infinitely-many-individuals: The individuals are the natural numbers.
           infinitely-many-individuals-everywhere: The individuals at the sole object are the natural numbers.
       singleton:
+        requires: [vary-data]
         text: >-
           There is a single individual, which every arrow fixes; the arrows still act on the points
           (on $\mathbb N$, in a one-object model of a monoid on $\mathbb N$), which supply the pinning sets.
@@ -190,14 +219,14 @@ parameters:
         meets:
           one-individual: The only individual is fixed by every arrow, at every object.
   sigma:
-    text: The interpretation of Σ. Each member fixes one; its variants with the others are
-      generated.
+    text: The interpretation of Σ, with the alternatives available for this frame.
     generate: true
     values:
       # migration: the two texts the members shared. In `true-atom` the members named the
       # actual-world proposition by their identity arrow ($\{1_{\mathbb N}\}$, $\{f_1\}$,
       # $\{k_0\}$); here it is described instead.
       top:
+        requires: [vary-data]
         sigma_scope: "any Σ all of whose constants are relational"
         text: >-
           Interpretation of Σ, fixed for this record: every constant of Σ is relational, and each
@@ -238,6 +267,43 @@ parameters:
         meets:
           sigma-independent-pair: This is the interpretation.
 
+  grading:
+    text: The monoid at the full target and its action on the entrances in the translation examples.
+    generate: true
+    default: given
+    values:
+      given:
+        text: By Proposition D.4 it is a model of C.
+        requires: [ordinary-grading]
+      length:
+        label: positive lengths
+        requires: [translation-entrances]
+        text: >-
+          At W take the identity and positive lengths with a bit,
+          adding lengths and keeping the rightmost nonidentity bit.
+          The entrances are G with trivial left action.
+      collapse:
+        label: collapsing bit
+        requires: [translation-entrances]
+        text: >-
+          At W take the additive monoid ℕ × G × C₂, identifying the two
+          bits at each positive level. The entrances are ℕ × G, with
+          left action by addition after forgetting the bit.
+  grades:
+    text: The whole-row test, with an optional decoration in the graded model.
+    generate: true
+    default: plain
+    values:
+      plain:
+        text: One pin must determine the whole row, simultaneously for every argument tuple.
+      rational:
+        label: rational
+        requires: [two-tails]
+        text: >-
+          Decorate each grade below the endpoint with the rational unit interval.
+          At each of the finitely many exceptional grades, finitely many rational
+          threshold comparisons may also determine the row. Keep both tails uniform.
+
 # The construction in Lean (Models/MonoidModel.lean): the ideally full model over a monoid acting
 # faithfully on the individuals ℕ, with no constants. A member gives its monoid as lean.param. The
 # shared arguments proved in Lean are theorems over every such monoid meeting their conditions.
@@ -276,11 +342,21 @@ order:
 - finite-support-two-object-all-maps-at-singleton
 - finite-support-sections-and-projection
 - finite-support-single-flip-sections
+- countably-pinned-one-hot-sections
 - finite-support-permutations-and-doubled-points
 - paired-individuals-two-object
 - paired-individuals-two-object-surjective
 - paired-individuals-two-object-surjective-at-v
 - finite-support-cantor-fan
+- countable-pins-right-zeros
+- countably-pinned-shift-group
+- positive-length-loops-at-a-full-site
+- lexicographic-integral-delays
+- hidden-limit-discrete
+- marker-reserves
+- delayed-batches-with-deletion-stopping-and-terminal-labels
+- tree-of-approximated-retraction-entrances
+- finite-coordinate-reset-monoid
 - supported-product-free-monoids-glued-constants
 - supported-product-surjections-glued-constants
 
@@ -312,7 +388,16 @@ meets:
       A non-identity arrow is non-injective, so no arrow composes it back to the identity.
 
 conditions:
-
+- id: translation-entrances
+  text: At the source use the binary translation group with its finite prefix tests.
+- id: ordinary-grading
+  text: The chosen category already specifies the target actions.
+- id: vary-data
+  text: The singleton and all-relations-top settings have been checked for this frame.
+- id: two-tails
+  text: The arrows have grades through $\omega+\omega$ with a bound for each tail.
+- id: countable-refinement
+  text: At each site countably many pins have a common refinement.
 - id: naturals-points
   # Claude Opus 5.5, 2 December 2026: bookkeeping, so that the value individuals: naturals is generated
   # only for the one-object models of a monoid on ℕ.
@@ -391,7 +476,17 @@ conditions:
     $r_{u'}$ agreeing with $r_u$ on $P$ whenever $u'$ has the same codomain as $u$ and agrees with $u$ on $N$.
 
 arguments:
-
+- id: countable-pins-joins
+  requires: [countable-refinement]
+  choice: uses
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  writeup: countably-pinned-one-hot-sections
+  holds: [necessary-countable-boolean-completeness-r]
+  text: >-
+    Full current extensions make internally countable families externally
+    countable. Refine the pins of their members together. The pointwise
+    union has that pin and is the least upper bound at every type.
 - id: rigid-power
   requires: [uniformly-pinned-rigidity]
   holds: [rigid-power-r]

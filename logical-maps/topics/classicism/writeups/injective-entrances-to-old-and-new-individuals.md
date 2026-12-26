@@ -113,19 +113,12 @@ every relational type.
 
 ## Inextensible Comprehension fails at the upper point
 
-At $E$, suppose $Y$ is inextensible and coextensive with the universal
-individual property. For each injection $f:E\to E$, a permutation
-agrees with $f$ on $Y$'s finite pin. Its extension, and therefore $Y_f$,
-is all of $E$. Let $\iota:E\to O$ be the old inclusion. The tester
-that gives full extensions at $E$ and the old individuals at $O$ necessarily
-holds of every current individual. Weak inextensibility at $E$ forces
-$Y_\iota$ to omit $*$.
-
-At $O$, every member of $Y_\iota$ necessarily differs from $*$,
-since every arrow is injective. Yet after any $m:O\to E$, the extension
-$Y_{m\iota}$ is all of $E$ and includes $m(*)$. Thus $\iota Y$ is
-not weakly inextensible. This is the old-and-new model's obstruction
-with one new individual; it applies unchanged after adding the root.
+With the base individuals the arrows out of $E,O$ and their domains
+are unchanged by adding $R$. Apply the [missing-marker lemma](one-new-individual-upper-point.html#missing-marker-lemma)
+to the universal individual property, with $i$ the old inclusion
+and $m:O\to E$ any injection. The two tests are being old on entry
+and being distinct from $\ast$ afterwards. The composite agrees
+with a permutation on every finite pin, exactly as in the upper-point model.
 In particular necessary
 [Inextensible Comprehension](../index.html#principle/necessary-inextensible-comprehension-r)
 fails at $R$.

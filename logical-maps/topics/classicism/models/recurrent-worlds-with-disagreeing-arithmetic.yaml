@@ -6,41 +6,51 @@ certificate:
   recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   checked_by:
   - Independent OpenAI Codex (GPT-6) researchers, prompted by Daniel Kodsi, checked the set-theoretic construction, higher-type admission, arithmetic guards and local choice.
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review of the opposite-continua setting, 24 December 2026.
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent checks of the homogeneous diagram, term operations, local orders, arithmetic, enumeration obstruction and stack extension, 26 December 2026.
   date: '2026-11-28'
   lean: stated
 sources:
 - OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, recurrent two-world arithmetic countermodel and independent mathematical review, 27–28 November 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Recurrent arithmetic with opposite continua, 24 December 2026.
+- GPT-6.3 Astra (OpenAI) in New R-to-T and API Caller, prompted by Daniel Kodsi, homogeneous arithmetic returns and the negative stack, 26 December 2026.
 source_names:
 - Codex via Kodsi, 27–28 Nov
+- Astra via Kodsi, 24 Dec
+- Astra via Kodsi, 26 Dec
 references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendix E, action-model semantics.
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+sigma_scope: any Σ
 purpose: >-
   Built to show that Necessity of Arithmetic can fail at a point where Gallin Extensional
   Comprehension, local Well-Ordering and Necessary Distinctness hold, with B for pure and signature
   sentences: the two worlds see each other, so either arithmetic verdict stays reachable.
-definition: >-
-  Two mutually accessible worlds carry Peano presentations on the individuals.
-  Their set universes disagree on one fixed arithmetic consistency statement.
-  The return to the positive world acts by an elementary map. Relations have
-  an actual extension and a description of their behaviour on future arguments.
-  At the negative world a relation reads one set of numerical answers from
-  a table in the presented positive successor. Countable saturation inside
-  the negative universe gives comprehension at every finite relational type.
-  Evaluate at the positive world. Individual constants may denote zero
-  and relational constants may denote the everywhere-true relations.
+  The homogeneous return adds necessary Well-Ordering and a change of CH.
+  Starting at negative exposes a recurrent truth whose actual-world atom vanishes.
+  A stack at negative bounds weakly rigid and inextensible fields at both points.
+group: recurrent-arithmetic-and-returns
+meets:
+  direct-comparison: The positive world has one current reading, with no shift register.
+settings:
+  construction:
+    text: >-
+      Begin with a sufficiently large regular $H_\lambda$. Let $\theta$ assert
+      consistency of the chosen recursive theory together with all true universal
+      arithmetic sentences with recursive tests. The negative universe satisfies
+      this augmented theory but denies $\theta$. Its positive return satisfies
+      the theory of $H_\lambda$. Use each world's natural numbers for individuals.
+      Interpret names by zero and the everywhere-true relations.
+  theory: original
+  site: positive
+  visits: plain
 arguments:
-- id: recurrent-arithmetic-disagreement
-  fails: [necessity-of-arithmetic]
-  choice: uses
-  writeup: recurrent-worlds-with-disagreeing-arithmetic
-  text: >-
-    At both worlds local induction holds for every admitted numerical extension.
-    The mixed successor relation identifies each local Peano presentation
-    with the Frege arithmetic at counting type $e$. Both guards hold, and
-    after every move either arithmetic verdict is reachable.
 - id: gallin-at-the-positive-world
+  when: {site: positive, theory: original}
   holds: [gallin-extensional-comprehension-r]
   choice: uses
   writeup: recurrent-worlds-with-disagreeing-arithmetic
@@ -49,22 +59,14 @@ arguments:
     of that extension on the arguments projected to the positive return. The
     negative table implements this test on fresh arguments too. Both
     membership and nonmembership persist.
-- id: well-ordering-at-the-positive-world
-  holds: [well-ordering-r]
+- id: projected-rigidity
+  when: {site: positive, visits: plain}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
   choice: uses
-  writeup: recurrent-worlds-with-disagreeing-arithmetic
+  holds: [finite-weak-rigidity-r, finite-inextensibility-r, necessary-tame-rigidity-r, necessary-rigid-power-r]
+  writeup: recurrent-arithmetic-with-a-negative-stack
   text: >-
-    In the positive set universe well-order the quotient of admissible
-    representatives by whole identity at each type. Pull the order back
-    to the representatives for its actual extension and use a constantly false
-    outgoing program. Every inhabited admitted extension has a least member.
-- id: no-operation-for-the-truth-tests
-  fails: [plenitude-r]
-  choice: uses
-  writeup: recurrent-worlds-with-disagreeing-arithmetic
-  text: >-
-    An admitted local graph assigns each numerical formula code its
-    higher-type test on the current numerical extension of a predicate.
-    On fresh negative predicates one operation representing the graph
-    would uniformly evaluate these tests from a single program and a real
-    parameter. Diagonal substitution contradicts its value at that real.
+    The arithmetic bound forces finiteness of weakly rigid and inextensible fields at positive. At
+    negative the return of a weakly rigid relation is weakly rigid. Intersect with a Gallin copy
+    lifted through the return to lift each rigid subrelation.

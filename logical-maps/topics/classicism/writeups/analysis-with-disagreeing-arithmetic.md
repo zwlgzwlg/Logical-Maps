@@ -90,24 +90,11 @@ quantifier joins, and evaluating an abstract after an entrance uses
 all arguments in the old model. These give the action-model and
 term-closure clauses.
 
-The no-real argument at the source is unchanged in its essential
-step. For a candidate structure supported by $F$, the admitted ground
-join of the extensions of its standard successor iterates gives its entire
-number orbit by induction. A permutation of labels within one
-generic class preserves the generic. If it fixes $F$ then it fixes
-each number individually, and by extensionality each current real
-representative. The least finite ground support of each of these
-entities must lie inside $F$: transposing one of its other labels
-with a fresh label in the same class would move its least support.
-For each such representative the sequence of Boolean truth values for
-membership of the standard successive numbers is a ground sequence
-supported by $F$. Its trace therefore belongs to the subextension
-given by the restriction to $F$. The bits of a class missing $F$ give
-an admitted numerical property with a fresh Cohen real as its trace.
-Fullness cannot supply its representative. The two extra ground
-coordinates are fixed by every label permutation; the locality and
-freshness calculations apply to the triples just as to the previous
-germs.
+Apply the [trace argument for permutation loops](symmetric-cohen-classes-with-new-numbers.html#no-real-number-structure-at-either-point).
+The old coordinates are fixed by all permutations and can both be set to
+bottom to realize any supported ground current row. Thus the same least
+support proof puts every membership trace in the subextension on the pins of
+the proposed structure, excluding a fresh class real.
 
 The source and both old points thus satisfy the universal absence of
 real structures, giving both Analytic Necessitisms at the source.

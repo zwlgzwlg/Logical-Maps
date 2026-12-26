@@ -1,0 +1,40 @@
+id: countable-pins-right-zeros
+name: Countable supports on right zeros
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical check, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Countable supports on right zeros, 24 December 2026.
+source_names:
+- GPT-6.3 Astra via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+group: finite-support-one-object
+settings:
+  frame: countable-pins
+  category: Use one object with an identity and a right zero for each binary sequence on $\omega_1$. Each
+    right zero sends probe $u_i$ to one of two fixed points $v_{i,0}, v_{i,1}$ according to bit $i$.
+  individuals:
+    text: Use a singleton individual domain.
+  sigma:
+    text: Interpret the sole propositional constant by top.
+purpose: >-
+  Separates countable Boolean completeness at every relational type from Boolean completeness
+  at the propositional type, even under necessary Grz.
+sigma_scope: "Σ has one proposition constant interpreted as top"
+arguments:
+- id: construction
+  choice: uses
+  holds: [necessary-grz]
+  fails: [boolean-completeness-t]
+  writeup: countable-pins-right-zeros
+  text: >-
+    Countable unions of supports give the required joins. Each move away from the identity makes
+    all propositions permanent. A family of cylinders with one extra coordinate per branch has no
+    meet.

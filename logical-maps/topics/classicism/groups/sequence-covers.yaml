@@ -1,5 +1,5 @@
 id: sequence-covers
-name: Sequence covers of old action models
+name: Sequence covers and converging entrances
 
 # Formed 1 December 2026 by Claude Opus 5.5, prompted by Cian Dorr, from the three sequence covers by
 # OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026, whose shared construction is
@@ -15,39 +15,185 @@ name: Sequence covers of old action models
 # whole value); no mathematical change. sequence-cover-reduced-retraction still stays standalone,
 # for the reason above, and is cross-referenced in `about`.
 about: >-
-  A sequence cover adds a fresh [[roots-and-entrances|root]] in front of an old action model, with
-  one [[roots-and-entrances|entrance]] to an old object $u$ and, for each chosen target $v$,
-  countably many independent entrances to $v$. A root entity's whole values at the copies of $v$
-  form a sequence that must agree with the transport $k_vX$ of its whole value $X$ at $u$ at all
-  but finitely many indices: its [[reduced-returns|germ]] modulo the finite ideal is fixed by $X$,
-  while any finitely many terms may differ from it. So the root sees the old model through $u$,
-  and at the same time can vary an old entity independently at finitely many fresh copies of each
-  target.
+  The same rule covers independent copies, advances along a sequence
+  and repeated visits to a limit. An occupied limit row reappears at an
+  isolated entrance. An admissible singleton there gives a strong
+  atom if each partial path has at most one continuation to that row. Independent
+  copies allow arbitrary changes at a finite set of indices. With an action
+  linking the copies, only changes compatible with composition are admitted.
+  This difference matters for Barcan.
 
 
-  The members differ in the old model and its targets: [[periodic-integer-entrance]] with its
-  terminal, a one-individual object entering a classical hierarchy whose loop swaps two
-  individuals, and both later objects of the merged fork [[full-three-object-fork]]. All are by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi,
-  27 November 2026. Related: [[sequence-cover-reduced-retraction]] also covers an old model,
-  [[reduced-power-retraction]], by a root with countably many entrances, but its sequence of extensions
-  is exact and represents the old entrance germ rather than eventually agreeing with one value.
+  In the free covers a [[roots-and-entrances|root]] sees an old model
+  through one [[roots-and-entrances|entrance]]. Copies of its later
+  projections have the same [[reduced-returns|germ]] modulo finite
+  exceptions. The examples start with [[periodic-integer-entrance]],
+  a swapped terminal pair and [[full-three-object-fork]].
+  Their construction is due to OpenAI Codex (GPT-6.2 Astra),
+  prompted by Daniel Kodsi, 27 November 2026. Compare
+  [[sequence-cover-reduced-retraction]], where a sequence over
+  [[reduced-power-retraction]] represents an entrance germ rather than agreeing on a tail with specified whole values.
 definition: >-
-  {{base}} Freely adjoin a [[roots-and-entrances|root]] $r$ with one entrance $a:r\to u$ and, for
-  each target $v$, countably many independent entrances $b^v_n:r\to v$, together with all their
-  postcomposites with old arrows. A root relation consists of an arbitrary actual extension $R$, an old
-  entity $X$ at $u$ (its whole value along $a$), and for each target $v$ old entities $Y^v_n$ at
-  $v$ (its whole values along the $b^v_n$) with $Y^v_n=k_vX$ for all but finitely many $n$.
-  Individuals have the same old-coordinate and sequence specification. Each new arrow projects to
-  the corresponding entity, and entailment is inclusion in every coordinate. Evaluate at $r$, with
-  relational names top and individual names the individual whose every projection is the old
-  model's designated fixed individual.
+  {{base}} Use extension tables on outgoing arrows and transport by
+  precomposition. At the specified source, require each numbered
+  observation $b_n$ of an entity to agree, for all but finitely many
+  $n$, with its prescribed observation $a_n$ at the same target.
+  Agreement includes every continuation and all target arguments.
+  {{observations}} {{names}}
 parameters:
   base:
-    text: >-
-      The old action model, the old object $u$ entered once, and the targets $v$ of the sequences
-      of entrances, each with its specified old arrow $k_v:u\to v$.
+    text: The underlying sites and moves.
+  observations:
+    text: The sequences of observations and their comparison paths.
+    generate: true
+    default: copies
+    values:
+      copies:
+        label: independent copies
+        requires: [free-cover]
+        text: >-
+          Freely adjoin a root $r$ with one arrow $a$ to $u$ and a
+          sequence $b_n$ to each specified target $v$, with all their
+          postcomposites. The comparison path is $a$ followed by
+          $k_v:u\to v$. Choose an arbitrary current extension at $r$,
+          an old whole value at $u$ and the indicated sequences of old
+          values at their targets. Individuals have just the latter two
+          sorts of data. Evaluate at $r$.
+      dense:
+        requires: [trace]
+        label: dense
+        text: Add numbered observations at $K$. Compare them with the visits through $S$ at a sequence meeting every nonempty open set infinitely often.
+      gap:
+        requires: [trace]
+        label: gap
+        text: Use the densely sampled observations through $S$. Add a component admitting arbitrary exit sequences, but require the root image there to
+          have a constant exit, again repeated at separate observations with finitely many exceptions.
+  names:
+    text: The interpretation of the signature.
+    generate: true
+    default: uniform
+    values:
+      uniform:
+        label: uniform
+        requires: [fixed-names]
+        text: Take top relation names and a fixed individual with the designated fixed value at every target.
+      top:
+        label: top
+        requires: [recurrent]
+        text: Use the sole individual and top relations.
+      witnesses:
+        label: witnesses
+        requires: [recurrent]
+        text: Use separate free loops to realize the pure existential requests for the signature.
+conditions:
+- id: free-cover
+  text: An old model supplies the comparison paths, and every sequence allows arbitrary finite exceptions.
+- id: fixed-names
+  text: The chosen interpretation uses a single compatible family of fixed individuals and top relations.
+- id: trace
+  text: The comparison paths run through the locally constant family at $S$.
+- id: recurrent
+  text: The sequences are present after every history returning to $R$.
+- id: isolated
+  text: After finitely many replacements a singleton in the resulting row is admitted and every prefix has at most one continuation to it.
 order:
 - sequence-cover-of-periodic-integer-entrance
 - sequence-cover-of-a-swapped-terminal-pair
 - sequence-cover-of-both-levels-of-the-merged-fork
-arguments: []
+- two-terminal-actions-with-a-common-entrance-limit
+- advances-and-labelled-jumps
+- trace-cover
+- returning-fan-top
+arguments:
+- id: isolating-a-row
+  requires: [isolated]
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  holds: [strong-atomicity-r]
+  writeup: trace-cover
+  text: >-
+    Keep the occupied tuple and replace a limit step by a sufficiently late
+    observation. Whole-value agreement preserves the row after all remaining
+    arrows. Repeat until a singleton in just one row is admitted. Each
+    transport then has at most one occupied continuation.
+- id: trace
+  requires: [trace]
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: trace-cover
+  holds:
+  - necessary-grz
+  - modal-well-ordering-r
+  - necessary-axiom-of-infinity-t
+  - necessity-of-second-order-analysis
+  - necessary-axiom-of-infinity-e
+  - second-order-analytic-necessitism
+  - arithmetic-necessitism
+  - necessary-inextensible-comprehension-r
+  fails:
+  - necessary-atoms-are-self-atoms-t
+  - necessary-atomicity-t
+  - necessary-barcan-t
+  - countable-boolean-completeness-t
+  - modal-dot-two
+  text: Every occupied trace repeats at an exact observation where a single argument at one time gives
+    a strong atom. At $S$ the Cantor part splits and an isolated bit becomes top at $K$. Thus the source
+    atom conclusions need not be necessary.
+- id: case-dense
+  when:
+    observations:
+    - dense
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: trace-cover
+  holds:
+  - barcan-r
+- id: case-gap
+  when:
+    observations:
+    - gap
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: trace-cover
+  fails:
+  - barcan-t
+- id: recurrent
+  requires: [recurrent]
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: returning-fan
+  holds:
+  - necessary-vanishing-actuality
+  - modal-well-ordering-r
+  - necessary-axiom-of-infinity-t
+  fails:
+  - necessary-atomicity-t
+  - necessary-atoms-are-self-atoms-t
+  text: The return establishes B for closed pure sentences. The two interpretations of the constants
+    give separate signature conclusions.
+- id: case-top
+  when:
+    names:
+    - top
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: returning-fan
+  holds:
+  - signature-b-r
+- id: case-witnesses
+  when:
+    names:
+    - witnesses
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: returning-fan
+  holds:
+  - pure-b-r
+  - possibly-witnessed-possibility-r

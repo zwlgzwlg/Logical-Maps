@@ -20,11 +20,12 @@ references:
 
 group: full-action-models
 settings:
-  construction: >-
-    The category whose objects are the members of an infinite set $W$, with exactly one arrow from
-    each object to each object, evaluated at any object. The arrows out of an object correspond to
-    the members of $W$, so this is the full S5 model with world set $W$ and a constant domain of
-    individuals.
+  construction:
+    text: >-
+      The category whose objects are the members of an infinite set $W$, with exactly one arrow from
+      each object to each object, evaluated at any object. The arrows out of an object correspond to
+      the members of $W$, so this is the full S5 model with world set $W$ and a constant domain of
+      individuals.
   individuals: singleton
   sigma: top
 purpose: >-

@@ -5,6 +5,84 @@ Most of the map's models are *action models*, the models of C introduced in *Cla
 definition in the form the model records use, and fixes the vocabulary their descriptions share.
 A model's or group's description that uses one of the terms defined here links to it.
 
+## Choosing a construction
+
+The catalogue starts with the freedom to prescribe tables, then varies what an observation
+can remember. A useful first question is whether one needs to restrict the arrows, the
+available tables, or both. Within each method the simpler examples generally
+come first. A stronger variant stays with the construction it modifies, even
+when its verification needs extra machinery.
+
+To recognize a family, ask how to build a relation of the next type and
+why abstraction stays within the proposed domain. In [[full-action-models]]
+every table is available, even when the arrows change the individuals.
+In [[finite-support-one-object]] the images of a pin must determine the
+rows. In [[symmetric-ideally-full]] those rows must also transform under
+symmetries of the target. The number of sites, the choice of pin points
+and the interpretation of the names can all vary within a family.
+
+When two methods are combined, look for the part that does the work in
+the shared proofs. For instance, [[paired-sites-with-absorbing-exits]]
+uses the same tests for collapsing pairs with several different ends.
+Adding Stone terminals leaves those tests in the paired construction.
+In [[stone-terminal-roots]] it is the catalogue of terminal values itself
+that supplies the common argument.
+
+The order runs from full tables and symmetries through projections, words,
+returns and moving individuals. Next come limits, ordered time and priority
+constructions, then filters, arithmetic, forcing and realizability. These
+examples mark the main changes of method.
+
+| To control | Start with | What varies |
+|---|---|---|
+| Which observations merge | [[full-action-models]] | Equations between arrows alone, with all tables available |
+| Which choices are possible | [[free-choice-orbit]] | The stabilizer of a world, even with identity transport |
+| Independent witnesses | [[coalescing-continuations]] | Which coordinates of a name can be prescribed independently |
+| Simultaneous possibility | [[trees-for-simultaneous-witnessing]] | Assignments on disjoint branches of one tree |
+| Recovery on return | [[forks-and-split-returns]] | Whether a section has one inverse or several |
+| Finiteness of rigid relations | [[finite-matchings-with-returns]] | Restricted maps reflect the mate relation, while free maps allow additional identifications |
+| Newly available arguments | [[integer-stages]] | Which individuals appear as the stage changes |
+| Lifting rigid relations | [[fans-with-a-limiting-observation]] | Each individual eventually stops moving, while a whole extension can keep changing |
+| Joins and atoms | [[cantor-entrances-and-symmetries]] | Whether observations split inside a clopen cell |
+| Persistence over time | [[entrances-to-shifted-ordinal-cuts]] | How a move truncates an ordered history |
+| Which move wins | [[ordered-priorities-with-extra-data]] | The first move of least priority in a word |
+| Which move can be undone | [[priority-profiles-with-auxiliary-components]] | A matching return restores an earlier state, even with moving markers |
+| Agreement without a uniform bound | [[finite-entrances-and-returns]] | The large set of correct indices can depend on the argument |
+| Joins after a change of universe | [[principal-entrances-with-lifted-returns]] | Whether a return can encode a sequence chosen in the extension |
+| Consistency strength | [[elementary-returns|Elementary returns]] | Whether a set can acquire new members on return, and the [[inextensibility-strength|lower bound]] this requires |
+| Change of arithmetic | [[arithmetic-comparisons-through-exits]] | Which arithmetic components can be compared at the same point |
+| Arithmetic without a return | [[arithmetic-comparisons-through-exits]] | Whether an entrance transmits every value or only shift-invariant ones |
+| Arithmetic with returns | [[recurrent-arithmetic-and-returns]] | What can be read on new arguments and what must be recovered on return |
+| Preserving propositional completeness | [[full-boolean-valued]] | Which regular open sets are present after forcing |
+| New sets and their names | [[symmetric-cohen-diagrams]] | Support and interpretation of names after forcing |
+| Choice without transversals | [[realizability-two-stack-bottoms]] | A realizability interpretation in place of arrow tables |
+| Different forms of Choice | [[extensions-of-the-two-stack-construction]] | Compare the whole returned value, just one projection, or the current row |
+
+The [[reduced-power-stack]] illustrates three different ways of varying
+a construction. An entrance adds a layer and a return removes it.
+[[reduced-power-stack-with-cantor-loops]] does this at each point of a
+locally constant table. [[index-symmetric-stack-base]] restricts which
+layers are available at the base. [[baire-property-reduced-power-stack]]
+keeps the stack itself and changes the set theory used to interpret it.
+
+The same device can occur in several families. For example, a return may recover
+each old tuple exactly, or it may recover each tuple on a large set depending on
+the tuple. The latter does not justify interchanging a universal quantifier with
+the large-set test. For each variant the arguments describe which form is available.
+
+For example, in [[cardinal-ideal-retraction-with-cohen-returns|the Cohen model with a ground return]]
+a new real selects a subfamily of an old disjoint sequence. Its join would recover
+the real in the ground. In [[principal-entrances-with-lifted-returns|the version with lifted returns]]
+a ground function can compute the join separately for each reading of the real.
+The proof works for every new countable family. Both models change the truth of
+the same analytical sentence. In [[reverse-cohen-entrances]] the extension
+comes first. A ground table can recover a new choice function because it
+need only predict each input correctly on a large set of indices of its own.
+This keeps the propositional orders finite while analysis and CH both change.
+
+See [[proofs|Proofs to read together]] for the complementary arguments deriving
+one principle from another.
+
 ## Action models
 
 ::: definition {#action-model}
@@ -326,4 +404,49 @@ individuals, according to the construction). A *doublet* is a two-element block 
 or index points, as in Dorr's paired-individuals models; a *collapse* sends it to one point.
 *Scalars* are entities of type $t$, especially in one-object models, where they are the sets of
 arrows, and the *scalar algebra* is the Boolean algebra of propositions.
+:::
+
+## Elementary returns and consistency strength
+
+In [[principal-entrances-with-lifted-returns]] the site remembers the
+whole entering relation. In the next construction it remembers what that
+relation becomes under an elementary embedding $k$. A site tester can track
+exactly the direct image $k[a]$ of a field $a$. The returning predicate
+instead has extension $k(a)$, which may include new members.
+
+::: theorem {#elementary-returns}
+title: elementary returns under a large-cardinal assumption
+credit: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 26 December 2026
+writeup: elementary-returns
+---
+Assume in the metatheory that for each finite $n$ there is an elementary
+embedding of rank segments with its critical point and its first $n$
+iterates inaccessible and in the domain. One action model has
+[[functional-choice-r]], [[modal-well-ordering-r]],
+[[necessary-weak-rigid-comprehension-r]] and [[necessary-boolean-completeness-r]].
+At that same point [[inextensible-comprehension-r]], [[tame-rigidity-r]],
+[[atomicity-t]], [[rigid-power-r]] and [[non-contingency-of-ch]] all fail.
+
+Consistency of the embedding hypothesis with ZFC suffices for the
+38 nonderivability conclusions listed in the proof. The map counts
+[[principal-entrance-with-elementary-returns|this model]] by default,
+including in custom backgrounds. To see exactly which answers use the
+extra assumption, run `python3 topics/classicism/checks/elementary_returns.py`
+from `logical-maps`. This recomputes the map with this model omitted.
+:::
+
+::: theorem {#inextensibility-strength}
+title: a lower bound for the same countermodel problems
+credit: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 26 December 2026
+writeup: inextensibility-strength
+---
+In ZFC, a set-sized action model with [[well-ordering-r]],
+[[necessary-boolean-completeness-r]] and failure of
+[[inextensible-comprehension-r]] yields a model of ZFC with a
+completely ineffable cardinal. One also gets finite sequences as above
+with embeddings between ground ranks available after forcing.
+
+The lower bound applies to each of the 38 problems separately, and to
+the two corresponding first-order analysis problems with Functional
+Choice. A change in CH alone leaves the latter two unanswered.
 :::

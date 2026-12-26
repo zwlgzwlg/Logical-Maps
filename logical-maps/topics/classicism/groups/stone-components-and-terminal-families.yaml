@@ -1,0 +1,17 @@
+id: stone-components-and-terminal-families
+name: Stone observations along ordinary moves
+about: >-
+  Read a clopen set either on a single letter up to units,
+  or at a terminal point. Both give the same propositional intervals. Uniform
+  tests on orders keep the ordinal bound independent of how many such points there are.
+definition: >-
+  {{construction}} Allow all current tuple extensions, including all graphs. On the
+  distinguished Stone observations use locally constant whole transports. The
+  corresponding proposition interval consists precisely of the clopens.
+parameters:
+  construction:
+    text: How the Stone observations sit among the ordinary arrows.
+order:
+- paired-sites-with-classical-stone-components
+- free-substitutions-with-a-fixed-entrance-and-a-stone-alphabet
+arguments: []

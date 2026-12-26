@@ -1,0 +1,13 @@
+id: maps-allowing-finite-exceptions
+name: Ordered cuts with finitely many exceptions
+about: On either ordered stock a cut preserves an initial segment and a finite partial injection
+  beyond its boundary. The finite exceptions give finitely many patterns for the ultrafilter comparison
+  of columns.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The action and the designated point.
+order:
+- ordered-cuts-with-paired-special-classes
+- ordered-defect-many
+arguments: []

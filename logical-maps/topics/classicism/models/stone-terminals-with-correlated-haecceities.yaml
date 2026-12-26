@@ -51,15 +51,6 @@ arguments:
     the supported terminal. A rigid subfamily in the first terminal has no weakly rigid
     root lift, since its correlated image would pick one inhabitant of every pair in
     the supported terminal. Separate single-tuple testers force both terminal projections.
-- id: small-algebras
-  holds: [forcing-possibilism]
-  choice: uses
-  writeup: stone-terminals-with-correlated-haecceities
-  text: >-
-    Bound the ordinal predicate by the entities with an extensional extension on root
-    orders and fields, arbitrary values in the three independent exits and a
-    constant finite Stone section. This bound is fixed before choosing the size
-    of the Boolean product; its factors represent every revised-small algebra.
 - id: root-and-supported-choice
   holds: [strong-actuality, truths-are-nd-necessary, well-ordering-r, transversal-r]
   fails: [necessary-relational-choice-r, necessary-transversal-choice-r, modal-well-ordering-r]

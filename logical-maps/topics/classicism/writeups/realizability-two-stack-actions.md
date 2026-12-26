@@ -1,6 +1,6 @@
 # Fitelson’s two stacks in the action semantics
 
-OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026.
+GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026.
 
 The [Isabelle/HOL development](https://github.com/fitelson/hom-isabelle/tree/ae95a56/Applications/relational-choice)
 and [[realizability-two-stack-bottoms|Fitelson’s proof]] are the sources of the construction.

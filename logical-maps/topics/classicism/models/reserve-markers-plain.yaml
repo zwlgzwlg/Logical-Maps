@@ -1,0 +1,150 @@
+id: reserve-markers-plain
+name: Reserve markers
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+sigma_scope: any Σ
+purpose: Unused markers support necessary Intensional Choice, while independent translations obstruct
+  Relational Choice and Transversal. Multiple heads change the ND test, priority rows bound weak inextensibility,
+  and a terminal exit settles propositions.
+group: ordered-priorities-with-extra-data
+meets:
+  countable-reserve: Cuts delete markers in finitely many blocks, and one countable core controls
+    all rows.
+settings:
+  columns:
+    text: For reserve markers the rank set is empty unless priorities are specified. With priorities
+      use cofinite columns separately at each countable ordinal, comparing the entire cut table jointly
+      and repeating the current table beyond one cutoff.
+  construction:
+    text: Use a single head unless specified otherwise. Markers lie in uncountably many blocks, each
+      an uncountable abelian group. Permute blocks and translate independently within them. Cuts delete
+      arbitrary markers in finitely many blocks and compose by union.
+  terms:
+    text: Use a countable core C. At cut D the row depends only on its trace on C and is invariant
+      under the pointwise stabilizer of the surviving core. Cuts commute with priorities.
+  target:
+    text: Use the sole individual and top relations. Evaluate at the empty cut.
+  heads: single
+arguments:
+- id: shared-construction
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: reserve-markers
+  holds:
+  - necessary-intensional-choice-r
+  - necessary-axiom-of-infinity-t
+  fails:
+  - transversal-r
+  - relational-choice-r
+  - axiom-of-infinity-e
+  text: Unused markers let the spelling of a selector retain the information needed at every cut. Independent
+    translations still prevent a transversal. In the versions with priorities the varying-column omission
+    test also excludes infinite weakly inextensible extensions.
+- id: case-single-multiple-priorities
+  when:
+    heads:
+    - single
+    - multiple
+    - priorities
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: reserve-markers
+  holds:
+  - necessary-atomlessness
+  - no-contingency-signature-r
+  - necessity-of-second-order-analysis
+  fails:
+  - mckinsey
+- id: case-single-multiple-exit
+  when:
+    heads:
+    - single
+    - multiple
+    - exit
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: reserve-markers
+  holds:
+  - necessary-modal-dot-two
+- id: case-single
+  when:
+    heads:
+    - single
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: reserve-markers
+  holds:
+  - everything-entails-its-nd-necessity
+- id: case-single-multiple
+  when:
+    heads:
+    - single
+    - multiple
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: reserve-markers
+  holds:
+  - necessary-countable-boolean-completeness-r
+- id: case-multiple
+  when:
+    heads:
+    - multiple
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: reserve-markers
+  holds:
+  - second-order-analytic-necessitism
+  fails:
+  - truths-are-nd-necessary
+- id: case-priorities-exit
+  when:
+    heads:
+    - priorities
+    - exit
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: reserve-markers
+  holds:
+  - necessary-finite-weak-inextensibility-r
+- id: case-exit
+  when:
+    heads:
+    - exit
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: reserve-markers
+  holds:
+  - necessary-mckinsey
+  - forcing-possibilism
+- id: case-priorities
+  when:
+    heads:
+    - priorities
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: reserve-markers
+  fails:
+  - modal-dot-two
+  - countable-boolean-completeness-t

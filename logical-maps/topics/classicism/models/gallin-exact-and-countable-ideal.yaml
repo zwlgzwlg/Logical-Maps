@@ -1,0 +1,59 @@
+id: gallin-exact-and-countable-ideal
+name: Exact rows over the countable ideal
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-26'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Exact rows over the countable ideal, 26 December 2026.
+source_names:
+- Astra via Kodsi, 26 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: >-
+  An eventually constant sequence of extra rows lets finite Boolean
+  algebras appear as intervals. The rows block an operation representing
+  a prescribed graph. Separately the generic entrance still adds a rigid
+  subrelation, defeating both power principles.
+sigma_scope: any Σ
+group: reduced-power-retractions
+settings:
+  ground: elementary
+  bound: countable
+  loops: none
+  entrances: generic
+  return: deterministic
+  excursion:
+    text: >-
+      Add to each root relation an eventually constant sequence of
+      extensions at sites over the same ground. A separate entrance
+      reads each exact row and returns the whole root relation. Repeat
+      this at every stage.
+  terminals: none
+  individuals:
+    text: There is just one individual throughout.
+  names:
+    text: Give the individual names their unique value and the relational names top.
+arguments:
+- id: exact-images
+  holds: [forcing-possibilism, gallin-extensional-comprehension-r]
+  fails: [plenitude-r]
+  writeup: gallin-exact-and-countable-ideal
+  choice: uses
+  text: >-
+    Inverse images under return give both persistence laws. The
+    singleton individual bounds the ordinal benchmark. Any finite
+    number of exact rows gives a finite algebra with that many atoms.
+    An operation's exact rows must stabilize together on all inputs.
+- id: new-subsets
+  fails: [rigid-power-r]
+  writeup: gallin-exact-and-countable-ideal
+  choice: uses
+  text: >-
+    The generic index selects a subset of a countable family distinct
+    from every old subset. Its rigid direct-image representative fails
+    a test that all original relations pass necessarily.

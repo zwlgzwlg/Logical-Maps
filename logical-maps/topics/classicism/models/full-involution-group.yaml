@@ -17,10 +17,11 @@ references:
   locator: §3.5, p. 59, second paragraph; p. 61
 group: full-action-models
 settings:
-  construction: 'The full action model on the two-element group $\{1,k\}$ with $k^2=1$: the construction
-    of Classicism p. 59 ([[full-idempotent-monoid]]) with the two-arrow multiplication changed to $k^2=1$.
-    Evaluate at the sole object. The propositions at the evaluation object are the subsets of the two
-    arrows out of it, four in all, and every intension of a full model is present.'
+  construction:
+    text: 'The full action model on the two-element group $\{1,k\}$ with $k^2=1$: the construction
+      of Classicism p. 59 ([[full-idempotent-monoid]]) with the two-arrow multiplication changed to $k^2=1$.
+      Evaluate at the sole object. The propositions at the evaluation object are the subsets of the two
+      arrows out of it, four in all, and every intension of a full model is present.'
   individuals: singleton
   sigma: top
 # Purpose added 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr).
@@ -29,6 +30,7 @@ purpose: >-
   object whose two arrows form a group, so that two worlds see each other and are swapped by a
   symmetry.
 meets:
+  two-arrow-monoid: The identity and the one other arrow act identically on the fixed domain.
   retractions: >-
     $k$ is its own retraction.
   two-element-arrow-group: The only arrows are the identity and the involution.

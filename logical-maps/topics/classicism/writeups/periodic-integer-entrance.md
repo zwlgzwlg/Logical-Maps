@@ -2,6 +2,35 @@
 
 All propositional atoms are strong and propositions are necessarily strongly atomic. At each point every atom of every relational type is strong. Nevertheless a specific property of individuals at the root has no self-atom below it. The difference is visible in the action of the integers on the sink individuals.
 
+## Periodic coordinates
+
+For any integer action on $X$, allow all $U\subseteq X$ fixed by some $d>0$.
+These form a Boolean algebra by common multiples. **Its atoms are exactly
+singletons of points with finite orbit.** Indeed, for $x\in U$ take the
+orbit under $d\mathbb Z$. If it is infinite, the orbit under $2d\mathbb Z$
+splits it. If finite, a multiple of $d$ fixes $x$, so its singleton is
+allowed.
+
+There are two useful choices of $X$ for a tuple domain $D$.
+
+* Take $X=D$ under the action on tuples. A periodic extension can then
+  isolate a tuple with finite orbit but cannot isolate one with infinite orbit.
+* Take $X=\mathbb Z\times D$ with translation on the index alone.
+  This gives the [periodic tables](witness-tree-with-collapsed-periodic-leaves.html).
+  The period must work for all arguments at once. No orbit is finite,
+  even for propositions, and any nonempty table splits by doubling its period.
+
+Here is the common check for abstraction. Write $E_n$ for the body
+extension on all local tuples at the $n$th translate of an observation.
+Suppose the free parameters transported there repeat as **whole objects**
+with period $d$. Then $E_{n+d}=E_n$ by evaluating with the very same
+local arguments. This includes quantification over fresh objects.
+For periodic tables this is exactly the restriction on the new coordinate.
+For periodic extensions the translation is a symmetry, hence also
+$E_n=n[E_0]$ by equivariance. So $d$ fixes $E_0$ as required.
+In either case take a common multiple for the finitely many parameters.
+We check whole-object repetition below and in the table construction.
+
 ## Periodic extensions
 
 There are two objects $r,s$, with an entrance $h:r\to s$, no returns, and an additive copy of $\mathbb Z$ acting at each. Let $hn=nh$ and include all translates of the entrance. At $s$ take the functionally full type hierarchy on $A=\mathbb Z\sqcup\{*\}$, with integers acting by translation on $\mathbb Z$ and fixing $*$. They act on sets and relations by direct image. These invertible actions preserve application and truth in this hierarchy, including the truth of formulas on transported parameters.
@@ -12,11 +41,22 @@ $$
 $$
 Each coordinate is fixed by all multiples of some positive integer. Finite intersections of such subgroups again have finite index, so one period works for both. Integers translate both extensions and $h$ projects to $Y$. These definitions use only the already constructed actions on the lower argument types. Every source entity and tuple has finite orbit. A scalar is a pair of bits. Use the fixed individual and top relations to interpret names.
 
-For a lambda abstract at $r$, evaluate its body on all current tuples for its first coordinate; for the second evaluate its abstraction in the hierarchy at $s$ on the transported parameters. Every common period of the parameters preserves both resulting sets. Indeed translating by an integer preserves application and bijects each domain and the arrows with a given endpoint, so by induction it preserves satisfaction on transported assignments. Term evaluation therefore commutes with all the arrows. Any difference between two relations is detected at an actual tuple or a sink tuple. These give the action-model clauses, with entailment exactly inclusion in both coordinates. At $s$ entailment is ordinary inclusion.
+For an abstract use its current extension and its extension at $h$.
+Each free parameter repeats at the root loops by finite orbit, hence
+also at translated entrances by $hn=nh$. The preceding check applies
+since translation preserves application and bijects the domains and
+the outgoing arrows at each endpoint. Thus evaluation commutes with
+all arrows. Any difference between two relations is detected at an
+actual tuple or a sink tuple. These give the action-model clauses,
+with entailment exactly inclusion in both coordinates. At $s$
+entailment is ordinary inclusion.
 
 ## Why the atoms stay strong
 
-A nonzero root atom is confined to one coordinate. Every current tuple has finite orbit, so its singleton with empty extension at the sink is admitted. Thus a purely current atom consists of one tuple. Suppose a purely sink atom has nonempty extension $Y$ fixed by $n\mathbb Z$. For $y\in Y$, its orbit under $n\mathbb Z$ is an admitted subrow. A nonsingleton orbit itself has an admitted proper nonempty subrow. Indeed the stabilizer of $y$ in the infinite cyclic group $n\mathbb Z$ is either zero or $dn\mathbb Z$ for an integer $d\ge1$. In the first case use the orbit under $2n\mathbb Z$, and in the case $d>1$ use the singleton orbit under $dn\mathbb Z$. The case $d=1$ was already a singleton. Hence every sink atom is one finite-orbit tuple in that coordinate. After every arrow each of the two kinds of atom is still a singleton in one coordinate or has become bottom. The sink hierarchy is full, so singletons are atoms there too. This proves necessary Atoms are strong atoms at every type. At $t$ both root bits are atoms in a four-element algebra, and $s$ has two propositions. This gives necessary Strong Atomicity at $t$.
+The two coordinates are independent. By the periodic coordinate lemma
+an atom has just one nonempty coordinate, a singleton of a finite-orbit
+tuple. This allows all current tuples and just the finite-orbit sink
+tuples. After every arrow each of the two kinds of atom is still a singleton in one coordinate or has become bottom. The sink hierarchy is full, so singletons are atoms there too. This proves necessary Atoms are strong atoms at every type. At $t$ both root bits are atoms in a four-element algebra, and $s$ has two propositions. This gives necessary Strong Atomicity at $t$.
 
 Take the property $(\varnothing,\mathbb Z)$ of individuals. A nonzero admitted property below it has extension at the sink a nonempty periodic subset of $\mathbb Z$. This extension is infinite, and at $s$ any one of its members supplies a proper nonempty singleton subproperty. The extension is therefore inhabited at a point where it is not an atom. The source property contains no self-atom, in particular no atom or strong atom. Conversely any self-atom with a nonempty actual extension must already be an atom by the definition, and any self-atom with empty actual extension has a sink singleton. This also gives necessary Self-atoms are strong atoms.
 

@@ -1,0 +1,94 @@
+id: priority-rows-on-mate-reflecting-maps
+name: Priority rows on maps reflecting a binary relation
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent checks of the Henkin and homogeneous variants, 25 December 2026
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Henkin and homogeneous variants of paired and unpaired priorities, 25 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Priority profiles with paired and unpaired individuals, 24 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, priority profiles, 13 December 2026.
+- GPT-6.3 Astra (OpenAI) in New R-to-T, prompted by Daniel Kodsi, Terminal exits on paired priorities, 25 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Finite inextensibility with directed graphs and priority rows, 26 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+- Astra via Kodsi, 24 Dec
+- Astra via Kodsi, 13 Dec
+- Astra via Kodsi, 25 Dec
+- Astra via Kodsi, 26 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+group: priorities-with-paired-or-tagged-coordinates
+settings:
+  construction: homogeneous
+  markers:
+    text: Use the indicated point without a further predecessor.
+purpose: >-
+  Reflecting pairs forces one finite pin for every weakly rigid family, yet the unpaired points give
+  an infinite inextensible property. Using the points as labels instead of individuals lets finite
+  terminals add Arithmetic Necessitism and Mathematical Possibilism. Directed edges give the
+  converse finiteness separation. New sinks at the second site destroy weak inextensibility of the
+  whole individual domain there.
+sigma_scope: "any Σ"
+meets:
+  unpaired-maps: >-
+    The ordinary monoid has both properties in the paired settings.
+  directed-maps: The directed setting allows every edge-reflecting map fixing the isolated point.
+arguments:
+- id: directed
+  when: {construction: directed}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  choice: uses
+  holds: [necessary-finite-inextensibility-r, two-hat-implies-nd-necessity]
+  fails: [finite-weak-rigidity-r]
+  writeup: directed-sinks-and-priorities
+  text: >-
+    A sink can force a specified point out of the image. The deletion and priority tests then bound
+    every weakly inextensible relation at V. At W a single fresh vertex realizes all edges needed by
+    a pin, so the entire individual domain is weakly rigid there. Finite diagrams embed back into W,
+    giving the two-hat implication.
+- id: universal-coordinates
+  when: {construction: henkin}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  holds: [possibility-plus-signature-r, finite-weak-rigidity-r]
+  fails: [finite-inextensibility-r]
+  writeup: unpaired-priorities-with-henkin-coordinates
+  text: >-
+    Use bottom at every added coordinate of the infinite property of unpaired
+    points, and top for the two omission tests. This preserves the proof of
+    inextensibility and the local finite bound on weakly rigid relations.
+- id: homogeneous-joins
+  when: {construction: homogeneous}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  holds: [necessary-boolean-completeness-t, necessary-finite-weak-rigidity-r]
+  fails: [finite-inextensibility-r]
+  writeup: homogeneous-unpaired-priorities
+  text: >-
+    For a fixed pin only finitely many orbits of restrictions of the ordinary
+    map occur. This lets one take the ultrafilter value of the entire function
+    of that map and construct the least scalar upper bound. The diagonal
+    omission uses one common pin and two successive priority tests.
+- id: terminal-labels
+  when: {construction: terminals}
+  by: GPT-6.3 Astra (OpenAI) in New R-to-T, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  holds: [arithmetic-necessitism, forcing-possibilism, necessary-finite-weak-rigidity-r]
+  fails: [finite-inextensibility-r, finite-weak-inextensibility-r]
+  writeup: paired-and-unpaired-priorities
+  text: >-
+    The propositions tracking unpaired points form an infinite inextensible
+    property with empty terminal parts. Both omission tests use full terminal
+    parts. Terminal bits realize the finite Boolean algebras allowed by the
+    singleton bound, and each terminal defeats every Peano guard.

@@ -1,0 +1,12 @@
+id: invariance-conditions-on-words
+name: Invariance conditions on words
+about: Cofinitely many designated successors of each word obey an invariance restriction while other
+  letters can realize individual naming requests.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+order:
+- cofinally-invariant-subtrees
+- stuttering-words-with-an-exit
+arguments: []

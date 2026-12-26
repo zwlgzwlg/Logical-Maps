@@ -1,0 +1,79 @@
+id: cantor-clusters-with-finite-exits
+name: Cantor clusters with finite or hyperfinite exits
+about: >-
+  A clopen cut can split an exit by separating copies of a finite diagram or by
+  dividing a single hyperfinite successor into two cylinders.
+definition: >-
+  Use one site per Cantor point, identity transport throughout the cluster and one
+  individual. At each relational type take extensions at the points and a whole
+  projected value for each exit. Support the record by finite clopen partitions of
+  the cluster and exit index spaces, relabelling arguments too. {{exit}}
+  Evaluate at any cluster point, with all relational names top.
+parameters:
+  exit:
+    text: The exit diagrams and allowed projections.
+    generate: true
+    values:
+      merger:
+        label: merger
+        requires: [copies]
+        text: >-
+          Use a Cantor family of full finite diagrams with two distinct arrows
+          that coincide after precomposition with the entrance to their source.
+      switch:
+        label: switch
+        requires: [copies]
+        text: >-
+          Use a Cantor family of one-arrow diagrams. At the source of each arrow
+          require its terminal extensions to respect a swap of two individuals.
+conditions:
+- id: copies
+  text: The exits are independent copies indexed by Cantor space.
+order:
+- cantor-cluster-with-mergers
+- cantor-cluster-with-a-hyperfinite-successor
+arguments:
+- id: clopen-splitting
+  choice: uses
+  holds: [atomlessness]
+  writeup: cantor-cluster-with-finite-exits
+  text: Refine by a tuple's support and split its cell, or split a nonzero exit by a clopen cut.
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+- id: finite-exits
+  choice: uses
+  requires: [copies]
+  holds: [necessary-countable-boolean-completeness-r, necessary-vicinity]
+  fails: [necessary-potential-infinity-t]
+  writeup: cantor-cluster-with-finite-exits
+  text: >-
+    Countable families have common support by homogeneity within cells. The cluster
+    and finite sites have vicinity, and a classical terminal has just two propositions.
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+- id: case-merger
+  choice: uses
+  holds:
+  - necessary-atoms-are-self-atoms-r
+  fails:
+  - necessary-atoms-are-strong-atoms-t
+  writeup: cantor-cluster-with-finite-exits
+  text: A singleton at the common composite splits after transport but remains an atom wherever instantiated.
+  when:
+    exit: merger
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+- id: case-switch
+  choice: uses
+  holds:
+  - necessary-barcan-t
+  - necessary-atoms-are-strong-atoms-t
+  fails:
+  - necessary-atoms-are-self-atoms-r
+  writeup: cantor-cluster-with-finite-exits
+  text: Proposition transports are onto and scalar atoms stay atoms or become bottom. A higher atom splits at a finite
+    terminal site.
+  when:
+    exit: switch
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'

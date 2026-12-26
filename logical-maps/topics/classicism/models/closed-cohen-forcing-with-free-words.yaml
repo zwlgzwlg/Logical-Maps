@@ -1,5 +1,5 @@
 id: closed-cohen-forcing-with-free-words
-name: 'Homogeneous forcing with free words: countable partial functions from ω₁ to 2'
+name: Homogeneous forcing with free words and countable conditions
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026
@@ -11,9 +11,11 @@ certificate:
 sources:
 - OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, homogeneous forcing with free words, 27 November 2026.
 - Neil Barton and Zachary Goodsell, Continuum Contingency, sections 5.8 and 5.9.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Naming witnesses after the collapse, 26 December 2026.
 source_names:
 - Codex via Kodsi, 27 Nov
 - Continuum Contingency
+- Astra via Kodsi, 26 Dec
 references:
 - paper: barton-goodsell-continuum-contingency
   role: formulation
@@ -22,9 +24,26 @@ purpose: >-
   Built to show that Logical Necessity and necessary Rigid Comprehension (with necessary Tame Rigidity,
   Boolean Completeness and Barcan) are compatible with the failure of Second-Order Analytic
   Necessitism while Analytic Necessitism holds, the forcing adding a subset of $\omega_1$ but no reals.
+  Before the first collapse, CH can change while Possibly Witnessed Possibility still holds.
 group: homogeneous-forcing-with-free-words
 settings: {forcing: closed}
+meets:
+  initial-collapse: The countably closed alternative starts with the prepared continuum and the same free-word profiles.
+  closed-forcing: The binary version starts after one generic extension.
 # Its arguments signature-and-rigid-relations and continuum-and-power are, since 1 December 2026, the
 # group's shared arguments signature-and-rigid-relations, rigid-power-and-singleton and closed-continuum,
 # their texts unchanged.
-arguments: []
+arguments:
+- id: before-collapse
+  when: {forcing: collapse}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  choice: uses
+  holds: [possibly-witnessed-possibility-r]
+  fails: [non-contingency-of-ch]
+  writeup: free-words-before-collapse
+  text: >-
+    The fixed ordinal is the initial continuum. The first generic function maps the first
+    uncountable ordinal onto it without adding a real. To name a tuple first available after
+    forcing, lift it along the witnessing path before pasting the constants on disjoint ordinary
+    cylinders.

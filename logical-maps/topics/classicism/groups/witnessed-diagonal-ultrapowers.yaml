@@ -1,5 +1,5 @@
 id: witnessed-diagonal-ultrapowers
-name: Diagonal ultrapowers after a base and its middle points
+name: Diagonal ultrapowers beyond an intermediate site
 
 # Revised 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): joined by
 # three-object-diagonal-ultrapower, the height-zero case of the tree construction (new shape value
@@ -17,37 +17,47 @@ name: Diagonal ultrapowers after a base and its middle points
 # iterated-ultrafilter-fronts (ultrapowers along trees of ultrafilters, no diagonal restriction),
 # both cross-referenced in `about`. The generated `ground` stays confined to the witness bases.
 about: >-
-  These models end in a single ultrapower. A one-world [[terminals|terminal]] carries the
-  ultrapower ${}^*H$ of a classical type hierarchy $H$ over a free ultrafilter on the naturals. In
-  front of it, each object of a base (a *position*) has a *middle point*, whose entities may take
-  any value in ${}^*H$ at the terminal, while entities at the position itself may only take
-  *diagonal* values there, images of entities of $H$ under the diagonal embedding. Restricting the
-  base in this way keeps what a base entity does at the terminal standard, while one step later,
-  at a middle point, nonstandard entities of the ultrapower become available.
+  At a [[roots-and-entrances|root]], an observation two steps away is
+  restricted to the diagonal copy of a ground structure in an ultrapower.
+  One step later, tests can use nonstandard entries. For example a test
+  at the middle point can accept every old number while omitting a new
+  one. In the basic chain the last stage is a one-world [[terminals|terminal]].
+  The same calculation works if it carries substitutions, or is the
+  elementary image of an entire model.
 
 
-  The members differ in the base: a single position, giving the thin chain
+  The original members differ in the base: a single position, giving the thin chain
   [[three-object-diagonal-ultrapower]]; a finite binary tree; or free words, the last two carrying
   [[gluing|named witnesses]] for the signature. For the witness bases the ground hierarchy is
   generated: the full hierarchy over the standard naturals, or the internal hierarchy of a
   countable model of Zermelo set theory with Choice, with the actual or the opposite sign of CH.
-  All are by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi. Related: [[reduced-power-retractions]]
+  These are by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi.
+  In [[atomless-substitution-tables-with-terminal-compression]] a fresh
+  substitution splits a proposition without disturbing its support.
+  In [[diagonal-return-and-boolean-terminals]] a separate branch adds
+  subsets that need not lift even though the image on the diagonal
+  branch is finite.
+
+
+  Related: [[reduced-power-retractions]]
   also pass through ultrapowers, but return from them; [[iterated-ultrafilter-fronts]] takes
   ultrapowers along whole trees of ultrafilters.
 definition: >-
-  Form the external ultrapower ${}^*H$ of the ground classical hierarchy $H$ over a free ultrafilter
-  on the naturals, and make it a one-world [[terminals|terminal]]; its *diagonal* entities are the
-  images of entities of $H$ under the diagonal embedding. Each object of the base (a *position*)
-  has an attached *middle point*, an object between it and the terminal, at which a relational
-  entity has an unrestricted actual extension and an unrestricted whole value at the terminal (any
-  entity of ${}^*H$). At a position, give a relational entity independent unrestricted current and
-  middle-point extensions and a diagonal whole value at the terminal. Individuals at positions and
-  middle points agree and transport diagonally to the terminal. {{shape}} {{ground}}
+  Let $j:H\to H^*$ be the diagonal embedding into an ultrapower
+  by a free ultrafilter on the naturals. Take an intermediate site
+  with a projection $g$ to $H^*$. For relations at a base position take
+  exactly the intermediate values $y$ with $g(y)\in j[H]$, together with
+  the indicated local data. The entrance reads $y$. It suffices to
+  check local closure and compatibility of the projection with the
+  term operations, since $j$ preserves the whole value of each term.
+  {{ground}} {{shape}}
 parameters:
   shape:
     text: The base and the signature.
     values:
       chain:
+        meets:
+          classical: The last site is a one-world ultrapower.
         sigma_scope: "any Σ"
         text: >-
           The base is a single position $r$, followed by its middle point $s$ and the terminal: the
@@ -59,12 +69,14 @@ parameters:
         text: Use the one-proposition signature. Use a Henkin compactness model of the common signed verdicts and the Possibly Witnessed Possibility schema. Finitely many instances are realized by placing their named scalar witnesses on disjoint subtrees or attachments in a finite full binary tree.
         brief: a finite binary tree carrying named witnesses
         meets:
+          classical: The last site is a one-world ultrapower.
           witness-base: The base carries the named scalar witnesses.
       words:
         sigma_scope: "Σ consisting of a single propositional constant"
         text: Use the one-proposition signature. Use countably many free word generators at a single base point. [[gluing|Glue]] whole base witnesses below fresh final letters and assign old scalar witnesses on separate fresh entrances.
         brief: free words carrying named witnesses
         meets:
+          classical: The last site is a one-world ultrapower.
           witness-base: The base carries the named scalar witnesses.
   ground:
     text: The ground hierarchy for the diagonal ultrapower.
@@ -72,17 +84,24 @@ parameters:
     default: full
     values:
       full:
-        text: Use the full classical hierarchy over the standard naturals.
+        requires: [classical]
+        text: >-
+          Use the full classical hierarchy over the standard naturals. Give
+          each position and its middle point unrestricted current rows,
+          the middle point a free terminal coordinate, and send individuals
+          unchanged to the middle point and diagonally to the terminal.
         label: full ground
       fixed-ch:
-        text: Use the internal hierarchy on the naturals of a countable model of Zermelo set theory with Choice, the ambient CH sign and an internal proof of contradiction in that theory.
+        text: Give each position and middle point unrestricted current rows, the middle point a free terminal coordinate, and send individuals unchanged to the middle point and diagonally to the terminal. Use the internal hierarchy on the naturals of a countable model of Zermelo set theory with Choice, the ambient CH sign and an internal proof of contradiction in that theory.
         label: nonstandard arithmetic and fixed CH
         requires: [witness-base]
       changed-ch:
-        text: Use the internal hierarchy on the naturals of a countable model of Zermelo set theory with Choice, the opposite CH sign and an internal proof of contradiction in that theory.
+        text: Give each position and middle point unrestricted current rows, the middle point a free terminal coordinate, and send individuals unchanged to the middle point and diagonally to the terminal. Use the internal hierarchy on the naturals of a countable model of Zermelo set theory with Choice, the opposite CH sign and an internal proof of contradiction in that theory.
         label: nonstandard arithmetic and changed CH
         requires: [witness-base]
 conditions:
+- id: classical
+  text: Use a classical terminal hierarchy with independent middle and base rows.
 - id: witness-base
   text: The base is a tree or word base carrying named scalar witnesses.
 
@@ -92,6 +111,8 @@ order:
 - three-object-diagonal-ultrapower
 - finite-witness-trees-over-diagonal-ultrapowers
 - free-witness-words-over-diagonal-ultrapowers
+- atomless-substitution-tables-with-terminal-compression
+- diagonal-return-and-boolean-terminals
 arguments:
 - id: witnesses-and-extensions
   when: {shape: [tree, words]}

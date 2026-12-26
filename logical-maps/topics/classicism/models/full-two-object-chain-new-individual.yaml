@@ -18,9 +18,10 @@ references:
   note: Full action models; the category is that of full-two-object-chain.
 group: full-action-models
 settings:
-  construction: >-
-    Two objects $W_0$ and $W_1$, with one nonidentity arrow $f:W_0\to W_1$ besides the identities:
-    the category of [[full-two-object-chain]]. Evaluated at the identity of $W_0$.
+  construction:
+    text: >-
+      Two objects $W_0$ and $W_1$, with one nonidentity arrow $f:W_0\to W_1$ besides the identities:
+      the category of [[full-two-object-chain]]. Evaluated at the identity of $W_0$.
   individuals:
     text: >-
       Individuals, fixed for this record: $\{a\}$ at $W_0$ and $\{b,c\}$ at $W_1$; $f$ sends $a$ to

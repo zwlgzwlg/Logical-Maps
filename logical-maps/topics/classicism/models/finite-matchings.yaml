@@ -1,0 +1,77 @@
+id: finite-matchings
+name: Finite matchings
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-26'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Finite matchings, 26 December 2026.
+source_names:
+- Astra via Kodsi, 26 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: >-
+  The new pair bounds the support of each member of a weakly rigid
+  relation. An infinite inextensible relation survives because active
+  rows can be filled by changing just one unpaired image. The two free
+  sites add Boolean Completeness, and at the singleton one also gets
+  Weak Rigid Comprehension.
+sigma_scope: any Σ
+group: finite-matchings-with-returns
+settings: {site: restricted}
+meets:
+  matching: Each matching site adds just one pair to the preceding finite matching.
+definition: >-
+  At level $D$ use sites $B_n$ with countably many unpaired individuals,
+  including a fixed point $s$, and $n$ pairs. Use maps fixing $s$ and
+  reflecting mating, finite source pins and equivariance under target
+  symmetries. Use one comparison tree jointly for all base maps. Take $s$
+  and top as names.
+arguments:
+- id: paired-part
+  choice: uses
+  holds: [necessary-weakly-inextensible-comprehension-r]
+  writeup: finite-matchings
+  text: >-
+    Include every paired individual in the pin. A fresh copy of any
+    remaining part of the pin of a member can be moved independently
+    of the test, since the additional images are all unpaired.
+- id: unpaired
+  choice: uses
+  when: {site: [restricted, free]}
+  fails: [finite-inextensibility-r]
+  writeup: finite-matchings
+  text: >-
+    While a fixed parameter has image different from $s$, take all
+    unpaired individuals. A test of a fresh unpaired member works
+    for every desired unpaired image.
+- id: free-images
+  choice: uses
+  when: {site: [free, singleton]}
+  holds: [necessary-finite-rigidity-r]
+  writeup: finite-matchings
+  text: >-
+    A section to a matching site and its return transfer the finite
+    bound for rigid relations.
+- id: free-joins
+  choice: uses
+  when: {site: free}
+  holds: [boolean-completeness-r]
+  writeup: finite-matchings
+  text: >-
+    Free maps allow the arbitrary finite prescriptions needed for
+    least upper bounds.
+- id: single-map
+  choice: uses
+  when: {site: singleton}
+  holds: [weak-rigid-comprehension-r]
+  fails: [necessary-finite-inextensibility-r]
+  writeup: finite-matchings
+  text: >-
+    With one map to each base site and mandatory representatives of both
+    level records, direct images suffice. The infinite unrestricted site
+    is accessible.

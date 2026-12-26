@@ -1,0 +1,99 @@
+id: two-stack-henkin-exits
+name: Two stacks with additional projections
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two stacks with a Henkin projection, 25 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Mathematical Possibilism at a singleton individual domain,
+  26 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Ordinal tickets and an arithmetic projection, 26 December 2026.
+- Branden Fitelson, with Claude Opus 5.6 (Anthropic) and GPT-6.3 Astra (OpenAI), the two-stack
+  construction and the argument for Modalized Relational Choice, 23 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+- Astra via Kodsi, 26 Dec
+- Astra via Kodsi, 26 Dec
+- Fitelson, 23 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: Definition 3.1
+- paper: fitelson-rc-without-tc
+  role: proof
+  locator: Theorem 1
+- paper: fitelson-mrc-without-tc
+  role: background
+  locator: Theorem 2
+sigma_scope: Any set-sized signature Σ.
+purpose: The projection supplies signature witnesses, gives a family of atoms or changes the
+  arithmetic. In each case the projection preserves canonical representatives. With finite
+  terminals or the arithmetic projection the choice graph also works necessarily.
+group: extensions-of-the-two-stack-construction
+settings:
+  construction: henkin
+arguments:
+- id: comparison
+  when: {construction: [henkin, finite]}
+  choice: uses
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  text: A single auxiliary box still compares the names. This gives local choice and preserves the injection
+    witnessing both transversal failures at propositional argument type.
+  writeup: two-stack-henkin-exits
+  holds:
+  - relational-choice-r
+  fails:
+  - transversal-choice-r
+  - transversal-r
+- id: henkin
+  choice: uses
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  text: The guard of a consistent request forces the projected negation to differ from top at the chosen
+    atom.
+  writeup: two-stack-henkin-exits
+  holds:
+  - possibility-plus-signature-r
+  when:
+    construction: henkin
+- id: finite
+  choice: uses
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  text: Choose the local graph by the two-stack selector and its projections by finite orders. Singleton
+    projections supply an internal sequence of atoms, but at every terminal coordinate the scalar type
+    is finite.
+  writeup: two-stack-henkin-exits
+  holds:
+  - modalized-relational-choice-r
+  - necessary-relational-choice-r
+  - forcing-possibilism
+  fails:
+  - necessary-axiom-of-infinity-t
+  when:
+    construction: finite
+- id: arithmetic
+  choice: uses
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  when: {construction: arithmetic}
+  writeup: two-stack-arithmetic
+  holds:
+  - necessary-modalized-relational-choice-r
+  - necessary-axiom-of-infinity-t
+  - second-order-analytic-necessitism
+  fails:
+  - necessity-of-arithmetic
+  text: >-
+    Assign numerical tickets to the ordinal search witnesses. The two coordinates of the
+    larger order cannot map onto one another. A real structure would code enough histories
+    to inject one into the other, so no real structure is possible. Use a projection with
+    the same boxed choice and infinity laws but a different answer to an arithmetic
+    consistency sentence. Transversal Choice still fails at propositional argument type.
+meets:
+  projection: Each type has an extra projection compared at the same auxiliary parameter as the individual
+    values.

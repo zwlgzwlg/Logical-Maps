@@ -35,6 +35,10 @@ purpose: >-
   permutations of Cantor space, so that Intensional Choice holds necessarily while Transversal
   fails: Intensional Choice does not imply Transversal.
 meets:
+  diagonal-tail-point: >-
+    The traces are the Cantor clopens themselves. Application at the evaluation point
+    respects its stabilizer. The inverse image operator for each bit flip is supported
+    beyond that bit, and every property and selector has a finite support level.
   component-evaluation: The evaluation point is a world of the component, and no root is attached.
   one-individual: There is a single individual.
   stone-worlds: The points of Cantor space are the ultrafilters of $B$, the fibres are clopen, and the
@@ -93,21 +97,6 @@ arguments:
     containing $u$, then the unique $q$ with $S(p,q)$ at $u$ is fixed by $K_n\cap\operatorname{Stab}(u)$.
     By the density fact of the argument boolean-completeness-t, such a clopen part of $p$ is empty or
     all of $p$, so it cannot be a proper true part of $p$.
-- id: no-transversal
-  fails: [transversal-r]
-  choice: free
-  writeup: supported-diagonal-tail-permutations
-  by: GPT-6 Astra (OpenAI), prompted by Cian Dorr; checked and recorded by Claude Opus 5.5 (Anthropic),
-    prompted by Cian Dorr
-  date: '2026-10-30'
-  text: >-
-    At type $t$, at $w=000\cdots$. Suppose $\Phi$, fixed by $K_n$, witnesses Transversal. Let $g$ flip
-    coordinate $n+1$, $v:=g(w)$, and $Y$ the selected property coextensive at $w$ with $F_g:=\lambda
-    p\,.\,g^{-1}[p]$, so that $w\in Y(p)$ iff $v\in p$. By uniqueness, $Y$ is fixed by every $h\in K_n$
-    fixing $w$ and $v$. Let $K_m$ fix $Y$, with $m>n$, and let $k\in K_m$ flip coordinate $m+1$. Some
-    $l\in K_n$ fixes $w$, $v$ and $k(w)$ but moves $k(v)$, so $s:=k^{-1}lk$ fixes $Y$ and $w$ but moves
-    $v$. Then $v\in p$ iff $w\in Y(p)$ iff $w\in Y(s^{-1}p)$ iff $s(v)\in p$ for every clopen $p$, which
-    is impossible, since clopen sets separate points.
 - id: no-pure-contingency
   holds: [no-pure-contingency-r]
   choice: free

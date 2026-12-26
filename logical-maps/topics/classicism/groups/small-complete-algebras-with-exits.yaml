@@ -1,0 +1,91 @@
+id: small-complete-algebras-with-exits
+name: Realising small Boolean algebras by independent coordinates
+about: >-
+  Adjoin independent scalar coordinates whose product contains every small
+  complete Boolean algebra as a principal interval. A bound on the inexact
+  ordinals makes it enough to cover algebras below a chosen strong limit.
+  With a finite bound a countable family of two-valued terminals suffices.
+  With larger bounds take a product directly or obtain it as a quotient of
+  copies of a single action, leaving room for different modal behaviour.
+definition: >-
+  Add independent target coordinates at every relational type. Use all
+  enlarged tuples on ordinary rows. Ordinary shifts fix the added data,
+  which may also be carried in a return value. Evaluate each target on
+  projections by its own binder rules. At $t$ isolate a Boolean factor
+  by setting the other entries to bottom. {{targets}}
+parameters:
+  targets:
+    text: The choice of targets.
+    generate: true
+    values:
+      growing:
+        requires: [growth]
+        label: growing
+        text: Use the growing targets K alone in the small-algebra construction.
+      several:
+        requires: [growth]
+        label: several
+        text: Include the moving, nested and marker-cut exits in addition to the growing targets.
+conditions:
+- id: growth
+  text: Attach the quotient to shifted priority profiles using an atom in the growing target.
+order:
+- strong-covers-with-finite-algebra-exits
+- free-identities-and-isolated-boolean-intervals
+- small-algebra-growth
+- nested-small-algebras
+arguments:
+- id: principal-intervals
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  choice: uses
+  writeup: small-algebras-with-growing-targets
+  holds: [forcing-possibilism]
+  text: >-
+    Bound the ordinal benchmark below a strong limit. A carrier reaching
+    that limit contains a power-closed field larger than the benchmark.
+    For each smaller complete algebra isolate its factor by setting all
+    other coordinates to bottom. The members verify the required graph
+    admission and benchmark estimates separately.
+- id: shared-construction
+  requires: [growth]
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: small-algebras-with-growing-targets
+  holds:
+  - necessary-potential-infinity-e
+  fails:
+  - infinity-e
+  - truth-implies-five-necessity
+  - five-implies-two-hat-necessity
+  - two-hat-implies-nd-necessity
+  text: The growing targets supply all finite sizes. The small complete algebras and the specified return
+    maps control the available witnesses.
+- id: case-growing
+  when:
+    targets:
+    - growing
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: small-algebras-with-growing-targets
+  holds:
+  - necessary-finite-weak-inextensibility-r
+  fails:
+  - possible-infinity-e
+- id: case-several
+  when:
+    targets:
+    - several
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: small-algebras-with-growing-targets
+  holds:
+  - finite-weak-inextensibility-r
+  fails:
+  - necessary-tame-rigidity-r
+  - necessary-relational-choice-r
+  - necessary-transversal-r
+  - intensional-choice-r

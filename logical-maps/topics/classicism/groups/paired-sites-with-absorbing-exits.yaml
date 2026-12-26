@@ -1,34 +1,38 @@
 id: paired-sites-with-absorbing-exits
-name: Paired index points with absorbing entrances
+name: Paired index points with collapses and entrances
 about: >-
   Dorr's paired-individuals construction ([[paired-individuals-two-object]]) distinguishes modalities by
   arrows that may collapse a pair of points to one. Here the pairs are not individuals but auxiliary
   [[words-and-coefficients|index points]] (older records: sites), which serve only to index relational
   tables in a [[core-and-stages|core]] of one or two coordinates; a core entity's table is
-  [[pinning|finitely pinned]] on them. Every core object is then given [[loops-and-returns|absorbing]]
+  [[pinning|pinned]] on them. The basic models add [[loops-and-returns|absorbing]]
   [[roots-and-entrances|entrances]] into old models: a relation also has independent whole values there,
   which core arrows cannot move. The core supplies the modal behaviour, the old models the individuals and
   the interpretation of Σ.
 
 
   The members vary the core (two independent coordinates, or one coordinate whose arrows fix or collapse
-  each pair), the old models entered (the signature-definable point, the complete family of the
-  finite-descriptor-support model, or a Cantor family of copies of the pinned-substitution root, whose
+  each pair, one symmetric coordinate or two coordinates with only finitely many defective blocks), the old models entered (the signature-definable point, the complete family of the
+  finite-descriptor-support model, or a Cantor family of copies of a pinned root, whose
   values then form a [[terminals|locally constant section]]), whether a [[terminals|Stone catalogue]] of
   one-individual terminals is added, as in [[stone-terminal-maximalist]], and an optional further entrance
   into a one-individual model with an idempotent arrow.
+
+  In the three-stage core with finitely many defects, the same maps and tests work
+  both with a common end and without it. In the latter case a predecessor can restrict
+  supports, or returning branches can restrict weakly rigid fields.
 sigma_scope: "Σ consisting of a single propositional constant"
 definition: >-
   The core is built from paired [[words-and-coefficients|index points]], in the manner of Dorr's
-  [[paired-individuals-two-object]]: at W the index points form countably many disjoint pairs and V adds one
-  singleton block. {{core}} The index points only support relational tables; the individuals are those of
-  the old components, and core arrows act identically on them. From every core object add
-  [[loops-and-returns|absorbing]] [[roots-and-entrances|entrances]], with all their old continuations, as
-  follows. {{old}} {{stone}} {{extra}} A core relational value has an arbitrary table of
-  [[core-and-stages|extensions at core arrows]] with a finite [[pins-and-supports|pin]] of source index points, together
-  with its whole values at the entrances, all parts independent. Core transport precomposes the table and
-  fixes the entrance values. Use one public proposition name, with its old interpretation, constant core
-  extensions and constant values at the other entrances.
+  [[paired-individuals-two-object]]. A coordinate consists of pairs (state $W$),
+  with a singleton added in state $V$. Use countably many pairs and
+  finite pins unless specified otherwise. {{core}} The points are auxiliary.
+  The core arrows act identically on individuals. Give a relation a pinned
+  table of extensions at core arrows, equivariant in the symmetric settings.
+  Where specified, add absorbing entrances with their continuations.
+  {{old}} {{stone}} {{extra}} The whole entrance values are unchanged
+  by core arrows. Transport ordinary rows by precomposition.
+  {{exit}} {{extension}}
 # Created 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the six paired-site models with
 # absorbing exits, recorded separately on 27 November 2026, as members. Their identical arguments became
 # shared: the strict modal separations of the two-coordinate core (five-and-two-hat, two-hat-and-nd,
@@ -42,14 +46,98 @@ definition: >-
 # merged with stone-terminal-roots, since its shared arguments concern the paired core; about added;
 # display name, template and parameter texts now say "index point" for a site and "entrance" for an
 # exit, with glossary links; member names say "entrance".
+# The final Cantor example imposes target equivariance on the paired core as well.
 order:
 - stone-terminals-paired-sites
 - stone-terminals-paired-sites-at-v
+- numbered-doublets-and-a-removable-singleton
 - paired-descriptor-sites
 - paired-descriptor-sites-with-an-idempotent
 - paired-sites-with-barcan
 - paired-sites-with-barcan-and-stone-terminals
+- symmetric-paired-sites-with-cantor-entrances
+- paired-terminal
+- supported-predecessor-of-finite-defect-stages
+conditions:
+- id: open-stages
+  text: The three-stage core has no common end and no signature entrance.
+- id: has-end
+  text: The core has a common end or an absorbing signature entrance.
+- id: old-signature
+  text: There is an entrance to a signature interpretation or to a family of such interpretations.
+- id: finite-defect
+  text: Use two coordinates and countable pins on the three stages with finitely many defects.
 parameters:
+  extension:
+    text: How objects are transported into or out of the stages.
+    generate: true
+    default: direct
+    values:
+      direct:
+        requires: [has-end]
+        label: given core and exits
+        text: Use the indicated evaluation point.
+      supported:
+        requires: [open-stages]
+        label: movable supports
+        text: Precede stage 0 by R with one entrance and its ordinary continuations. Use all supported
+          current rows and all stage-0 objects at the entrance. Individuals are the natural numbers
+          with identity transport, and names zero and top. Evaluate at R.
+        sigma_scope: any Σ
+      words:
+        requires: [open-stages]
+        label: witnesses on free words
+        text: Precede the stages by R with free words and one independent exit to stage 0 after each
+          word. Allow unrestricted root rows, but require every landing object to be pinned by a single
+          prescribed countable set of blocks. Use one individual and the simultaneous witness assignment.
+          Evaluate at R.
+        sigma_scope: Every permitted set-sized signature Σ with one simultaneous assignment for that
+          signature.
+      trees:
+        requires: [open-stages]
+        label: branching excursions
+        text: Use one individual and top relational names. Attach at every stage a tower of countable
+          branches, each returning to its parent. Compare the branches on cofinite sets at each node.
+          Evaluate at stage 0.
+        sigma_scope: any Σ
+  exit:
+    text: The exit system.
+    generate: true
+    default: supplied
+    values:
+      supplied:
+        meets:
+          has-end: The indicated exit is common to the stages.
+        label: signature exits
+        requires: [old-signature]
+        text: >-
+          The individuals come from the indicated old components.
+          Use their interpretations of the signature, constant core rows
+          and constant values at any extra entrances.
+      terminal:
+        meets:
+          has-end: The indicated exit is common to the stages.
+        requires: [finite-defect]
+        label: terminal
+        text: Use stages −1, 0 and 1 with one individual, countably pinned equivariant tables, and block
+          maps with finitely many defects. Adjoin one common terminal T with a full extensional hierarchy and
+          countably many incomparable immediate predecessors of T, reached uniquely from every
+          stage, with one free row per new point. Evaluate at 0.
+      invariant-cluster:
+        meets:
+          has-end: The indicated exit is common to the stages.
+        requires: [finite-defect]
+        label: invariant cluster
+        text: Evaluate at R in the invariant entrance construction with the common terminal replaced
+          by a countable final cluster. The cluster has full tables and identical transports between
+          its sites.
+      invariant-terminal:
+        meets:
+          has-end: The indicated exit is common to the stages.
+        requires: [finite-defect]
+        label: invariant terminal
+        text: Precede the paired sites and their common terminal by R with a single arrow to each. Evaluate
+          at R with unrestricted current rows and invariant projections to the ordinary sites.
   core:
     text: The core objects and arrows, and the evaluation point.
     values:
@@ -64,15 +152,29 @@ parameters:
           The two core objects are W and V. A core arrow fixes each ordinary pair pointwise or collapses it to one
           point, and may send the singleton to any target index point. Evaluate at V.
         brief: One coordinate of fixed-or-collapsed pairs and a free singleton, evaluated at V.
+      symmetric:
+        text: Use all block maps in one coordinate, with equivariance under every target block
+          permutation as in [[symmetric-paired-sites-at-w]]. Evaluate at W.
+        brief: One symmetric coordinate, evaluated at W.
+      three-stages:
+        text: >-
+          Take the stages $(W,W),(V,W),(V,V)$, numbered −1, 0 and 1, with
+          ℵ₁ ordinary pairs in each coordinate and countable pins. Map each
+          block into a block. Away from finitely many blocks send doublets
+          bijectively to distinct doublets. Impose target equivariance.
   old:
     text: The entrances into old models.
     values:
       definable:
+        meets:
+          old-signature: This component supplies the required interpretations.
         text: >-
           One entrance to the signature-definable coalesced point w ([[coalesced-definable-root-signature]]) for
           the signature, with its single individual. A relation has an independent whole old value there.
         brief: One entrance to the signature-definable coalesced point.
       descriptor:
+        meets:
+          old-signature: This component supplies the required interpretations.
         text: >-
           An entrance into each designated old point of the complete family of the finite descriptor
           support model ([[coalesced-finite-support-rigid-root]]), its language enlarged by an auxiliary
@@ -81,11 +183,20 @@ parameters:
           [[descriptors-and-traces|descriptor]] for all its old values; the name has its own descriptor.
         brief: Entrances to the family of the finite descriptor support model, a relation carrying one closed descriptor.
       cantor-pinned:
+        meets:
+          old-signature: This component supplies the required interpretations.
         text: >-
           Entrances to a Cantor space of copies of Dorr's pinned substitution root
           ([[coalesced-pinned-substitutions-root]]) for the signature, acting identically on its individuals. A
           relation has a [[terminals|locally constant section]] of whole old entities over the Cantor space.
         brief: A Cantor family of copies of the pinned substitution root.
+      interpretations:
+        meets:
+          old-signature: This component supplies the required interpretations.
+        text: Use a locally constant section over Cantor space of copies of
+          [[coalesced-pinned-interpretations-root]] for the given signature, acting identically
+          on individuals. Use top for the core rows of relational names.
+        brief: Cantor copies of the interpretation root.
   stone:
     text: Whether a Stone catalogue of terminals is added.
     values:
@@ -110,7 +221,35 @@ parameters:
           {1, z}, z² = z, with unrestricted typed arrow tables; a relation has an arbitrary whole value there.
         brief: A full one-object, one-individual model with an idempotent.
 arguments:
+- id: cantor-lifts
+  when: {old: [cantor-pinned, interpretations]}
+  choice: uses
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  holds: [barcan-r]
+  writeup: paired-sites-with-barcan
+  text: Lift each core witness by inverting an embedding on its pin. A constant section
+    lifts an old witness after using Barcan at the old root.
+- id: cantor-gap
+  when: {old: [cantor-pinned, interpretations]}
+  choice: free
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  fails: [boolean-completeness-t]
+  writeup: paired-sites-with-barcan
+  text: Alternate disjoint clopen cylinders converging to one point. Local constancy at
+    that point prevents a least upper section.
+- id: cantor-splitting
+  when: {old: [cantor-pinned, interpretations], stone: none}
+  choice: free
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  holds: [atomlessness]
+  writeup: paired-sites-with-barcan
+  text: Split a core occurrence by collapsing a fresh doublet and a nonzero section
+    on two clopen patches.
 - id: inherited-possibilities
+  requires: [old-signature]
   holds: [possibility-plus-signature-r]
   by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
@@ -122,6 +261,7 @@ arguments:
     instances. With the descriptor family, the complete old components witness each eligible individual tuple;
     with the Cantor copies, each old entrance preserves the individual tuple and public signature interpretation.
 - id: current-graphs
+  when: {core: [one-coordinate, two-coordinate]}
   holds: [well-ordering-r]
   by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'
@@ -200,3 +340,65 @@ arguments:
   date: '2026-11-26'
   choice: free
   text: The sole individual is the individual of the old coalesced point.
+- id: case-terminal-invariant-terminal
+  when:
+    exit:
+    - terminal
+    - invariant-terminal
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: paired-terminal
+  holds:
+  - necessary-mckinsey
+- id: shared-construction
+  requires: [finite-defect]
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: paired-terminal
+  holds:
+  - necessary-modal-dot-two
+  - necessary-inextensible-comprehension-r
+  - necessary-weakly-rigid-power-r
+  text: Amalgamate the finite defects to obtain the rigidity tests. The common end gives directedness.
+    The proof treats the invariant entrance and the two final structures separately.
+- id: case-terminal
+  when:
+    exit:
+    - terminal
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: paired-terminal
+  holds:
+  - necessary-barcan-r
+  - necessary-intensional-choice-r
+  fails:
+  - five-implies-two-hat-necessity
+  - two-hat-implies-nd-necessity
+- id: case-invariant-cluster
+  when:
+    exit:
+    - invariant-cluster
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: paired-terminal
+  holds:
+  - second-order-analytic-necessitism
+- id: case-invariant-cluster-invariant-terminal
+  when:
+    exit:
+    - invariant-cluster
+    - invariant-terminal
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: paired-terminal
+  holds:
+  - transversal-choice-r
+  - vanishing-actuality
+  fails:
+  - intensional-choice-r
+  - necessary-five-implies-two-hat-necessity

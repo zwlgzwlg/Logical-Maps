@@ -30,16 +30,17 @@ purpose: >-
 group: symmetric-ideally-full
 settings:
   frame: finite-pins
-  construction: 'A symmetric ideally-full model with a prefix object $A$, whose base is the countable
-    atomless Boolean algebra $B$, and tail objects $V_m$ ($m\ge0$) and $V_\infty$, whose bases are countable
-    atomless Boolean algebras with colour subalgebras: at $V_m$, free on $c_0,\dots,c_{m-1},d_0,d_1,\dots$,
-    the colours are $C_m:=\langle c_0,\dots,c_{m-1}\rangle$; at $V_\infty$, free on
-    $c_0,c_1,\dots,d_0,d_1,\dots$, they are $C_\infty:=\langle c_0,c_1,\dots\rangle$. The arrows $A\to A$ are
-    the automorphisms of $B$; the arrows from $A$ to a tail object are the surjective homomorphisms with dense
-    kernel (every nonzero element has a nonzero element of the kernel below it); the arrows between tail
-    objects are the surjective homomorphisms $f$ with $f[C_V]\subseteq C_W$; no arrows go from the tail to
-    $A$. The symmetry group is $\operatorname{Aut}(B)$ at $A$ and the automorphisms with $f[C_V]=C_V$ at a
-    tail object. Every object carries the ideal of finite sets. Evaluation point: $1_A$.'
+  construction:
+    text: 'A symmetric ideally-full model with a prefix object $A$, whose base is the countable
+      atomless Boolean algebra $B$, and tail objects $V_m$ ($m\ge0$) and $V_\infty$, whose bases are countable
+      atomless Boolean algebras with colour subalgebras: at $V_m$, free on $c_0,\dots,c_{m-1},d_0,d_1,\dots$,
+      the colours are $C_m:=\langle c_0,\dots,c_{m-1}\rangle$; at $V_\infty$, free on
+      $c_0,c_1,\dots,d_0,d_1,\dots$, they are $C_\infty:=\langle c_0,c_1,\dots\rangle$. The arrows $A\to A$ are
+      the automorphisms of $B$; the arrows from $A$ to a tail object are the surjective homomorphisms with dense
+      kernel (every nonzero element has a nonzero element of the kernel below it); the arrows between tail
+      objects are the surjective homomorphisms $f$ with $f[C_V]\subseteq C_W$; no arrows go from the tail to
+      $A$. The symmetry group is $\operatorname{Aut}(B)$ at $A$ and the automorphisms with $f[C_V]=C_V$ at a
+      tail object. Every object carries the ideal of finite sets. Evaluation point: $1_A$.'
   sigma: top
 meets:
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 3 December 2026, checking a survey's proposal:
@@ -228,6 +229,20 @@ arguments:
     arrow into $V_0$, colours being preserved and $C_0=\{0,1\}$, so $\neg p$ is ND-necessary there and
     $\Diamond_{\ne}p$ fails outside $p$. So at $V_0$ two-hat necessity, and hence 5-necessity and
     truth, do not imply ND-necessity, and the boxed forms fail at $A$.
+- id: incompatible-tail-evaluations
+  by: GPT-6.3 Astra (OpenAI) via the API, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  fails: [necessary-modal-dot-two]
+  text: >-
+    Reach $V_0$ from $A$ by a surjection killing infinitely many free generators and sending the
+    rest onto the $d_n$. Its kernel is dense, since one of the killed generators absent from any
+    given nonzero finite expression can be met with it to give a nonzero part. At $V_0$ the
+    proposition $P$ testing $h(d_0)=0$ is symmetric and pinned by $d_0$. The two endomorphisms
+    $f_i$ sending $d_0$ to $i=0,1$ and $d_{n+1}$ to $d_n$ are onto and preserve the trivial
+    colour subalgebra. Every continuation of $f_0$ gives $P$ and every continuation of $f_1$
+    gives its negation. Thus $\Diamond\Box P$ holds but $\Box\Diamond P$ fails. The test uses
+    only the arrow bases.
 notes: >-
   Separates Rigid Comprehension, □BF and □Rigid Power from Weakly Rigid Power and □Tame Rigidity,
   strengthening symmetric-recurrent-colours, which has Tame Rigidity in place of Rigid Comprehension. So Rigid

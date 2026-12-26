@@ -1,0 +1,36 @@
+id: tagged-prefix-cuts
+name: Filtered copies of paired prefix cuts
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+sigma_scope: any Σ
+purpose: Filtered copies of each cut keep weakly inextensible extensions finite while preserving arithmetic
+  and Transversal. Varying the support, the terminal exit and the extra singleton tests Relational Choice,
+  McKinsey and the comparison between 5-necessity and two-hat necessity.
+group: cuts-on-indexed-pairs
+settings:
+  setting: paired
+  sites:
+    text: >-
+      Take pairs at $W$ indexed by countable ordinals and add a point at $V$.
+      Individuals form a separate uncountable set. Cuts collapse a final
+      segment to one point. Use finite pins and bounded descriptors, keeping
+      the first winning column at the least rank. Compare columns by a free
+      ultrafilter. When present, the exit uses ordinal priorities.
+meets:
+  ordinal-columns: The only nontrivial symmetry allowed is permutation of individuals.
+  columns: Each threshold has both ranks with trivial labels.
+  paired-columns: All outputs at or above a cut are allowed at either target.
+arguments: []

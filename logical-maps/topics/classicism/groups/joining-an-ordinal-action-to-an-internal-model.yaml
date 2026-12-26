@@ -1,0 +1,64 @@
+id: joining-an-ordinal-action-to-an-internal-model
+name: Priorities and stacks with internal mathematical universes
+about: >-
+  Keep the entire inner value of a relation, including its future
+  behaviour. At the outer point additional parameters can distinguish
+  these values. Projection nevertheless computes every closed sentence
+  of the inner universe on its own domains. Priorities bound weakly
+  inextensible fields, while stacks allow actual worlds throughout.
+definition: >-
+  Append one whole component per internal universe at every relational
+  type. Use all enlarged argument domains in the outer calculation.
+  Outer shifts fix the components and outer individuals project to zero.
+  In each component use its own evaluation, identification and
+  quantification internally. {{construction}}
+parameters:
+  construction:
+    text: The construction and its parameters at the designated point.
+    generate: true
+    values:
+      fixed-ch:
+        label: fixed CH
+        text: Use setting 2 of the comparison of mathematical universes, with ultrafilter columns and
+          a countable set model sharing the outer verdict on structural CH and satisfying ¬Con(T).
+        requires:
+        - fixed-ch
+      different-ch:
+        label: different CH and arithmetic
+        text: Use setting 1 of the comparison of mathematical universes, with ultrafilter columns and
+          a countable set model satisfying the opposite CH verdict and ¬Con(T).
+        requires:
+        - fixed-ch
+      fixed-arithmetic:
+        label: fixed arithmetic
+        text: Use setting 3 of the comparison of mathematical universes, with ultrafilter columns.
+          In L choose a countable set model with the same first-order arithmetic as L that satisfies
+          ¬CH and the analytical assertion that some real is not constructible.
+        requires:
+        - fixed-ch
+      fixed-reals:
+        label: fixed reals
+        text: Use setting 4 of the comparison of mathematical universes, with ultrafilter columns and
+          the old rank segment inside a countably closed collapse of the continuum onto ω₁.
+        requires:
+        - fixed-ch
+order:
+- ordinal-join-fixed-ch
+- homogeneous-classical-exit
+- disagreeing-atomic-stacks
+arguments:
+- id: individual-infinity
+  choice: uses
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  writeup: return-series-priorities
+  holds: [necessary-axiom-of-infinity-e]
+  text: >-
+    In each universe the individual domain is its own natural numbers.
+    Finite tests and the field of standard iterates in that universe are
+    admitted. No numeral there counts the whole field. The internal
+    component calculation transfers the closed guard without identifying
+    these different number systems.
+conditions:
+- id: fixed-ch
+  text: Each of the two universes uses ordinal priorities and a single ultrafilter on its columns.

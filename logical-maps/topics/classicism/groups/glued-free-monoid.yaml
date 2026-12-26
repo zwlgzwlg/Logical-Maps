@@ -49,7 +49,10 @@ about: >-
   on countably many generators, with his individuals or with one; a free monoid adjoined at the
   base object to the double retraction of [[full-two-object-double-retraction]], or in a free
   product with an idempotent, the bicyclic monoid and an involution, so that the other factors make
-  further principles fail; and a free category on two objects whose relational constants are glued
+  further principles fail, or with one generator having two left inverses
+  in [[free-witnesses-with-splitting-returns]]. The last construction uses
+  as many letters as its signature needs and so covers every set-sized Σ.
+  The two-object free category has its relational constants glued
   on [[words-and-coefficients|final-letter sectors]], the paths that set out along a given generator.
 
 definition: >-
@@ -124,6 +127,7 @@ order:
 - full-free-monoid-glued-constants-singleton
 - full-double-retraction-glued-constants
 - full-free-product-glued-constants
+- free-witnesses-with-splitting-returns
 - two-returning-sites-with-named-witnesses
 
 meets:

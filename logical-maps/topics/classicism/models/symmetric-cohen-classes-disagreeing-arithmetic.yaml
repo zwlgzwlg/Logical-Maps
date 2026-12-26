@@ -30,20 +30,16 @@ definition: >-
   [[coalesced-analytic-agreement-disagreeing-arithmetic]].
 arguments:
 - id: generic-current-analysis
-  holds: [second-order-analytic-necessitism, necessary-axiom-of-infinity-t, necessary-barcan-r]
-  fails: [necessity-of-arithmetic, arithmetic-necessitism, infinity-e]
+  holds: [necessary-axiom-of-infinity-t, necessary-barcan-r]
+  fails: [arithmetic-necessitism, infinity-e]
   choice: uses
   writeup: analysis-with-disagreeing-arithmetic
   text: >-
-    Every proposed real structure at the source has one finite pin for all
-    its numbers and real codes. Their membership traces belong to the
-    restricted generic extension, which omits the Cohen real of a fresh
-    class despite the admitted property for its trace. Neither old cone has
-    any possible real structure. Their arithmetics disagree on Con(T_ar)
-    and one has a nonstandard number missed by a tester necessarily covering
-    all source numbers. Every exit projects onto the entire old domain and
-    all other arrows are bijective. All three points have quantified
-    infinity at propositional type.
+    Both old components and the source have quantified Infinity at propositional type.
+    Every entrance projects onto the entire old domain, and loops are bijections.
+    A tester can accept every source number and every number in the standard component
+    while rejecting a chosen nonstandard number in the other component. It necessarily
+    accepts each source number since these are all standard. Individuals are singletons.
 - id: generic-classmate-choice
   fails: [relational-choice-r, necessary-relational-choice-r, modalized-relational-choice-r]
   by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi

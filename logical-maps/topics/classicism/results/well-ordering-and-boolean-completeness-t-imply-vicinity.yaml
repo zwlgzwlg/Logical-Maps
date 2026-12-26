@@ -1,0 +1,30 @@
+id: well-ordering-and-boolean-completeness-t-imply-vicinity
+premises:
+- well-ordering-r
+- boolean-completeness-t
+conclusion: vicinity
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, delayed coding argument
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 26 December 2026
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical checks of the well-order comparisons and of the coding and modal diagonal, 26 December 2026
+  date: '2026-12-26'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Coding propositions on later pieces, 26 December 2026.
+source_names:
+- Astra via Kodsi, 26 Dec
+proof: >-
+  Only a well-order of the propositions is needed. If Vicinity fails, take a shortest list of
+  nonzero closed propositions with meet zero. The successive differences of its prefix meets
+  partition top. On a tail, encode the part of a proposition on each piece in a distinct later
+  piece. An earlier piece cannot see changes to these later codes. This lets us contradict,
+  piece by piece, the predicate reading the truth of the encoded proposition. See the write-up.
+notes: >-
+  With [[boolean-completeness-t|Boolean Completeness at t]], [[relational-choice-r|Relational Choice]]
+  already gives the well-order by
+  [[relational-choice-and-countable-boolean-completeness-t-imply-transversal-choice]],
+  [[transversal-choice-r-implies-zorn-r]] and [[zorn-r-implies-well-ordering-r]].
+  Hence [[vicinity-boolean-completeness-t-and-relational-choice-imply-actuality]] gives Actuality.
+references: []

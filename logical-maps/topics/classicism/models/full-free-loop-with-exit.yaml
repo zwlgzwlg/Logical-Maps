@@ -19,11 +19,12 @@ references:
   note: Full action models.
 group: full-action-models
 settings:
-  construction: >-
-    Two objects $R$ and $T$. The arrows out of $R$ are the powers $s^n$ ($n\ge0$) of a loop $s$, with
-    $s^m\circ s^n=s^{m+n}$, and one exit $f:R\to T$ with $f\circ s^n=f$; $T$ has only its identity.
-    Evaluated at the identity of $R$. The worlds are $s^0,s^1,s^2,\dots$, each seeing the later powers,
-    and $f$, which every world sees and which sees only itself: the frame $\omega+1$.
+  construction:
+    text: >-
+      Two objects $R$ and $T$. The arrows out of $R$ are the powers $s^n$ ($n\ge0$) of a loop $s$, with
+      $s^m\circ s^n=s^{m+n}$, and one exit $f:R\to T$ with $f\circ s^n=f$; $T$ has only its identity.
+      Evaluated at the identity of $R$. The worlds are $s^0,s^1,s^2,\dots$, each seeing the later powers,
+      and $f$, which every world sees and which sees only itself: the frame $\omega+1$.
   individuals: singleton
   sigma: top
 purpose: >-
@@ -31,6 +32,12 @@ purpose: >-
   the powers of $s$ form an ascending chain along which a proposition can be lost and regained forever.
   McKinsey and .2 hold necessarily, and Irrecoverability fails, and with it Grz.
 meets:
+  # GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026.
+  epic-arrows: >-
+    Precomposing with $s^n$ sends $s^m$ to $s^{m+n}$ and fixes the exit, which remains
+    distinct from every loop. Only the terminal identity follows the exit.
+    Every arrow acts identically on the individuals.
+    Thus each singleton tagged tuple transports to a singleton or the empty relation.
   comparable-arrows: >-
     Out of $R$, $s^n=s^{n-m}\circ s^m$ for $m\le n$, and $f=f\circ s^n$.
   comparable-arrows-everywhere: >-

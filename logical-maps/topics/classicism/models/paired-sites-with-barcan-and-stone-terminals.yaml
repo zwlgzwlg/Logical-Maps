@@ -27,24 +27,6 @@ purpose: >-
   Possibilism with every relational atom strong, while keeping Barcan at every type, signature Possibility+ and
   both strict modal separations.
 arguments:
-- id: barcan-and-witnesses
-  holds: [barcan-r]
-  choice: uses
-  writeup: paired-sites-with-barcan
-  text: >-
-    Reserve a fresh source doublet for each block in the target witness
-    pin and invert its embedding without changing the tester pin. On an
-    old copy use local Barcan there and lift the old witness with a
-    constant section. The old entrance preserves eligible individual
-    tuples and current fullness supplies representing well-orders.
-- id: modal-tests
-  fails: [boolean-completeness-t]
-  choice: free
-  writeup: paired-sites-with-barcan
-  text: >-
-    The paired-site modal guards vanish at every exit and their decisive
-    returns use only core arrows. The old Cantor coordinate has a family
-    of even cylinders with no least clopen upper section.
 - id: stone-factor
   holds: [forcing-possibilism, atoms-are-strong-atoms-r]
   choice: uses

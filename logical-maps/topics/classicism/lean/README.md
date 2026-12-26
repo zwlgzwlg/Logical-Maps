@@ -502,7 +502,7 @@ The construction follows Fitelson’s informal proof and the Isabelle/HOL develo
 * [the final theorems for this map's type system](https://github.com/fitelson/hom-isabelle/blob/ae95a56/Applications/relational-choice/theories/results/Choice_Results_R.thy);
 * the informal proof on this map, `topics/classicism/writeups/realizability-two-stack-bottoms.md`.
 
-Lean formalization by OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026.
+Lean formalization by GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026.
 
 ## Building
 

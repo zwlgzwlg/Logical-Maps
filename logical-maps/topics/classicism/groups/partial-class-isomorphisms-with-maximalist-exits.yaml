@@ -116,7 +116,6 @@ arguments:
 - id: live-pins
   when: {core: class-isomorphisms}
   holds: [inextensible-comprehension-r, truths-are-nd-necessary]
-  fails: [transversal-r, relational-choice-r, actuality]
   by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
@@ -124,9 +123,20 @@ arguments:
   text: >-
     Transport an actual extension along units while its pin survives and take bottom at
     the exits. Every member then has a preimage and after losing the pin the relation stays
-    empty. Liveness of a truth's pin witnesses its ND-necessity. Site-liveness codes in a
-    fresh class obstruct Transversal and Relational Choice. Every true scalar splits by a
-    fresh liveness test.
+    empty. Liveness of a truth's pin witnesses its ND-necessity.
+- id: two-pins
+  fails: [transversal-r, transversal-choice-r, relational-choice-r, actuality]
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: free
+  writeup: partial-class-isomorphisms-with-maximalist-exits
+  text: >-
+    For a fresh class, a selected representative of its liveness codes
+    would have two pins disjoint off the selector pin. Fix one and
+    erase the other there. A class exchange forces the same row to have
+    two extensions. Fresh transpositions also prevent selecting a code
+    or a classmate. Every current truth survives some fresh deletion.
+    In the tagged case use infinite tag and empty word throughout.
 - id: individuals
   when: {exits: [cantor-old, cantor-old-and-stone]}
   holds: [axiom-of-infinity-e]
@@ -151,18 +161,18 @@ arguments:
     point. For a weakly rigid coextension, persistence at the even cylinders and the
     bottom-haecceity tester at each odd cylinder give the same obstruction.
 - id: represented-intervals
-  when: {core: class-isomorphisms, exits: cantor-old-and-stone}
+  when: {exits: [cantor-old-and-stone, old-and-stone]}
   holds: [forcing-possibilism]
   by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: partial-class-isomorphisms-with-maximalist-exits
   text: >-
-    Core images of each weakly rigid family are exact. The inexact ordinals therefore
-    fit in a fixed set of uniform core tables, old sections and homogeneous terminal
-    values. Every graph on at most μ tuples is admitted via a common pin. Revised-small
-    algebras have external size below μ and occur as complete principal intervals of
-    the independent Stone factor, with an admitted isomorphism graph.
+    Use one uniform extensional core table and a constant sink
+    section. Such ordinals are fixed by the core loops. At a rigid
+    limit a constant tester forces the same members throughout the
+    core. The bound is independent of the site supply. One pin then
+    admits the comparison and isomorphism graphs for the Stone factors.
 - id: no-terminal-atoms
   when: {exits: cantor-old}
   holds: [atomlessness]

@@ -16,7 +16,7 @@ of that name and fixes everything else. All generators fix the base and
 $*$. These permutations commute with the entrance and retraction.
 
 Use full typed action domains. At a relational type an entity has an
-arbitrary extension extension at each outgoing arrow, on the tuples at that
+arbitrary extension at each outgoing arrow, on the tuples at that
 arrow's target. Transport takes sections by composition. Interpret an
 individual name by its first partner at $r$. For a relational name $c$,
 take the profile with full extension exactly at arrows whose label has $c$-bit
@@ -31,16 +31,20 @@ operations commute with transport. Thus every pure term applied to other
 names is fixed by this loop, and cannot equal $c$. This proves Independence
 for the signature.
 
-Every arrow $u$ out of $r$ has a left inverse. Functoriality gives a left
-inverse to its transport at every type, so it preserves distinctions.
-For Functional Choice, take any serial current relation and select an
-output $Y_a$ of its relational output type for each current input $a$.
-At each $u$, define the extension of an operation at the tuple $(u a,\bar z)$
-to be true exactly when $\bar z$ is in the actual extension of $uY_a$.
-Injectivity makes this prescription single-valued. Fill the extension with
-false on other inputs. Fullness admits the resulting operation. At every
-continuation its value on $a$ has exactly the extension of $Y_a$ there,
-so its value is $Y_a$ as an entity. This proves Functional Choice at $r$.
+## Any number of sections
+
+The same construction works with any nonempty family of sections $h_i$
+of $j$, all with the indicated action on individuals. The normal forms
+in the first factor are the identities, $h_i$, $j$ and $h_i j$, since
+the reductions $j h_i=1_r$ have no overlaps. The second factor may
+be any group acting compatibly on the individuals. Every arrow out
+of $r$ has a left inverse, using $j$ for a section and inverting the
+group label. Thus it preserves distinctions and the common full-model
+argument for Functional Choice applies. The identity and $h_i j$
+agree after $h_i$, so BF fails at every relational input type by the
+common image test. This accounts also for
+[countably many sections](countably-many-sections.html), which uses
+the trivial group and a different way of interpreting the names.
 
 Finally take the property with extension $u[D_e(r)]$ at every arrow $u$ from
 $r$. It necessarily contains each individual at $r$. Its extension at the

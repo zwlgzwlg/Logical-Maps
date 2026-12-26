@@ -1,0 +1,50 @@
+id: an-absorbing-entrance-to-symmetric-integer-stages
+name: An absorbing entrance to symmetric integer stages
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+    (Boolean Completeness reviewed at type t only).
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, An absorbing entrance to symmetric integer stages,
+  25 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Translation invariance on the absorbing arrows makes each proposition from the entrance ND-necessary
+  wherever true. The ordinary arrows retain the changing singleton blocks that separate 5-necessity
+  from two-hat necessity at the integer stages.
+group: stage-translations-at-an-entrance
+settings:
+  stages:
+    text: >-
+      Use word-free symmetric stages with the paired points as individuals and an
+      additional fixed individual. Add an absorbing arrow for every ordered pair of
+      sites. Allow a separate row on each absorbing arrow into the starting site.
+sigma_scope: Every fixed set-sized signature Σ of individual and relational constants, including propositional
+  constants; all individual constants denote the distinguished individual and all relational constants
+  have empty extensions throughout.
+meets:
+  pin-amalgamation: >-
+    Separate doublets as at the integer stages, fixing $*$. The entrance has only the identity
+    as ordinary arrow. On absorbing arrows both symmetries and translations act by bijections at
+    all tuple types.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - signature-b-r
+  - everything-entails-its-nd-necessity
+  - necessary-weakly-inextensible-comprehension-r
+  - relational-choice-r
+  fails:
+  - necessary-five-implies-two-hat-necessity
+  writeup: an-absorbing-entrance-to-symmetric-integer-stages
+  text: Translation symmetry on the absorbing arrows makes every proposition from the entrance ND-necessary
+    wherever true, while ordinary integer arrows retain the separation of 5-necessity from two-hat necessity.

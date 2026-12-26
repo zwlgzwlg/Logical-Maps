@@ -1,0 +1,58 @@
+id: strong-actuality-with-a-free-theory-boundary
+name: Strong actuality with a free theory boundary
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Finite supports, free theory boundaries and narrower
+  necessities, 25 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: The unique return preserves a strong actual atom, but the proper retract separates two-hat
+  necessity from ND-necessity. Independent theory data at the boundary give signature Distinctness.
+group: coalesced-sums
+settings:
+  construction: >-
+    Evaluate at A. The core is a singleton A and a two-element B
+    with an inclusion and a retraction. The old objects are witnessed
+    theories with arrows induced by substitutions preserving identities.
+  root-arrows:
+    text: >-
+      From each core object take all assignments of the auxiliary
+      parameters in each theory. Precomposition in the core leaves
+      the assignment unchanged. All individuals project to the value
+      of the same auxiliary parameter.
+  domains:
+    text: >-
+      Use arbitrary core rows. A single term modulo provable identity
+      supplies the old values by specialization at all assignments.
+  sigma:
+    text: >-
+      Each relational name has top core rows and its own distinct
+      parameter at the entrances.
+meets:
+  core-lifts: >-
+    Put the direct image of the current extension on each core arrow,
+    and the bottom term at the entrances. The lift uses k itself
+    by functoriality.
+sigma_scope: Any permitted signature Σ without individual constants, with distinct parameters for all its constants; both
+  possibility schemas for all matching finite tuples and local comprehension at every indicated type.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - distinctness-signature-r
+  - strong-actuality
+  fails:
+  - two-hat-implies-nd-necessity
+  writeup: complete-symmetric-paired-sites
+  text: A proper retract with a unique return supports a strong actual atom and separates both narrower
+    necessity comparisons, while the boundary supplies signature Maximalism.

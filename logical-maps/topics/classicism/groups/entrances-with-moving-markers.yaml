@@ -1,0 +1,13 @@
+id: entrances-with-moving-markers
+name: Shifts of a tail of markers
+about: Both shifts omit a finite prefix of the marker sequence and translate its tail. At the upper
+  site of the first model a pin can contain the entire marker sequence. Universal exits in the
+  second model require only finite pins.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The action and the designated point.
+order:
+- the-anterior-site-of-the-shifting-markers
+- marked-tail-shifts-with-universal-exits
+arguments: []

@@ -37,6 +37,7 @@ order:
 - symmetric-qualitative-contrast-at-w1
 - symmetric-collapse-pair-and-point
 - symmetric-two-object-all-maps
+- a-pointed-singleton-with-an-infinite-retracting-extension
 - symmetric-finite-image-target
 - symmetric-infinite-classes
 - symmetric-permutations-infinite-classes
@@ -48,8 +49,26 @@ order:
 - symmetric-old-new-individuals
 - one-new-individual-upper-point
 - injective-entrances-to-old-and-new-individuals
+- isolated-singleton-entrance
+- invariant-old-new-r
+- counted-random-graph-returns
+- symmetric-entrances
+- split-entrances-and-an-intermediate-marker
+- moving-marker
+- binary-observations-of-a-marked-point
+- witnessed-entrances-with-a-terminal-detector
 - symmetric-paired-sites-at-v
 - symmetric-paired-sites-at-w
+- decreasing-pair-labels
+- coloured-pair-labels-with-uniform-names
+- dense-colours-and-linearly-ordered-ultrametric-collapses
+- permuted-blocks-with-finite-losses
+- final-ray-entrances-with-a-movable-lower-endpoint
+- initial-segment-arrows-with-endpoint
+- ordered-erasures
+- dense-pivot-cuts-with-class-labels
+- ordered-erasures-at-the-fan-centre
+- partial-filtered-linear-isomorphisms-with-sink-exits
 - symmetric-surjections-free-words-glued
 - symmetric-surjections-free-words-glued-monoid-words-idempotent
 - symmetric-infinite-classes-glued-constants
@@ -84,14 +103,34 @@ about: >-
   alone gives [[symmetry-constrained-full]]; pinning alone gives the ideally full models.
 
 
-  The members vary the category, the base of points the arrows act on, and the groups: one object or two,
+  The members vary the category, the base of points the arrows act on, and the groups: one or several objects,
   surjections, collapses, partial maps or the maps of a qualitative structure, the full symmetric group or
   the automorphisms of a partition. Most pin by finite sets, as in Dorr's Definitions 15–18; the products
   of GPT-6 Astra pin by sets of at most $\kappa$ points of a base of size $\kappa^+$, with a free-word
   coordinate along which the constants of Σ are [[gluing|glued]], and one model puts an isolated
-  [[roots-and-entrances|root]] in front of such a product. The individuals are the base, and the variant
-  with a single individual is generated, as is the one with Σ denoting the true atom where Actuality is
-  contingent.
+  [[roots-and-entrances|root]] in front of such a product. The finite bases, marked entrances and labelled pairs use
+  exactly the same rule for the domains. In the counted graph a point of the pin records the
+  arrow label. In the coloured pairs the model for Logical Necessity is obtained by compactness
+  from these tables. Only the pure theory is carried over to that model.
+
+
+  Partial actions have the same interpretation. Adjoin a point for undefinedness,
+  fixed by all moves, and send every deleted point there. Equality on a pin
+  then says exactly that the restrictions agree, including deletions. The ideal
+  consists of finite sets for ordered rays and of subsets of finite-dimensional
+  subspaces for the linear example, allowing the extra point in either case.
+  Here a pin observes the domain on the entire subspace, which can be stronger
+  than observing a basis. Further coordinates can be pinned independently, for
+  instance the bits recording comparisons with a cutoff.
+
+
+  A useful way of reading the rule is to start with a current tuple set $A$ fixed by the
+  source symmetries fixing a pin $S$ pointwise. On arrows agreeing with a source symmetry
+  $\pi$ on $S$, put $\pi[A]$, and elsewhere put the empty row. Two such choices differ
+  by a fixer of $S$, and postcomposition by a target symmetry preserves the prescription.
+  Thus every such $A$ occurs. Conversely a pin of any table gives exactly this invariance
+  of its current extension. This test applies at all types, even when the pinning base is
+  separate from the individual domain.
 
 definition: >-
   {{frame}}
@@ -105,11 +144,31 @@ definition: >-
 
   {{sigma}}
 
+
+  {{maps}} {{site}} {{names}}
+
 parameters:
   frame:
     text: The family the member belongs to, fixing the size of the pinning sets and what the points are.
       Not generated.
     values:
+      supported:
+        label: specified ideal
+        text: >-
+          Use all target-equivariant tables on local argument tuples whose rows
+          depend only on the target and restriction to a source pin in the indicated
+          ideal. The image of each pin lies in an allowed pin, and the union of
+          finitely many parameter pins pins an abstraction.
+      diagram:
+        label: finite restrictions
+        text: >-
+          Use the symmetric ideally-full interpretation. At each relational type take all tables of
+          local tuple sets indexed by outgoing arrows, constant for the same target and
+          restriction to some finite source pin, with postcomposition by a target symmetry
+          acting by direct image. The image of a pin pins
+          the transport. Agreement on a parameter pin gives equal transports on every
+          continuation, so unions of parameter pins suffice for abstraction. Symmetries
+          relabel the full local quantifier domains and the continuations bijectively.
       finite-pins:
         text: >-
           A symmetric ideally-full model in the sense of Dorr's draft (Definitions 15–18): each object $V$
@@ -120,6 +179,7 @@ parameters:
         label: finite pins (Dorr)
         brief: Dorr's symmetric ideally-full models, finite pinning sets
         meets:
+          free-individual-action: The frame admits the ordinary changes of individuals and signature.
           # From the group's meets (4 October 2026, Claude Fable 5.1, at Cian Dorr's direction).
           symmetric-domains: >-
             The relational domains hold exactly the symmetric intensions pinned down by a finite set
@@ -144,6 +204,7 @@ parameters:
         label: κ-pinned surjection product
         brief: one object, arrows pairs of a monoid element and a surjection of a set of size κ⁺, pins of size at most κ
         meets:
+          free-individual-action: The frame admits the ordinary changes of individuals and signature.
           one-object-action-model: >-
             One object, with the semantics of Dorr's intensional action models: a formula holds at an
             arrow iff it holds at $1$ with its parameters transported.
@@ -160,11 +221,187 @@ parameters:
             $j\mapsto\{j\cdot x\}$ of an entity is pinned down by the set pinning $x$ and symmetric, so
             identity is literal.
   construction:
-    text: The objects, arrows and symmetry groups, and which intensions the domains hold, as the
-      member's source gives them.
+    text: The objects, arrows and symmetries. The graph choices vary the returns and the endpoint.
+    generate: true
+    values:
+      counted:
+        label: counted returns
+        text: >-
+          Take R, E and O. Every arrow has a label in $\mathbb N\times\mathbb Z$,
+          added on composition. At count zero use the maps below with any integer,
+          and at positive count use all induced embeddings between the three sites.
+          Only label $(0,0)$ contributes symmetries. Include a disjoint copy of
+          the label monoid among the pinning points at every site, acted on by
+          translation. Pinning its zero reads the entire label, so finite pinning
+          is precisely dependence on a label and a finite vertex restriction.
+          Evaluate at R.
+        requires:
+        - graph
+        sigma_scope: any Σ
+      terminal:
+        label: common terminal
+        text: >-
+          Take R, E, O and T. Use only label zero. Add every embedding from R, E and O
+          to T and only automorphisms at T. Evaluate at R.
+        requires:
+        - graph
+        sigma_scope: any Σ
+      auxiliary:
+        label: auxiliary vertices
+        text: >-
+          Keep only E and O with label zero. Use the vertices for pins and one fixed
+          individual. Encode vertices by propositions. Evaluate at E.
+        requires:
+        - graph
+        sigma_scope: any Σ
+      site:
+        label: ordinary site
+        requires:
+        - losses
+        text: One-object symmetric ideally-full action model on a distinguished point and countably many
+          countably infinite blocks. Arrows fix the distinguished point, send finitely many other points
+          to it, and otherwise act injectively according to a permutation of the blocks, without an onto
+          requirement. Symmetries are all block automorphisms fixing the distinguished point. Individuals
+          are the moving base. Evaluate at the identity.
+        sigma_scope: All admitted relational types, including propositions, for both weak-rigidity schemata.
+          Transversal fails at σ=e, and Relational Choice fails at σ=τ=e.
+      entrance:
+        label: entrance
+        text: Evaluate at the added entrance R.
+        requires:
+        - added-entrance
+        sigma_scope: any Σ
+      plain:
+        label: plain order
+        text: At a single object use isomorphisms from final segments of the rationals onto the whole order,
+          with cuts having no endpoints. Relation tables have finite pins and are equivariant under postcomposition
+          by order automorphisms.
+        requires:
+        - ordered-lives
+      pivots:
+        label: predecessor classes
+        text: Use the ordered erasure construction on a countable homogeneous order with an equivalence
+          relation on the predecessors of each point. Arrows and symmetries preserve the extra relations.
+        requires:
+        - ordered-lives
+      centre:
+        label: centre
+        text: Evaluate at S on the ordered-erasure fan, where a sequence of terminal tables need only be
+          eventually constant.
+        requires:
+        - centre
+      forward:
+        label: one-way entrances
+        text: Keep the entrances and omit the returns and their constant composites. Use the distinguished
+          individual and top for the names.
+        requires:
+        - intermediate
+        sigma_scope: Any signature Σ of the indicated types, with individual constants denoting the distinguished
+          point and relational constants denoting top.
+      split:
+        label: split entrances
+        text: Use one entrance to each upper site and a return from each. Include the constant arrows through
+          the singleton root.
+        requires:
+        - intermediate
+        sigma_scope: Every purely relational signature Σ, also allowing individual constants.
+      partial:
+        label: partial increasing maps
+        requires:
+        - endpoint
+        text: Use the rational order at $W$ and add a greatest point at $V$. Allow increasing partial maps
+          with initial domains. A pin observes images and undefinedness.
+      marked:
+        label: bijections with a visible cutoff
+        requires:
+        - endpoint
+        text: Use the rational order at both objects, with $0$ marked at $V$. Each move is an order isomorphism
+          equipped with a cutoff strictly below the mark on entry and departure except at symmetries. Pins
+          below the source endpoint can compare their positions with the cutoff.
+  maps:
+    text: Choice of maps and individual domains.
+    generate: true
+    values:
+      given:
+        text: Use precomposition for transport.
+        requires:
+        - fixed-maps
+      pointed:
+        label: pointed sets
+        text: Take all pointed maps between a singleton and a countably infinite pointed set. Individuals
+          are the base points. Use every pointed target permutation and evaluate at the singleton.
+        requires:
+        - two-bases
+      all:
+        label: all maps
+        text: Take every map between the bases, with a doubleton as finite base. The symmetry group
+          is trivial at the doubleton and full at the infinite base. Use singleton individual domains
+          and evaluate at the infinite base.
+        sigma_scope: any Σ
+        requires:
+        - two-bases
+    default: given
+  site:
+    text: The choice of site.
+    generate: true
+    values:
+      given:
+        text: Application reads the identity row.
+        requires:
+        - fixed-site
+      root:
+        label: root
+        text: >-
+          Evaluate at an initial site R with just the dummy. There is one arrow into
+          each other site, all composites to that site coinciding. Hence at R the
+          current row is arbitrary and each other row is exactly an arbitrary
+          invariant set under the corresponding target group.
+        requires:
+        - old-terminal
+      old:
+        label: old
+        text: Evaluate at the unmarked site E.
+        requires:
+        - old-terminal
+    default: given
+  names:
+    text: How the constants are interpreted.
+    generate: true
+    values:
+      given:
+        text: Constants transport with the parameters.
+        requires:
+        - fixed-names
+        meets:
+          direct-tables: Use the indicated action model.
+      uniform:
+        label: uniform
+        text: At the sole object use surjections decreasing pair labels and shrinking finite colours.
+          Interpret relational constants by top and individual constants by one point of singleton
+          colour.
+        requires:
+        - shrinking
+        meets:
+          direct-tables: Use the integer-label action itself.
+      glued:
+        label: glued
+        text: For Logical Necessity retain the pure theory of this action by Henkin compactness. Each
+          finite naming request uses disjoint marker colours. No pinning assertion about the resulting
+          Henkin domains is needed.
+        requires:
+        - shrinking
+      base:
+        requires:
+        - plain
+        label: one colour
+        text: Use a single colour.
+        meets:
+          direct-tables: Use the integer-label action itself.
+    default: given
   individuals:
-    text: What the individuals are. Each member is recorded with the individuals its construction
-      gives; its variant with one individual is generated.
+    text: The individual action and its base point. The singleton setting fixes one individual.
+      For recurrent colours one can also keep the original action and start at the
+      object with infinitely many coloured points.
     generate: true
     default: base
     values:
@@ -181,6 +418,7 @@ parameters:
           infinitely-many-individuals: The base is infinite.
           construction-individuals: The individuals are the base, acted on as the construction says.
       singleton:
+        requires: [free-individual-action]
         text: >-
           Individuals, fixed for this record: there is a single individual at every object. The
           arrows still act on the base as the construction says, and the base still supplies the
@@ -190,9 +428,14 @@ parameters:
         meets:
           one-individual: There is a single individual at every object.
           homogeneous-individuals: There is only one individual.
+      infinite-colours:
+        requires: [infinite-colour-object]
+        label: base individuals at the infinite-colour object
+        text: >-
+          Individuals are the base and the arrows act on them as on the base.
+          Take the identity at $W_\infty$ as the point of evaluation.
   sigma:
-    text: The interpretation of Σ. Each member is recorded with Σ top; its variant with the other
-      is generated.
+    text: Interpretation of Σ. Generate alternatives only where the frame permits them.
     generate: true
     values:
       # Revised 3 October 2026 (Claude Opus 5.5, at Cian Dorr's direction): Σ has no individual
@@ -200,6 +443,7 @@ parameters:
       # the individual constants that `top` and `true-atom` had left verdicts unknown where the
       # individuals are not homogeneous, and settled none differently.
       top:
+        requires: [free-individual-action]
         sigma_scope: "any Σ all of whose constants are relational"
         text: >-
           Interpretation of Σ, fixed for this record: every constant of Σ is relational, and each
@@ -242,14 +486,28 @@ parameters:
 # Conditions of the topic that every member meets (4 October 2026, Claude Fable 5.1, at Cian Dorr's
 # direction, when the collapse lemma for Intensional Choice became a general argument).
 meets:
+  fixed-maps:
+    requires:
+    - free-individual-action
+    text: Use the action and interpretation in the member settings.
+  fixed-site:
+    requires:
+    - free-individual-action
+    text: Use the action and interpretation in the member settings.
+  fixed-names:
+    requires:
+    - free-individual-action
+    text: Use the action and interpretation in the member settings.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026 (agent M6), for the general
   # argument finite-rigidity-invariant-proposition-classes.
-  invariant-codomain-intensions: >-
-    Every pinning ideal contains $\varnothing$, and an intension whose value at an arrow depends only on
-    the arrow's codomain is pinned down by $\varnothing$; if its value at each arrow into $U$ is closed
-    under transport by $G_U$ it is symmetric, so it is in the domain at every object. The haecceity
-    $j\mapsto\{j\cdot x\}$ of an entity of any type is symmetric and pinned down by the set pinning $x$,
-    and two entities are identical at an identity arrow only if equal, so identity is literal there.
+  invariant-codomain-intensions:
+    requires: [direct-tables]
+    text: >-
+      Every pinning ideal contains $\varnothing$, and an intension whose value at an arrow depends only on
+      the arrow's codomain is pinned down by $\varnothing$; if its value at each arrow into $U$ is closed
+      under transport by $G_U$ it is symmetric, so it is in the domain at every object. The haecceity
+      $j\mapsto\{j\cdot x\}$ of an entity of any type is symmetric and pinned down by the set pinning $x$,
+      and two entities are identical at an identity arrow only if equal, so identity is literal there.
   # Added 25 October 2026 (Claude Opus 5.5, prompted by Cian Dorr), for the general argument
   # second-order-analysis-full-continuum.
   full-continuum-everywhere:
@@ -296,6 +554,42 @@ lean:
   settings: {individuals: base, frame: finite-pins}
 
 conditions:
+- id: losses
+  text: Use the finite-loss action with a single point fixed by every arrow.
+- id: ordered-lives
+  text: Arrows identify final segments without an endpoint with the entire countable homogeneous
+    order.
+- id: centre
+  text: Use the same rational erasures on all three sites of the fan.
+- id: intermediate
+  text: Use three successive sites with a distinguished marker at the middle site only. All ordinary
+    endomorphisms interpolate by permutations on finite sets.
+- id: endpoint
+  text: An initial segment survives each move. Pins strictly inside it remain below the target endpoint.
+- id: added-entrance
+  text: The action admits the specified predecessor R as another point of evaluation.
+- id: free-individual-action
+  text: The singleton individual and top relational signature variants are available.
+- id: two-bases
+  text: There is a finite base and a countably infinite base with all maps of the specified kind.
+- id: old-terminal
+  text: The unmarked and marked sites with old-range injections have a common terminal.
+- id: direct-tables
+  text: The assertion concerns the tables themselves, before any compactness transfer.
+- id: fixed-maps
+  text: The individual maps are specified by the construction.
+- id: fixed-site
+  text: The evaluation point is specified by the construction.
+- id: fixed-names
+  text: The naming convention is specified by the construction.
+- id: graph
+  text: At zero count the unmarked graph enters the marked graph only through the old vertices.
+- id: plain
+  text: Pair labels are unrestricted except for parity. There is a single colour.
+- id: shrinking
+  text: Each point independently carries a nonempty finite colour, ordered by inclusion.
+- id: infinite-colour-object
+  text: The recurrent family has an object with infinitely many coloured and uncoloured points.
 - id: infinitely-many-orbits-everywhere
   text: >-
     At every object reachable from the evaluation point, the entities of some relational type there fall
@@ -867,3 +1161,68 @@ arguments:
     pins this representative. Its assignment is equivariant and its current
     extension recovers the extension. The family of these representatives is thus
     an invariant actual extension selecting one entity per coextension class.
+
+- id: shared-construction
+  when: {site: [root, old]}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: invariant-old-new
+  holds:
+  - necessary-atomicity-r
+  - necessary-strong-actuality
+  - necessary-weak-rigid-comprehension-r
+  - necessary-mckinsey
+  - necessary-modal-dot-two
+  text: >-
+    Interpolate arrows on a finite pin by a representative followed by a target
+    symmetry. The construction of [[one-new-individual-upper-point]] then gives
+    joins and singleton atoms at representatives. A fixed dummy preserves interpolation.
+    The terminal adds an independent powerset row and is reachable from every site.
+- id: case-root
+  when:
+    site:
+    - root
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: invariant-old-new
+  holds:
+  - rigid-comprehension-r
+  - transversal-choice-r
+  fails:
+  - necessary-inextensible-comprehension-r
+  - necessary-relational-choice-r
+- id: case-old
+  when:
+    site:
+    - old
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: invariant-old-new
+  fails:
+  - inextensible-comprehension-r
+  - relational-choice-r
+
+- id: integer-labels
+  when:
+    names:
+    - base
+    - uniform
+    - glued
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  choice: uses
+  holds:
+  - necessary-grz
+  - necessary-rigid-rigidity-r
+  - necessary-boolean-completeness-r
+  - necessary-inextensible-comprehension-r
+  - necessary-barcan-r
+  fails:
+  - transversal-r
+  - necessary-weakly-rigid-weak-rigidity-r
+  writeup: decreasing-pair-labels
+  text: Include colour sizes in the decreasing sum on a pin. In the two-copy test and the amalgam, preserve
+    every colour on the copy. The compactness construction keeps the complete pure theory.

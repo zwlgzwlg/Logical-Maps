@@ -21,16 +21,17 @@ references:
 group: symmetric-ideally-full
 settings:
   frame: finite-pins
-  construction: >-
-    A symmetric ideally-full intensional action model over three objects. $E$ and $O$ are those of
-    [[one-new-individual-upper-point]]: individuals $E=\mathbb N$ and $O=\mathbb N\sqcup\{*\}$;
-    from $E$ and $O$ to $E$ all injections, to $O$ the injections with range in $\mathbb N$ and,
-    from $O$, the permutations fixing $*$. A root $R$ with countably infinitely many individuals
-    has only its identity loop and admits every injection into $E$ and into $O$, including
-    injections whose ranges contain $*$; there are no arrows back to $R$. The symmetry groups are
-    $\operatorname{Sym}(E)$, the permutations of $O$ fixing $*$, and the trivial group at $R$;
-    every object carries the ideal of finite sets, so the root's actual extension is unrestricted.
-    The evaluation point is the identity arrow on $R$.
+  construction:
+    text: >-
+      A symmetric ideally-full intensional action model over three objects. $E$ and $O$ are those of
+      [[one-new-individual-upper-point]]: individuals $E=\mathbb N$ and $O=\mathbb N\sqcup\{*\}$;
+      from $E$ and $O$ to $E$ all injections, to $O$ the injections with range in $\mathbb N$ and,
+      from $O$, the permutations fixing $*$. A root $R$ with countably infinitely many individuals
+      has only its identity loop and admits every injection into $E$ and into $O$, including
+      injections whose ranges contain $*$; there are no arrows back to $R$. The symmetry groups are
+      $\operatorname{Sym}(E)$, the permutations of $O$ fixing $*$, and the trivial group at $R$;
+      every object carries the ideal of finite sets, so the root's actual extension is unrestricted.
+      The evaluation point is the identity arrow on $R$.
   individuals: base
   sigma:
     sigma_scope: "Σ consisting of a single propositional constant"

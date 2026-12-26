@@ -23,7 +23,8 @@ source_names:
 group: symmetric-ideally-full
 settings:
   frame: surjection-product
-  construction: $K$ is the free monoid $W$ of finite words on an alphabet of size $\kappa$, with empty word $\varepsilon$, and $G=\operatorname{Sym}(U)$.
+  construction:
+    text: $K$ is the free monoid $W$ of finite words on an alphabet of size $\kappa$, with empty word $\varepsilon$, and $G=\operatorname{Sym}(U)$.
   individuals: singleton
   sigma:
     sigma_scope: "any set-sized Σ"

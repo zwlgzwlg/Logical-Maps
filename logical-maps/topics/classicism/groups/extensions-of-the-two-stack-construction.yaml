@@ -1,0 +1,81 @@
+id: extensions-of-the-two-stack-construction
+name: Extensions of the two-stack construction
+about: The auxiliary comparison in the two-stack interpretation can record a further observation. A single
+  projection carries all signature witnesses. A common terminal settles modal questions. Conditional instructions
+  test rigidity after a shift. Returning an entire starting value lets the later interpretation
+  distinguish the source objects, even when their current extensions coincide.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The construction and its parameters at the designated point.
+    generate: true
+    values:
+      fixed:
+        label: fixed names
+        text: Choose the auxiliary model by compactness for B on the fixed interpretation. Give the individual
+          names one fixed value and relational names their respective top values.
+        requires:
+        - fixed
+      witnesses:
+        label: witnessing names
+        text: First ensure B on pure sentences by the same compactness argument. For a countable signature
+          assign witnesses by reading the request and candidate index on a marked letter and simulating
+          the corresponding argument on the suffix. For larger signatures use compactness once more.
+        requires:
+        - fixed
+      henkin:
+        label: signature witnesses
+        text: Use [[realizability-two-stack-bottoms]] with one extra coordinate in the ground sorts,
+          valued in [[coalesced-pinned-interpretations-root]]. Compare this coordinate and the individuals
+          at the same atom of the auxiliary four-element Boolean algebra.
+        requires:
+        - projection
+      arithmetic:
+        label: arithmetic projection
+        text: Add ordinal tickets to the program rules and use a single projected model with
+          singleton individuals. Compare the whole projection by equality. Choose the projected
+          arithmetic to disagree with the local one on a consistency sentence.
+        requires: [projection]
+      atom:
+        label: boxed comparison, one atom
+        text: Compare the forecast at the second point under the guarded auxiliary box. Compare the
+          returned values at one Boolean atom, so each tuple decides one sign of an extension.
+        requires: [return]
+      full:
+        label: boxed comparison, full return
+        text: Keep the guarded box on the forecast. Require equality of the whole returned value,
+          allowing every ground function to prescribe its own output forecast.
+        requires: [return]
+      current:
+        label: current comparison
+        text: Use current agreement of rows and equality of the whole returned value. One request
+          admits a singleton refinement even though a family of requests can lack a selector.
+        requires: [return]
+      indexed:
+        label: intermediate point
+        text: With current comparison and full return, add a point with one observation per
+          bounded-set class. Forecasts from the source are constant across the indices, while
+          a new request there can ask for representatives of all the classes.
+        requires: [return]
+      finite:
+        label: finite terminal projections
+        text: Use a countable vector of singleton terminal models with full finite types. Compare the
+          vector at one auxiliary atom. Choose independently in each terminal model.
+        requires:
+        - projection
+        sigma_scope: Any set-sized signature. Both transversal principles fail at propositional argument
+          type.
+order:
+- two-stack-henkin-exits
+- two-stack-ground-returns
+- common-end-priorities
+- two-stack-words
+arguments: []
+conditions:
+- id: fixed
+  text: The auxiliary codes admit a word parameter with an ordinal bound on the letters observed.
+- id: projection
+  text: The ground types carry a coordinate evaluated in an additional interpretation.
+- id: return
+  text: The source has unrestricted current extensions and forecasts of later rows. Every later
+    object carries a tag in the auxiliary interpretation of the whole corresponding source sort.

@@ -40,6 +40,11 @@ purpose: >-
   Possibilism hold, while Transversal fails at another world of the cluster and Transversal Choice,
   Relational Choice and Intensional Choice fail already at the designated world.
 meets:
+  reachable-diagonal-tail-point: >-
+    The isolated world sees the all-zero Cantor point. Restrict propositions to the
+    Cantor component. All clopens occur, the action on the supported domains gives
+    equivariant application, and the shifted evaluation table is admitted with empty
+    fibres on the other components.
   component-evaluation: The evaluation point is a world of the component, and no root is attached.
   one-individual: The singleton domain is shared by all worlds.
   sigma-top: Every designated relational name is interpreted by the full relation.
@@ -70,18 +75,6 @@ arguments:
     the countable intersection of the orbit-join dense open sets, the
     admitted clopens in this copy are exactly the original algebra. The
     supported Stone graph realizes the required isomorphism at $\star$.
-- id: no-necessary-transversal
-  fails: [necessary-transversal-r]
-  choice: free
-  writeup: universal-actual-diagonal-tails
-  text: >-
-    At the all-zero Cantor world, a proposed $K_n$-supported selector must
-    represent the evaluation extension of the world obtained by flipping digit
-    $n+1$. Uniqueness fixes that representative under the stabilizer of
-    both worlds. A deeper tail flip and a conjugated finite-prefix swap
-    then fix the current world and the chosen representative while moving
-    the evaluated world, contrary to separation by the Cantor clopens.
-    This is the October diagonal-tail argument within the enlarged S5 cluster.
 - id: choice-failures
   fails: [transversal-choice-r, relational-choice-r, intensional-choice-r, atomicity-t]
   choice: free

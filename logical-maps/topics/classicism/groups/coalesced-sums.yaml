@@ -59,10 +59,19 @@ about: >-
   family, a few chosen models, or a single one. The root may reach them by one entrance each, by an
   entrance for each interpretation of a signature, or by many entrances into one model, and it may
   have loops of its own (substitutions of constants, an involution, free [[words-and-coefficients|words]])
-  or, in one member, further objects with [[loops-and-returns|returns]]. And the old values a root
+  or further objects with [[loops-and-returns|returns]]. And the old values a root
   entity may take may be anything, [[pinning|pinned down]] by finitely many constants, the
   [[descriptors-and-traces|traces]] of closed terms, or eventually constant along a sequence of
   entrances.
+
+
+  Two forms of a core with returns use assignment arrows into old models.
+  On a [[strong-actuality-with-a-free-theory-boundary|proper retract]]
+  each old value is the specialization of one common term. On
+  [[paired-sites-with-possibility-cones|paired sites]] a countable set of
+  individual arguments determines the whole old value. In both cases
+  choose representatives with empty components to prove Inextensible
+  Comprehension. Only the test on the core arrows remains.
 
 # Order added 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the three roots of Bacon and
 # Dorr's Appendix E, then the fullest roots over chosen components, the finitely pinned interpretation
@@ -109,6 +118,8 @@ order:
 - coalesced-finite-support-rigid-root
 - coalesced-finite-support-involution
 - split-returns-over-definable-exits
+- strong-actuality-with-a-free-theory-boundary
+- paired-sites-with-possibility-cones
 - supported-pairs-descriptor-powers
 
 definition: >-
@@ -298,7 +309,7 @@ parameters:
           crossing-persistent-propositions-somewhere: At the root, as in crossing-persistent-propositions.
   root-arrows:
     text: >-
-      How the root's arrows reach the components, and which loops (or, in one member, further objects)
+      How the root's arrows reach the components, and which loops (or further objects)
       the root has.
     values:
       distinguished:
@@ -462,7 +473,20 @@ lean:
 
 # Conditions of the topic that every member meets.
 
+meets:
+  core-lifts:
+    requires: [isolated-root, fullest-domains]
+    text: >-
+      Keep the current extension and take every component empty.
+      In the core only the identity arrow is available.
 conditions:
+- id: core-lifts
+  text: >-
+    For every current extension there is an admitted coextension Y
+    empty on every component. For core arrows h followed by k and
+    any tester Z at the target of h, every tuple in the row of Y at
+    kh is the image of a tuple in its row at h along some k' to the
+    same target as k with equal tester rows at k and k'.
 - id: pure-reduct-top-recorded
   text: >-
     The map records this member's pure reduct with one propositional constant denoting top, as its variant at
@@ -538,6 +562,19 @@ conditions:
     Irrecoverability fails at the point of some component that its entrance reaches.
 
 arguments:
+- id: empty-on-components
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  requires: [core-lifts]
+  holds: [inextensible-comprehension-r]
+  choice: free
+  text: >-
+    At the end of h suppose Z necessarily accepts every current
+    member of the transported Y. Take a tuple in its row at k.
+    If k is a core arrow, the lift along k' puts this tuple in
+    the tester row at k', hence in the equal row at k. On entering
+    a component Y is permanently empty. This gives weak
+    inextensibility after every transport, including for empty tuples.
 - id: components-grz-root
   requires: [isolated-root, components-grz]
   holds: [grz]

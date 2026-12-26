@@ -20,6 +20,7 @@ references:
   locator: Appendix D, action models.
 group: atomic-partial-injection-and-multiset-returns
 settings:
+  case: {text: Individuals form a singleton throughout.}
   stages: supported
   coefficients: {text: The partial-injection stages allow every partial injection.}
   returns: two
@@ -29,16 +30,4 @@ definition: >-
 purpose: >-
   Varies [[functional-choice-over-supported-stages]] so that the source-only true self-atom splits over the two
   returns: Strong Actuality and the strength of self-atoms fail while Functional Choice and the rest are kept.
-arguments:
-- id: two-returns
-  holds: [functional-choice-r, forcing-possibilism, second-order-analytic-necessitism, arithmetic-necessitism, necessary-axiom-of-infinity-t, boolean-completeness-r, atomicity-r, well-ordering-r, rigid-comprehension-r, tame-rigidity-r, rigid-power-r, weakly-rigid-power-r]
-  fails: [self-atoms-are-strong-atoms-t, strong-actuality, necessary-relational-choice-r, necessary-transversal-choice-r, necessary-transversal-r, necessary-rigid-power-r, necessary-weakly-rigid-power-r, truths-are-nd-necessary]
-  choice: uses
-  writeup: functional-choice-over-supported-stages
-  text: >-
-    The source-only truth is a self-atom since it is true only at the root.
-    At the distinguished site its transport splits into two nonempty
-    independent return coordinates. Each entrance still embeds the entire
-    source, admitting the choice operations, coherent continua and exact
-    image profiles. The ordinal tables and finite Boolean intervals are
-    unchanged.
+arguments: []

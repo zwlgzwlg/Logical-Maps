@@ -28,13 +28,14 @@ purpose: >-
 group: symmetric-ideally-full
 settings:
   frame: finite-pins
-  construction: >-
-    A symmetric ideally-full model on two objects, $W_0$ with base $\mathbb N$ and $W_1$ with
-    base $\{0\}$, the arrows being all maps between the bases; write $!$ for the arrow $W_0\to
-    W_1$ and $c_n$ for the arrow $W_1\to W_0$ with value $n$. The symmetry group is
-    $\operatorname{Sym}(\mathbb N)$ at $W_0$ and trivial at $W_1$. Both objects carry the ideal
-    of finite sets. Evaluation point: $1_{W_0}$. Without the symmetry this is
-    [[finite-support-two-object-all-maps]].
+  construction:
+    text: >-
+      A symmetric ideally-full model on two objects, $W_0$ with base $\mathbb N$ and $W_1$ with
+      base $\{0\}$, the arrows being all maps between the bases; write $!$ for the arrow $W_0\to
+      W_1$ and $c_n$ for the arrow $W_1\to W_0$ with value $n$. The symmetry group is
+      $\operatorname{Sym}(\mathbb N)$ at $W_0$ and trivial at $W_1$. Both objects carry the ideal
+      of finite sets. Evaluation point: $1_{W_0}$. Without the symmetry this is
+      [[finite-support-two-object-all-maps]].
   sigma: top
 meets:
   crossing-persistent-propositions: >-

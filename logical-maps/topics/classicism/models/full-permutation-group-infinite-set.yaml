@@ -46,12 +46,13 @@ group: full-action-models
 # the group's parameter. Its `meets` for homogeneous-individuals, which concerned the natural
 # action, is now each individuals value's.
 settings:
-  construction: >-
-    The full one-object action model whose arrows are all the permutations of a countably infinite
-    set $X$, composed as functions. Propositions are all sets of arrows with the division action
-    $i\cdot p=\{j : j\circ i\in p\}$, and every function type carries the full function-space
-    M-set, which here is the set of all functions since every arrow acts bijectively. Evaluate at
-    the identity arrow.
+  construction:
+    text: >-
+      The full one-object action model whose arrows are all the permutations of a countably infinite
+      set $X$, composed as functions. Propositions are all sets of arrows with the division action
+      $i\cdot p=\{j : j\circ i\in p\}$, and every function type carries the full function-space
+      M-set, which here is the set of all functions since every arrow acts bijectively. Evaluate at
+      the identity arrow.
   individuals: singleton
   sigma: top
 purpose: >-

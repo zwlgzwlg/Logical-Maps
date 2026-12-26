@@ -8,9 +8,10 @@ Take two objects $r,s$ and generators $f_i:r\longrightarrow s$ for $i\in\mathbb 
 
 ## Choosing entire outputs and refuting Barcan
 
-Since $jf_i=1_r$, each $f_i$ is injective on every type. For any serial relation choose, for each actual input $x$, an output entity $Y_x$. At the identity put the actual extension of $Y_x$ in the $x$-slice of the selecting operator. At $f_i$ put the actual extension of $f_i Y_x$ in its $f_i x$-slice, filling all other slices arbitrarily. Injectivity at each input type makes the prescriptions compatible. These extensions exhaust the description of the operator at $r$, and its value at each $x$ is $Y_x$ as an entire entity. For Gallin Extensional Comprehension, pull any actual extension back at each $f_i$ along $j$, using the identity at $r$. Since $je_i=j$, the resulting relation and its complement are persistent.
-
-At input type $\sigma$ give a tester full actual extension and extension $f_i[D_\sigma(r)]$ at $f_i$. It necessarily accepts every actual input. A missing individual is $1$ at $s$. For any relational sort a target entity with full extension at $1_s$ and empty extension at $e_i$ cannot be in $f_i$'s image: since $e_i f_i=f_i$, those two extensions of every image coincide. Thus $\forall x\,\Box Xx$ and $\neg\Box\forall x\,Xx$ at $r$.
+Apply the [section calculation](full-retraction-independent-constants.html)
+with trivial group for Functional Choice and failure of BF at every
+relational input type. The same image test at individual type omits
+$1$ at $s$. For Gallin Extensional Comprehension, pull any actual extension back at each $f_i$ along $j$, using the identity at $r$. Since $je_i=j$, the resulting relation and its complement are persistent.
 
 ## The ordinal benchmark and the Boolean intervals
 

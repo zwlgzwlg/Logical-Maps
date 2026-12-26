@@ -1,0 +1,24 @@
+id: possibly-witnessed-possibility-and-pure-b-imply-axiom-of-infinity-t
+premises: [possibly-witnessed-possibility-r, pure-b-r]
+conclusion: axiom-of-infinity-t
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-26'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, The last iterate, 26 December 2026.
+source_names:
+- Astra via Kodsi, 26 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+proof: >-
+  Assuming finitely many propositions, iterate the operation of dropping to
+  a smaller alternation bound. On a possible region the last nonzero iterate
+  has a pure definition. Opposite witness requests on one constant force a
+  drop to this sentence here, though it is impossible throughout that region.
+  Pure B rules this out.

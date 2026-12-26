@@ -22,6 +22,11 @@ settings:
     The old model is [[periodic-integer-entrance]], with $u$ its first object, entered by a free
     entrance, and one target, its terminal, with $k$ the old entrance. The designated individual
     is the fixed individual $*$ of the terminal.
+  observations: copies
+  names: uniform
+meets:
+  free-cover: Use independent copies of the indicated old projection at each target.
+  fixed-names: Use the old fixed individual and top relations.
 purpose: >-
   Covers [[periodic-integer-entrance]] so that every nonzero relation at the new root contains a
   strong atom and Barcan holds there at every type, while at an accessible point a property of

@@ -1,0 +1,202 @@
+id: forks-and-split-returns
+name: Split returns with restrictions and added exits
+about: The ordinary diagram of [[finite-fork-over-unique-return]] also works with a single upper involution.
+  Compare a free return with a left inverse and vary what the entrance can see. Additional Henkin exits
+  can interpret the signature independently. Other members restrict the available rows by compatibility,
+  symmetry or convergence.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The ordinary arrows, returns, exits and evaluation point.
+    generate: true
+    values:
+      no-return:
+        text: Use full action tables with a singleton individual, individual names unique and relational
+          names top. The base has one entrance to each ordinary object, preserved under every ordinary
+          arrow. Take an involution $g$ at $s$ fixing the entrance $f$ from the base $r$. Do not add
+          a return. Adjoin a common terminal with one arrow to it per object. Evaluate at $r$.
+        label: terminal without return
+        requires:
+        - upper-involution
+        sigma_scope: any Σ
+        meets:
+          finitely-many-arrows-everywhere: The finite ordinary category, base arrows, composites through
+            the base and any terminal arrows exhaust the possibilities.
+          unique-retractions-everywhere: An ordinary arrow can retract only inside the ordinary category,
+            which here has at most one inverse on the left. Each entrance has at most one return. Arrows
+            through the base between ordinary objects cannot retract, nor can returns or terminal exits.
+          full-singleton: Unrestricted tables and a single individual at each object.
+          terminal-object: All terminal composites from a given source coincide.
+      free:
+        text: Use full action tables with a singleton individual, individual names unique and relational
+          names top. The base has one entrance to each ordinary object, preserved under every ordinary
+          arrow. Take an involution $g$ at $s$ fixing the entrance $f$ from the base $r$. Add a free
+          return $j:s\to r$, with no cancellation. Evaluate at $r$.
+        label: free return
+        requires:
+        - upper-involution
+        sigma_scope: any Σ
+        meets:
+          full-singleton: Unrestricted tables and a single individual at each object.
+      split:
+        text: Use full action tables with a singleton individual, individual names unique and relational
+          names top. The base has one entrance to each ordinary object, preserved under every ordinary
+          arrow. Take an involution $g$ at $s$ fixing the entrance $f$ from the base $r$. Add a return
+          $j$ with $jf=1_r$ and $jg=j$. Adjoin a common terminal with one arrow to it per object. Evaluate
+          at $r$.
+        label: split return and terminal
+        requires:
+        - upper-involution
+        sigma_scope: Every set-sized signature Σ.
+        meets:
+          finitely-many-arrows-everywhere: The finite ordinary category, base arrows, composites through
+            the base and any terminal arrows exhaust the possibilities.
+          unique-retractions-everywhere: An ordinary arrow can retract only inside the ordinary category,
+            which here has at most one inverse on the left. Each entrance has at most one return. Arrows
+            through the base between ordinary objects cannot retract, nor can returns or terminal exits.
+          full-singleton: Unrestricted tables and a single individual at each object.
+          terminal-object: All terminal composites from a given source coincide.
+      components:
+        text: The base has one entrance to each ordinary object, preserved under every ordinary arrow.
+          Take an involution $g$ at $s$ fixing the entrance $f$ from the base $r$. Add a return $j$
+          with $jf=1_r$ and $jg=j$. Use distinct individual names and separate Henkin exits for every
+          eligible tuple and locally consistent signature instance. Give each relation arbitrary ordinary
+          rows and a whole value in each component. Evaluate at $r$.
+        label: split return and independent Henkin exits
+        requires:
+        - upper-involution
+        sigma_scope: Every set-sized signature Σ.
+order:
+- invisible-involution-with-terminal
+- atomic-returns-with-terminal
+- a-split-entrance-with-pair-indexed-returns
+- free-witnesses-over-continuous-entrances
+- recurrent-approximations-to-cantor-many-split-entrances
+- recurrent-fork
+arguments:
+- id: full-tables
+  by: GPT-6.3 Astra (OpenAI) in separate sessions, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: finite-fork-over-unique-return
+  text: Use one well-order per target and take unions of sets of outgoing arrows.
+  when:
+    construction:
+    - no-return
+    - free
+    - split
+  holds:
+  - modal-well-ordering-r
+  - necessary-boolean-completeness-t
+- id: involution
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: sections-and-involutions
+  text: The operator testing all automorphisms of the target is S5. At the upper object the true identity
+    singleton fails this test. Use identity operators inside the independent components.
+  when:
+    construction:
+    - no-return
+    - free
+    - split
+    - components
+  fails:
+  - necessary-truth-implies-five-necessity
+- id: settled
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: sections-and-involutions
+  text: Use the terminal if the root truth holds there. Otherwise any loss and recovery must restore
+    the root identity.
+  when:
+    construction:
+    - no-return
+    - split
+  holds:
+  - irrecoverability
+- id: vanishing
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: stopping-histories-with-involution
+  text: The root singleton vanishes at each proper move. If the terminal bit of a truth is false, any
+    loss is permanent since the involution fixes the entrance.
+  when:
+    construction:
+    - no-return
+  holds:
+  - grz
+  - vanishing-actuality
+- id: length
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: stopping-histories-with-involution
+  text: Zero length guards ND-necessity because length is additive and the target involution fixes
+    all entrances. Returning restores the interpretation of the signature.
+  when:
+    construction:
+    - free
+  holds:
+  - everything-entails-its-nd-necessity
+  - signature-b-r
+- id: section
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: sections-and-involutions
+  text: The root identity singleton has exactly one return at the entrance. Recovery there prevents
+    ND-necessity, while a new target truth is permanently lost on return and gives the two-hat test.
+  when:
+    construction:
+    - split
+    - components
+  holds:
+  - strong-actuality
+  fails:
+  - two-hat-implies-nd-necessity
+- id: component-values
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: sections-and-involutions
+  text: Independent component values of the names realize the prescribed consistent instances.
+  when:
+    construction:
+    - components
+  holds:
+  - possibility-plus-signature-r
+conditions:
+- id: upper-involution
+  text: The ordinary diagram is the two-element group on one object.
+- id: full-singleton
+  text: Full action tables on a singleton individual domain at every object.
+- id: terminal-object
+  text: There is one arrow from every object to a common terminal.
+meets:
+  full-model:
+    text: Every intension is admitted.
+    requires:
+    - full-singleton
+  full-action-model:
+    text: All relational tables on this category are present.
+    requires:
+    - full-singleton
+  identity-singletons:
+    text: Each identity singleton is a full table.
+    requires:
+    - full-singleton
+  finitely-many-individuals-everywhere:
+    text: Every object has one individual.
+    requires:
+    - full-singleton
+  dead-end-arrows-everywhere:
+    text: Every object has an arrow to the terminal.
+    requires:
+    - terminal-object
+  directed-arrows-everywhere:
+    text: Two arrows from the same source have the same terminal composite.
+    requires:
+    - terminal-object

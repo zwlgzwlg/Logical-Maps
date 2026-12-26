@@ -27,14 +27,15 @@ purpose: >-
 group: symmetric-ideally-full
 settings:
   frame: finite-pins
-  construction: >-
-    W has countably many two-element blocks; V adds one singleton. Between either pair of
-    objects the arrows are all block-respecting functions. A relational entity is a finitely
-    source-pinned tuple-extension profile equivariant under the target group of all block
-    permutations. Evaluate at the identity of V. The block maps are those of
-    [[paired-individuals-two-object]], with the target symmetry of
-    [[symmetric-integer-paired-stages]]; [[symmetric-paired-sites-at-w]] evaluates the same
-    model at W.
+  construction:
+    text: >-
+      W has countably many two-element blocks; V adds one singleton. Between either pair of
+      objects the arrows are all block-respecting functions. A relational entity is a finitely
+      source-pinned tuple-extension profile equivariant under the target group of all block
+      permutations. Evaluate at the identity of V. The block maps are those of
+      [[paired-individuals-two-object]], with the target symmetry of
+      [[symmetric-integer-paired-stages]]; [[symmetric-paired-sites-at-w]] evaluates the same
+      model at W.
   individuals: base
   sigma: top
 meets:

@@ -1,0 +1,27 @@
+id: relational-choice-and-countable-boolean-completeness-t-imply-transversal-choice
+premises:
+- relational-choice-r
+- countable-boolean-completeness-t
+conclusion: transversal-choice-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, local choice investigations
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review of the original two-join proof, 24 December 2026
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent check of the tail condition, the three sufficient
+    hypotheses, the filter argument and the example, 26 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two ways of recovering Transversal Choice from Relational Choice, 24 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, A tail filter suffices for Transversal Choice, 26 December 2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+- Astra via Kodsi, 26 Dec
+proof: >-
+  If Transversal Choice fails, construct a list of disjoint losses on which no infinite
+  sublist has a weakly persistent name for its tail filter. The two joins of alternating
+  losses give such a name by iteration of one possibility term. The same filter can
+  instead be obtained from a weakly inextensible name of the losses. See the write-up.
+references: []

@@ -1,0 +1,97 @@
+id: two-stack-ground-returns
+name: Two stacks with a return to the ground
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-26'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two stacks with a return to the ground, 26 December 2026.
+- Branden Fitelson, with Claude Opus 5.6 (Anthropic) and GPT-6.3 Astra (OpenAI), the two-stack
+  construction and the obstruction to a definable transversal, 23 December 2026.
+source_names:
+- Astra via Kodsi, 26 Dec
+- Fitelson, 23 Dec
+references:
+- paper: fitelson-rc-without-tc
+  role: background
+  locator: Theorem 1
+- paper: fitelson-mrc-without-tc
+  role: background
+  locator: Theorem 2
+group: extensions-of-the-two-stack-construction
+settings:
+  construction: atom
+meets:
+  return: At every later point a relational value includes the entire starting value as a tag.
+    Application and abstraction act on these tags by the ground operations.
+sigma_scope: Any set-sized signature. Use the single ground individual and top relations.
+purpose: >-
+  Separate choosing one member, choosing on a whole domain and choosing necessarily.
+  The same countable joins work with all four comparisons. Even with Modalized Relational
+  Choice the later individuals can have an equivalence without a transversal.
+definition: >-
+  Modify [[realizability-two-stack-bottoms]] by letting one standard instruction run any given
+  sequence of standard programs on distinct numerical tags. Enlarge the two ordinal bounds to
+  the first and second successors of the continuum. At the ground point take all current
+  extensions together with tables for subsequent observations, compared in every guarded
+  auxiliary interpretation. There the individuals are the codes of bounded sets. A relation
+  has a table on the local arguments and a tag in the auxiliary interpretation of its ground
+  sort. At the optional intermediate point it also has an indexed family of later tables.
+arguments:
+- id: countable-joins
+  choice: uses
+  holds: [countable-boolean-completeness-r]
+  writeup: two-stack-ground-returns
+  text: >-
+    Any internally countable family at the ground point is externally countable. Take the
+    union of the current extensions. On each forecast the numerical instruction combines
+    countably many proofs of inclusion into one, giving the least upper bound.
+- id: canonical-input
+  choice: uses
+  when: {construction: [atom, full]}
+  holds: [modalized-relational-choice-r]
+  fails: [necessary-transversal-choice-r]
+  writeup: two-stack-ground-returns
+  text: >-
+    Boxed comparison gives canonical raw inputs. Pair a ground choice with the selector
+    forecast on those inputs. A later transversal of the code classes would contradict
+    the bounded-chain argument.
+- id: one-atom
+  choice: uses
+  when: {construction: atom}
+  holds: [gallin-extensional-comprehension-r]
+  writeup: two-stack-ground-returns
+  text: >-
+    Test the extension on the returned tuple at the chosen atom. The same sign
+    holds on the local row and its projection, even on new inputs.
+- id: whole-tag
+  choice: uses
+  when: {construction: [full, current, indexed]}
+  holds: [functional-choice-r]
+  writeup: two-stack-ground-returns
+  text: >-
+    For any ground function, read the forecast of its value at the input tag and
+    close it under the comparison of the remaining arguments. Each ground section
+    recovers the exact prescribed output.
+- id: single-property
+  choice: uses
+  when: {construction: current}
+  holds: [necessary-intensional-choice-r]
+  fails: [necessary-relational-choice-r]
+  writeup: two-stack-ground-returns
+  text: >-
+    Listing gives a singleton for a fixed request. The solution on the returned tag
+    gives this also at the later point. There, choosing jointly for the properties
+    naming the individual code classes would give a forbidden transversal.
+- id: all-classes
+  choice: uses
+  when: {construction: indexed}
+  holds: [intensional-choice-r]
+  fails: [necessary-intensional-choice-r]
+  writeup: two-stack-ground-returns
+  text: >-
+    Ground requests have the same later row at every index. An intermediate
+    request can instead ask for a member of the indexed class at each observation.
+    A necessarily singleton answer would choose one per class.

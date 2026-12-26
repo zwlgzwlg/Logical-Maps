@@ -725,7 +725,7 @@ sets in place of $\omega_1+1$ and $\omega_2$, and codes of another form. The fil
 matches the steps of the two notes with the formal theorems and lists the differences. Section 12 is not
 verified.
 
-**Lean addendum (OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026).**
+**Lean addendum (GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026).**
 The [action-model proof](realizability-two-stack-actions.html) independently verifies
 the separation in Lean and includes section 12. It uses the ordinals of the informal
 proof. In the same model, the failure of each closed instance of Transversal Choice

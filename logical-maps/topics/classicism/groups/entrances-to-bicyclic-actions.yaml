@@ -1,0 +1,14 @@
+id: entrances-to-bicyclic-actions
+name: Entrances to bicyclic actions
+about: >-
+  Use the full bicyclic target of [[a-single-fixed-entrance-to-the-bicyclic-monoid]].
+  With branching entrances, restrict rows by local constancy or by erasing
+  all but countably many letters. Both constructions give dense strong atoms.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+order:
+- bicyclic-stages-with-branching-entrances
+- dense-strong-atoms-over-a-bicyclic-target
+arguments: []

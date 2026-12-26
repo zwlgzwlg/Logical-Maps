@@ -1,0 +1,177 @@
+id: two-stack-words
+name: Two stack bottoms with word parameters
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical checks of the interpretation of
+    C, Barcan, modal choice, the transversal failures, the splitting argument and the transfer of Infinity,
+    the two signature interpretations and the modal tests, 24 December 2026
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical check of the guarded
+    interpretation, ND necessity, the code injection, Barcan and both signature arguments, 25 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Relational Choice and Barcan without Transversal Choice, 24
+  December 2026. The accompanying write-up includes the modal and all-type strengthenings and the argument
+  for Atomlessness.
+- Branden Fitelson, with Claude Opus 5.6 (Anthropic) and GPT-6.3 Astra (OpenAI), Relational Choice without
+  Transversal Choice in C, 23 December 2026. See sections 1–11 of the map's write-up of Realizability
+  with two stack bottoms.
+- Branden Fitelson, with Claude Opus 5.6 (Anthropic) and GPT-6.3 Astra (OpenAI), Modalized Relational
+  Choice without Transversal Choice in C, 23 December 2026.
+- Christopher Sun, Transversal and Relational Choice imply Transversal Choice, 26 September 2026.
+- Claude Opus 5.6 (Anthropic), prompted by Branden Fitelson, the argument for Infinity in section 12
+  of Realizability with two stack bottoms, 23 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two stacks with a code for a truth, 25 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Conditional instructions and the two rigidity principles,
+  26 December 2026. The earlier checks concern the unrestricted word construction.
+source_names:
+- Astra via Kodsi, 24 Dec
+- Fitelson on RC, 23 Dec
+- Fitelson on modalized RC, 23 Dec
+- Sun 26 Sep
+- Claude via Fitelson, 23 Dec
+- Astra via Kodsi, 25 Dec
+- Astra via Kodsi, 26 Dec
+references:
+- paper: fitelson-rc-without-tc
+  role: background
+  locator: Theorem 1
+  note: Supplies the auxiliary realizability construction and the obstruction to a definable transversal.
+    The word parameters and the Barcan argument are added here.
+- paper: fitelson-mrc-without-tc
+  role: background
+  locator: Theorem 2
+  note: The modal choice and transversal results for the original two-stack construction.
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §3.1, Definition 3.1
+group: extensions-of-the-two-stack-construction
+settings:
+  construction: fixed
+purpose: >-
+  Necessary Weakly Rigid Weak Rigidity, hence necessary Barcan, can hold with necessary
+  Modalized Relational Choice and necessary failure of both transversal principles at every
+  type. The two settings keep the same pure conclusions while changing the signature witnesses.
+sigma_scope: any Σ
+definition: >-
+  Use Fitelson's [[realizability-two-stack-bottoms|two-stack construction]] with program codes,
+  the decoder and a fixed orientation of the Boolean atoms. A profile responds to a word
+  of instructions. Each letter has an ordinal level, a numerical index, a bounded-set code
+  and a condition tested when the letter is used. Compare profiles by a path invariant
+  preserved by the guarded auxiliary box and by each enabled letter. Above a profile's bound,
+  one such letter preserves the entire continuation up to comparison. The unrestricted
+  word proof gives the simpler construction up to Barcan. The conditional version gives
+  all the conclusions together for each interpretation of the signature.
+arguments:
+- id: conditional-instructions
+  choice: uses
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  holds: [necessary-weakly-rigid-weak-rigidity-r]
+  writeup: two-stack-paths
+  text: >-
+    A tester switches at a letter certifying that it necessarily accepts each present
+    member. This propagates weak inextensibility of a persistent relation. A single
+    rigid relation can also switch to any listed nonempty rigid relation. To carry
+    coverage past a step, use a second letter to load an arbitrary tuple before or at
+    the switch. This gives Rigid Rigidity together with necessary Tame Rigidity, hence
+    the stated principle and [[rigid-rigidity-implies-necessary-barcan|necessary Barcan]].
+- id: truth-codes
+  choice: uses
+  holds: [necessary-truths-are-nd-necessary]
+  writeup: two-stack-paths
+  text: >-
+    A code for a realizer supplies a true witness whose continued possibility
+    suffices for the decoder. Keep the witness only while all letters exceed the
+    bound of the original truth, so the shifted truth agrees with the original.
+  revisions:
+  - date: '2026-12-26'
+    by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+    note: Use the failure of the level test as a persistent flag along paths.
+- id: choice
+  choice: uses
+  holds:
+  - necessary-modalized-relational-choice-r
+  writeup: two-stack-paths
+  text: Use the canonical representative of each property and the auxiliary listing lemma to select
+    a member whenever one exists. A single name for this graph is fixed by every word shift. Its membership
+    law holds in every auxiliary model, hence necessarily. Apply this selector to each row of a necessarily
+    serial relation and intersect with that relation. This proves Modalized Relational Choice in every
+    model and hence necessarily.
+- id: transversal
+  choice: uses
+  fails:
+  - transversal-choice-r
+  writeup: two-stack-paths
+  text: At each type embed the auxiliary codes, using singleton predicates
+    at $e$. At relational types read the code on the first letter of ordinal zero. A transversal
+    for equality of the coded bounded sets on this image would contradict section 10. By [[transversal-and-relational-choice-imply-transversal-choice]],
+    Transversal fails at each type as well. Both failures hold in every auxiliary model, so the negation
+    of each instance is necessary.
+- id: splitting
+  choice: uses
+  holds:
+  - necessary-atomlessness
+  writeup: two-stack-paths
+  text: Choose a freely enabled letter above the bound of the proposition. Appending it flips
+    the parity of its occurrences and preserves the proposition. Hence each nonzero proposition
+    splits, in every guarded model.
+  revisions:
+  - date: '2026-12-26'
+    by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+    note: Use parity on the conditional paths. The unrestricted construction uses occurrence
+      after deleting all letters at or above the bound.
+- id: infinity
+  choice: uses
+  holds:
+  - necessary-axiom-of-infinity-e
+  writeup: two-stack-paths
+  text: Transfer a nonsurjective injection on the auxiliary codes to their image in each domain,
+    fixing its complement. The graph has a name. By section 12 of the two-stack construction no finite
+    cardinality holds of the full domain. This works in every model and hence necessarily.
+- id: fixed-interpretation
+  choice: uses
+  when:
+    construction: fixed
+  holds:
+  - signature-b-r
+  writeup: two-stack-paths
+  text: For each finite list maximize the number of decided sentences. A failure of B
+    would give a further decision preserving the others. Use compactness.
+- id: first-and-last
+  choice: uses
+  fails:
+  - mckinsey
+  writeup: two-stack-paths
+  text: The last marked bit can always be reset. In the same pure interpretation, the
+    first marked bit can be settled either way, refuting .2 in both settings.
+- id: first-bit
+  choice: uses
+  when: {construction: fixed}
+  fails: [modal-dot-two]
+  writeup: two-stack-paths
+  text: Two possible first bits give incompatible settlements. In the witnessing
+    setting the failure follows already from the recorded principles.
+- id: simultaneous
+  choice: uses
+  holds:
+  - pure-b-r
+  - possibly-witnessed-possibility-r
+  writeup: two-stack-paths
+  text: For each pure existential request use one potential counterexample to its denial per standard
+    program. Give each symbol a level above the bounds of the candidate lists for all requests.
+    An impossibility at the designated constants would rule out the full list inside one auxiliary box.
+    This would rule out the possibility of any witnesses. All pure conclusions of the word construction
+    carry over, including necessary failure of both transversal principles at every type.
+  revisions:
+  - date: '2026-12-26'
+    by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+    note: With conditional instructions give each symbol its own level so that
+      candidate validity can be tested separately for each type.
+  when:
+    construction: witnesses
+meets:
+  fixed: Each instruction has an ordinal level and each profile a bound. The comparison and
+    the pure conclusions are independent of which signature assignment is made.

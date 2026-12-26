@@ -1,0 +1,69 @@
+id: recurrent-labelled-partitions
+name: 'Recurrent arithmetic with labelled partitions'
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-26'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Recurrent arithmetic with labelled partitions, 26 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, local Peano comparison and real traces
+  in recurrent arithmetic without real number structures, 25 December 2026.
+source_names:
+- Astra via Kodsi, 26 Dec
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: >-
+  Finite supports exclude real structures at sites with permutations. Using permutations at
+  negative alone keeps full analysis at positive while the arithmetic disagreement remains.
+group: recurrent-arithmetic-and-returns
+settings:
+  theory:
+    text: Use the arithmetic diagram with finite partitions of the Boolean algebra.
+  visits:
+    text: Permutations act on negative readings, with the return governed by the register when present.
+  site:
+    text: Evaluate at positive.
+  construction: both-labelled
+meets:
+  labelled-permutations: Use the numerical excursion with independent generics at the indicated sites.
+sigma_scope: >-
+  Any set-sized signature Σ. The analytic schemas apply at every simple type,
+  and the two individual arithmetics disagree at counting type e.
+arguments:
+- id: arithmetic
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  choice: uses
+  holds: [signature-b-r]
+  fails: [necessity-of-arithmetic]
+  writeup: recurrent-labelled-partitions
+  text: >-
+    The two local copies of the numbers satisfy induction. Their Peano comparisons give the
+    opposite arithmetic verdicts. With the fixed names each site remains accessible from the
+    other.
+- id: support-at-both
+  when: {construction: both-labelled}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  choice: uses
+  holds: [distinctness-necessary-r, second-order-analytic-necessitism]
+  writeup: recurrent-labelled-partitions
+  text: >-
+    The return reflects identity. Every represented real would have support within the pins for
+    the structure, whereas a fresh class gives a missing numerical subset at either site.
+- id: fixed-entrance
+  when: {construction: negative-labelled}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  choice: uses
+  holds: [gallin-extensional-comprehension-r, necessity-of-second-order-analysis]
+  writeup: recurrent-labelled-partitions
+  text: >-
+    The return reads the positive extension on projected arguments. A bit in the future table
+    implements this as an invariant test. Real structures occur only at positive, where they agree
+    on every second-order sentence.

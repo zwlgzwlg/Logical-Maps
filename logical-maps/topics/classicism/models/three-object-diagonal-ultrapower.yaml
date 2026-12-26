@@ -29,6 +29,18 @@ purpose: >-
   essential: weak inextensibility of the numbers at the evaluation point does not supply it at the
   next object.
 arguments:
+- id: last-true-stage
+  when: {shape: chain, ground: full}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: free
+  holds: [necessary-grz]
+  writeup: a-compressed-terminal-ultrapower
+  text: >-
+    Use the plain three-stage case in the write-up. From any stage where a
+    proposition is true, take the last stage at which it is true. There it
+    is true and any subsequent failure is permanent. This proves Grz on
+    every remaining chain.
 - id: boolean-completeness
   holds: [boolean-completeness-r, necessary-boolean-completeness-t]
   writeup: three-object-diagonal-ultrapower

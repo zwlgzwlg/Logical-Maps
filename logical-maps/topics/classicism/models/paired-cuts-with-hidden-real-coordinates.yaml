@@ -1,0 +1,45 @@
+id: paired-cuts-with-hidden-real-coordinates
+name: Paired cuts with hidden real coordinates
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  checked_by:
+  - Original construction with a compulsory line only. GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical check of the paired terminal
+    settings, including support, the finite and arithmetic tests and the two-hat calculation, 26 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Paired cuts with hidden real coordinates, 25 December
+  2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two hats and finite inextensibility, 25 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Hidden real coordinates and combined terminal settings, 26 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+- Astra via Kodsi, 25 Dec
+- Astra via Kodsi, 26 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: >-
+  A finite terminal settles each proposition but the paired cuts still separate
+  5-necessity from two-hat necessity. Locally constant observations allow every
+  nonzero proposition to split.
+group: symmetric-cohen-diagrams
+settings: {construction: clopens}
+meets:
+  hidden-coordinates: Countably many labels are pinned, and permutations of the hidden coordinates fix every object.
+  paired-clopens: Both projections are locally constant on a common finite partition.
+sigma_scope: All simple types and relational arities, including propositions; both analytic schemas
+  at every sigma, with every finite represented-power bound.
+arguments:
+- id: splits
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  choice: uses
+  holds: [atomlessness]
+  writeup: paired-cuts-with-hidden-real-coordinates
+  text: >-
+    Split a nonzero terminal value on two subcylinders, or a nonzero ordinary
+    table with a fresh label outside the support of its witnessing rows.

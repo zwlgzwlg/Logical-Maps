@@ -1,0 +1,67 @@
+id: finite-matchings-with-returns
+name: Cancellable entrances and support
+about: >-
+  A return cancels each of countably many entrances. Compare paths on
+  trees retaining all returns and cofinitely many entrances at each node.
+  Omitting a different tuple at infinitely many entrances defeats weak
+  inextensibility if the return can distinguish these tuples. On paired
+  sites a counter can remember the whole reduced word. With finite
+  matchings a new pair bounds the pins of all members at once. With
+  reversible markers a countable pin covers all the proposed omissions.
+definition: >-
+  At a site $D$ use entrances $H_i$ and a mandatory return $R$, with
+  $H_i R=1$ in travel order. Use tables of extensions on paths before
+  cancellation, respecting this equation and the specified symmetries.
+  Compare whole rows on a prefix-closed tree containing the root, every
+  mandatory continuation and cofinitely many entrance children at each
+  retained node. Shift by prefixing a path. An individual entrance need
+  not act on classes, but the return does. {{site}}
+parameters:
+  site:
+    text: Sites, pin and symmetry rules, and evaluation point.
+    generate: true
+    values:
+      restricted:
+        requires: [matching]
+        label: only the matching sites
+        meets:
+          common-pin: The mate test bounds all members by one finite pin at every site.
+        text: Use only matching sites and restricted moves. Evaluate at $D,B_0$.
+      free:
+        requires: [matching]
+        label: unrestricted infinite site
+        text: >-
+          Add the free maps, ordinary level $O$ and unrestricted sites
+          $A,C$ as in the write-up. Evaluate at $O,A$ with infinitely
+          many unpaired individuals.
+      singleton:
+        requires: [matching]
+        label: unrestricted singleton
+        text: >-
+          Add free maps, level $O$ and sites $A,C$.
+          Evaluate at $O,C$ with one individual.
+conditions:
+- id: matching
+  text: The base sites have finitely many pairs of mates and infinitely many unpaired points.
+- id: common-pin
+  text: >-
+    At every site infinitely many distinct members of any infinite weakly rigid
+    extension can be chosen with one pin for the omission test on reduced words.
+order:
+- equivariant-pairs-with-cancellable-entrances
+- finite-matchings
+- reversible-markers
+arguments:
+- id: cancellable-omissions
+  requires: [common-pin]
+  choice: uses
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  holds: [necessary-finite-weak-rigidity-r]
+  writeup: finite-matchings
+  text: >-
+    Use weak persistence to choose separate entrances where the indicated
+    members still occur. Omit each on the corresponding reduced word and
+    its admissible translates. By cancellation, any fixed tuple can hit at
+    most one of these omissions. Pruning that index witnesses necessary
+    acceptance, yet every comparison tree keeps a direct omission.

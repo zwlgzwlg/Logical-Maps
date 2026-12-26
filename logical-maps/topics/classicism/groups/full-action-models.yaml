@@ -61,9 +61,18 @@ about: >-
   proposition true at the evaluation arrow alone) when the construction leaves it free, and
   otherwise as the construction says. A few members are also read in choiceless metatheories.
 
+
+  Compare the [[full-folded-involution|folded involution]] with the
+  [[a-single-fixed-entrance-to-the-bicyclic-monoid|bicyclic target]] and the
+  [[finite-rectangular-band|band with a folded entrance]]. With one entrance and
+  no returns the root sees no difference between loops fixing that entrance.
+  In the [[finite-fork-over-unique-return|fork]] and the
+  [[parallel-arrows-over-a-zero-object|parallel-arrow example]], one return
+  per target recovers each root parameter. Two left inverses of an ordinary
+  arrow can still split the target's identity singleton.
+
 definition: >-
-  {{construction}} The model is the full [[action-model|action model]] on this category: every
-  intension of every relational type is present at every object.
+  {{construction}} {{entrance}}
 
 
   {{individuals}}
@@ -77,6 +86,89 @@ definition: >-
 parameters:
   construction:
     text: The rooted category and the evaluation point, as the member's source gives them.
+    generate: true
+    values:
+      fork:
+        text: The base has one entrance to each ordinary object, preserved under every ordinary arrow. Take
+          the ordinary fork $i:W\to V$, $j_0,j_1:V\to W$, subject just to $j_0i=j_1i=1_W$. From each ordinary
+          object add one return to the base, cancelling its entrance. Evaluate at the base.
+        label: finite fork
+        requires:
+        - fork-or-loops
+        sigma_scope: any Σ
+        meets:
+          finitely-many-arrows-everywhere: The finite ordinary category, base arrows, composites through
+            the base and any terminal arrows exhaust the possibilities.
+          coherent-retractions: The only arrow back to the base is a left inverse and is preserved by precomposition.
+          retractions: The unique arrow back to the base cancels each entrance.
+          full-singleton: Unrestricted tables and a single individual at each object.
+      infinite:
+        text: The base has one entrance to each ordinary object, preserved under every ordinary arrow. Take
+          the ordinary fork $i:W\to V$, $j_0,j_1:V\to W$, subject just to $j_0i=j_1i=1_W$. Include countably
+          many further isolated ordinary objects. From each ordinary object add one return to the base, cancelling
+          its entrance. Evaluate at the base.
+        label: countably many additional objects
+        requires:
+        - fork-or-loops
+        sigma_scope: any Σ
+        meets:
+          coherent-retractions: The only arrow back to the base is a left inverse and is preserved by precomposition.
+          retractions: The unique arrow back to the base cancels each entrance.
+          full-singleton: Unrestricted tables and a single individual at each object.
+      loops:
+        text: The base has one entrance to each ordinary object, preserved under every ordinary arrow. At
+          a single ordinary object take the free monoid on two generators. From each ordinary object add
+          one return to the base, cancelling its entrance. Evaluate at the base.
+        label: two independent loops
+        requires:
+        - fork-or-loops
+        sigma_scope: Every fixed signature Σ, with singleton individual domain, individual names denoting
+          its member and relational names denoting top. Evaluate at r; choice and plenitude range over all
+          admitted input and relational output types.
+        meets:
+          unique-retractions-everywhere: An ordinary arrow can retract only inside the ordinary category,
+            which here has at most one inverse on the left. Each entrance has at most one return. Arrows
+            through the base between ordinary objects cannot retract, nor can returns or terminal exits.
+          coherent-retractions: The only arrow back to the base is a left inverse and is preserved by precomposition.
+          retractions: The unique arrow back to the base cancels each entrance.
+          full-singleton: Unrestricted tables and a single individual at each object.
+      terminal:
+        text: The base has one entrance to each ordinary object, preserved under every ordinary arrow. Take
+          the ordinary fork $i:W\to V$, $j_0,j_1:V\to W$, subject just to $j_0i=j_1i=1_W$. Add a return from
+          $W$ cancelling its entrance. The returns via $j_0,j_1$ remain distinct. Adjoin a common terminal
+          with one arrow to it per object. Evaluate at $W$.
+        label: two retractions below a terminal
+        requires:
+        - fork-or-loops
+        sigma_scope: any Σ
+        meets:
+          finitely-many-arrows-everywhere: The finite ordinary category, base arrows, composites through
+            the base and any terminal arrows exhaust the possibilities.
+          separated-retractions: $i$ has two left inverses separated by the singleton of $j_0$.
+          comparable-arrows: From $W$ the identity and $i$ factor through each other. The return to the base
+            and its two prolongations factor through one another and through $i$. The terminal arrow factors
+            through all.
+          full-singleton: Unrestricted tables and a single individual at each object.
+          terminal-object: All terminal composites from a given source coincide.
+  entrance:
+    text: Whether to evaluate on the given category or to adjoin a new root.
+    generate: true
+    default: given
+    values:
+      given:
+        label: as specified
+        text: >-
+          The model is the full [[action-model|action model]] on this category: every
+          intension of every relational type is present at every object.
+      root:
+        label: folded entrance
+        requires: [adjoin-root]
+        text: >-
+          Adjoin a new root with only the identity loop, no returns and one
+          arrow to each old object. Use the full [[action-model|action model]]
+          on the enlarged category, evaluated at the new root.
+        meets:
+          finite-cone: Each band element fixes the entrance. The band itself refutes Irrecoverability.
   individuals:
     text: What the individuals are at each object, and how the arrows act on them. A member whose
       construction does not specify them is recorded with one individual, and its variant with
@@ -111,7 +203,7 @@ parameters:
           infinitely-many-individuals-everywhere: $D$ is infinite and the individuals at every object.
           homogeneous-individuals: >-
             A permutation of $D$ commutes with every arrow's action, the identity,
-            so it is an automorphism at type $e$ and extends, by conjugation, to the full domains
+            so in the pure reduct it acts at type $e$ and extends, by conjugation, to the full domains
             of the other types, carrying each individual to its image.
   sigma:
     text: The interpretation of Σ. A member whose construction leaves Σ free is recorded with Σ top
@@ -124,6 +216,11 @@ parameters:
       # constants. The value "Σ one constant for ⊤" went, its verdicts never differing from these;
       # the individual constants that `top` and `true-atom` had left verdicts unknown where the
       # individuals are not homogeneous, and settled none differently.
+      fixed:
+        label: fixed names
+        requires: [finite-return-names]
+        sigma_scope: any Σ
+        text: Give every individual name the sole individual and every relational name top.
       top:
         sigma_scope: "any Σ all of whose constants are relational"
         text: >-
@@ -150,6 +247,15 @@ parameters:
         requires: [sigma-apart, actuality-contingent]
         meets:
           sigma-true-atom: This is the interpretation.
+      one-moving:
+        sigma_scope: "any Σ"
+        text: >-
+          Choose one relational constant, full at the identity and empty at the other arrow.
+          Interpret all other relational constants by top. If there are individual constants,
+          interpret them all by one fixed individual.
+        label: one varying relation name
+        brief: just one constant varies, interpreted by the true atom at every argument
+        requires: [two-arrow-monoid]
       opposite-singletons:
         sigma_scope: "Σ consisting of two propositional constants"
         text: >-
@@ -245,6 +351,8 @@ parameters:
 # cross-references added.
 # Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the models with new individuals
 # follow, the chain-based ones after full-two-object-chain's relatives, the retraction-based ones last.
+# Compare the two evaluation points of the retraction, then loops before and after an exit.
+# The finite mergers precede the word examples. Changes of individual domain come last.
 order:
 - full-idempotent-monoid
 - full-involution-group
@@ -252,18 +360,51 @@ order:
 - full-surjection-monoid
 - full-two-object-chain
 - full-two-object-retract
+- full-two-object-retract-at-w1
 - full-infinite-s5
+- full-folded-involution
+- a-single-fixed-entrance-to-the-bicyclic-monoid
+- finite-rectangular-band
+- finite-collapsed-entrance
+- full-involution-with-exit
 - full-two-object-chain-free-loop
+- full-free-loop-with-exit
 - full-two-object-double-retraction
+- parallel-arrows-over-a-zero-object
+- finite-fork-over-unique-return
+- transformations-with-many-returns
+- constant-exit-with-two-inverses
+- full-diamond
 - full-three-object-fork
+- infinite-collapsed-fork
+- two-generators-square-zero
 - full-monoid-ac-equals-bc
+- directed-merger
+- suffix-merger
+- free-generators-with-a-finite-return-site
 - full-two-object-chain-new-individual
+- singleton-entrance-to-infinite-individuals
 - full-omega-chain-new-individuals
 - countable-terminal-fan-new-individual
 - countably-many-sections
 - full-retraction-independent-constants
 
 meets:
+  fixed-without-return:
+    requires: [finite-cone]
+    text: Each old object has a nonidentity loop fixing the only entrance. There is no way back.
+  finitely-many-individuals-everywhere:
+    text: Every object has one individual.
+    requires:
+    - full-singleton
+  dead-end-arrows-everywhere:
+    text: Every object has an arrow to the terminal.
+    requires:
+    - terminal-object
+  directed-arrows-everywhere:
+    text: Two arrows from the same source have the same terminal composite.
+    requires:
+    - terminal-object
   rigid-haecceity-disjunctions: >-
     Every intension is present, so for any set $E$ the intension $k\mapsto k\cdot E$ is in the
     domain, and a relation is weakly inextensible at a world iff it lies below that intension over
@@ -291,6 +432,25 @@ meets:
     $1\in k\cdot a$ would need $1\circ k=1$.
 
 conditions:
+- id: fixed-without-return
+  text: >-
+    Each nonidentity arrow g out of the evaluation object has no left
+    inverse and is fixed by postcomposition with a nonidentity loop.
+- id: adjoin-root
+  text: The pointed category also admits the variant with a separate external root.
+- id: finite-cone
+  text: Full finite tables on a singleton at a new root, with no return and just one entrance to each
+    old object, each of which has a nonidentity loop and at least one of which refutes Irrecoverability.
+- id: fork-or-loops
+  text: The ordinary diagram is a fork with two retractions or a free pair of loops.
+- id: full-singleton
+  text: Full action tables on a singleton individual domain at every object.
+- id: terminal-object
+  text: There is one arrow from every object to a common terminal.
+- id: finite-return-names
+  text: The two objects communicate, and the signature can be held fixed on all arrows.
+- id: two-arrow-monoid
+  text: There is one object and exactly two arrows, both acting identically on individuals.
 - id: two-element-arrow-group
   text: The category has one object and its arrows form a group of order two.
 - id: sigma-apart
@@ -329,3 +489,148 @@ arguments:
     subset of each infinite carrier. This subset is power-closed with full current
     extensions and exceeds the benchmark. Thus every revised-small algebra is finite.
     Infinitely many singleton-arrow atoms supply all finite Boolean intervals.
+- id: one-moving-name
+  holds:
+  - modal-freedom-signature-r
+  - necessary-modal-dot-three
+  fails:
+  - no-contingency-signature-r
+  text: Of two disjoint tuples of names, one is fixed by both arrows. A pure formula with those parameters
+    has the same truth value at both arrows, so the other possibility suffices for joint possibility.
+    The sentence that the designated relation has an instance is contingent (use the name itself at type
+    $t$). The two arrows are comparable by continuation at the sole object, giving necessary .3.
+  when:
+    sigma: one-moving
+  choice: free
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+- id: one-moving-name-in-a-group
+  requires:
+  - two-element-arrow-group
+  holds:
+  - signature-b-r
+  text: The inverse returns every denotation to itself, including that of the varying constant.
+  when:
+    sigma: one-moving
+  choice: free
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+- id: one-moving-name-at-an-idempotent
+  requires:
+  - unretracted-arrow
+  fails:
+  - signature-b-r
+  text: The second arrow must be idempotent. At that arrow the designated relation is permanently empty,
+    although it has an instance at the identity.
+  when:
+    sigma: one-moving
+  choice: free
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+- id: fixed-exits
+  requires: [fixed-without-return]
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  choice: free
+  writeup: finite-actions-with-retractions
+  holds: [vanishing-actuality, self-atoms-are-strong-atoms-r]
+  text: >-
+    If an exit g carries an occurrence, then after g the same tuple occurs
+    both at the identity and at a nonidentity loop fixing g. Full tables
+    separate the two tags. Thus a self-atom is confined to one tuple at the
+    identity. It vanishes under every exit, as does the identity proposition,
+    since no exit has a left inverse.
+- id: collapsed-finite-root
+  requires:
+  - finite-cone
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  choice: uses
+  writeup: finite-actions-with-retractions
+  holds:
+  - finitude-r
+  fails:
+  - necessary-irrecoverability
+  text: All type domains are finite by induction. Irrecoverability still fails at the old object.
+- id: full-tables
+  by: GPT-6.3 Astra (OpenAI) in separate sessions, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: finite-fork-over-unique-return
+  text: Use one well-order per target and take unions of sets of outgoing arrows.
+  when:
+    construction:
+    - fork
+    - infinite
+    - loops
+    - terminal
+  holds:
+  - modal-well-ordering-r
+  - necessary-boolean-completeness-t
+- id: lift-operations
+  by: GPT-6.3 Astra (OpenAI) in separate sessions, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: finite-fork-over-unique-return
+  text: Index the desired output row by the return of its input. Composition with the entrance recovers
+    every input and hence the entire chosen output.
+  when:
+    construction:
+    - fork
+    - infinite
+    - loops
+  holds:
+  - functional-choice-r
+- id: parallel-arrows
+  by: GPT-6.3 Astra (OpenAI) in separate sessions, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: finite-fork-over-unique-return
+  text: The two ordinary returns of the fork, or the two free generators, form a non-atomic self-atom.
+    No nonidentity postcomposition of one can be either of them.
+  when:
+    construction:
+    - fork
+    - infinite
+    - loops
+  fails:
+  - necessary-self-atoms-are-atoms-r
+- id: fork-at-the-base
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: finite-fork-over-unique-return
+  text: At the base each self-atom is confined to the identity by the nonidentity post-stabilizers
+    of the entrances. It remains a singleton on the unique return. Higher up two retractions split
+    the identity singleton.
+  when:
+    construction:
+    - fork
+    - infinite
+  holds:
+  - self-atoms-are-strong-atoms-r
+  fails:
+  - necessary-strong-actuality
+- id: infinite
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: folded-finite-actions
+  text: Arrows to the isolated objects give infinitely many propositions everywhere.
+  when:
+    construction:
+    - infinite
+  holds:
+  - necessary-axiom-of-infinity-t
+- id: loss-at-the-middle
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: finite-actions-with-retractions
+  text: The truth consisting of the identity and the composite through the base is lost and regained
+    without recovering the identity singleton.
+  when:
+    construction:
+    - terminal
+  fails:
+  - irrecoverability

@@ -24,6 +24,11 @@ settings:
     the identity and the swap of $0$ and $1$. Old relations at $u$ have an arbitrary actual extension and
     an invariant extension at the terminal. There is one target, the terminal, with $k=h$, and the designated
     individual is $*$.
+  observations: copies
+  names: uniform
+meets:
+  free-cover: Use independent copies of the indicated old projection at each target.
+  fixed-names: Use the old fixed individual and top relations.
 purpose: >-
   Built for Strong Atomicity at every type at the designated root with scalar atoms strong
   everywhere, while an accessible atom of individual properties fails to be a self-atom.

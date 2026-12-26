@@ -19,13 +19,14 @@ references:
   note: The category of the two-object retraction, and full action models.
 group: full-action-models
 settings:
-  construction: >-
-    The category of [[full-two-object-retract]]: objects $W_0$ and $W_1$, arrows $h:W_0\to W_1$ and
-    $j:W_1\to W_0$ with $j\circ h=1_{W_0}$, and the idempotent $k:=h\circ j$ of $W_1$, with $k\circ h=h$
-    and $j\circ k=j$. Evaluated at the identity of $W_1$. The worlds there are $1$, $j$ and $k$: $j$ and
-    $k$ see each other ($h\circ j=k$, $j\circ k=j$), and $1$ sees both but is not seen again. At the world
-    $k$, whose target is $W_1$ again, the propositions separate $1$ from $k$; seen from $k$, only $k$ and
-    $j$ come after it.
+  construction:
+    text: >-
+      The category of [[full-two-object-retract]]: objects $W_0$ and $W_1$, arrows $h:W_0\to W_1$ and
+      $j:W_1\to W_0$ with $j\circ h=1_{W_0}$, and the idempotent $k:=h\circ j$ of $W_1$, with $k\circ h=h$
+      and $j\circ k=j$. Evaluated at the identity of $W_1$. The worlds there are $1$, $j$ and $k$: $j$ and
+      $k$ see each other ($h\circ j=k$, $j\circ k=j$), and $1$ sees both but is not seen again. At the world
+      $k$, whose target is $W_1$ again, the propositions separate $1$ from $k$; seen from $k$, only $k$ and
+      $j$ come after it.
   individuals: singleton
   sigma: top
 purpose: >-

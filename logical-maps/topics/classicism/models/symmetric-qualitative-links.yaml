@@ -31,16 +31,17 @@ group: symmetric-ideally-full
 # migration (3 October): recorded at the group's defaults, Σ top and the base as the individuals; Σ true atom, until then the record's, is now a variant.
 settings:
   frame: finite-pins
-  construction: >-
-    A symmetric ideally-full intensional action model over one object whose individuals carry
-    qualitative structure. The domain is the disjoint union of points, of two companions for each
-    point, and of infinitely many links for each ordered pair of distinct points. A ternary relation
-    holds of two points and a third individual when that individual is a link over the two if they
-    differ, and a companion of them if they coincide, so the relation's fibres are infinite over
-    distinct points and of size two over a repeated point. The arrows are required to preserve that
-    relation. The symmetry group is the relation-preserving permutations that fix a distinguished
-    pair of points setwise, and the remaining arrows are the surjective relation-preserving maps
-    that collapse that pair. The evaluation point is the identity arrow.
+  construction:
+    text: >-
+      A symmetric ideally-full intensional action model over one object whose individuals carry
+      qualitative structure. The domain is the disjoint union of points, of two companions for each
+      point, and of infinitely many links for each ordered pair of distinct points. A ternary relation
+      holds of two points and a third individual when that individual is a link over the two if they
+      differ, and a companion of them if they coincide, so the relation's fibres are infinite over
+      distinct points and of size two over a repeated point. The arrows are required to preserve that
+      relation. The symmetry group is the relation-preserving permutations that fix a distinguished
+      pair of points setwise, and the remaining arrows are the surjective relation-preserving maps
+      that collapse that pair. The evaluation point is the identity arrow.
   individuals: base
   sigma: top
 meets:

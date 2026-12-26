@@ -1,0 +1,155 @@
+id: priority-profiles-with-auxiliary-components
+name: Priority stacks with matching returns
+about: >-
+  A matching return restores the entire earlier state. To challenge a fixed tuple,
+  a tester can therefore omit different members at different entrances of the
+  same index. Markers can record supports. In the settling variants, enough
+  returns followed by an empty marker cut make the state permanent.
+
+  In [[marked-paired-priority]] and [[shifted-pair-stack]] store the current
+  pin enlarged by the first $n$ points when entering column $n$. Keep the
+  ordinary composite on those points until the matching return. Pop only
+  when it fixes them and restores the site, also requiring shift zero in the
+  translated case. Cofinitely many columns cover any given finite tuple pin.
+  On these columns each pop restores the tuple by agreement on that pin and
+  the return law. This is the step that lets the omission test work through
+  intervening ordinary moves.
+definition: >-
+  Use finite histories of entrances $H_{i,n}$, returns $R_i$ and any specified
+  auxiliary moves. At each state sufficiently high indices act trivially.
+  Immediately after an entrance of index $i$ all higher indices act trivially
+  and $R_i$ restores the previous state. Compare on a tree retaining all
+  compulsory moves and cofinitely many columns at each index. {{stack}} {{presentation}} {{entrance}}
+parameters:
+  entrance:
+    text: The choice of entrance.
+    generate: true
+    values:
+      lower:
+        label: lower
+        text: Read the table at the initial state.
+      glued:
+        label: glued
+        text: Replace the individuals by a singleton and add a compulsory letter per sentence for gluing.
+        requires:
+        - shifted-stack
+      ordinal:
+        label: ordinal
+        text: Evaluate instead above this stack at cofinite ordinal priorities with a locally constant
+          Cantor family of constant-table lower values. Use the independent expansion preserving the
+          pure theory.
+        requires:
+        - shifted-stack
+    default: lower
+  stack:
+    text: The ordinary maps, markers and auxiliary observations.
+    values:
+      broad:
+        text: >-
+          Keep individuals fixed. Evaluate at the empty word. Extra letters
+          are compulsory and unindexed. Any extra coordinates are independent
+          whole values in ordinary priority models, possibly internal to a model
+          of Zermelo set theory with Choice. Require equality there and keep
+          them fixed throughout the words.
+      marked:
+        text: >-
+          Intersect marker sets along a history. Each state has a finite
+          marker core. Require agreement also after all marker cuts.
+      tables:
+        label: bit tables
+        text: Use the one-site marker and priority construction with empty ordinary pins. From each state
+          require settlement after some $R_0^m S_\varnothing$. Individuals have their own bit tables.
+          Evaluate at the empty path.
+      pairs:
+        label: paired and unpaired points
+        text: Require settlement after sufficiently many returns of index zero followed by the empty cut. Add ordinary maps on an infinite set of pairs and unpaired points, fixing a distinguished
+          unpaired point and reflecting the mate relation. Reset letters may use arbitrary maps fixing
+          the distinguished point. Evaluate at the single site.
+  presentation:
+    text: The restrictions on profiles and interpretation of names.
+    generate: true
+    values:
+      glued:
+        requires: [settling]
+        label: glued
+        text: Retain marker symmetries and glue the names at resets.
+      full:
+        requires: [settling]
+        label: full
+        text: Take the trivial marker group and glue the names at resets.
+      uniform:
+        requires: [settling]
+        label: uniform
+        text: Retain the marker symmetries and use fixed names, with top at every relation type.
+conditions:
+- id: shifted-stack
+  text: The ordinary paired moves include a translation of the integer positions.
+- id: settling
+  text: Every residual can be made permanent by returns of index zero followed by the empty cut.
+order:
+- priority-profiles
+- priority-profiles-glued-constants
+- priority-profiles-disagreeing-mathematics
+- marked-priority-profiles
+- marked-paired-priority
+- shifted-pair-stack
+- return-settled-priority
+- return-settled-unpaired
+arguments:
+- id: stack-omissions
+  when: {stack: broad}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, extending the earlier priority profiles
+  date: '2026-12-25'
+  choice: uses
+  holds: [necessary-finite-weak-inextensibility-r, necessary-axiom-of-infinity-t]
+  fails: [finitude-r, actuality]
+  writeup: priority-profiles
+  text: >-
+    At a fresh priority omit one member of the infinite extension on each
+    entrance. Equality after its mandatory return makes it possible to miss
+    each fixed tuple only finitely often. Give the tester full coordinates
+    and make an extra letter end all omissions. The proof applies also inside
+    each component. Stack tests distinguish infinitely many propositions,
+    and a high entrance defeats any proposed actual world.
+- id: stack-splitting
+  when: {stack: broad}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: free
+  holds: [necessary-atomlessness, atomlessness]
+  fails: [countable-boolean-completeness-t]
+  writeup: priority-profiles
+  text: >-
+    Two returns above the cutoff preserve a profile and settle a new bit in
+    opposite ways. A nonzero extra coordinate splits internally. For a countable
+    family with no join, partition one entrance row into infinite blocks.
+    Any upper bound can lose one column per block while preserving every separate
+    comparison, leaving all auxiliary coordinates unchanged.
+- id: stack-choice
+  when: {stack: broad}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  holds: [modal-well-ordering-r, necessary-modalized-relational-choice-r]
+  fails: [functional-choice-r]
+  writeup: priority-profiles
+  text: >-
+    Use constant well-orders of the current domains, independently at the root
+    and in each component. Choose the least output in each inhabited fibre
+    at each word. Yet no operator can send each numeral to the live bit of the
+    corresponding stack, since a high return fixes the operator and numeral
+    and kills that bit.
+- id: stack-returns
+  when: {stack: broad}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: free
+  holds: [necessary-truth-implies-two-hat-necessity, truth-implies-two-hat-necessity]
+  fails: [two-hat-implies-nd-necessity, vicinity, mckinsey, irrecoverability]
+  writeup: priority-profiles
+  text: >-
+    For a truth use the live base of its cutoff stack. A fresh stack tracks
+    the exposed frame until removal. Give these tests bottom extra coordinates
+    and kill them at any extra letter. A return above the cutoff of a proposed
+    vicinity kills its own live bit. Parity of the indexed zero letters,
+    using the same parity in every component, oscillates on each zero return.

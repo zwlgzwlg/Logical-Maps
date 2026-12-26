@@ -1,0 +1,64 @@
+id: ordered-tree-exits
+name: A line with Cantor marks
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review of the labelled tree presentation, 24 December 2026
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent checks of the Cantor extension, transfer to labelled moves, common modal comparison and inextensible copies, 26 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Dense exits and their marks, 24 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, A line with Cantor marks, 26 December 2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+- Astra via Kodsi, 26 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: >-
+  A new mark can defeat two-hat necessity near any ordinary time. The labelled
+  moves allow modal well-orders. With unique moves between times, shifting
+  supports into the past gives inextensible copies. Both retain Barcan and .3.
+group: cuts-and-initial-segments
+settings: {construction: labelled}
+meets:
+  cantor: Finite unions of clopen pieces are preserved in both directions by the symmetries of the line.
+definition: >-
+  Take disjoint Cantor sets in the real line, one inside every open interval,
+  and a countable dense set of cuts outside them. Omit cuts and one-sided
+  endpoints of the sets. Use the increasing symmetries preserving the cuts
+  and the ring of finite unions of clopen pieces of the sets. Individuals
+  form a fixed countably infinite set. Use a fixed individual and top for
+  names. Evaluate at an ordinary time.
+sigma_scope: any Σ
+arguments:
+- id: ordered-returns
+  choice: uses
+  holds: [necessary-modal-dot-three, necessary-barcan-r, necessary-axiom-of-infinity-e, two-hat-implies-nd-necessity]
+  fails: [five-implies-two-hat-necessity, necessary-two-hat-implies-nd-necessity]
+  writeup: ordered-tree-exits
+  text: >-
+    Transports are onto and moves comparable. At an ordinary time a short
+    interval gives ND-possibility of a given truth throughout. Every such
+    interval contains a new mark. At a mark a gap before the next return
+    separates two hats from ND.
+- id: orders
+  choice: uses
+  when: {construction: labelled}
+  holds: [necessary-mckinsey, modal-well-ordering-r]
+  writeup: ordered-tree-exits
+  text: >-
+    Use a fixed well-order at each destination. The terminal settles
+    every proposition.
+- id: moving-support
+  choice: uses
+  when: {construction: restriction}
+  holds: [necessary-inextensible-comprehension-r, necessary-atomlessness]
+  writeup: ordered-tree-exits
+  text: >-
+    A cut between recurrences splits any possible proposition. Moving
+    the unwanted support of a tuple into the past once supplies a single
+    representative that works at every earlier test in the interval.

@@ -1,0 +1,71 @@
+id: principal-entrances-with-lifted-returns
+name: Principal entrances with lifted return values
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent checks of the finite mixtures and their rigidity bound, the Cohen interpretation, packing and change of analysis, and the independent-coordinate power and choice arguments, 26 December 2026
+  date: '2026-12-26'
+sources:
+- GPT-6.3 Astra (OpenAI) in New R-to-T, prompted by Daniel Kodsi, Finite mixtures, Cohen readings and independent returns, 26 December 2026.
+source_names: ["Astra via Kodsi, 26 Dec"]
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: Appendices D and E, action models and intensional extensionality.
+group: principal-entrances
+settings: {return: lifted, setting: mixtures}
+purpose: >-
+  Retains Functional Choice while varying the Boolean order at the site.
+  Finite mixtures give complete propositional orders and Modal Well-Ordering
+  without Rigid Power. Independent returns make both propositional orders
+  complete and atomic. Reading functions at a Cohen real gives necessary
+  Countable Boolean Completeness at every relational type while analysis changes.
+arguments:
+- id: lifted-operations
+  holds: [functional-choice-r, boolean-completeness-r, distinctness-necessary-r, weak-rigid-comprehension-r, necessary-weakly-inextensible-comprehension-r]
+  choice: uses
+  writeup: principal-entrances-with-lifted-returns
+  text: >-
+    The constant return value distinguishes inputs. Prescribe both rows of each
+    output at that input and its image. Unions and direct images have admissible
+    names, even when the second row must be invariant.
+- id: free-second-row
+  when: {setting: [mixtures, readings]}
+  holds: [modal-well-ordering-r]
+  choice: uses
+  writeup: principal-entrances-with-lifted-returns
+  text: Choose well-orders independently at the two points, using a name at the second.
+- id: missed-power
+  when: {setting: [mixtures, independent]}
+  holds: [necessary-boolean-completeness-t]
+  fails: [rigid-power-r, weakly-rigid-power-r, tame-rigidity-r, inextensible-comprehension-r, barcan-t]
+  choice: uses
+  writeup: countable-exceptions-on-return
+  text: >-
+    The integers give a rigid bound. Every weakly rigid subrelation at the
+    entrance comes from a ground subset. One tester can exclude a different
+    such subset at each countable ordinal. The scalar orders are complete
+    by Boolean mixing or by independent choices of bits.
+- id: atomic-factors
+  when: {setting: independent}
+  holds: [necessary-atomicity-t]
+  fails: [intensional-choice-r]
+  choice: uses
+  writeup: countable-exceptions-on-return
+  text: >-
+    A permutation-invariant bit is forced constant. On return every tuple of
+    pairs of bits is allowed. Both orders are powersets. The field of bits
+    supported on single coordinates has no invariant choice of a coordinate.
+- id: reading-a-new-list
+  when: {setting: readings}
+  holds: [necessary-countable-boolean-completeness-r]
+  fails: [necessity-of-analysis]
+  choice: uses
+  writeup: cohen-return-with-countable-readings
+  text: >-
+    A single ground function reads all the entries of a new sequence of
+    return values. It gives the countable list of comparisons needed to
+    establish leastness of the pointwise join. The new Cohen real changes
+    the truth of an analytical sentence.

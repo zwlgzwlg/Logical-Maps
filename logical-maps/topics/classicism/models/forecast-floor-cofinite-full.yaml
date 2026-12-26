@@ -1,0 +1,29 @@
+id: forecast-floor-cofinite-full
+name: Forecasts above a floor
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+sigma_scope: any Σ
+purpose: An omission on the first forecast bounds even weakly rigid extensions at the floor. The column
+  filter controls atomicity, while unrestricted and symmetric tables distinguish Functional Choice from
+  failure of Relational Choice.
+group: a-stationary-floor-under-reduced-power-layers
+settings:
+  table: cofinite-full
+  extensions:
+    text: Use an uncountable individual set and the same extension and forecast rule at the floor as at every positive depth.
+meets:
+  varying: The floor also allows omissions varying with the first entrance index.
+arguments: []

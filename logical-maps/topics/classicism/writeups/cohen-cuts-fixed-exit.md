@@ -1,0 +1,34 @@
+# Complete scalar algebras with a symmetry restriction at the arithmetic exit
+
+GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 26 December 2026.
+
+Both analytic necessitism schemas hold vacuously. Necessary Boolean Completeness at t holds, while Arithmetic Necessitism and Necessity of Arithmetic both fail at t.
+
+## The source without exits
+
+Start with the exit-free coloured cofinite cuts in [the construction of coloured cuts](cohen-cuts.html), with individuals the natural numbers, fixed. Keep its ground, finite labelled-partition forcing, finite pins, ground group G and ordinary moves, including the restriction to colour-preserving actual moves after choosing a generic. Use the same ordinary tables.
+
+Apply the [cofinite erasure and numeral arguments](cohen-cuts.html).
+A copy of each representative's extra pins can be erased while fixing the
+original, so all membership traces lie in the subextension on the structure's
+pins. This excludes real structures. The scalar liveness tests and the
+admitted standard numeral orbit give the Peano guard at t. Each numeral is
+a closed pure term unchanged by shifts.
+
+At the given generic a scalar has an ordinary truth table on the finitely many survival bits of its pin. Actual ordinary moves agreeing on the survivors have images there matched by a colour-preserving permutation. Conversely every finite Boolean table of survival bits is admitted, and every finite pattern occurs. Entailment is pointwise comparison.
+
+Take any admitted family S of scalars with current defining predicate pinned by F. The actual colour-preserving permutations fixing F preserve S. For each survival pattern on F mark it positive if some member of S can hold at an ordinary move with this pattern. This finite table is admitted and bounds S. For minimality let z be any upper bound and take a positive pattern with witness x. Move x's private pin sites off the pin of z by a colour-preserving permutation fixing F. This translate still belongs to S. Every survival pattern on the pin of z consistent with the chosen pattern on F can now be combined with the translated witness pattern by a single ordinary deletion. Hence z holds on every such pattern. This proves Boolean Completeness at t, and the closed law holds necessarily as before.
+
+## Adding the arithmetic exit
+
+Use the single disagreement exit K of [coloured cuts](cohen-cuts.html), with these changes to the recursive action theory used there. Require necessary Boolean Completeness at t, the ordinary infinite individuals and arithmetic guards with interpreted PA, and no real structures at any type. Retain the action and interpretation axioms and require also a sort for a group of symmetries. They act by automorphisms on the current typed interpretation and on the monoid, respecting the action by conjugation. They commute with pure term evaluation and fix every individual. Require separately that **every move of the monoid** acts as the identity on individuals. Every scalar fixed by every symmetry is either literal top or literal bottom. We may also impose Grz, directedness and ND-necessity of truths in this theory.
+
+The exit-free cofinite model above witnesses these recursive requirements. The proof of scalar completeness above applies on the ordinary rows alone. The symmetries are all actual colour-preserving permutations, acting on the monoid by conjugation and on objects by shifts. A scalar has a finite pin. Move that pin to a disjoint copy. If the scalar is unchanged, prescribe independently any two survival patterns on the two pins by one actual deletion. Its value on the first pattern must equal its value on the second, so it is constant. This proves the fixed-scalar clause. Pure terms commute by the original term calculation. For ND use the true guard of survival of all pin sites, since where possible this guard still holds. Grz and directedness are as in the source. All these are first-order requirements or recursive first-order schemes. The same incompleteness argument as in the cited proof now gives a countable K, with the specified group, disagreeing with standard arithmetic on the consistency sentence for the corresponding recursive arithmetic theory.
+
+Rebuild the cofinite source in a fresh ground containing K as in the cited proof, with just the one exit j. Use K's individual set throughout, with j the identity on it. At each relation type allow as exit coordinate **only K objects fixed by the specified group**. Continue to test equality of those coordinates as whole K objects. At the exit the actual domains for argument tuples and quantifiers are the **full** K domains, followed by all K moves. No restriction of the destination model is made.
+
+All source shifts leave the exit coordinate unchanged. The current-row lemma uses the bottom exit coordinate. For an abstraction, the required exit coordinate is the K abstract on the entered parameters. It is fixed by every symmetry, since all those parameters are fixed and the pure term operations commute with the symmetries. This covers sections and partial applications as well, and names may use a fixed individual and top relations. Thus all term calculations in coloured cuts still work. Any difference of exit coordinates is detected at some K observation with a local tuple by the K action axioms. This is the K separation axiom on all local tuples, including fresh ones. It makes no surjectivity demand on j. In particular the equality calculation, quantifiers on fresh arguments, and Logical Equivalence are unchanged. The ordinary pin argument excluding real structures and the exact standard arithmetic argument still apply. K itself and all its moves also exclude real structures, yielding both analytic schemas vacuously.
+
+At the source the exit coordinate of a scalar is exactly one freely chosen bit by the fixed-scalar clause. Its order is ordinary pointwise entailment plus the order on that bit. For a join, use the earlier table on the ordinary rows and take the ordinary disjunction of the exit bits of current members. Every upper bound must dominate both coordinates. For every pattern the ordinary rows can still be combined with either choice of this bit. The source permutation argument is unaffected, since it leaves the exit coordinates fixed. K satisfies the same scalar completeness by its theory, so the law holds necessarily. The maximal-deletion argument still gives Grz, the same ND guard with empty exit still works, and every pair of arrows has a common continuation, giving .2.
+
+Finally the pure K property of not coding a contradiction proof is allowed as an exit coordinate, since it has no parameters. Use it with full ordinary rows, exactly as in the cited proof. Each source number is a standard numeral and satisfies this test necessarily, whereas some K number fails it. This refutes Arithmetic Necessitism, and disagreement on the consistency sentence gives the other failure.

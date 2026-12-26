@@ -1,0 +1,83 @@
+id: arithmetic-comparisons-through-exits
+name: Arithmetic comparisons through exits
+about: >-
+  Give an upper relation a reading in another mathematical universe. The crucial
+  choice is which readings can enter from above. Admitting every value permits
+  lifting tests by projection. With only shift-invariant readings the two
+  number systems still disagree, even though the lower priority action cannot
+  move any arriving parameter. Finite terminals give a separate control on the
+  infinity guards.
+definition: >-
+  {{construction}} {{rows}} Use the full local tuple domains at binders,
+  including tuples outside the projection image. In a constant coordinate
+  invariance of the parameters makes the resulting abstract invariant too.
+parameters:
+  rows:
+    text: The choice of rows.
+    generate: true
+    values:
+      discrete:
+        requires: [fixed-rows]
+        label: discrete
+        text: Use the discrete version of the upper priority site with projections to the arithmetic
+          components.
+      cantor:
+        requires: [fixed-rows]
+        label: Cantor
+        text: Use the Cantor version of the upper priority site with projections to the arithmetic components.
+  construction:
+    text: The construction and its parameters at the designated point.
+    generate: true
+    values:
+      standard:
+        label: standard numbers at both main sites
+        requires: [finite-tags]
+        text: >-
+          Use the rank at $\omega\cdot3$ after adding $\aleph_2$ Cohen
+          reals over $L$, with the old rank at $\omega+\omega$ as the
+          successor universe. Its numerical indices label the finite exits.
+      ultra:
+        label: group exit
+        text: >-
+          Add one ultrafilter priority site with full current extensions
+          and a private factor of natural individuals. The exit is the
+          singleton-individual group model with different arithmetic.
+        requires: [consistency-test]
+      cofinite:
+        label: group exit with clopen projections
+        text: >-
+          Use the same group model as the base of a clopen hierarchy,
+          taking cofinite priority rows with full current extensions
+          and a private factor of natural individuals.
+        requires: [consistency-test]
+      direct:
+        label: Cohen classes
+        text: >-
+          Use countably supported Boolean-valued priority rows for the
+          new site and the exit theory. Project to one ground-coded
+          arithmetic model with no possible real structure.
+        requires: [consistency-test]
+      hierarchy:
+        label: Cohen classes with clopen projections
+        text: >-
+          Over the same coded exit use a hierarchy of clopen projections
+          with supported Boolean-valued priority rows. Evaluate all the
+          levels at a common generic.
+        requires: [consistency-test]
+order:
+- three-object-linear-terminus
+- cluster-exit-ultra
+- constant-projection-discrete
+- finite-exits-with-arithmetic-disagreement
+arguments: []
+conditions:
+- id: fixed-rows
+  text: The arithmetic component is a homogeneous priority model and only shift-invariant
+    values enter it from above.
+- id: finite-tags
+  text: The successor has one isolated extensional singleton site per internal natural number.
+- id: consistency-test
+  text: >-
+    The base denies the consistency of the enumerated arithmetic consequences
+    of a recursive theory with a standard-arithmetic example. The added
+    stages have standard Frege arithmetic at propositional type.

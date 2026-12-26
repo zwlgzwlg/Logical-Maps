@@ -1,0 +1,44 @@
+# Indistinguishable exits and atoms at a return
+
+One construction has injective transports out of an atomless point, but two exits from a later point cannot be distinguished there. The other has a self-atom that fails to be strong, even with pure Maximalism.
+
+Use the following table semantics, also underlying [paired sites with a common terminal](paired-terminal.html). An arrow is a site of evaluation relative to its source. At relational type σ = σ₁⋯σₙt a table at i has, for every f:i→j, a row consisting of tuples of the local argument types at j. Zero-argument rows are truth values. Transport along f takes the residual table whose h-row is the fh-row of the original (composition written in path order). Identity is literal table equality, not equality of current rows. Application fixes the transported argument in each row. Quantifiers range over the destination's admitted domains, and necessity tests every outgoing arrow.
+
+We specify domains recursively in type complexity. The closure check for abstraction is that the row obtained by evaluating the body at the destination, with transported parameters and arbitrary local arguments, is admitted. Together with residual and application closure this gives the substitution and β calculations. Extensionality at all continuations gives literal equality, since all rows are tested. Equality persists by residualization. Identities and composition give T and 4. These are the usual C table calculations. In particular no external subset is used as a quantified test unless admitted.
+
+## Ordinary and ideal arrows
+
+Put G = ⊕ₙ Z/2. Use sites A,B,D. Between every ordered pair put arrows labelled by G, called ideal arrows. Give B and D additional identities, and give A the ideal zero loop as identity. Add two ordinary arrows B→D labelled 0,1 and ordinary loops at D forming Z/2, the zero loop being its identity. Ordinary composition adds these latter labels. A composite involving an ideal arrow is ideal, with label the sum of the G-labels of its ideal factors. This is associative, including paths through A.
+
+Use one individual everywhere. At each relational type admit all tables satisfying the following two conditions:
+
+1. On ideal arrows a finite set N of coordinates suffices to determine each row from the destination and the restriction of the label to N.
+2. At B the two ordinary D-rows are equal.
+
+Ordinary rows are otherwise unrestricted. These are conditions on rows as sets of local tuples, not just on their cardinalities.
+
+Residuals preserve the finite-coordinate condition by translation. For a residual at B the two ordinary D-rows agree: either the incoming arrow was ideal, in which case their composites coincide, or it was the identity. For each parameter its residual along an ideal arrow depends only on the destination and its finite coordinates: this holds on every subsequent row by the composition rule. Its residuals along the two ordinary arrows out of B also agree, since postcomposing by an ordinary loop permutes the two equal rows, and postcomposing by an ideal arrow erases the ordinary label. Consequently application and abstraction satisfy both conditions, taking the union of the finitely many parameter pins. This argument includes bodies quantifying over the entire admitted destination domains. Use the dummy individual and top tables for names. Thus the construction gives C at every type.
+
+Evaluate at A. Every nonempty propositional table can be split by intersecting with the test that a fresh coordinate of the ideal label is zero. Both halves are nonempty by toggling that coordinate, and both are admitted. Hence atomlessness.
+
+Any two arrows out of A have a common continuation with the same composite: follow each by an ideal arrow to A cancelling its label. This proves .2, with no assumption about which propositions are admitted.
+
+Moreover every transport out of A is injective at every type. If two tables differ on an ideal row of label g and destination j, then after an arrow of label h the difference is still visible on the ideal continuation of label g−h to j. These are all the rows at A. The individual case is trivial. This proves the entire necessary distinctness schema.
+
+At B let p be true exactly on the two ordinary arrows to D. It is admitted and is an atom: condition 2 prevents any proper nonempty admitted subtable. But at either of those arrows its residual is true on both ordinary loops of D and nowhere else. A single ordinary loop is an admitted proper nonempty subtable at D. Thus the residual is true and not an atom. B therefore refutes both atomlessness and the propositional atom-to-self-atom principle. A sees B, giving both NEG signs. Notice that the collapse of the two ordinary continuations occurs in the tests available at B, not in transport of distinct A-objects.
+
+## Coherent Henkin components
+
+We first describe the separating components needed for the metalinguistic premise. For each closed pure identity E not provable in C take a named Henkin table model with E false at a designated site. Here is the construction to make explicit the separation being used.
+
+Use an infinite reserve of auxiliary parameters of each type, including a distinguished individual d. Sites are complete consistent Henkin theories H in this enlarged language. At H use terms modulo H-provable identity, with current truth given by membership. Arrows H→K are type-preserving injective parameter renamings ρ fixing d such that □φ∈H implies ρφ∈K. Transport is renaming of terms, well-defined by necessity of identity. T and 4 give identities and composition. For the modal witness lemma, if ¬□φ∈H, rename into a subreserve leaving infinitely many fresh parameters of every type. The renamed boxed contents together with ¬ρφ are consistent by normality and finite conjunction; Henkin-complete them using the fresh reserve. This supplies the required arrow. The usual witness construction likewise starts a site with ¬E, since adding fresh parameters is conservative. The truth induction now uses Henkin witnesses for quantification and the preceding witness lemma for necessity. Represent each relational term by its rows of application truth along all arrows. This representation is injective by C's intensionality and the modal witness lemma: distinct terms must differ on some tuple at some continuation. It commutes with residuals and application. Abstraction is represented by the corresponding term. Thus these are admitted table models, not an assumption of full powersets. The distinguished d gives a coherent individual throughout each component.
+
+Take disjoint such components. Add sites R,U,V with identities, one arrow R→U, two arrows U→V, and just one arrow R→V, identifying both composites. V is terminal within this branch. At U,V use full tables and singleton individuals.
+
+From R to every site j of each separating component put one arrow for each g∈G. Postcomposition inside the component retains g and changes only the destination. There are no other arrows. Use one individual at R, mapping to d in the components. At R admit arbitrary rows on the finite branch and, on the component arrows, all rows depending on g through a common finite pin and otherwise arbitrary for each destination.
+
+Here residual admissibility inside the separating components requires a qualification: for each fixed g the component rows must form a coherent family of admitted tables, meaning that the residual at each component site is admitted there. Impose this condition as well. It is preserved by application and abstraction: at fixed g the projected parameters are admitted coherent families, and evaluating a term on these gives just its component interpretation. The finite pin is preserved by taking unions of parameter pins. On the finite branch both composites have the very same row. This verifies the C closure checks at R. Names can be chosen coherently as before.
+
+Every non-theorem E fails at R: equality there would persist to the designated counterexample site of its component. Purity ensures its interpretation there is unchanged. This proves the schema, not merely a selected collection of inequalities.
+
+No atom at R can have a true component row. Indeed intersect it with the fresh-coordinate test on the component arrows, false elsewhere. Both resulting component halves are nonempty, and the test is admitted since at fixed g it is uniformly top or bottom throughout every component. Hence atoms are exactly the three singleton supports on the identity, U-arrow and V-arrow of R. Each is self: at its true site its residual is the identity-only proposition there, an atom. But the V-support atom projects at U to the proposition true exactly on the two V-arrows. Full tables at U separate those arrows. This residual is neither bottom nor an atom, so the original atom is not strong, already at type t.

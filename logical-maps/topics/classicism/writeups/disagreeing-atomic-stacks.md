@@ -1,0 +1,29 @@
+# Arithmetic and continua on stacks with actual worlds
+
+Work in ZFC. Use the one-kind model of [ultrafilter stack](ultrafilter-stack.html). Combine it with the three grounds and the whole-component coordinates of [priority profiles with disagreeing mathematics](priority-profiles-disagreeing-mathematics.html). This retains actual worlds and finite inextensibility at every site, while allowing arithmetic and the continuum hypothesis to change.
+
+## One stack per ground
+
+Take three countable models of Zermelo set theory with Choice, respectively satisfying ¬Con(ZC), CH, and ¬CH, in the precise sense of the second source. Its consistency argument uses the rank segment at ω+ω for ZC, the second incompleteness theorem, and the corresponding segments in L and after adding ℵ₂ Cohen reals. Inside each use the natural numbers as fixed individuals, one free ultrafilter U on the natural numbers and all tables on the reduced words in Hₙ and R, erasing HₙR. Each row is a set of tuples from the previously defined argument domains. Quotient by equality of entire extensions on a prefix-closed tree containing the empty word, the return from every node and a U-large set of entrances from every node. Read current truth at the empty word. Box requires truth on one such tree. The argument at each fixed finite type uses bounded ranks only. Words are coded by integers, the trees and the ultrafilter are sets of bounded rank, and the equivalence classes are subsets of a fixed set of raw tables. All internal choices in the cited omission and layer arguments are on sets of a fixed bounded rank. At each type actual current extensions include all internal sets by constant tables.
+
+Use the internal tree test in each component, even if the internal words include nonstandard ones.
+
+## Root and term operations
+
+At the root use the same stack in the metatheory with its own U and natural numbers. Add all three internal stacks as independent components, projecting the individuals to zero.
+
+Apply the [fixed internal component argument](return-series-priorities.html#fixed-internal-components). On every word use the original stack rules on the enlarged domains. The reduced word laws hold on parameters including the fixed coordinates. Changing representatives preserves the whole finite parameter list on a common broad tree, hence preserves the entire output row even at binders. Current singleton tests distinguish the extra coordinates too. Thus the root box tests a broad tree and all three component boxes. Every property needed only as a root tester below has top coordinates on exits.
+
+## Finiteness and atomicity
+
+At each stack, the current extension of an inextensible or weakly rigid relation is finite. Here are the decisive details for the enlarged domains. For an infinite current extension E pick distinct tuples xₖ in it. For every k, at U-many first entrances Hₙ some member of the row Gₙ returns to xₖ. In the weakly persistent case use the shifted xₖ. In the inextensible case weak inextensibility holds on U-many first entrances. If a return missed xₖ there, test by omitting it only at reduced word R. All current members pass necessarily, but the returned relation contains xₖ. Now choose from Gₙ a tuple returning to xₖ for the largest successful k≤n when there is one. These k tend to infinity modulo U. A tester omitting just this tuple at each such reduced word Hₙ accepts each fixed old tuple necessarily, since its return value is fixed, but misses the relation on a large set of entrances. Exclude those first reduced entrance indices at every return to layer zero, as in the layer tree of the first source. This contradicts weak inextensibility. The tester can have full exit coordinates. In the components the entire argument is internal.
+
+Finiteness here is native finiteness. Current sets of finite successor iterates exist and ordinary deletion gives the finite counts, internally in the components. There are infinitely many individuals and propositions, the latter already by the separate reduced words R^m. Thus both infinity axioms hold throughout. The root's own natural numbers are standard.
+
+The singleton scalar supported on the reduced empty word alone with empty exit coordinates is a true strong atom. After a reduced word with unmatched initial returns it is bottom. After a string of m entrances its shifted table is supported precisely at the single reduced word R^m. This is an atom since all returns are mandatory. Hence strong actuality holds throughout. A true atom provides Weakly Inextensible Comprehension by masking the original relation with it. If the test necessarily accepts each current member, the current universal inclusion is true, so the true atom entails this inclusion.
+
+Atomicity at each relational type also follows from the first source. At each fixed number of initial returns the layer is the product of the current powerset and an ultrapower of the layer algebra. If a layer has no atom below it then its current extension is empty and U-almost all its immediate sublayers likewise have no atom below, since a large family of atoms gives an atom modulo U. This exhibits a broad tree of emptiness. The extra coordinates are a finite product with atomic algebras, preserving atomicity.
+
+Finally, arithmetic on the individuals is the ground arithmetic, since all current subsets in that ground are available and the Frege comparison applies. At et constant profiles for sets of integers present all reals, using singleton codes as numbers and the local membership relation. All required current relations on those codes are precisely the local sets by restriction and constant extension. The root and the first component disagree on Con(ZC), and the other components disagree on CH. This refutes Necessity of Arithmetic, both necessities of analysis and Non-contingency of CH at the root.
+
+GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026.

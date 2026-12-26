@@ -1,0 +1,21 @@
+# Paired observations with two returns
+
+GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 26 December 2026.
+
+Use site S of [the sequence tower](tower-of-paired-observations.html) with its bottom site replaced by [the full action with two returns](descriptor-entrance-to-two-returns.html). A singleton can now split before its first instantiation. At its instantiation it still gives an atom.
+
+Use the ordinary full two-return component with h from r to s and j₀,j₁ from s to r, both jᵢh the identity. There are no other generators. The outgoing arrows at r are the identity and h. Those at s are the identity, jᵢ and hjᵢ. Set H₀=s, and above it take the same full binary trees Hₗ as in the paired-observations proof. Thus Hₗ₊₁ has one current row and two independent Hₗ subtrees, including their full continuations.
+
+At S take one observation at Hₗ for each l≥0 and each index 0,1,…,∞. The two children of an observation one level up have indices
+
+    2n → (n,∞)       2n+1 → (∞,∞)       ∞ → (∞,∞).
+
+Identify every composite through either jᵢ with one common arrow from S to r. Its continuation by h is observation (0,∞). These equations respect both retractions. Use one individual throughout and top relations for names.
+
+An S relation has a free actual row, one whole r-value z and an independent current row for every observation except (0,∞). At level zero the finite observations are s-values with their chosen current rows and return tags z,z. The infinite observation is hz. At each fixed level the current rows must be eventually equal to the row at infinity. The whole projected values also stabilize, first by the common tags at zero and then by induction using the child equations. Thus abstract rows on all local arguments stabilize by taking the common threshold of the finitely many parameter images, and agree on identified continuations by composition. Sections give application. Whole values are distinguished by their observed rows, and arbitrary current singletons are allowed. This gives the same term, equality and Logical Equivalence checks as in the tower.
+
+Every nonempty row at infinity repeats at finite indices. At S take a singleton tuple just in its current row, at one finite-index observation, or in the current row of z with empty h row. In each case leave every other independent row empty. At any site where this singleton is instantiated it has only its current row left. This uses the strictly decreasing tree levels before reaching s, and the empty h row in the return case. Each object listed is therefore a self-atom, and every nonzero relation contains one. But at r the sole true atom, the identity-only bit, splits on transport to s between its two returns. Necessary Strong Actuality fails.
+
+Here is the power calculation, including the new limit condition. For any weakly rigid F write E for its present tuples. At full sites its rows are exact direct images of E by independent omission tests and persistence. At S the same argument applies at every finite-index observation. A tester can omit one extra tuple there and be full on all other independent rows. Every repetition in a larger tree has exactly that same arrow from S. At level l+1 the tests with indices 2n and 2n+1 have equal F-rows for all sufficiently large n. In the second row the two child projections agree on every tuple by exactness. Hence for **all** e in E simultaneously the projections at (l,n) and (l,∞) are identical whole values for those n.
+
+It follows that the direct images of any subset B of E give an admitted relation. Indeed the preceding thresholds ensure stabilization at every level. At r prescribe the image under the common arrow, and at (0,∞) its h-image, which is exactly the required composite image. The remaining child equations hold by composition. With B=E this relation tests F and proves exactness even on the remaining rows. Exactness gives rigidity since the image rule persists under every further composition. For any arrow f and any weakly rigid subrelation of fF with current field D, lift it by taking B to be the preimage of D in E. Its exact representative has the desired image by exactness there. Conversely current weakly rigid subrelations persist as such. Hence the weakly rigid power is itself exact. This works at all sites, giving necessary Weakly Rigid Power.

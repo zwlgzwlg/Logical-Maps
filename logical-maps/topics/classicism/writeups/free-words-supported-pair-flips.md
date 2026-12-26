@@ -86,17 +86,7 @@ This is weak inextensibility at every history. Hence $R_E$ is rigid.
 Applying this construction to the actual extension of every relation gives
 necessary Rigid Comprehension.
 
-Conversely a rigid relation with actual extension $E$ is $R_E$, by uniqueness
-of rigid coextensions (mutual inclusion from persistence and
-inextensibility). If $F=R_E$ and a rigid $R_U$ at history $h$ lies below
-$h\cdot F$, then $U\subseteq h[E]$. The set
-$E'=E\cap h^{-1}[U]$ is supported since $h$ commutes with $G$, and
-$h[E']=U$. Hence $R_{E'}$ is a rigid subrelation of $F$ and
-$h\cdot R_{E'}=R_U$ as entire profiles. In the other direction every
-image of a current rigid subrelation of $F$ is a rigid subrelation of
-$h\cdot F$. The property of being a rigid subrelation of $F$ therefore
-has at every history exactly the images of its actual extension. It is rigid
-by the same characterization, giving necessary Rigid Power.
+For the [inverse-image test](functional-choice-over-supported-stages.html#lifting-subrelations-by-their-current-extensions), let a weakly rigid relation at history $h$ lie below $h\cdot R_E$, with current extension $U\subseteq h[E]$. Since transport commutes with $G$, supports of $E$ and $U$ together support $E\cap h^{-1}[U]$. Both powers therefore hold at every word, even though suffix restriction can identify different source entities.
 
 ## Barcan, atoms and infinity
 
@@ -150,14 +140,11 @@ every type. With an uncountable alphabet, it already fails for a property
 of individuals. One propositional constant suffices for Logical Necessity
 in both cases.
 
-Suppose first that the alphabet is countable. Its set of finite words is
-countable. If $F$ is necessarily instantiated, use countable choice in the
-metatheory to select $a_w\in F_w$ at every word $w$. At each word give $Y$
-the extension $\{a_w\}$. The union of countably many countable supports of the
-$a_w$ supports this entire profile, since the flips fix the words. Thus
-$Y\le F$ and $Y$ is necessarily uniquely instantiated. This works also
-for tuples, taking the union of the finitely many component supports. The
-argument applies at the unique object under every assignment.
+Here is the exact support criterion, working in ZFC. More generally, use any ideal of allowed sets of pair indices containing the finite sets and all profiles supported by some member of this ideal. Intensional Choice holds at all types exactly when the ideal is closed under unions indexed by the words. In one direction choose a member of each occupied row of a necessarily inhabited property and a support for it. Their union supports the entire profile of singleton rows, since the group fixes the words. This applies at every history.
+
+Conversely let $S_w$ be allowed supports, one for each word. At word $w$ request a predicate of individuals whose actual extension chooses exactly one individual from each pair indexed by $S_w$. A constant profile with that extension and empty elsewhere on the other pairs has support $S_w$. The request itself is flip invariant, so all those rows give a single necessarily inhabited property. A selector must have a support covering every $S_w$, since each flip at an index in $S_w$ moves its unique answer there. This proves the criterion. The [two projections](supported-source-with-two-projections.html) illustrate why the forward implication also needs each requested answer to admit a support.
+
+Countable supports are closed under the required unions for countably many words. Even with countably many words, finite supports on infinitely many pairs would fail the criterion.
 
 For an uncountable alphabet, index the pairs by $i<\omega_1$, write them
 as $C_i$, and fix distinct letters $j_i$. Define an individual property

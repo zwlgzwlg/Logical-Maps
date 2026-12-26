@@ -10,7 +10,7 @@ certificate:
   recorded_by: GPT-6.3 Astra (OpenAI), prompted by Andrew Bacon, 18 December 2026
   checked_by: []
   date: '2026-12-18'
-  lean: none
+  lean: stated
 sources:
 - GPT-6.3 Astra (OpenAI), prompted by Andrew Bacon, Rigid Power and the necessity of second-order
   analysis, 18 December 2026, §§1–4. The accompanying write-up gives the proof without infinity.

@@ -36,6 +36,11 @@ def formulas(html):
     return parser.formulas
 
 
+def comparison(items):
+    # Pandoc reflows lines in spans and trims the ends of display math.
+    return [(f['display'], ' '.join(f['math'].split())) for f in items]
+
+
 def main():
     sample = r'''Inline $x_{n+1}^2$, \(\frac{a}{b}\), and escaped dollar \$5.
 
@@ -56,14 +61,18 @@ $$
 
     $indented_code$
 
+- A list with a continuation
+    containing $x +
+    y$.
+
 | Formula | Text |
 | --- | --- |
 | $A\land B$ | conjunction |
 '''
     standard = formulas(pmap._md_to_html(sample))
     fallback = formulas(pmap._markdown_fallback(sample))
-    assert standard == fallback, (standard, fallback)
-    assert len(standard) == 5, standard
+    assert comparison(standard) == comparison(fallback), (standard, fallback)
+    assert len(standard) == 6 and (False, 'x + y') in comparison(standard), standard
     assert 'literal_{code}' in pmap._markdown_fallback(sample)
     assert 'PMAPMATHTOKEN0ENDTOKEN' in pmap._markdown_fallback('PMAPMATHTOKEN0ENDTOKEN $x^2$')
 
@@ -84,8 +93,8 @@ $$
         for path in [*topic.glob('*.md'), *(topic / 'writeups').glob('*.md')]:
             md = path.read_text()
             a, b = formulas(pmap._md_to_html(md)), formulas(pmap._markdown_fallback(md))
-            assert a == b, f'Math differs with/without Pandoc: {path}'
-            for f in a:
+            assert comparison(a) == comparison(b), f'Math differs with/without Pandoc: {path}'
+            for f in a + [y for x, y in zip(a, b) if x != y]:
                 all_math.append({**f, 'where': str(path.relative_to(pmap.ROOT))})
     check = r'''
 const fs = require('node:fs'), katex = require('./viewer/vendor/katex/katex.min.js');

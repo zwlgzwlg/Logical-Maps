@@ -1,0 +1,25 @@
+id: c5-scalar-countable-joins
+premises: [necessary-distinctness-necessary-r, countable-boolean-completeness-t]
+conclusion: countable-boolean-completeness-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-26'
+sources:
+- >-
+  GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Countable joins at every type from countable joins at t in
+  C5, 26 December 2026.
+source_names:
+- Astra via Kodsi, 26 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+proof: >-
+  Give each finite prefix of a current enumeration its unique settled graph. If agreement with these
+  prefixes keeps dropping, join alternate nonzero losses at t. Only the correct prefix can agree
+  with the enumeration both on and off this join. This defines a settled graph. Barcan then proves
+  leastness of the pointwise upper bound. See the write-up.

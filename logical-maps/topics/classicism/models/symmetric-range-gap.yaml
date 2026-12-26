@@ -29,11 +29,12 @@ group: symmetric-ideally-full
 # migration (3 October): recorded at the group's defaults, Σ top and the base as the individuals; Σ true atom, until then the record's, is now a variant.
 settings:
   frame: finite-pins
-  construction: >-
-    A symmetric ideally-full intensional action model over one object, the set of natural numbers.
-    Its symmetry group is the permutations fixing a distinguished individual, and its arrows are
-    those permutations together with all the functions that omit the distinguished individual from
-    their range. The evaluation point is the identity arrow.
+  construction:
+    text: >-
+      A symmetric ideally-full intensional action model over one object, the set of natural numbers.
+      Its symmetry group is the permutations fixing a distinguished individual, and its arrows are
+      those permutations together with all the functions that omit the distinguished individual from
+      their range. The evaluation point is the identity arrow.
   individuals: base
   sigma: top
 meets:

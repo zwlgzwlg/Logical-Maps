@@ -17,7 +17,8 @@ references:
   locator: §3.5, p. 59, fourth paragraph; p. 61
 group: full-action-models
 settings:
-  construction: Use two objects with one nonidentity arrow from W0 to W1, evaluated at W0.
+  construction:
+    text: Use two objects with one nonidentity arrow from W0 to W1, evaluated at W0.
   individuals: singleton
   sigma: top
 # Purpose added 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr).

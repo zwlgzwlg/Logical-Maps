@@ -1,0 +1,42 @@
+id: increasing-stage-witness-trees
+name: Named witnesses before increasing stages
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-26'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Named witnesses before increasing stages, 26 December 2026.
+source_names:
+- Astra via Kodsi, 26 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: >-
+  Put a finite stage at the start of each hyperfinite chain. This lets
+  each witness available anywhere in a chain occur at a first stage.
+  A finite tree can now assign the names without creating a point with
+  infinitely many propositions in the sense of the Axiom of Infinity.
+sigma_scope: any Σ
+group: trees-for-simultaneous-witnessing
+settings:
+  construction:
+    text: >-
+      Start [[increasing-hyperfinite-stages]] with an ordinary positive
+      cyclic size. For each finite fragment attach a finite list of these
+      chains at every leaf of a perfect binary tree. Use one individual.
+      Evaluate at the root, prescribing the constants on disjoint branches,
+      then take a compactness model.
+arguments:
+- id: ordinary-first-stage
+  choice: uses
+  holds: [possibly-witnessed-possibility-r, necessary-potential-infinity-t]
+  fails: [possible-infinity-t]
+  writeup: increasing-stage-witness-trees
+  text: >-
+    By elementarity a witness at any later stage occurs at some ordinary
+    size. Equal-height subtrees have the same pure interpretation, so
+    witnesses at ordinary vertices can also be assigned independently.
+    The later stages realize all earlier counts.

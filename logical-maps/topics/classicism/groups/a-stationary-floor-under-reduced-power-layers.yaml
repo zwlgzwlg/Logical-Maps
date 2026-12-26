@@ -1,0 +1,232 @@
+id: a-stationary-floor-under-reduced-power-layers
+name: Reduced-power layers with a stationary or varying floor
+about: >-
+  A return removes the latest entry. Every positive layer can forecast a
+  different test for each entrance, so a new omission at each entrance
+  bounds inextensible relations. Imposing the same freedom at depth zero
+  bounds even weakly rigid relations there. With one row per future depth
+  instead, an infinite weakly rigid relation survives at the floor.
+definition: >-
+  Keep the individual set fixed and evaluate at depth zero. At every
+  positive depth store the predecessor, a current extension and forecasts
+  on the nonempty finite sequences of natural numbers. Compare forecasts
+  on a tree retaining a large set of children at each node. An entrance
+  reads the next row and restricts the forecast. Returning removes the
+  last entry. {{extensions}} {{table}}
+parameters:
+  extensions:
+    text: The choice of extensions.
+    generate: true
+    values:
+      supported:
+        meets:
+          ordinary: Extensions are ordinary sets of tuples.
+        requires: [stationary]
+        label: supported
+        text: Use countable supports under all permutations of an uncountable individual set. Use one fixed individual
+          and top relations as names.
+      full:
+        meets:
+          ordinary: Extensions are ordinary sets of tuples.
+        requires: [stationary]
+        label: full
+        text: Use unrestricted extensions on an uncountable individual set. Use one fixed individual and top relations as names.
+      partition:
+        requires: [stationary]
+        label: Boolean rows on a generic partition
+        text: >-
+          Keep a countably infinite individual set fixed pointwise. Use extensions
+          valued in the completion of the forcing that partitions an uncountable
+          set of indices and adds a Cohen real on each block. Allow countable
+          supports on the indices. Use one fixed individual and top relations as names.
+  table:
+    text: The comparison filter and the allowed extensions.
+    generate: true
+    values:
+      cofinite-full:
+        meets:
+          ordinary: Extensions are ordinary sets of tuples.
+        requires: [varying]
+        label: cofinite full
+        text: Use the cofinite filter with unrestricted extensions. Use one fixed individual and top
+          relations for the signature.
+      cofinite-supported:
+        meets:
+          ordinary: Extensions are ordinary sets of tuples.
+        requires: [varying]
+        label: cofinite supported
+        text: Use the cofinite filter with countable supports under permutations of individuals. Use
+          one fixed individual and top relations for the signature.
+      ultra-full:
+        meets:
+          ordinary: Extensions are ordinary sets of tuples.
+        requires: [varying]
+        label: ultrafilter full
+        text: Use a free ultrafilter on the natural numbers with unrestricted extensions. Use one fixed
+          individual and top relations for the signature.
+      ultra-supported:
+        meets:
+          ordinary: Extensions are ordinary sets of tuples.
+        requires: [varying]
+        label: ultrafilter supported
+        text: Use a free ultrafilter on the natural numbers with countable supports under permutations
+          of individuals. Use one fixed individual and top relations for the signature.
+conditions:
+- id: stationary
+  text: The floor forecast is constant at each word length.
+- id: varying
+  text: Every depth allows arbitrary forecasts on words.
+- id: ordinary
+  text: Use two-valued rows with unrestricted extensions or countable supports.
+order:
+- stationary-floor-stack
+- forecast-floor-cofinite-full
+arguments:
+- id: omission-on-return
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  choice: uses
+  writeup: stationary-floor-stack
+  holds: [necessary-finite-inextensibility-r]
+  text: >-
+    At an entrance, omitting one missing tuple on return forces the nonzero
+    part of the entered row to project onto the nonzero part of the original.
+    Infinitely many such tuples would then allow distinct omissions on
+    successive entrances. Each fixed tuple misses at most one test.
+- id: ordinary-layers
+  requires: [ordinary]
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: stationary-floor-stack
+  holds:
+  - modal-five
+  - necessary-axiom-of-infinity-e
+  - necessary-axiom-of-infinity-t
+  - necessary-intensional-choice-r
+  - necessary-modal-dot-three
+  - necessary-strong-actuality
+  - necessary-truth-implies-two-hat-necessity
+  - necessity-of-second-order-analysis
+  fails:
+  - analytic-necessitism
+  - mckinsey
+  - necessary-irrecoverability
+  - two-hat-implies-nd-necessity
+  text: >-
+    Every entrance can be undone. Compare two possible witnesses by
+    comparing their numbers of prior returns. A truth confined to the
+    current row isolates this row even after further moves. There are
+    countably many rows, so single selections at each of them admit a
+    common support.
+- id: stationary-floor
+  requires: [stationary]
+  when: {extensions: [supported, full]}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: stationary-floor-stack
+  holds:
+  - weak-rigid-comprehension-r
+  - atomicity-r
+  - necessity-of-arithmetic
+  fails:
+  - necessary-countable-boolean-completeness-t
+  - finite-weak-rigidity-r
+  text: Entrances out of the floor give uniform lifts. Taking their images of the
+    current field gives a weakly rigid spelling, even for an infinite field.
+- id: case-full
+  when:
+    extensions:
+    - full
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: stationary-floor-stack
+  holds:
+  - modal-well-ordering-r
+- id: case-supported
+  when:
+    extensions:
+    - supported
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: stationary-floor-stack
+  fails:
+  - relational-choice-r
+- id: repeated-real-labels
+  when: {extensions: partition}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  holds: [analytic-necessitism, necessary-atomlessness, necessary-vicinity]
+  fails: [tame-rigidity-r]
+  writeup: the-partition-valued-stationary-floor
+  text: >-
+    Duplicate indices prevent unique representatives for all subsets of a number sequence.
+    The Boolean values split every nonzero proposition. The full individual field is
+    weakly rigid at the floor but loses weak inextensibility one step up.
+- id: varying-floor
+  requires: [varying]
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: forecast-floor-stack
+  holds:
+  - necessary-finite-weak-rigidity-r
+  fails:
+  - countable-boolean-completeness-t
+  text: A return undoes each generic step. An infinite family permits varying omissions on the first
+    forecast, even at depth zero. Returning a purportedly omitted argument identifies its original value.
+    The column filter determines whether a choice of one occupied coordinate on each branch gives an
+    atom.
+- id: case-cofinite-full-cofinite-supported
+  when:
+    table:
+    - cofinite-full
+    - cofinite-supported
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: forecast-floor-stack
+  holds:
+  - necessary-atoms-are-strong-atoms-r
+  fails:
+  - atomicity-t
+- id: case-cofinite-full-ultra-full
+  when:
+    table:
+    - cofinite-full
+    - ultra-full
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: forecast-floor-stack
+  holds:
+  - modal-well-ordering-r
+  - functional-choice-r
+- id: case-ultra-full-ultra-supported
+  when:
+    table:
+    - ultra-full
+    - ultra-supported
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: forecast-floor-stack
+  holds:
+  - necessary-atomicity-r
+  fails:
+  - self-atomicity-t
+- id: case-cofinite-supported-ultra-supported
+  when:
+    table:
+    - cofinite-supported
+    - ultra-supported
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: forecast-floor-stack
+  fails:
+  - relational-choice-r

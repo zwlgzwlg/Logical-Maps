@@ -1,0 +1,178 @@
+id: returns-to-a-distinguished-site
+name: Returns to a distinguished site
+about: >-
+  A return recovers the entire root value from any specialisation at an entrance.
+  Thus an operation at the root can prescribe whole outputs by consulting the
+  return on fresh inputs, provided the resulting rows are admitted jointly.
+  Under comparison modulo a free filter, a single tester can omit a different
+  return fibre at each index while necessarily accepting each fixed input.
+  Finite support on an entire sequence, as in the binary string example,
+  requires a separate check for each proposed operation.
+definition: >-
+  At a relational type let the root value consist of any current extension and
+  one or more families of entrance rows. Within each family use equality of
+  whole rows modulo the indicated filter, including a single exact index as
+  a special case. A value upstairs consists of ordinary data and a whole root
+  value. Ordinary moves leave this last coordinate unchanged. Return reads
+  it. An entrance on representatives puts the original root value there,
+  using the designated rows for its ordinary data. Calculate terms at each
+  entrance on the specialised parameters and all local arguments. At a
+  return use the root calculation on the returned parameters. Evaluate at
+  the root. {{construction}} {{return}}
+parameters:
+  construction:
+    text: The construction and its parameters at the designated point.
+    generate: true
+    values:
+      swap-cycle:
+        label: paired cycle
+        requires: [paired-cycle]
+        text: >-
+          From a singleton enter a site with zero and countably many pairs,
+          then pass by identity on individuals to a last site. Both entrance
+          rows are invariant under independent pair swaps. The middle site
+          carries two rows supported by finitely many pairs. The last
+          admits arbitrary current extensions.
+      identity:
+        label: identity loops
+        text: One individual at the root enters finite stages of unbounded sizes along a free ultrafilter.
+          Each stage has a return to the root. At each stage allow just the identity loop.
+        requires:
+        - identity
+      cyclic:
+        label: cyclic loops
+        text: One individual at the root enters finite stages of unbounded sizes along a free ultrafilter.
+          Each stage has a return to the root. Allow all tables on the cyclic group of order n at stage
+          n.
+        requires:
+        - identity
+      priority:
+        label: ordinal priorities
+        text: One individual at the root enters finite stages of unbounded sizes along a free ultrafilter.
+          Each stage has a return to the root. Use ordinal priority tables with trivial group at every
+          stage.
+        requires:
+        - identity
+      symmetric:
+        label: symmetric pairs
+        requires:
+        - paired-return
+        text: Use a single index with its principal ultrafilter. The ordinary sites are countably many
+          auxiliary pairs at W with one extra singleton at V. Use all block maps, finitely pinned target-equivariant
+          tables and invariant entrance rows.
+        sigma_scope: Any signature Σ, with all applicable types and relational arities including zero.
+      columns:
+        label: paired cuts
+        requires:
+        - paired-return
+        meets:
+          free-return: The two rows at W and V are taken together modulo a free ultrafilter on the natural
+            numbers.
+        text: Use the paired ordinal cuts of [[paired-cuts-with-hidden-real-coordinates]] at W and V,
+          with no exit, two-valued rows and trivial groups. Compare the two entrance rows together by
+          the same free ultrafilter as for the columns at each tagged cut.
+        sigma_scope: Any signature Σ, with all applicable types and relational arities including zero.
+      cofinite:
+        label: cofinite comparison
+        requires:
+        - paired-return
+        meets:
+          free-return: Compare both target rows together up to eventual equality.
+        sigma_scope: any Σ
+        text: Use the same symmetric pairs and block maps as with one index, but allow a sequence of
+          invariant entrance rows, comparing whole rows modulo the cofinite filter.
+  return:
+    text: The choice of index set and the map back to the root.
+    generate: true
+    values:
+      principal:
+        requires: [partial-blocks]
+        label: principal
+        text: Use countably many old individuals and a single exact entrance.
+      free:
+        requires: [partial-blocks]
+        label: free
+        text: Use one old individual and a free ultrafilter on the positive integers.
+        meets:
+          free-return: On the single upper site the omitted return fibres are invariant under every relabelling.
+order:
+- support-cycle
+- trivial-returns
+- pair-return
+- nested-returns
+- new-rigid-parts
+- partial-block-isomorphisms-with-a-principal-return
+- paired-returns
+- binary-string-returns
+arguments:
+- id: returned-sections
+  requires: [joint-sections]
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  holds: [functional-choice-r]
+  writeup: paired-returns
+  text: >-
+    Choose whole outputs at the root. On each stage input take the corresponding
+    row of the output prescribed for its return. The return ignores ordinary
+    symmetries, so these joint sections satisfy the invariance conditions.
+- id: return-preimages
+  requires: [preimages]
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  holds: [gallin-extensional-comprehension-r]
+  writeup: paired-returns
+  text: >-
+    Pull back the current field along each return. On fresh arguments the two
+    membership signs persist at ordinary steps by the return equations, and
+    specialisation followed by return recovers every original input.
+- id: omissions-at-entrances
+  requires:
+  - free-return
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  holds:
+  - finite-weak-rigidity-r
+  writeup: paired-returns
+  text: For an infinite weakly persistent field, at each index omit all tuples returning to a selected
+    member. Select later and later members modulo the filter. Each fixed tuple passes necessarily, yet
+    the proposed relation fails inclusion. The same test works for inextensible fields.
+- id: omissions-at-stages
+  when:
+    construction:
+    - priority
+    - columns
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  holds:
+  - necessary-finite-inextensibility-r
+  - necessary-finite-weak-rigidity-r
+  writeup: paired-returns
+  text: These settings also force every weakly inextensible relation at an ordinary site to be finite.
+    A second, lower priority erases the column of the first move while fixing all the omitted tuples.
+    The root bounds therefore hold throughout.
+conditions:
+- id: paired-cycle
+  text: The middle step drops the finite support requirement on pairs.
+- id: partial-blocks
+  text: The upper site has additional blocks with ordinary partial block isomorphisms.
+- id: joint-sections
+  text: >-
+    Independently at each index and stage the entrance rows can be any
+    invariant extensions. The stage symmetries fix the return map.
+- id: preimages
+  text: >-
+    In all entrance families the inverse images of a root extension along
+    the compatible returns are admissible together.
+- id: identity
+  text: Use an ultrafilter on the positive integers to join a singleton root to stages with n individuals,
+    retaining the root value as the return coordinate.
+- id: free-return
+  text: The entrance rows are compared on a numerical index set modulo a proper filter containing every
+    cofinite set.
+- id: paired-return
+  text: The two ordinary stages are W and V with pairs of auxiliary points and an extra singleton at
+    V.

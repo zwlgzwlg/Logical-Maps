@@ -67,7 +67,15 @@ The $j$-coordinate of each term at $s$ is its $r$-denotation on the returned par
 
 ## Functional Choice
 
-Given a serial current relation at the initial $r$-stage, choose an allowed $Y_a\in E_\tau^r$ for each input $a\in E_\sigma^r$, where $\tau=\beta_1\ldots\beta_d t$. To define the selecting operation $X$ at type $\sigma\beta_1\ldots\beta_d t$, give $X$ the extension at the root prescribed on $(a,\bar z)$ by the actual extension of $Y_a$ at $\bar z$. Prescribe its $i$th extension at the entrance at $(h_i a,\bar w)$ by the actual extension of $h_iY_a$ at $\bar w$, and give value false on other inputs. Each $h_i$ is injective by $jh_i=1$, so this determines an extension. Every sequence of such extensions is admitted. For each fixed $a$ the current and entrance data of $X(a)$ agree with those of $Y_a$ up to eventual equality of entire extensions. Thus $X(a)=Y_a$ as an entity, giving Functional Choice at every admitted output type.
+The following form of the section argument includes [finite sites](finite-entrances-and-returns.html) and [ultrapower returns](random-graph-embeddings-with-marker.html#ultrapower-return). Suppose a root value has a current row and entrance rows taken modulo a filter. Assume that the rows of an operation can be prescribed freely and that each site has a partial decoder $d_i$ of local input tuples, with
+$$
+ d_i(H_i x)=x\qquad\text{for almost every }i
+$$
+for each fixed root input $x$. Here $H_i$ uses representatives. The exceptional set can depend on $x$.
+
+Choose an allowed whole output $f(x)$ for each current input of a serial relation and a representative for every output. Give the operation the current section of $f(x)$ at $x$. At entrance $i$ and local input $b$ prescribe the $i$th row of $f(d_i b)$, empty if undefined. At each fixed $x$ these prescriptions reproduce the representative of $f(x)$ almost everywhere. Hence the operation gives literal equality of whole outputs. This proves Functional Choice. Where representatives need to obey a symmetry, the same proof requires a separate check that the assignment is admitted.
+
+In the basic reduced-power retraction take $d_i=j$ on the entrance image, undefined elsewhere. This is well-defined since $jh_i=1$ on representatives. For an output type $\tau=\beta_1\ldots\beta_d t$ and input type $\sigma$, every sequence of the required entrance extensions at type $\sigma\beta_1\ldots\beta_d t$ is admitted. Hence the operation above gives Functional Choice at every admitted output type.
 
 ## Strong atoms
 

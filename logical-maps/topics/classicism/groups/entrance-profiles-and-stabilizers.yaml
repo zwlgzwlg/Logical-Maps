@@ -1,0 +1,79 @@
+id: entrance-profiles-and-stabilizers
+name: Restricting the projections at an entrance
+about: >-
+  A source relation has a free current extension and whole exit values.
+  Conditions on the latter compare two transports, possibly followed by
+  symmetries. The same test gives a fixed point, a common pin or eventual
+  settlement. The permitted images determine which parts of a transported
+  field can be singled out.
+definition: >-
+  Adjoin a point with an unrestricted current row and a projection to
+  each indicated site. Keep the whole projected value subject to the stated
+  agreements. Further arrows use its transports. {{construction}}
+parameters:
+  construction:
+    text: The construction and its parameters at the designated point.
+    generate: true
+    values:
+      target:
+        label: at the target
+        requires: [shared-finite-pin]
+        text: >-
+          Evaluate at the target K. Use finite-range functions on words for individuals and
+          equivariance under automorphisms of the equivalence relation.
+      source:
+        label: at the preceding root
+        requires: [shared-finite-pin]
+        text: >-
+          Evaluate at the preceding root. Use the target individuals pinned by one finite set and an
+          independent arbitrary current extension at each relational type alongside the projection
+          pinned by this same set.
+      basis:
+        label: basis swaps
+        text: At a root with unrestricted current extensions and one individual, allow as exit values
+          the tables on a countable binary vector space supported by finitely many basis pairs. Use the
+          full translation model at the exit.
+        requires:
+        - pair-at-an-exit
+      exchange:
+        label: one exchange
+        text: Use a root with unrestricted current extensions. Use [[coalesced-pinned-interpretations-root]]
+          as an unrestricted exit, with the same individuals and signature interpretation at the source.
+          At a second exit take a full one-world model on three individuals. Send all source individuals
+          to the first and require invariance under exchange of the other two.
+        requires:
+        - pair-at-an-exit
+      fixed:
+        label: fixed supports
+        text: Take the chain R < S < H < T of §1. Terminal rows have finite block supports. At R fix
+          one point, at S allow finite supports in ordinary blocks, and at H also allow finitely many
+          red pins in the distinguished ordered block. Take the indicated inclusion maps. Evaluate at
+          R.
+        requires:
+        - support-chain
+      movable:
+        label: movable supports
+        text: Take the chain R < S < H < T of §1. Terminal rows have finite block supports. At R fix
+          one point, at S allow finite supports in ordinary blocks, and at H also allow finitely many
+          red pins in the distinguished ordered block. Take the indicated inclusion maps. Evaluate at
+          S.
+        requires:
+        - support-chain
+order:
+- a-group-entrance-with-rigid-continuum-sized-fields
+- fixed-predecessor-of-swappable-pairs
+- indistinguishable-pairs-at-an-exit
+- nested-terminal-supports-on-a-four-site-chain
+- central-entrance
+- reflecting-surjections-with-words
+arguments: []
+conditions:
+- id: shared-finite-pin
+  text: >-
+    The target uses class-reflecting surjections with two free letters. At the root all projections
+    share one finite pin.
+- id: pair-at-an-exit
+  text: Unrestricted current rows with a distinguished exit on which all allowed subgroups interchange
+    a pair in one row.
+- id: support-chain
+  text: The four-site block model, read from either of its first two sites.

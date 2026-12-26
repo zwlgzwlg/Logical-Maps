@@ -33,7 +33,8 @@ settings:
 purpose: >-
   Varies [[injective-integer-stages]] by adding a whole block of markers at each stage to a single
   ordinary pool. A rigid relation then has one pin for all its current members, so Rigid Power
-  holds while Tame Rigidity and Weakly Rigid Power fail, with Logical Necessity.
+  holds even for arbitrary subsets of such a bound. One reserve of probes gives Intensional Choice
+  despite the greater number of arrow kinds. Tame Rigidity and Weakly Rigid Power still fail.
 # Joined the group integer-stages-with-new-markers on 1 December 2026 (Claude Opus 5.5, prompted by
 # Cian Dorr); its definition is the group's at these settings.
 arguments:
@@ -52,25 +53,3 @@ arguments:
     current members. Exact direct images of arbitrary subsets are now
     admitted. Pulling back the extension of a future rigid subrelation
     gives an exact rigid lift, which proves Rigid Power at every stage.
-- id: weak-bound
-  fails: [tame-rigidity-r, weakly-rigid-power-r]
-  choice: uses
-  writeup: integer-stages-with-blocks-of-new-markers
-  text: >-
-    The ordinary individuals outside the images of the source markers
-    form a weakly rigid property: any candidate ordinary point outside
-    the marked images may be reached while preserving a tester pin.
-    At the next stage a fresh marker is missing. Its image reappears on
-    return in that property's extension, defeating weak inextensibility.
-    Weakly Rigid Power implies Tame Rigidity.
-- id: stage-and-kind-properties
-  holds: [logical-necessity-r, necessary-strong-actuality, necessary-boolean-completeness-r]
-  choice: uses
-  writeup: integer-stages-with-blocks-of-new-markers
-  text: >-
-    Translation identifies the pure stage theories, and whole-profile
-    prescription on disjoint word sectors gives Logical Necessity.
-    The scalar endomorphism kind keeping every current marker is a true
-    strong atom. Unions at a bijective representative of each arrow
-    kind extend equivariantly by one family pin to give least upper
-    bounds at every type.

@@ -24,6 +24,8 @@ purpose: >-
   failing while Arithmetic Necessitism holds.
 group: homogeneous-forcing-with-free-words
 settings: {forcing: finite}
+meets:
+  finite-forcing: Conditions are finite partial binary functions on the natural numbers.
 definition: >-
   The finite-condition version of [[closed-cohen-forcing-with-free-words]].
 # Its arguments signature-and-rigid-relations and continuum-and-power are, since 1 December 2026, the

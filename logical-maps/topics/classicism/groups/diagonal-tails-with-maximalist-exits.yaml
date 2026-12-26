@@ -33,7 +33,14 @@ parameters:
     text: The core world at which the model is evaluated.
     values:
       fixed: Evaluate at the isolated fixed point.
-      cantor: Evaluate at the all-zero Cantor point.
+      cantor:
+        text: Evaluate at the all-zero Cantor point.
+        meets:
+          diagonal-tail-point: >-
+            The core table gives the equivariant Cantor trace. All clopens occur, and
+            each whole entity has a support level. For the shifted evaluation use the
+            Cantor table alone, with empty extension at the isolated point and bottom
+            in both projection coordinates.
 # Ordered 1 December 2026: none is from the literature; the fixed point first, as in the write-up.
 order:
 - maximalist-diagonal-tails-fixed
@@ -77,7 +84,7 @@ arguments:
     cannot distinguish its members.
 - id: cantor-point-selection
   when: {point: cantor}
-  fails: [transversal-r, relational-choice-r]
+  fails: [relational-choice-r]
   choice: free
   by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
@@ -85,7 +92,4 @@ arguments:
   text: >-
     A selector supported at a finite level cannot choose a proper true clopen subpart
     of the cylinder of that level through the evaluation. Its stabilizer has dense
-    orbits off the evaluation point in that cylinder. For Transversal, the shifted
-    membership extension at a second Cantor point has no consistently selected representative:
-    conjugating a deeper tail permutation fixes any selected representative and the
-    evaluation but moves the second point.
+    orbits off the evaluation point in that cylinder.

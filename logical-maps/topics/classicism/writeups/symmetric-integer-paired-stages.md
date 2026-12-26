@@ -9,8 +9,6 @@ relational signature. A second
 proposition is two-hat necessary and fails distinctness-preserving necessity.
 
 Use the stages, arrows and words of the [integer-stage model](integer-stages-paired-individuals-glued-constants.html).
-The additional symmetry on admissible profiles makes the [Boolean join argument
-for symmetric products](symmetric-surjection-products.html) applicable.
 
 ## The domains
 
@@ -46,34 +44,51 @@ agreement of their continuation extensions on all target tuples.
 
 ## Why all admitted families have joins
 
-At $n$ let $A$ be an admitted family of relations of one type and put
-$E=A_{\mathrm{id},\epsilon}$. Enlarge a pin $N$ for $A$ to contain every
-partner of its elements and every singleton block at $n$. There are only
-countably many coordinates, so $N$ stays countable. If $\pi\in G_n$ fixes
-$N$ pointwise, then $\pi[E]=E$ by pinning and equivariance.
+### Joins by amalgamation on pins
 
-For $(f,w):n\to m$ set
-\[
- J_{f,w}=\bigcup\{X_{k,w}:X\in E,\ k:n\to m,\ k|_N=f|_N\}.
-\]
-This profile has pin $N$. Postcomposing by an automorphism of $m$ permutes
-the eligible maps bijectively and transports their extensions, giving equivariance.
-The choice $k=f$ shows that $J$ is an upper bound of $E$.
+The [symmetric surjection proof](symmetric-surjection-products.html) generalizes
+to other arrow systems as follows.
 
-Let $Z$ be any upper bound, with pin $T$, and consider a contribution
-$X_{k,w}$ in the displayed union, with pin $L$ for $X$. Close $T$ and $L$
-under partners. Choose $\pi\in G_n$ fixing $N$ pointwise and moving all
-doublets of $L$ outside $N$ off $T$. There are $\aleph_1$ ordinary doublets
-in every coordinate, and only countably many to avoid. Prescribe $r:n\to m$
-on $T$ as $f$, and on $\pi[L]$ as $k\pi^{-1}$. On the overlap these
-prescriptions agree, since the overlap lies in $N$ and $k|_N=f|_N$.
-Their domains are unions of blocks, so extend them to a block-respecting
-map on the remaining blocks. Now $\pi X\in E$ and
-\[
- X_{k,w}=X_{r\pi,w}=(\pi X)_{r,w}\subseteq Z_{r,w}=Z_{f,w}.
-\]
-Hence $J\le Z$. This argument applies at every stage and every relational
-type, including $t$, and proves necessary Boolean Completeness.
+Fix one site and one relational type, allowing the empty argument tuple at $t$.
+Assume entailment is rowwise inclusion. On the arrows under consideration admit all
+pinned, target-equivariant profiles. Write $k\equiv_S f$ when the target, any
+auxiliary labels (here the word), and the restrictions to the source pin $S$
+agree. Thus postcomposition by a target symmetry bijects the classes of arrows
+and acts on rows by direct image. Pins can be enlarged jointly.
+
+Let $E$ be the current extension of an admitted family with pin $S$.
+The pointwise fixers of $S$ preserve $E$ by pinning and equivariance at the
+identity. For $k\equiv_S f$ and pins $T,U$ containing $S$, require an arrow $a$
+and a source symmetry $\pi$ fixing $S$ pointwise such that
+$$
+a\equiv_T f,\qquad a\pi\equiv_U k.
+$$
+Form the union
+$$
+J_f=\bigcup\{X_k:X\in E,\ k\equiv_S f\}.
+$$
+Allowing the whole class of $f$ ensures that $S$ pins $J$. Target symmetries
+transport this union by the bijection above, so $J$ is equivariant. Taking $k=f$
+shows that it bounds $E$ from above. Given any upper bound $Z$ and contribution
+$X_k$, enlarge pins $T$ of $Z$ and $U$ of $X$ to contain $S$. Amalgamation and
+transport by precomposition give
+$$
+X_k=X_{a\pi}=(\pi X)_a\subseteq Z_a=Z_f,
+$$
+since $\pi X\in E$. This proves leastness. Intersections give greatest lower
+bounds by the same argument with reversed inclusions. Any independent component
+closed under arbitrary pointwise unions and intersections can be handled directly.
+Thus the calculation at every reachable site gives necessary Boolean Completeness.
+
+### Countable pins at integer stages
+
+At $n$ enlarge each pin to whole blocks including all source singleton blocks.
+This keeps the pins countable since there are countably many coordinates.
+Choose $\pi\in G_n$ fixing $S$ and moving the doublets of $U$ outside $S$
+off $T$. Each coordinate has $\aleph_1$ ordinary doublets and only countably
+many to avoid. Prescribe $a=f$ on $T$ and $a=k\pi^{-1}$ on $\pi[U]$, keeping
+the common word. The prescriptions agree on the overlap in $S$ and extend
+blockwise on all remaining doublets.
 
 ## Why Barcan and Atomlessness hold
 

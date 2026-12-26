@@ -62,6 +62,7 @@ order:
 - stone-terminal-permutation
 - stone-terminals-with-correlated-haecceities
 - supported-stone-pairs
+- supported-infinite-stone-terminals
 - stone-terminals-standard-arithmetic
 - stone-words-standard-arithmetic
 - stone-terminals-disagreeing-arithmetic
@@ -80,6 +81,13 @@ parameters:
   catalogue:
     text: The Boolean algebra whose Stone space indexes the terminals, and what the entrances lead to.
     values:
+      supported:
+        text: >-
+          Take the external Stone space of the finitely supported product of the small algebras
+          complete for supported families. For each finite set $F$ of pinned pairs use all
+          presentations for its stabilizer, taking a copy at each element of $(C_2)^F$ as in
+          [[supported-stone-pairs|the supported interval construction]].
+        brief: Supported factors with independent pair swaps.
       representatives:
         text: >-
           The algebra is the product of representatives of all the nontrivial complete Boolean algebras of
@@ -158,6 +166,10 @@ parameters:
   loops:
     text: The root's loops and the extensions a relation may have at them.
     values:
+      pair-swaps: >-
+        Only the identity loop is present. The external group of independent pair swaps acts on
+        the individuals, on the Stone space and on any old component. Admit exactly the actual
+        extensions invariant under the stabilizer of some finite set of pairs.
       identity: Only the identity loop is present. Its extension is unrestricted.
       involution: >-
         The root has a two-element group of loops and an unrestricted extension at each loop. Every entrance absorbs
@@ -231,6 +243,18 @@ conditions:
     Met by no member: an interpretation of the names given by a construction is part of it, so no member has
     a variant at another member's.
 arguments:
+- id: supported-algebra-intervals
+  when: {catalogue: supported, loops: pair-swaps}
+  holds: [forcing-possibilism]
+  by: OpenAI GPT-6.2 Astra, prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: supported-stone-pairs
+  text: >-
+    Inexact ordinal entities are fixed pointwise by the swaps and satisfy the constant-terminal
+    ordinal bound. An external carrier at or above the strong limit of uncountable cofinality
+    has a power-closed subcollection of that size fixed pointwise by one finite pin. Each
+    remaining small internal Boolean algebra has its stabilizer-equivariant principal factor in $L$.
 - id: small-algebra-intervals
   when: {catalogue: [representatives, bounded], terminals: singleton}
   holds: [forcing-possibilism]
@@ -531,3 +555,16 @@ arguments:
     Each root has full actual extensions, so its real structures also have the
     ambient CH sign. An isolated terminal's new nonstandard Frege number can
     be omitted alone by the tester from the mixed case.
+- id: loop-test-for-nd
+  when: {loops: involution, components: paired, terminals: singleton, catalogue: representatives}
+  by: GPT-6.3 Astra (OpenAI) via the API, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  holds: [two-hat-implies-nd-necessity]
+  text: >-
+    Suppose $q$ is true and witnesses two-hat necessity of $p$. At either root loop
+    $\Diamond_{\ne}q$ holds. Indeed, for every locally true $r$ the inverse loop restores $q$
+    while keeping $r$ possible, by invertibility. So $p$ holds at both loops. Take $d$ true just
+    at the identity loop, with bottom old components and constantly bottom terminal section. This
+    is admitted and $\Diamond d$ holds just at the two loops, since every entrance kills $d$.
+    Thus $d$ witnesses $\Box_{\ne}p$.

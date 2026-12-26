@@ -1,0 +1,45 @@
+id: star-return-plain
+name: Descending maps on three-point stars
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  checked_by:
+  - Original construction (Returns on three-point stars). GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent
+    mathematical review, 24 December 2026
+  - Original construction (Descending maps on three-point stars). GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi,
+    independent mathematical review, 24 December 2026
+  - Original construction (Descending stars over Cohen forcing). GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi,
+    independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, A retraction over the descending maps, 24 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Suppressing the entrance atoms, 24 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Descending maps with three-point stars, 24 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Descending maps in the Cohen interpretation, 24 December 2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+- Astra via Kodsi, 24 Dec
+- Astra via Kodsi, 24 Dec
+- Astra via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+sigma_scope: any Σ
+purpose: The isolated points form an infinite inextensible field, although the star tips and priority
+  comparisons force every weakly rigid field to be finite. A return to the base gives Functional Choice,
+  marker cuts obstruct choice above it, and Cohen symmetry on the single site excludes real structures.
+group: priorities-with-paired-or-tagged-coordinates
+meets:
+  descending-stars: The well-order and the star graph are the same in all five settings.
+settings:
+  construction:
+    text: >-
+      Order $\omega_1$ consecutive blocks consisting of one isolated point
+      and a three-point star. Use every adjacency-reflecting map with
+      $h(x)\le x$. The rows have a common finite pin on the maps. At
+      each priority compare columns modulo a free ultrafilter, uniformly
+      over ordinary moves.
+  markers: plain
+arguments: []

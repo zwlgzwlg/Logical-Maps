@@ -16,24 +16,31 @@ references:
 # `expansion: top-constant`'s. The shared arguments are unchanged except that the two family-wide ones
 # (independent-nonempty, finite-avoidance) are gated by `when` on `expansion`.
 about: >-
-  These models are made from other models of the map by keeping what they say in the pure language, the
-  language without the constants of Σ, and changing only how Σ is interpreted. Every pure verdict of the
-  source model carries over, so the members isolate the signature schemata (Independence, Modal Freedom,
+  These models preserve a theory in the language without the constants of Σ. Every pure
+  verdict in that theory carries over, so the members isolate the signature schemata (Independence, Modal Freedom,
   No Contingency, Witnessed Possibility and B for the signature) from the pure principles.
 
 
-  There are two ways of changing Σ. A *top interpretation* keeps the source's pure reduct, its
-  category, domains and evaluation point, and lets a single propositional constant denote $\top$; a pure
+  There are three methods. A *top interpretation* keeps the source's pure reduct, its
+  category, domains and evaluation point, and lets one relational constant, possibly propositional, denote $\top$; a pure
   formula then denotes what it did, by induction on terms. An *independent expansion* adds one relational
   constant and uses compactness to find a model of the
   source's complete pure theory in which the new constants are independent of everything pure (in two
   finite cases a named haecceity does this directly). Each member names its source model; the expansion has
-  a variant for each source in its list. A top interpretation of a model that belongs to a group is
-  that model's variant at the top value of its group's parameter for Σ, recorded there; the one kept
-  here, [[iterated-ultrafilter-fronts-top]], is the top interpretation of a model that belongs to no
-  group.
+  a variant for each source in its list. Where a source group varies Σ, it gives the top
+  interpretation as a variant. The ultrafilter-front group varies the branching and individual
+  maps, so [[iterated-ultrafilter-fronts-top]] gives the top interpretation here.
+
+
+  A *witness expansion* first fixes the complete pure theory of a limit of
+  levels, before choosing any names. Where independent expansions use
+  distinct numeral haecceities to avoid finitely many equations, witness
+  expansions use disjoint clopen sets to meet finitely many requests.
+  Compactness in both cases keeps the whole chosen theory. The limit
+  need not have the same pure theory as the models at its base.
+
 definition: >-
-  {{source}} {{expansion}}
+  {{source}} {{construction}} {{expansion}}
 parameters:
   source:
     text: >-
@@ -219,9 +226,136 @@ parameters:
           Use [[universal-actual-diagonal-tails]]. Use Frege numerals counted at $t$, distinguished by [[infinity-t]].
         label: Universal diagonal-tail model at an isolated fixed world
         requires: [expands-by-independent-relation]
+      closed-cohen-forcing-with-free-words:
+        text: Use [[closed-cohen-forcing-with-free-words]]. Use [[infinity-t]] for distinct Frege numerals
+          counted at $t$.
+        label: 'Homogeneous forcing with free words: countable partial functions from ω₁ to 2'
+        requires:
+        - expands-by-independent-relation
+      finite-cohen-forcing-with-free-words:
+        text: Use [[finite-cohen-forcing-with-free-words]]. Use [[infinity-t]] for distinct Frege numerals
+          counted at $t$.
+        label: 'Homogeneous forcing with free words: finite partial functions from ω to 2'
+        requires:
+        - expands-by-independent-relation
+      full-boolean-valued-atom-and-atomless:
+        text: Use [[full-boolean-valued-atom-and-atomless]]. Use [[infinity-t]] for distinct Frege numerals
+          counted at $t$.
+        label: 'Full Boolean-valued model: one atom and an atomless component'
+        requires:
+        - expands-by-independent-relation
+      gallin-root-over-transformation-monoids:
+        text: Use [[gallin-root-over-transformation-monoids]]. Use [[infinity-t]] for distinct Frege numerals
+          counted at $t$.
+        label: A split root over full transformation monoids
+        requires:
+        - expands-by-independent-relation
+      increasing-hyperfinite-stages:
+        text: Use [[increasing-hyperfinite-stages]]. Use [[potential-infinity-t]] for distinct Frege numerals
+          counted at $t$.
+        label: Increasing hyperfinite stages
+        requires:
+        - expands-by-independent-relation
+      integer-stages-with-decreasing-subgroups:
+        text: Use [[integer-stages-with-decreasing-subgroups]]. Use [[infinity-e]] for distinct Frege numerals
+          counted at $e$.
+        label: Integer stages with decreasing subgroups of translations
+        requires:
+        - expands-by-independent-relation
+      invariant-return-pair:
+        text: Use [[invariant-return-pair]]. Use [[infinity-e]] for distinct Frege numerals counted at $e$.
+        label: Invariant extensions with a common return, one component
+        requires:
+        - expands-by-independent-relation
+      pair-shift-with-an-ultrafilter-character:
+        text: Use [[pair-shift-with-an-ultrafilter-character]]. Use [[infinity-t]] for distinct Frege numerals
+          counted at $t$.
+        label: Pair shift with an ultrafilter character
+        requires:
+        - expands-by-independent-relation
+      priority-profiles-maximalist-exit:
+        text: Use [[priority-profiles-maximalist-exit]]. Use [[infinity-t]] for distinct Frege numerals counted
+          at $t$.
+        label: Priority profiles with a maximalist exit
+        requires:
+        - expands-by-independent-relation
+      recurrent-opposite-continua-positive:
+        text: Use [[recurrent-worlds-with-disagreeing-arithmetic-theory-opposite|the positive world with opposite continua]]. Use [[infinity-e]] for distinct Frege numerals
+          counted at $e$.
+        label: Recurrent arithmetic at the positive site
+        requires:
+        - expands-by-independent-relation
+      settling-words-glued-constants:
+        text: Use [[settling-words-glued-constants]]. Use [[infinity-t]] for distinct Frege numerals counted
+          at $t$.
+        label: Settling words with glued constants
+        requires:
+        - expands-by-independent-relation
+      truncated-paired-stages:
+        text: Use [[truncated-paired-stages]]. Use [[infinity-t]] for distinct Frege numerals counted at $t$.
+        label: 'Truncated paired stages: glued proposition name'
+        requires:
+        - expands-by-independent-relation
+      two-returning-sites-with-named-witnesses:
+        text: Use [[two-returning-sites-with-named-witnesses]]. Use [[infinity-t]] for distinct Frege numerals
+          counted at $t$.
+        label: Two returning sites with named witnesses
+        requires:
+        - expands-by-independent-relation
+  construction:
+    text: The choice of pure theory, including the bases and higher levels for witness expansions.
+    generate: true
+    default: given
+    values:
+      given:
+        label: given source
+        text: Retain the complete pure theory at the indicated point.
+        requires: [direct-theory]
+      different:
+        label: different arithmetic
+        text: Use the separate cofinite priority points in setting 1 of the ordinal comparison, with different
+          arithmetic and CH.
+        requires:
+        - different
+      fixed:
+        label: fixed arithmetic
+        text: Use the separate cofinite priority points in setting 3 of the ordinal comparison, with the same
+          arithmetic but different analysis and CH.
+        requires:
+        - different
+      free:
+        label: free current rows
+        text: Give each positive level an unrestricted current extension in addition to its exits.
+        requires:
+        - free
+      priorities:
+        label: cofinite priorities
+        text: Use cofinite ordinal-priority tables at each positive level in addition to its exits.
+        requires:
+        - free
   expansion:
     text: How Σ is changed.
     values:
+      top-relation:
+        text: >-
+          In the same model give a single relational constant of the
+          specified type the closed pure value for top at that type.
+          Every pure denotation is unchanged by induction on terms.
+        brief: one relational constant denoting top
+        sigma_scope: One relational constant.
+        meets:
+          direct-theory: Take the designated point of the priority model.
+          sigma-top: The chosen relation is top.
+      witnesses:
+        text: >-
+          Above the bases, at each positive level take a Cantor space of
+          copies of each lower point. Every entity has a locally constant
+          family of values in each such space. Preserve a complete pure
+          theory recurring to every finite precision arbitrarily high up.
+          Assign witnesses to the names on disjoint clopen sets, then use
+          compactness for the full signature.
+        brief: disjoint clopen sets for the witness demands
+        sigma_scope: any Σ
       top-constant:
         text: >-
           Take its pure reduct with the same arrow action, type domains and evaluation point. In the
@@ -232,6 +366,7 @@ parameters:
         brief: one propositional constant denoting top, on the source's pure reduct
         sigma_scope: "Σ consisting of a single propositional constant"
         meets:
+          direct-theory: Use this point itself.
           sigma-top: The sole constant is propositional and denotes top.
       independent-relation:
         text: >-
@@ -244,6 +379,7 @@ parameters:
           Σ consisting of a single relational constant, of type $\nu_\sigma t$ for the source's counting type
           σ, or in the two finite entrance cases of the type $et$ of the named haecceity
         meets:
+          direct-theory: Keep the source theory in the expansion.
           expands-by-independent-relation: This is the step.
 
 # Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the disjoint-propositions expansion
@@ -252,6 +388,12 @@ parameters:
 # the independent-pair interpretations of the four groups that admit it now refute every single- and
 # two-premise implication it refuted. Its texts are in the history before this date.
 conditions:
+- id: direct-theory
+  text: Use the given point directly as the pure source.
+- id: different
+  text: Two cofinite priority bases disagree about CH.
+- id: free
+  text: Use a family of two-stack base points and disjoint clopen patches at the entrances.
 - id: expands-by-independent-relation
   text: The member adds one relational constant independent of the source's complete pure theory.
 
@@ -270,13 +412,28 @@ conditions:
 # stone-terminal-cantor-finite-rigid-support-top and stone-terminals-disagreeing-arithmetic-top
 # (stone-terminal-roots, <source>-names-top). Their pure-reduct arguments listed only verdicts of their
 # sources and were dropped; their other arguments moved to their sources, gated to the top value. Their
-# files were deleted. iterated-ultrafilter-fronts-top, whose source belongs to no group, stays; so does
+# files were deleted. iterated-ultrafilter-fronts-top, whose group does not vary Σ, stays; so does
 # the independent expansion. The about now says so.
 order:
 - iterated-ultrafilter-fronts-top
+- priority-profiles-maximalist-exit-top
 - independent-numeral-predicates
+- clopen-exits-math-1
+- clopen-exits-fitelson-free
 
 arguments:
+- id: witness-expansion
+  by: GPT-6.3 Astra (OpenAI) via Codex and the API, prompted by Daniel Kodsi
+  date: '2026-12-26'
+  choice: uses
+  when: {expansion: witnesses}
+  holds: [possibly-witnessed-possibility-r]
+  writeup: return-series-witnesses
+  text: >-
+    Each possible closed existential demand has an actual witness at
+    some level. A sufficiently high level can meet any finite list on
+    disjoint clopen sets while also satisfying any finite part of the
+    preselected pure theory. Apply compactness.
 - id: independent-nonempty
   when: {expansion: independent-relation}
   holds: [independence-signature-r]
@@ -790,3 +947,181 @@ arguments:
     complete pure theory, and a failing schema has a failing pure instance, so it fails here too.
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
   date: '2026-12-12'
+- id: reduct-closed-cohen-forcing-with-free-words
+  when:
+    source: closed-cohen-forcing-with-free-words
+  holds:
+  - analytic-necessitism
+  - no-contingency-signature-r
+  fails:
+  - second-order-analytic-necessitism
+  choice: uses
+  writeup: expansions-with-independent-numerals
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  text: The expansion preserves the pure theory of the designated point. Each finite fragment uses a
+    closed pure term for the new symbol, so No Pure Contingency supplies the signature instances.
+- id: reduct-finite-cohen-forcing-with-free-words
+  when:
+    source: finite-cohen-forcing-with-free-words
+  holds:
+  - no-contingency-signature-r
+  - rigid-comprehension-r
+  fails:
+  - analytic-necessitism
+  choice: uses
+  writeup: expansions-with-independent-numerals
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  text: The expansion preserves the pure theory of the designated point. Each finite fragment uses a
+    closed pure term for the new symbol, so No Pure Contingency supplies the signature instances.
+- id: reduct-full-boolean-valued-atom-and-atomless
+  when:
+    source: full-boolean-valued-atom-and-atomless
+  holds:
+  - rigid-comprehension-r
+  fails:
+  - necessary-countable-boolean-completeness-t
+  choice: uses
+  writeup: expansions-with-independent-numerals
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  text: The expansion preserves the pure theory of the designated point.
+- id: reduct-gallin-root-over-transformation-monoids
+  when:
+    source: gallin-root-over-transformation-monoids
+  holds:
+  - gallin-extensional-comprehension-r
+  fails:
+  - necessary-self-atoms-are-atoms-r
+  choice: uses
+  writeup: expansions-with-independent-numerals
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  text: The expansion preserves the pure theory of the designated point.
+- id: reduct-increasing-hyperfinite-stages
+  when:
+    source: increasing-hyperfinite-stages
+  holds:
+  - necessary-potential-infinity-t
+  fails:
+  - possible-infinity-t
+  choice: uses
+  writeup: expansions-with-independent-numerals
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  text: The expansion preserves the pure theory of the designated point.
+- id: reduct-integer-stages-with-decreasing-subgroups
+  when:
+    source: integer-stages-with-decreasing-subgroups
+  holds:
+  - no-contingency-signature-r
+  - strong-atomicity-t
+  fails:
+  - necessary-atomicity-r
+  choice: uses
+  writeup: expansions-with-independent-numerals
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  text: The expansion preserves the pure theory of the designated point. Each finite fragment uses a
+    closed pure term for the new symbol, so No Pure Contingency supplies the signature instances.
+- id: reduct-invariant-return-pair
+  when:
+    source: invariant-return-pair
+  holds:
+  - functional-choice-r
+  - necessary-modal-dot-three
+  fails:
+  - necessary-relational-choice-r
+  - necessary-transversal-r
+  - tame-rigidity-r
+  choice: uses
+  writeup: expansions-with-independent-numerals
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  text: The expansion preserves the pure theory of the designated point.
+- id: reduct-pair-shift-with-an-ultrafilter-character
+  when:
+    source: pair-shift-with-an-ultrafilter-character
+  holds:
+  - necessary-barcan-t
+  - no-contingency-signature-r
+  - strong-atomicity-t
+  fails:
+  - necessary-atoms-are-strong-atoms-r
+  - necessary-modal-dot-two
+  choice: uses
+  writeup: expansions-with-independent-numerals
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  text: The expansion preserves the pure theory of the designated point. Each finite fragment uses a
+    closed pure term for the new symbol, so No Pure Contingency supplies the signature instances.
+- id: reduct-priority-profiles-maximalist-exit
+  when:
+    source: priority-profiles-maximalist-exit
+  holds:
+  - finite-weak-inextensibility-r
+  - possibility-plus-r
+  choice: uses
+  writeup: expansions-with-independent-numerals
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  text: The expansion preserves the pure theory of the designated point.
+- id: reduct-recurrent-opposite-continua-positive
+  when:
+    source: recurrent-opposite-continua-positive
+  holds:
+  - gallin-extensional-comprehension-r
+  - necessary-well-ordering-r
+  fails:
+  - necessity-of-arithmetic
+  choice: uses
+  writeup: expansions-with-independent-numerals
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  text: The expansion preserves the pure theory of the designated point.
+- id: reduct-settling-words-glued-constants
+  when:
+    source: settling-words-glued-constants
+  holds:
+  - forcing-possibilism
+  - no-contingency-signature-r
+  fails:
+  - necessary-countable-boolean-completeness-t
+  - rigid-power-r
+  choice: uses
+  writeup: expansions-with-independent-numerals
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  text: The expansion preserves the pure theory of the designated point. Each finite fragment uses a
+    closed pure term for the new symbol, so No Pure Contingency supplies the signature instances.
+- id: reduct-truncated-paired-stages
+  when:
+    source: truncated-paired-stages
+  holds:
+  - necessary-atomicity-r
+  - no-contingency-signature-r
+  fails:
+  - necessary-five-implies-two-hat-necessity
+  choice: uses
+  writeup: expansions-with-independent-numerals
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  text: The expansion preserves the pure theory of the designated point. Each finite fragment uses a
+    closed pure term for the new symbol, so No Pure Contingency supplies the signature instances.
+- id: reduct-two-returning-sites-with-named-witnesses
+  when:
+    source: two-returning-sites-with-named-witnesses
+  holds:
+  - necessary-strong-atomicity-r
+  - necessary-vanishing-actuality
+  - signature-b-r
+  fails:
+  - converse-witnessed-possibility-r
+  choice: uses
+  writeup: expansions-with-independent-numerals
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  text: The expansion preserves the pure theory of the designated point. Substitution of a closed pure
+    term preserves the required B instances in each finite fragment. A true pure sentence with a possible
+    negation refutes Converse Witnessed Possibility with an empty tuple.

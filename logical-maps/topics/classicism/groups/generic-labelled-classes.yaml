@@ -2,21 +2,27 @@ id: generic-labelled-classes
 name: Generic labelled classes
 
 about: >-
-  A [[roots-and-entrances|root]], here called the source, whose propositions come from forcing. Over a
-  countable transitive ground, finite conditions force a partition of a countably infinite set of labels
-  into infinitely many infinite classes, each carrying a Cohen real. A source entity's
-  [[tagged-tuples|actual extension]] takes values in the algebra of regular open sets
-  [[pins-and-supports|supported]] by finitely many labels, read at a generic filter, and the finite
-  permutations of the labels act as [[loops-and-returns|loops]] at the source. Besides its actual extension, a source entity has coordinates at the targets
-  of the source's [[roots-and-entrances|entrances]].
+  Force infinitely many infinite classes of labels and a Cohen real on each class.
+  A proposed real structure at the [[roots-and-entrances|root]] has a finite
+  [[pins-and-supports|support]]. Its number sequence and extensionality force the available
+  real codes to miss a fresh class real. The crucial step is to bound the labels
+  needed to read those codes. With permutation [[loops-and-returns|loops]] use least
+  supports. With colour-preserving partial maps erase a copy of the extra pins.
+  Cofinite deletions allow lifting through ordinary moves. Ordered cuts give
+  comparable observations and propositional atoms.
 
 
-  The members vary those entrances: into an external ultrapower of an auxiliary permutation model, or
-  into two group components that disagree about arithmetic (as in
-  [[coalesced-analytic-agreement-disagreeing-arithmetic]]); the individuals (one, or the labels and a
-  fixed point, a generated variant); and the interpretation of Σ. The construction is OpenAI Codex's
-  (GPT-6.2 Astra), prompted by Daniel Kodsi. Compare [[roots-over-internal-hierarchies]], whose roots enter
-  components with disagreeing arithmetic without the forcing.
+  An external ultrapower adds new numbers without changing the arithmetical theory.
+  To change that theory use two components as in
+  [[coalesced-analytic-agreement-disagreeing-arithmetic]], or compare the standard
+  arithmetic at the source with one disagreeing component. With a single
+  unrestricted projection and surjective ordinary moves, inverse images
+  lift rigid relations. Restricting
+  the transmitted values to symmetry invariants can reduce the extra scalar
+  information to one bit. OpenAI Codex (GPT-6.2 Astra) gave the original construction
+  and GPT-6.3 Astra (OpenAI) the single absorbing entrance and cuts, both prompted
+  by Daniel Kodsi. Compare [[roots-over-internal-hierarchies]] for entrances
+  without this forcing.
 
 
 # Made a group on 1 December 2026 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, from
@@ -30,18 +36,69 @@ about: >-
 # ordered: the one-exit construction first, the other being built on it.
 
 definition: >-
-  Choose a countable transitive ground by collapsing a countable elementary substructure of a large
-  $H_\kappa$. Finite diagrams on a countably infinite set $A$ of labels force a partition into
-  infinitely many infinite classes with a Cohen real on each class. Take the finitely supported ground
-  regular opens $B$, and a ground-generic filter for current truth. The
-  [[loops-and-returns|loops]] at the source, the model's [[roots-and-entrances|root]], are the finite
-  permutations of the labels. At a relational type a source entity has a ground finitely
-  [[pins-and-supports|supported]] [[tagged-tuples|actual extension]] on source arguments with values in $B$,
-  read at the generic, on which the loops act; and further coordinates for the
-  [[roots-and-entrances|entrances]], which the loops act on or fix as stated.
-  {{entrances}} {{individuals}} {{sigma}} Evaluate at the source.
+  Collapse a countable elementary substructure of a sufficiently large $H_\kappa$.
+  Force with finite partitions of labels carrying finite binary data per block,
+  preserving old equivalences, inequivalences and bits. Use one partition unless
+  levels are specified. Read the finitely supported ground regular opens $B$ at
+  a generic filter. {{construction}} {{entrances}} {{individuals}} {{sigma}}
+  Evaluate at the source.
+
+
+  At a relation type give a ground Boolean-valued [[tagged-tuples|extension]]
+  on all tuples of lower names for every ordinary move, together with the
+  specified entrance data. Require finitely pinned tables satisfying
+  $P(\pi h)=\pi P(h)$ for ordinary ground symmetries $\pi$, with
+  relabelling on arguments and Boolean values. At a permutation the row is just the translate of
+  the identity row. With cuts it can also record which pins survive.
+  Transport by precomposition. Identify names agreeing at every actual move on
+  every tuple and on their entrance data. Each row must respect equality of
+  arguments. Under unrestricted permutation loops this equality is already
+  literal, since every nonzero Boolean difference has a translate true at the
+  generic. Under cuts test equality after choosing the generic, using the
+  Boolean condition that surviving pins retain their colours.
+
+
+  Ground joins over all names compute quantification by genericity. Equivariance
+  gives abstractions the pins of their parameters. Compute their further
+  coordinates by the corresponding auxiliary or target term operations.
 
 parameters:
+  construction:
+    text: Ordinary moves and the components used for arithmetic.
+    generate: true
+    default: permutations
+    values:
+      permutations:
+        text: Use all finite permutations of the labels as loops at the source.
+        label: permutation loops
+        requires: [plain]
+      disagreement:
+        label: arithmetic disagreement
+        requires: [cofinite]
+        text: >-
+          With infinitely many individuals, add a single exit to a
+          countable model of the recursive action theory disagreeing
+          on its arithmetic consistency sentence.
+      agreement:
+        label: arithmetic agreement
+        requires: [cofinite]
+        text: >-
+          Use the infinite domain and a single exit to a countable
+          elementary equivalent of the original action, with an extra
+          number fixed by every move.
+      fixed:
+        label: fixed exit coordinates
+        requires: [cofinite]
+        text: >-
+          Take the infinite individual domain and a single arithmetic disagreement exit. Allow only
+          exit values fixed by every designated symmetry of its action, leaving the exit domains
+          themselves unchanged.
+      veto:
+        label: finite veto
+        requires: [cofinite]
+        text: >-
+          Use a single individual. Add a disagreement exit and also
+          an independent exit to the full classical singleton model.
   entrances:
     text: What the source's entrances lead to, and what a source entity has there besides its current
       extension.
@@ -55,17 +112,26 @@ parameters:
           ultrafilter extending $U$, followed by any ultrapower permutation.
         brief: one entrance, into an external ultrapower of the auxiliary permutation model
         meets:
+          plain: Source loops act diagonally on the germs.
           entrances-take-the-labels: >-
             The auxiliary model and its ultrapower can take the labels and a fixed point for their
             individuals, the ultrapower receiving them diagonally.
       two-arithmetics:
         text: >-
-          Two countable one-object group components with singleton individuals and no real structures
-          disagree on the consistency of the arithmetical consequences of a fixed recursive action
-          theory at propositional type; their codes are put in the ground before the generic is chosen.
-          A source entity adds the two old coordinates independently, and the source permutation loops
-          fix them. There is an entrance to each component, absorbing the source loops.
-        brief: entrances to two group components disagreeing about arithmetic
+          Use two countable group components with singleton individuals and no real structures.
+          One has standard propositional arithmetic and the other denies the consistency
+          of the arithmetic consequences of the recursive group theory used in the proof.
+          Put their codes in the ground before choosing the generic.
+          Add the two component coordinates independently. The entrance to each projects to
+          that coordinate and absorbs every source loop. Include all target postcomposites.
+        brief: two group components disagreeing about arithmetic
+        meets:
+          plain: Source loops fix the two projections.
+      absorbing:
+        text: >-
+          Each basic entrance absorbs every ordinary source move. Include all
+          target postcomposites. The individual domain is common to the source
+          and its targets.
   individuals:
     text: The individuals.
     generate: true
@@ -74,6 +140,7 @@ parameters:
       singleton:
         text: Individuals form a singleton at every point.
         label: one individual
+        requires: [plain]
         brief: a single individual everywhere
       labels:
         text: >-
@@ -86,9 +153,16 @@ parameters:
     text: The interpretation of Σ.
     values:
       bottom: Individual names denote the fixed individual and relational names denote bottom.
-      top: Relational names denote top and individual names the sole individual.
+      top: Relational names denote top and individual names a fixed individual.
 
 conditions:
+- id: plain
+  text: The source admits all finite label permutations as ordinary moves.
+- id: cofinite
+  text: >-
+    The source uses cofinite-domain colour-preserving bijections onto all
+    sites, with the same individual domain as every exit. Each basic exit
+    absorbs every ordinary source move.
 - id: entrances-take-the-labels
   text: >-
     The entrances lead into models whose individual sort can be the labels and a fixed point, with the
@@ -107,5 +181,41 @@ references:
 order:
 - symmetric-cohen-classes-with-new-numbers
 - symmetric-cohen-classes-disagreeing-arithmetic
+- atomic-cohen-cuts
+- cohen-cuts
 
-arguments: []
+arguments:
+- id: restricted-generic-traces
+  when: {entrances: [two-arithmetics, absorbing]}
+  holds: [second-order-analytic-necessitism]
+  choice: uses
+  writeup: generic-labelled-classes-with-absorbing-entrance
+  by: OpenAI Codex (GPT-6.2 Astra) and GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  text: >-
+    Apply the common trace argument in [[symmetric-cohen-classes-with-new-numbers]].
+    The ground join of the finite successor paths exhausts the proposed numbers.
+    Each representing object is then fixed by the symmetries preserving the generic
+    and the structure's pins. With permutation loops use least supports. With
+    cofinite cuts move the private pins and erase their copies. With ordered cuts
+    clear all pins at and below a level below the structure's pins. In each case the
+    resulting ground traces omit a fresh class real whose bits are admitted as
+    a numerical property. The targets separately exclude real structures.
+- id: disagreement-on-consistency
+  when: {entrances: two-arithmetics, individuals: singleton}
+  fails: [necessity-of-arithmetic]
+  choice: uses
+  writeup: analysis-with-disagreeing-arithmetic
+  by: OpenAI Codex (GPT-6.2 Astra) and GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  text: >-
+    Use the recursive group action theory with singleton individuals, no real structures
+    at any type and the stated Peano axioms at $t$. With no extra coordinates the
+    generic construction models this theory. Its infinitely many propositions admit all
+    finite tests and the standard numeral orbit is an admitted inductive property. Thus
+    its propositional arithmetic is standard, as it remains at the fresh generic source.
+    The translated arithmetic consequences $T_{\rm ar}$ form a consistent recursively
+    enumerable extension of PA. By second incompleteness they do not prove their own
+    consistency. Completeness gives a countable group model satisfying the negation.
+    Enter it from the source. The opposite guarded verdict holds at the standard group
+    component when included, and already at the source.

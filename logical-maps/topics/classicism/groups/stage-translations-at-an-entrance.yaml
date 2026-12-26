@@ -1,0 +1,123 @@
+id: stage-translations-at-an-entrance
+name: Absorbing entrances to paired integer stages
+about: >-
+  A new arrow forgets the route to its destination. One extension at stage zero
+  and its translates determine all entrance rows in each integer component. Without returns a proposition
+  settles on entering a component. With returns every site can
+  reach the source with the symbols interpreted as before.
+definition: >-
+  Use a one-individual site and integer stages of paired points. {{stages}}
+  An absorbing arrow sends individuals to the distinguished point. Any composite
+  containing one is the absorbing arrow with the same endpoints. For each site and each integer
+  component reached from it by these arrows, take one invariant extension at
+  stage zero and its translates at all other stages. Evaluate at the one-individual
+  source outside the stages, where the ordinary identity row is arbitrary.
+conditions:
+- id: one-way
+  text: >-
+    Absorbing arrows go only from the source into the stages. There is one individual
+    throughout and relational names denote top.
+parameters:
+  stages:
+    text: The ordinary action and the directions of the absorbing arrows.
+    generate: true
+    values:
+      truncated:
+        label: truncated
+        requires: [one-way]
+        text: Use one-way entrances to the paired stages with truncated ordinal cutoffs.
+      symmetric:
+        label: symmetric
+        requires: [one-way]
+        text: Use one-way entrances to the symmetric stages with countable pins.
+      many:
+        label: many
+        requires: [one-way]
+        text: Use one-way entrances to countably many disjoint copies of the symmetric stages.
+order:
+- translation-entrance-truncated
+- an-absorbing-entrance-to-symmetric-integer-stages
+arguments:
+- id: shared-construction
+  requires: [one-way]
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: translation-entrance
+  holds:
+  - grz
+  - rigid-comprehension-r
+  - transversal-choice-r
+  - atomicity-r
+  - strong-actuality
+  - boolean-completeness-r
+  - necessity-of-second-order-analysis
+  fails:
+  - necessary-five-implies-two-hat-necessity
+  - necessary-grz
+  - necessary-two-hat-implies-nd-necessity
+  - necessary-strong-actuality
+  - necessary-mckinsey
+  - necessary-modal-dot-two
+  - barcan-t
+  - analytic-necessitism
+  - possible-infinity-e
+  text: Stage translation commutes with the term clauses on incoming values, even with unrestricted local
+    quantification. Every root proposition is constant throughout each old component. The unrestricted
+    old tests still give both strict separations between the three necessity operators there.
+- id: case-truncated
+  when:
+    stages:
+    - truncated
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: translation-entrance
+  holds:
+  - necessary-countable-boolean-completeness-r
+  - modal-well-ordering-r
+  - necessary-atomicity-r
+  fails:
+  - necessary-boolean-completeness-t
+  - necessary-weakly-inextensible-comprehension-r
+- id: case-truncated-symmetric
+  when:
+    stages:
+    - truncated
+    - symmetric
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: translation-entrance
+  holds:
+  - modal-dot-three
+  fails:
+  - axiom-of-infinity-t
+- id: case-symmetric-many
+  when:
+    stages:
+    - symmetric
+    - many
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: translation-entrance
+  holds:
+  - necessary-boolean-completeness-r
+  - necessary-inextensible-comprehension-r
+  fails:
+  - necessary-atomicity-t
+  - necessary-relational-choice-r
+- id: case-many
+  when:
+    stages:
+    - many
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: translation-entrance
+  holds:
+  - forcing-possibilism
+  - necessary-axiom-of-infinity-t
+  fails:
+  - modal-dot-two

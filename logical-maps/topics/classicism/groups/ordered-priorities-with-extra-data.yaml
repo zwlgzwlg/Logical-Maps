@@ -1,0 +1,369 @@
+id: ordered-priorities-with-extra-data
+name: First moves of least priority
+about: >-
+  A move selects a column. It remains visible until a strictly lower priority
+  replaces it. Comparing columns by a filter at each rank gives one calculation
+  for both well-ordered ranks and homogeneous orders. Extra maps act on the
+  entries, an exit can preserve a whole value, and a reset starts a new word.
+  Contrast [[priority-profiles-with-auxiliary-components]], where a return
+  can restore an earlier state.
+
+  For [[reserve-markers-plain]] the empty rank set gives cuts alone.
+  In the ranked cases use the same least-priority calculation with the
+  complete table on cuts as a column entry. Thus one large set of columns
+  works for all cuts at once. Pool the cores of finitely many parameters.
+  Agreement on a column gives equality of their residuals at every cut
+  there, so also equality of the entire extension of an abstraction
+  without any intersection over its arguments.
+definition: >-
+  In each uninterrupted priority word retain the first letter of least rank.
+  Its row becomes the current row and replaces every row of equal or higher
+  rank. Keep the lower rows unchanged. Compare complete entries on a large set
+  of columns separately at each rank. {{columns}} {{construction}} {{terms}} {{target}} {{heads}}
+parameters:
+  heads:
+    text: The number of heads and any further exits.
+    generate: true
+    values:
+      single:
+        label: single
+        text: Read the unshifted table at the designated point.
+      multiple:
+        label: multiple
+        text: Use countably many interchangeable heads with a common core. Use the unique individual
+          and top relations for the signature.
+        requires:
+        - countable-reserve
+      priorities:
+        label: priorities
+        text: Add ordinal priorities with cofinite column comparison. Use the unique individual and
+          top relations for the signature.
+        requires:
+        - countable-reserve
+      exit:
+        label: exit
+        text: Use cofinite ordinal priorities and add one whole unrestricted ultrafilter priority value
+          fixed by shifts and cuts.
+        requires:
+        - countable-reserve
+    default: single
+  columns:
+    text: Column comparison and restrictions on extensions.
+    generate: true
+    values:
+      cofinite-full:
+        requires: [ordinal-base]
+        label: cofinite full
+        text: The priority rows equal the current row above a countable bound and are compared separately
+          at each ordinal modulo a column filter. Evaluate at the empty word. Use the cofinite filter
+          with unrestricted extensions. Use a fixed individual and top relations as names.
+      ultra-full:
+        requires: [ordinal-base]
+        label: ultrafilter full
+        text: The priority rows equal the current row above a countable bound and are compared separately
+          at each ordinal modulo a column filter. Evaluate at the empty word. Use a free ultrafilter
+          on the natural numbers with unrestricted extensions. Use a fixed individual and top relations
+          as names.
+      cofinite-supported:
+        requires: [ordinal-base]
+        label: cofinite supported
+        text: The priority rows equal the current row above a countable bound and are compared separately
+          at each ordinal modulo a column filter. Evaluate at the empty word. Use the cofinite filter
+          with countable supports under permutations of individuals. Use a fixed individual and top relations
+          as names.
+      ultra-supported:
+        requires: [ordinal-base]
+        label: ultrafilter supported
+        text: The priority rows equal the current row above a countable bound and are compared separately
+          at each ordinal modulo a column filter. Evaluate at the empty word. Use a free ultrafilter
+          on the natural numbers with countable supports under permutations of individuals. Use a fixed
+          individual and top relations as names.
+      markers:
+        requires: [ordinal-base]
+        label: markers
+        text: At each fixed cut the priority rows equal the current row above a countable bound and are
+          compared separately at each ordinal modulo a column filter. Evaluate at the empty word. Use
+          the cofinite filter with an uncountable family of integer blocks, block translations and finite
+          marker cores. Use a fixed individual and top relations as names.
+  construction:
+    text: The ordinary action, supports and domains.
+    generate: true
+    values:
+      strings:
+        label: finite binary strings
+        requires:
+        - homogeneous-tails
+        text: Take priorities in the lexicographic order on $\omega_1\times\mathbb Q$ with bounded order
+          support. Use finite binary strings for individuals. Require every entry of a raw table to be
+          invariant under the simultaneous bit flips fixing a single finite set of positions. Individual
+          names denote the empty string.
+      mate-label-exit:
+        label: constant entrance to paired and unpaired priorities
+        requires:
+        - constant-exits
+        text: Take homogeneous priorities $\omega_1\times\mathbb Q$ with bounded order support. At the
+          one-site exit use paired and unpaired labels, keeping the action on them separate from the
+          sole individual.
+      bare-priority-exit:
+        label: constant entrance to bare priorities
+        requires:
+        - constant-exits
+        text: Take homogeneous priorities $\omega_1\times\mathbb Q$ with bounded order support. At the
+          one-site exit use the bare priority profiles without labels.
+      protected-shift-exit:
+        label: constant entrance to a protected shift
+        requires:
+        - constant-exits
+        text: Use the ordinal $\omega_1$ as priority order with trivial group. At the one-site exit use
+          the letters version of the protected shift.
+      linked-exits:
+        label: a finite scalar layer before infinitely many propositions
+        requires:
+        - constant-exits
+        text: Use ordinal priorities $\omega_1$ with trivial symmetry. Add a site with an unrestricted
+          current row and a single entrance to the full integer group action, fixed by every translation.
+          At the priority root give each relation an independent value at that site.
+      signature-exits:
+        label: Henkin exits for the signature
+        requires:
+        - delayed-priority-labels
+        text: At the labelled site use distinct tokens for the individual names and one extra individual.
+          For every guarded signature request, including a closed sentence, add an independent countable
+          Henkin exit witnessing that request. Interpret unused names after constructing the exit in
+          the vocabulary of the request.
+      pure-exits:
+        label: pure Henkin exits and one individual
+        requires:
+        - delayed-priority-labels
+        sigma_scope: Any fixed set-sized nonlogical signature Σ. At the current site every individual
+          name denotes the sole individual. The exits realize pure requests.
+        text: At the labelled site take a single individual. Give each guarded pure request its own Henkin
+          exit. Interpret the relation names by top and send all individual names to the image of the
+          sole individual.
+      one-proposition:
+        label: signature exits with one individual
+        requires:
+        - delayed-priority-labels
+        sigma_scope: One propositional name and no other nonlogical names.
+        text: Use the signature exits with a singleton individual domain at the labelled site. The propositional
+          name has its prescribed value at each witness.
+      single-destination:
+        label: a single exit to the labelled site
+        requires:
+        - delayed-priority-labels
+        sigma_scope: Any fixed set-sized nonlogical signature Σ. Every individual name denotes the sole
+          root individual, and every relation name denotes top.
+        text: Give the labelled site countably infinitely many individuals and no exits. Start instead
+          at an unlabelled root with priorities $\omega_1$, unrestricted current rows and a single individual
+          sent to a fixed individual at the labelled site. Give every relation an independent whole coordinate
+          there, unchanged by priority shifts.
+  terms:
+    text: Names and independent data fixed under priority shifts.
+    generate: true
+    values:
+      signature:
+        requires: [cut-maps]
+        label: signature terms
+        text: >-
+          Use the terms of the signature with infinitely many spare individual
+          names, modulo provable identity. Individuals are the individual tokens.
+          Each name has its own syntactic coordinate.
+      cantor:
+        requires: [cut-maps]
+        label: Cantor families
+        text: >-
+          Use locally constant families of these terms over Cantor space.
+          Give names constant families. Add two further individuals projected
+          to the same spare token.
+      bare:
+        requires: [cut-maps]
+        label: no extra data
+        text: Use a singleton individual domain with no extra data.
+      terminals:
+        requires: [cut-maps]
+        label: finite terminals
+        text: >-
+          Use one individual and countably many whole coordinates in the full
+          one-world model on that individual, with relation names top.
+      mates:
+        requires: [cut-maps]
+        label: paired and unpaired individuals at the exit
+        text: >-
+          Use one individual projected to the fixed unpaired point of the
+          paired and unpaired priority model. At every relational type take
+          one whole value of that model, with relation names top.
+  target:
+    text: The choice of terminal model or the local interpretation of the constants.
+    generate: true
+    values:
+      stationary:
+        label: stationary entrance
+        text: Take [[stationary-entrance-successor]] as the terminal model. Take top relation names and
+          transport one chosen individual.
+        requires:
+        - terminal-handoff
+      new-individual:
+        label: one new individual
+        text: Take [[one-new-individual-upper-point]] as the terminal model. Take top relation names and
+          transport one chosen individual.
+        requires:
+        - terminal-handoff
+      range-gap:
+        label: range gap
+        text: Take the singleton-individual variant of [[symmetric-range-gap]] as the terminal model.
+          Take top relation names and transport one chosen individual.
+        requires:
+        - terminal-handoff
+      finite-image:
+        label: finite-image target
+        text: Take the singleton-individual variant of [[symmetric-finite-image-target]] as the terminal
+          model. Take top relation names and transport one chosen individual.
+        requires:
+        - terminal-handoff
+      finite-pair:
+        label: two finite exits
+        text: Use one exit to cofinite priorities restricted to constant tables and two full exits to
+          the trivial group. Use one individual throughout.
+        requires:
+        - terminal-handoff
+      infinite-pair:
+        label: two integer exits
+        text: Use the same restricted exit to cofinite priorities and two full exits to the action of
+          $\mathbb Z$ by translation. Use one individual throughout.
+        requires:
+        - terminal-handoff
+conditions:
+- id: countable-reserve
+  text: Cuts delete markers in finitely many blocks, and one countable core controls all rows.
+- id: delayed-priority-labels
+  text: The model uses a site with an ordinary address at each priority and paired addresses whose labels
+    refer to earlier priorities. The flip at each base fixes every residual through some larger priority
+    depending on the table. A separate two-element group acts on the two copies of the table.
+- id: constant-exits
+  text: A singleton-individual root using the first letter of least priority and the same free ultrafilter
+    on each row admits two independent extra coordinates fixed by every root shift. One gives any current
+    extension at the extra site. The other ranges over constant tables of a one-site model with unrestricted
+    current extensions on all its local argument domains.
+- id: homogeneous-tails
+  text: Priorities have homogeneous tails, with columns compared by a single free ultrafilter.
+- id: terminal-handoff
+  text: A compulsory exit carries a whole entity of a separate terminal model.
+- id: ordinal-base
+  text: The ordinary model has fixed individual transports, ordinal ranks and no exits.
+- id: cut-maps
+  text: The ordinary arrows are the bounded prefix projections, inclusions and marked returns.
+order:
+- ordinal-priority-cofinite-full
+- homogeneous-priority-tables
+- homogeneous-cantor-priorities
+- homogeneous-two-fixed-pins
+- priority-handoff
+- priority-profiles-maximalist-exit
+- homogeneous-priority-tables-with-maximalist-exits
+- return-from-homogeneous-priorities
+- exact-entrance-to-homogeneous-priorities
+- ranked-ultrafilter-cuts-with-a-finite-sink
+- priorities-with-sentence-resets
+- reserve-markers-plain
+arguments:
+- id: shared-construction
+  requires: [ordinal-base]
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: ordinal-priority
+  holds:
+  - necessary-grz
+  - necessary-finite-weak-inextensibility-r
+  - necessary-axiom-of-infinity-t
+  - necessary-axiom-of-infinity-e
+  - necessity-of-second-order-analysis
+  - no-contingency-signature-r
+  - necessary-self-atoms-are-strong-atoms-r
+  fails:
+  - independence-signature-r
+  - analytic-necessitism
+  - boolean-completeness-t
+  text: The least priority with a possible true occurrence gives Grz. Two high priorities and a sequence
+    of varying omissions witness failure of weak inextensibility for every infinite extension. The ability
+    to decide a set of columns determines the atomicity and scalar completeness tests.
+- id: case-cofinite-full-ultra-full-cofinite-supported-ultra-supported
+  when:
+    columns:
+    - cofinite-full
+    - ultra-full
+    - cofinite-supported
+    - ultra-supported
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: ordinal-priority
+  holds:
+  - necessary-transversal-r
+  - necessary-intensional-choice-r
+- id: case-cofinite-full-cofinite-supported-markers
+  when:
+    columns:
+    - cofinite-full
+    - cofinite-supported
+    - markers
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: ordinal-priority
+  holds:
+  - necessary-atomlessness
+  - necessary-atoms-are-strong-atoms-r
+  fails:
+  - countable-boolean-completeness-t
+  - modal-dot-two
+- id: case-cofinite-full-ultra-full
+  when:
+    columns:
+    - cofinite-full
+    - ultra-full
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: ordinal-priority
+  holds:
+  - modal-well-ordering-r
+- id: case-ultra-full-ultra-supported
+  when:
+    columns:
+    - ultra-full
+    - ultra-supported
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: ordinal-priority
+  holds:
+  - necessary-modal-dot-three
+  - necessary-atomicity-r
+  - necessary-countable-boolean-completeness-t
+  fails:
+  - self-atomicity-t
+  - countable-boolean-completeness-r
+- id: case-cofinite-supported-ultra-supported-markers
+  when:
+    columns:
+    - cofinite-supported
+    - ultra-supported
+    - markers
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: ordinal-priority
+  fails:
+  - relational-choice-r
+- id: case-markers
+  when:
+    columns:
+    - markers
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: ordinal-priority
+  fails:
+  - transversal-r
+  - intensional-choice-r

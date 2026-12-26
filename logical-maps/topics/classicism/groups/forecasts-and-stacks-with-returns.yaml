@@ -1,0 +1,267 @@
+id: forecasts-and-stacks-with-returns
+name: Forecasts with a return or a projection
+about: >-
+  Enter a forecast row, omit one tuple and return. When a round trip
+  recovers the original tuple, moving the omission among distinct
+  returns defeats inclusion without disturbing necessary acceptance of
+  any one old tuple. When it recovers only a projection, one extra
+  entrance can put a relation in the image. This still constrains
+  inextensible relations but can leave infinite weakly rigid ones.
+
+
+  The same return also tells a forecast which input to use when
+  implementing a function. For this it suffices that each fixed input
+  be recovered almost everywhere. [[finite-entrances-and-returns]]
+  uses this weaker hypothesis to allow a finite domain at each site.
+
+  In [[class-erasures]] a second action can delete points. A single
+  omission must then be transported at every ordinary move live on the
+  pin. Amalgamating two such moves over the pin takes the place of
+  cancelling them. The comparison on trees and the return are unchanged.
+
+
+  In [[free-returns]] every letter cancels the same entrance. Fixing one
+  letter therefore suffices for the omission test. Before entering,
+  different letters give independent coordinates, enough to glue the
+  values of the constants for Logical Necessity.
+definition: >-
+  {{domain}} Compare whole rows on a
+  large set of entrance indices. The return is a mandatory move. On entering values it recovers
+  the original, a translate or a fixed projection. Recovery may hold on a large set depending on the input. For
+  iterated forecasts compare on trees retaining a large set of
+  children at each node. {{construction}}
+parameters:
+  domain:
+    text: The choice of individuals in the model with freely branching returns.
+    generate: true
+    default: given
+    values:
+      given:
+        text: Store current extensions and forecast rows.
+        requires: [ordinary-domain]
+      symmetric:
+        label: symmetric
+        requires: [free-returns]
+        text: >-
+          Use functions on return words into an uncountable pointed set,
+          with permutations fixing the distinguished point. Require
+          countable support on individuals and on whole forecast tables.
+      singleton:
+        label: singleton
+        requires: [free-returns]
+        text: Use a singleton individual domain and trivial group.
+  construction:
+    text: The entrance indices, optional extra movements and return rule.
+    generate: true
+    values:
+      plain:
+        label: plain retraction
+        text: There are no ordinary site loops beyond the identity. Use the natural numbers as individuals
+          throughout.
+        requires:
+        - split-columns
+      fixed:
+        label: stack with fixed individuals
+        text: Add a stack at the site. Every stack move is absorbed on entry and ignored on return. All
+          individual maps are identities on the natural numbers.
+        requires:
+        - split-columns
+      growing:
+        label: stack with growing individuals
+        text: Add a stack at the site with natural numbers as individuals. Every stack move is absorbed
+          on entry and ignored on return. The root has only zero. Entrances are inclusions, the return
+          is constant and the stack acts trivially on individuals.
+        requires:
+        - split-columns
+      swaps:
+        label: stack with pair symmetries
+        text: Add the stack with identity individual maps on countably many pairs
+          and a fixed point. Use whole tables with finite support under independent
+          flips. Name the fixed point and the top relations.
+        requires: [split-columns]
+      reversible:
+        label: stack with reversible moves
+        text: Use the stack with one individual. Adjoin involutions at the root
+          with countable supports and the upper and lower restrictions of the
+          reversible case. Keep these moves on every branch.
+        requires: [reversible-columns]
+      complete:
+        label: complete atomless quotient
+        requires: [split-columns]
+        text: >-
+          Use one individual and no stack. Compare the entrance rows on the filter of subsets of the
+          Stone space sent to top by a Boolean retraction onto the regular opens of Cantor space.
+      stone-exit:
+        label: singleton individuals with a Stone exit
+        text: Use no stack and one individual at both sites. Give every relation a further independent
+          coordinate in the root of [[stone-retract]], fixed under all entrances and returns.
+          At that exit use the entire Stone model with its own quantifiers.
+        requires:
+        - split-columns
+      letters:
+        label: free letters
+        text: Include a free letter per witness test and prescribe names on its subtree.
+        requires:
+        - letters
+      cantor:
+        label: Cantor group
+        text: Use Cantor group decorations and absorbing points, with top relational names.
+        requires:
+        - letters
+      individuals:
+        label: finite individuals
+        text: Enter the first i individuals and return by inclusion. Keep extensions modulo a free ultrafilter
+          on the positive indices.
+        requires:
+        - individuals
+      labels:
+        label: finite labels
+        text: Use finitely supported labels. For each label take a large finite set containing it. At
+          that site keep only return tags fixed over this finite set.
+        requires:
+        - individuals
+      constant-tail:
+        label: constant tails of labels
+        requires: [individuals]
+        text: >-
+          Use one individual. For each fixed label compare whole rows modulo a free ultrafilter.
+          Require eventual equality in the label, with a single bound across all site sizes. Allow
+          every current extension.
+      translations:
+        label: translations
+        text: Translate by binary sequences before the finite entrance. Use the first i bits for both
+          the current records and returned tags at that entrance.
+        requires:
+        - individuals
+conditions:
+- id: ordinary-domain
+  text: The domain is already specified by the choice of construction.
+- id: free-returns
+  text: >-
+    At a single site every return letter cancels the same generic
+    entrance. At the empty history the separate return words are
+    independent coordinates.
+- id: individuals
+  text: Take a reduced product of the entrance extensions alongside the current extension. At each site
+    give an object a local extension and a permissible root value as its return tag. Evaluate at the
+    root.
+- id: direct
+  text: >-
+    At the designated point one can omit a single chosen tuple in each
+    first forecast row, with other tests full. A tuple passes necessarily
+    if its possible omission indices are negligible.
+- id: retract
+  text: >-
+    An entrance to the forecast site has a return. Testers there can edit
+    the original current row alone and make individual omissions in
+    separate forecast rows.
+- id: split-columns
+  text: Within the retraction every entrance has the same left inverse. From its root all paths
+    confined to the retraction reduce to the identity or an entrance.
+
+- id: reversible-columns
+  text: Before taking an entrance, a reduced path from the root may include an arbitrary word in the involutions.
+- id: letters
+  text: Use a single site and one individual. A numerical entrance followed by a return acts as a return
+    followed by the shift. Compare numerical subtrees modulo a free ultrafilter.
+order:
+- ultrafilter-retraction
+- finite-entrances-and-returns
+- folded-return-atom
+- linear-atomic-stack
+- free-returns
+- ground-forecasts-with-frozen-stack-returns
+- stack-retract-with-finite-exits
+- constant-forecasts-with-a-free-symbol
+- protected-shift-letters
+- class-erasures
+arguments:
+- id: single-omission
+  requires: [direct]
+  choice: uses
+  by: GPT-6.3 Astra (OpenAI) via Codex and the API, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  holds: [finite-weak-rigidity-r]
+  writeup: return-series-forecasts
+  text: >-
+    Each of a list of distinct members of a weakly rigid relation
+    persists on a large set of indices. At index $n$ take the last
+    successful one among the first $n$, if any, and omit its image.
+    The positions tend to infinity modulo the filter. By returning,
+    a fixed tuple can be omitted only on a negligible set. Yet inclusion
+    fails at a large set of first entrances.
+- id: finite-image-under-return
+  requires: [retract]
+  choice: uses
+  by: GPT-6.3 Astra (OpenAI) in separate sessions, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  holds: [finite-inextensibility-r]
+  writeup: return-series-forecasts
+  text: >-
+    Inextensibility requires coverage by returns of forecast members
+    at almost every entrance. A missing tuple could be deleted on
+    return alone. Varying the deletion in the entrance rows therefore
+    rules out an infinite extension at the forecast site. The same
+    return test bounds the original extension by the image of this
+    finite one.
+
+- id: branching-returns
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: free-returns
+  holds:
+  - logical-necessity-r
+  - necessary-finite-inextensibility-r
+  - necessary-finite-weak-rigidity-r
+  - necessary-axiom-of-infinity-t
+  - necessity-of-second-order-analysis
+  - necessary-actuality
+  - necessary-truth-implies-two-hat-necessity
+  - necessary-intensional-choice-r
+  - necessary-atomicity-r
+  fails:
+  - analytic-necessitism
+  - countable-boolean-completeness-t
+  - mckinsey
+  - modal-dot-two
+  - irrecoverability
+  - two-hat-implies-nd-necessity
+  - self-atoms-are-strong-atoms-t
+  - self-atoms-are-atoms-t
+  - functional-choice-r
+  - atoms-are-self-atoms-t
+  text: Returns from a new generic history agree, although arbitrary initial parameters can distinguish
+    their returns. Gluing therefore realizes the signature tests. The common return from a generic
+    history also allows a tester to omit varying instances of any infinite extension.
+  requires:
+  - free-returns
+- id: case-symmetric
+  when:
+    domain:
+    - symmetric
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: free-returns
+  holds:
+  - necessary-axiom-of-infinity-e
+  fails:
+  - relational-choice-r
+  requires:
+  - free-returns
+- id: case-singleton
+  when:
+    domain:
+    - singleton
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: free-returns
+  holds:
+  - forcing-possibilism
+  - modal-well-ordering-r
+  fails:
+  - possible-infinity-e
+  requires:
+  - free-returns

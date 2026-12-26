@@ -64,7 +64,7 @@ about: >-
   up to the ideal; the members exploit this tension.
 
 
-  The stages form a tree in which the kinds alternate. A return does not lead back to the root
+  In the iterated presentation the stages form a tree in which the kinds alternate. A return does not lead back to the root
   that the entrance left but to a fresh root. In the basic member the fresh root's domains are
   ultrapowers of the root domains: the old entities are there as constant sequences, satisfying
   the same formulas as before, among new ones such as nonstandard numbers. The fresh root has
@@ -88,6 +88,21 @@ about: >-
   constructions are by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, the first of the two with
   loops being the second without its entrances into the old model;
   [[reduced-power-retraction]] drew on the ultrapowers of [[iterated-ultrafilter-fronts]].
+
+
+  The direct presentation in [[cocountable-entrances-with-ultrapower-return]]
+  combines the countable ideal on entrance indices with a single
+  ultrafilter on return indices. It computes terms at the two kinds of
+  stage instead of unfolding a tree. This puts the countable intersection
+  property on the entrance side alone.
+
+
+  In [[reverse-cohen-entrances]] the forcing extension itself supplies the
+  root. A forecast consists of ground rows. The site remembers the entering
+  entity by a forcing name interpreted in a Boolean ultrapower. This allows
+  one ground table to serve all inputs, even for a new choice function.
+
+
   Related: [[principal-entrances]] enters through principal entrances and puts the reduced power
   on the return side; [[sequence-cover-reduced-retraction]] builds on
   [[reduced-power-retraction]]; [[witnessed-diagonal-ultrapowers]] end in a single ultrapower
@@ -363,6 +378,7 @@ conditions:
 # the first), its variation in the return, and the two forcing excursions, the collapse before the
 # Cohen excursion that cites it. 10 December 2026: the two with Cantor loops follow the first
 # construction, which they modify, the plainer one first.
+# Compare extra exact rows with a change of return before adding the forcing excursions.
 order:
 - reduced-power-retraction
 - reduced-power-retraction-with-cantor-loops
@@ -372,9 +388,12 @@ order:
 - boolean-retraction-disagreeing-arithmetic
 - boolean-retraction-fixed-ch
 - countable-ideal-retraction
+- cocountable-entrances-with-ultrapower-return
+- gallin-exact-and-countable-ideal
 - countable-entrances-with-finite-ideal-returns
 - cardinal-ideal-retraction-with-continuum-collapse
 - cardinal-ideal-retraction-with-cohen-returns
+- reverse-cohen-entrances
 arguments:
 # From the former group boolean-retractions-with-arithmetic-terminals.
 - id: necessary-powers

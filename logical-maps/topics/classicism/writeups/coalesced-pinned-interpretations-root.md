@@ -143,6 +143,28 @@ then $\phi$ holds at $\langle V,I\rangle$, so $\Diamond\phi$ holds at $W_0$.
 This is Maximalism for $\Sigma$ in its possibility form, which is equivalent
 in C to the official form. The pure form follows.
 
+## Signature extensions and reuse at another point
+
+For an arbitrary set-sized signature $\Sigma$, add countably many
+fresh constants of each type. Take components realizing all consistent
+requests in each finite vocabulary, since a request uses only finitely
+many names. Interpret the other names freely. The domain and transport
+checks of this construction use finite pins, so a fresh constant
+outside the pin still provides the Barcan witness. For a guarded tuple
+prescribe the images of its distinct individual tokens on the
+interpretation arrow. The guard keeps these tokens disjoint from the
+constants occurring in the formula, even if a token itself belongs
+to $\Sigma$.
+
+Thus this point has Possibility+ for $\Sigma$. One way to reuse it
+is to keep its individual domain and names and project every relation
+to a value here. Suppose evaluation on projected parameters commutes
+with projection, including for quantified formulas. Then any consistent
+instance $P$ satisfying its guard projects to an instance with
+$\neg P\ne\top$. Since top projects to top, the same disequality holds
+before projection. This is the required possibility and includes the
+empty tuple.
+
 ## Other verdicts
 
 - **Actuality.** $\{1_{W_0}\}$ is pinned down by $\emptyset$, and its

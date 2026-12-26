@@ -34,7 +34,7 @@ conditions:
   text: At every object the individuals are the same infinite set, and every arrow acts on them as the
     identity.
 - id: homogeneous-individuals
-  text: The model's automorphisms carry every individual to every other.
+  text: The automorphisms of the pure reduct carry every individual to every other.
 - id: finitely-many-propositions
   text: There are finitely many propositions at the evaluation world.
   lean: Classicism.Meta.Intensional.Premodel.FinitelyManyPropositions
@@ -597,3 +597,26 @@ conditions:
     evaluation point a sequence $p^U_1,p^U_2,\dots$ of propositions is given no two of which are carried
     to one another by transport along a member of $G_U$, and from every reachable object such an object
     is reachable.
+- id: diagonal-tail-point
+  text: >-
+    At the evaluation point let the finite binary prefix permutations act on the domains at
+    $t,tt,(tt)t$. For each $n$ let $K_n$ apply the same finite prefix permutation of the
+    tail after every prefix of length $n$. Each object at the last two types is fixed by
+    some $K_n$. Propositions have equivariant traces in Cantor space separating its points.
+    For some $w$ in that space, permutations fixing $w$ preserve the truth of $Y(p)$ and
+    $\Phi(Y)$ on translating both arguments. For every single bit flip $g$, the propositions
+    whose traces contain $g(w)$ form the current extension of an admitted property.
+- id: reachable-diagonal-tail-point
+  text: >-
+    The conditions of diagonal-tail-point hold at a point accessible from the evaluation
+    point. In particular, any necessary closed pure sentence here holds there.
+- id: pin-amalgamation
+  text: >-
+    At every reachable site, including the source, entailment at each relational type is
+    rowwise inclusion. Ordinary rows admit exactly the pinned target-equivariant tables.
+    Pins admit joint enlargements. Write $f\equiv_S k$ for equal restrictions to $S$
+    at fixed target and labels, preserved by target symmetries. Source symmetries act by
+    precomposition. Fixers of a family pin $S$ preserve its current extension. For
+    $f\equiv_S k$ and pins $T,U$ containing $S$, some source symmetry $\pi$ fixing
+    $S$ pointwise and some arrow $a$ satisfy $a\equiv_T f$ and $a\pi\equiv_U k$. Remaining rows are independent
+    of ordinary rows and closed under arbitrary pointwise unions and intersections.

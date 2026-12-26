@@ -1,0 +1,51 @@
+id: support-cycle
+name: Split cycle with paired individuals
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review of the stated verdicts, 25
+    December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, A cycle with changing support requirements, 25 December 2026.
+- The constructions of [[new-rigid-parts]] and [[recurrent-cantor-retraction]].
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Functional Choice on a split cycle, in Atomicity,
+  finite inextensibility and changes of stage, 25 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+- Cyclic retractions
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: Appendix D, action models
+sigma_scope: Any Σ, with names for the designated individual and top relations.
+meets:
+  paired-cycle: The last site permits even a selector of the entire set of pairs.
+  joint-sections: Both rows range over all swap-invariant extensions, independently.
+  preimages: Each such inverse image is invariant, and every index admits these rows independently.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - atomicity-r
+  - necessary-rigid-comprehension-r
+  - possible-infinity-e
+  fails:
+  - infinity-e
+  - necessary-relational-choice-r
+  - necessary-rigid-power-r
+  - necessary-atomicity-r
+  writeup: support-cycle
+  text: The direct image construction gives rigid copies at every site. A single return to the first
+    site suffices for arbitrary choices there. Choosing one of each pair fails at the middle site and
+    becomes possible at the last, where a new rigid part appears.
+purpose: Going around the cycle recovers each root input for Functional Choice. At the middle site finite
+  supports block selection from pairs, while dropping the restriction at the last site creates a rigid
+  part that defeats Rigid Power at the middle one.
+group: returns-to-a-distinguished-site
+settings:
+  return: {text: "Use a single exact entrance."}
+  construction: swap-cycle

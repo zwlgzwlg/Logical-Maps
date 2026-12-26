@@ -1,0 +1,263 @@
+id: exits-in-ordinal-descent
+name: Ordinal descent with resets, exits and returns
+about: >-
+  A high reset leaves any given table unchanged. Two descending indices erase the column
+  of the first move, so a tester can omit a different tuple in each column while accepting
+  every fixed tuple necessarily. This bounds weakly inextensible extensions even if a
+  switch can start the construction again. The ordinal argument for Grz needs separate
+  control of what happens beyond a switch.
+definition: >-
+  Give each state a countable ordinal height. An index at least that high fixes the state.
+  A lower index $i$ takes it to height at most $i$. Keep every sentence reset and
+  cofinitely many columns at every index on a comparison tree. After a column move and
+  a second at a lower index, the resulting state is independent of the first column,
+  even with a fixed intervening marker cut. These laws govern the whole continuation, including the raw exit data.
+  {{exit}} {{target}} {{exits}}
+parameters:
+  exit:
+    text: The mandatory exit, if any, and its individual map.
+    generate: true
+    values:
+      permutation:
+        label: permutation
+        requires: [one-exit]
+        text: Use one exit to the finite-support permutation model with one individual.
+      collapse:
+        label: collapse
+        requires: [one-exit]
+        text: Use one exit to the finite-support action by pair injections or collapses.
+      limit:
+        label: limit
+        requires: [one-exit]
+        text: Use one exit to the hidden limit line.
+  target:
+    text: The allowed values at terminals and the interpretation of names.
+    generate: true
+    values:
+      finite:
+        label: finite
+        requires: [sequences]
+        meets:
+          finite-elsewhere: The finite monoid model has finite domains at every type.
+        text: Take sequences of whole values in the two-element idempotent monoid model over one individual. Glue witnesses for the core and this exit at separate resets.
+      mixed:
+        label: mixed
+        requires: [sequences]
+        meets:
+          local-test: The added time system has an infinite rigid individual field.
+        text: Alongside the finite target include natural-number time and paired integer stages with the restrictions in the proof. Glue core witnesses at resets.
+  exits:
+    text: The sites reachable by free switches, if present.
+    generate: true
+    values:
+      double:
+        label: double
+        requires: [switches]
+        meets:
+          finite-elsewhere: The other site has the same ordinal descent law.
+        text: Allow switches between the singleton ordinal site and a copy on the natural numbers.
+      mixed:
+        label: mixed
+        requires: [switches]
+        meets:
+          local-test: The site with finite pins has an infinite rigid individual field.
+        text: Connect the singleton ordinal site, the finite-pin site and the hidden limit site by all switches.
+conditions:
+- id: one-exit
+  text: Every state has one mandatory exit with unrestricted whole exit values.
+- id: sequences
+  text: Each exit system contributes a sequence of whole exit values compared modulo finite exceptions.
+- id: switches
+  text: After any local history one can move to each other site with a free continuation.
+- id: markers
+  text: Finite cores of markers support the whole table and can be cut down by intersection.
+- id: finite-elsewhere
+  text: Every site beyond the source also has Finite Weak Inextensibility.
+- id: local-test
+  text: The ordinal omission test is used at the source, with a separate interpretation beyond it.
+order:
+- ordinal-resets
+- ordinal-portal-3
+- ordinal-exits-finite
+- recurrent-ordinal-double
+arguments:
+- id: ordinal-omissions
+  requires: [local-test]
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: ordinal-resets
+  holds: [finite-weak-inextensibility-r]
+  text: >-
+    Take two indices above the heights of the relation and a countable sequence of
+    distinct members. A fixed tuple can hit the corresponding omissions in only
+    finitely many columns. Make the tester full after any exit or switch.
+- id: all-sites
+  requires: [finite-elsewhere]
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: ordinal-resets
+  holds: [necessary-finite-weak-inextensibility-r]
+  text: The same two-index omission proof applies at every ordinal site, and every remaining site has finite domains.
+- id: marker-tests
+  requires: [markers]
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: ordinal-resets
+  fails: [relational-choice-r, intensional-choice-r, transversal-r, modal-dot-two, countable-boolean-completeness-t, analytic-necessitism]
+  text: >-
+    Marker cuts permit independent translations, and a fresh mandatory reset splits
+    any nonzero table. Give the priority-zero block tests empty exit rows and the
+    inhabited marker family full ones. The invariant copy of the reals has no rigid
+    counterpart by the omission bound.
+- id: one-exit
+  requires: [one-exit]
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: ordinal-descent-over-exits
+  holds:
+  - modal-well-ordering-r
+  - necessary-atomlessness
+  - necessity-of-second-order-analysis
+  - possibly-witnessed-possibility-r
+  text: Use ordinal descent for the common laws. The chosen exit preserves the indicated obstruction
+    when the assignment is transported there.
+- id: case-permutation-limit
+  when:
+    exit:
+    - permutation
+    - limit
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: ordinal-descent-over-exits
+  holds:
+  - axiom-of-infinity-e
+  fails:
+  - necessary-axiom-of-infinity-e
+- id: case-permutation
+  when:
+    exit:
+    - permutation
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: ordinal-descent-over-exits
+  holds:
+  - necessary-weakly-rigid-power-r
+  fails:
+  - necessary-finite-rigidity-r
+- id: case-collapse
+  when:
+    exit:
+    - collapse
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: ordinal-descent-over-exits
+  holds:
+  - necessary-tame-rigidity-r
+  - necessary-axiom-of-infinity-e
+  fails:
+  - necessary-rigid-power-r
+- id: case-limit
+  when:
+    exit:
+    - limit
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: ordinal-descent-over-exits
+  holds:
+  - necessary-grz
+  fails:
+  - necessary-tame-rigidity-r
+- id: case-finite
+  when:
+    target:
+    - finite
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: ordinal-exits
+  holds:
+  - necessary-grz
+  - possibly-witnessed-possibility-r
+- id: sequences
+  requires: [sequences]
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: ordinal-exits
+  holds:
+  - axiom-of-infinity-e
+  - axiom-of-infinity-t
+  - atomlessness
+  - necessity-of-second-order-analysis
+  fails:
+  - necessary-axiom-of-infinity-e
+  - necessary-axiom-of-infinity-t
+  - necessary-atomlessness
+  - necessary-atoms-are-self-atoms-t
+  - necessary-atoms-are-strong-atoms-t
+  - self-atoms-are-atoms-t
+  - self-atoms-are-strong-atoms-t
+  text: Terms use finite state products and evaluate the exit coordinates in their own full domains.
+    The exit images are closed under those evaluations. A necessary assertion must hold throughout the
+    appropriate cofinite sets of exits, allowing local finiteness and infinity tests to separate.
+- id: mixed-targets
+  when:
+    target:
+    - mixed
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: ordinal-exits
+  holds:
+  - grz
+  - witnessed-possibility-r
+  fails:
+  - possibly-witnessed-possibility-r
+  - necessary-grz
+  - necessary-mckinsey
+  - necessary-irrecoverability
+  - necessary-finite-rigidity-r
+  - necessary-five-implies-two-hat-necessity
+- id: switches
+  requires: [switches]
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: recurrent-ordinal-switches
+  holds:
+  - signature-b-r
+  - modal-well-ordering-r
+  - necessary-potential-infinity-e
+  fails:
+  - infinity-e
+  text: Compare the singleton stage with its return after the indicated switch. Recurrent truth does
+    not guarantee preservation of a large rigid field.
+- id: case-double
+  when:
+    exits:
+    - double
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: recurrent-ordinal-switches
+  holds:
+  - necessary-atomlessness
+- id: mixed-switches
+  when:
+    exits:
+    - mixed
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: recurrent-ordinal-switches
+  fails:
+  - necessary-tame-rigidity-r
+  - necessary-rigid-power-r

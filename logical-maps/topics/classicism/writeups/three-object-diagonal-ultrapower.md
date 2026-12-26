@@ -15,7 +15,19 @@ $$
 
 The entries are the successive extensions of a relation. An extension at $s$ is read on all $s$-arguments, and a sink entity on all sink arguments. For example, the final extension of a diagonal entity $\delta B$ is its entire ultrapower interpretation. Transport drops the earlier entries of these pairs and triples. It is associative and the displayed domains contain the resulting values. Interpret individual constants by $0$ and its images, and relational constants by top.
 
-These domains are closed under all typed terms with parameters. A lambda term at either non-sink object has the unrestricted actual extension consisting of the tuples satisfying its body there. The same applies to its extension at $s$ when evaluated with the transported root parameters. At the sink evaluate the term on the transported free parameters and range the bound arguments over their full sink domains. Its value belongs to ${}^*H$ by term closure there. If the free parameters came from $r$, their sink values are diagonal, so this whole sink value is diagonal. Thus a root term has a triple of the required kind, and a middle term has an allowed pair. Application uses the same extension evaluation on transported arguments. This verifies the action-model closure criterion for C. The ultrafilter and the many-sorted ultrapower are part of the ZFC construction. For the verdicts below one may equivalently fix this elementary ultrapower and its diagonal embedding at the outset.
+## The diagonal restriction
+
+Here is the common argument, also used when the last stage has its own moves. Write $g$ for the projection from the middle site to the ultrapower. At the root permit exactly those middle values $y$ with
+$$g(y)\in\delta[H].$$
+In this chain that gives precisely the last two entries of the displayed triple. At earlier stages choose the other rows independently, subject to the local rules of the particular construction.
+
+First check that evaluation transports along $g$ on all middle parameters. In the chain this follows by evaluation of the sink coordinate on **all** sink tuples. Now take an abstract at the root. Form its current extension and give it the middle value computed at the middle site on the entered parameters. The projection of this value is the abstract evaluated on diagonal parameters. By Łoś's theorem that whole value belongs to $\delta[H]$, even for a term quantifying over new entities. Include the ground term operations in the ultrapower, so the argument applies equally to partial applications and to the observations in the cone of a nonclassical last stage. Thus the diagonal restriction is closed under terms. The remaining checks concern only the local rows. In this chain the rows are arbitrary, and any distinct triple is distinguished at a tuple at one of the three sites. This verifies the action-model criterion for C.
+
+Two extensions of the construction have different local checks. [Substitutions](a-compressed-terminal-ultrapower.html) require an admissible support for the new table and its tag. [An independent Boolean branch](maximalist-entrances-and-returns.html) uses the ultrapower of a whole entrance, so even the middle row has to be internal. The extra branch does not affect the diagonal restriction.
+
+## Finiteness of diagonal images
+
+In a free ultrapower on the positive integers any internal set consisting entirely of diagonal tuples is externally finite. Otherwise choose distinct $b_k$ whose diagonal images belong to it. In factor $i$ take the $b_k$ of largest index $k\le i$ present in the factor set, using a default if necessary. For each fixed $m$, almost all factors with $i\ge m$ contain $b_m$. Thus the chosen tuple belongs to the internal set but differs from every diagonal tuple. This applies both to an internal relation and to an internal image under a projection, as used in the [witness bases](witnessed-possibility-before-diagonal-ultrapowers.html) and the Boolean branch respectively.
 
 ## Completeness and the numbers
 

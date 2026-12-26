@@ -36,14 +36,23 @@ about: >-
   arrows and move the world a tuple is tagged at along with the tuple.
 
 
-  The members fall into three families. In the first, GPT-6 Astra's finite-support Boolean-valued
+  Three recurring examples illustrate the method. In the first, GPT-6 Astra's finite-support Boolean-valued
   construction as Cian Dorr recast it, the model is one S5 cluster whose worlds the group moves, sometimes
   with a [[roots-and-entrances|root]] in front; the second, Codex's profinite clusters with one
   individual, is the special case in which the group is the Cantor group and support means invariance
   under an open subgroup; in the third, the arrows are free words and the group flips pairs of
-  individuals. Two further two-object members, and the coset cluster with classical
-  [[terminals]], have frames of their own.
+  individuals. The two-object actions, independent terminal swaps and the coset cluster
+  with classical [[terminals]] have frames of their own. For paired blocks,
+  combine external support with dependence on a finite part of an injection.
+  [[free-choice-orbit]] gives the common proof of term closure.
 
+
+  In [[independent-pair-terminals]] and [[switched-line]], a root table can be
+  invariant under every independent switch and require one of the two marked
+  individuals at each later site. A singleton refinement at that root has finite
+  switch support. A fresh switch fixes the refinement but exchanges the two
+  possible answers at its site. The extra predecessor in the second model
+  excludes this test through a stronger restriction on row supports.
 definition: >-
   Each member is a full action model cut down by support under a group $G$ that acts on it from outside
   its category. $G$ acts on the individuals at each object, and on the objects and arrows (in most
@@ -55,15 +64,30 @@ definition: >-
   certain arrows, subject to any further restriction the member gives. Unlike the
   [[symmetric-ideally-full|symmetric ideally-full models]], where a symmetry $g$ is itself an arrow and
   sends a tagged tuple $\langle\bar x,h\rangle$ to $\langle g\bar x,g\circ h\rangle$, here a symmetry that
-  fixes the objects moves a tuple without moving the arrow it is tagged at.
+  fixes the objects may move a tuple while fixing its arrow, or reindex the
+  arrows themselves as in [[cylinder-returns]].
 
 
   {{frame}}
 
 
-  {{details}}
+  {{details}} {{world}} {{arrows}} {{end}}
 
 parameters:
+  end:
+    text: The final part of the sequence.
+    generate: true
+    values:
+      line:
+        label: line
+        text: Use the local domains specified at each site.
+      cluster:
+        label: cluster
+        text: Use the reverse sequence of switched pairs with U designated, adjoining a countably infinite
+          final cluster. Its full tables are independent of the switch restrictions.
+        requires:
+        - switch-line
+    default: line
   frame:
     text: The category and individuals, and the group, support points and domains, as far as they are
       common to a family of members; or the member's own.
@@ -87,6 +111,8 @@ parameters:
         label: S5 component
         brief: one S5 cluster with identity transports, the group moving its worlds
         meets:
+          explicit-world: The frame and particulars fix the worlds.
+          explicit-arrows: The frame and particulars fix the arrows.
           sigma-top: This is the interpretation the frame fixes.
       free-words:
         sigma_scope: "any Σ whose constants are all relational, save at most one individual constant"
@@ -103,6 +129,9 @@ parameters:
           cardinality of the word alphabet.
         label: free words, pair flips
         brief: a free word monoid acting trivially on ω₁ pairs of individuals, flipped by the group
+        meets:
+          explicit-world: The frame and particulars fix the worlds.
+          explicit-arrows: The frame and particulars fix the arrows.
       profinite:
         sigma_scope: "any Σ all of whose constants are relational"
         text: >-
@@ -118,7 +147,84 @@ parameters:
         label: profinite S5 cluster
         brief: one S5 cluster with one individual; relations invariant under an open subgroup of the Cantor group
         meets:
+          explicit-world: The frame and particulars fix the worlds.
+          explicit-arrows: The frame and particulars fix the arrows.
           sigma-top: This is the interpretation the frame fixes.
+      orbit-cluster:
+        label: partition and marker worlds
+        text: >-
+          Use one S5 cluster with identity transport at every type. Take
+          all supported tables on worlds and tuples under the diagonal
+          action. Let names denote a chosen individual and top relations.
+        meets:
+          explicit-arrows: One arrow connects each ordered pair of worlds.
+          orbital: The partition actions specify the worlds.
+          component-evaluation: Evaluate in the cluster itself.
+      paired-blocks:
+        label: paired blocks
+        text: >-
+          Use one plain and countably many marked blocks of countably many
+          doublets, each marked block also containing a singleton. Use incidence
+          preserving injections reflecting doublethood and a zero map.
+          Structural permutations act on injections by conjugation.
+          There is one individual. Impose finite dependence on the
+          injection as well as finite support for the external action.
+        meets:
+          explicit-world: Use one injection site with one predecessor.
+          block-injection: Evaluate at either end of that entrance.
+  world:
+    text: Choice of action and designated world.
+    generate: true
+    default: given
+    values:
+      given:
+        label: as specified
+        requires: [explicit-world]
+        text: At each observation take the extension on all local argument tuples.
+      free:
+        requires: [orbital]
+        label: free world
+        text: Use the full permutation group of a countable set, with finite supports. Take its regular
+          orbit and the orbit of partitions into infinitely many infinite blocks. Evaluate at the identity
+          in the regular orbit.
+      fixed:
+        requires: [orbital]
+        label: fixed world
+        text: Take uncountably many copies of $\mathbb Z$. Let $H$ act by block permutations and independent
+          translations, and let $G$ be generated by $H$ and the finitary permutations. The moving worlds
+          are the cosets $G/H$. Adjoin one fixed world and evaluate there. Supports are countable and
+          meet each block finitely.
+        sigma_scope: Arbitrary set-sized signature Σ. All positive schemas hold at every indicated type;
+          Necessary Transversal fails at every argument type σ, including e and t.
+      markers:
+        requires: [orbital]
+        label: partition with markers
+        text: Use one individual. A label set of size $\aleph_1$ has its full permutation group and countable
+          supports. Take its partitions into $\aleph_1$ blocks each of size $\aleph_1$, together with
+          one marker world per label. Evaluate at a partition.
+        sigma_scope: All simple types in any set-sized signature. Transversal fails for predicates on
+          propositions (argument type t).
+  arrows:
+    text: The evaluation point in the one-way category.
+    generate: true
+    default: given
+    values:
+      given:
+        label: as specified
+        requires: [explicit-arrows]
+        text: Transport by precomposition along the indicated arrows.
+      one-way:
+        requires: [block-injection]
+        label: entrance
+        text: Use the one-way entrance to the supported block-injection site, with a zero endomorphism
+          at the latter site, and evaluate at the entrance.
+      returning:
+        requires: [block-injection]
+        label: injection site
+        text: Evaluate at the block-injection site of the one-way construction, retaining its zero endomorphism
+          and the two finite-support conditions on tables.
+        sigma_scope: The fixed signature Σ, with coherent interpretations; all types and all finite represented-power
+          arities.
   details:
     text: The member's particulars.
 
@@ -132,12 +238,17 @@ parameters:
 # absorbing entrance of 26 October and the two projections of 27 November; then the free-word models
 # of 26 November, the model for any alphabet before its specializations.
 order:
+- free-choice-orbit
 - supported-boolean-complete-component
 - supported-boolean-complete-predecessor
 - supported-diagonal-tail-permutations
 - universal-actual-diagonal-tails
+- independent-pair-terminals
+- switched-line
 - absorbing-entrance-swappable-pairs
 - supported-source-with-two-projections
+- one-way-entrance-to-paired-blocks
+- cylinder-returns
 - profinite-s5-fixed-world
 - profinite-s5-regular-world
 - profinite-cosets-with-finite-stabilizers
@@ -155,6 +266,16 @@ notes: >-
   [[absorbing-entrance-swappable-pairs]].
 
 conditions:
+- id: switch-line
+  text: The root sends its tables to the reverse sequence of independently switched pairs.
+- id: explicit-world
+  text: The member specifies the worlds without the choice of partition action.
+- id: explicit-arrows
+  text: The member specifies the arrows without the paired-block entrance.
+- id: orbital
+  text: Use the partition or marker cluster.
+- id: block-injection
+  text: Paired blocks with a zero and a predecessor.
 - id: stone-worlds
   text: The worlds are the ultrafilters of a Boolean algebra $B$, each fibre of an admitted relation is
     $\hat b:=\{U:b\in U\}$ for some $b\in B$, and the elements of $B$ are among the support points.
@@ -178,7 +299,7 @@ conditions:
 arguments:
 
 - id: component-barcan
-  when: {frame: s5-component}
+  when: {frame: [s5-component, orbit-cluster]}
   holds: [necessary-barcan-r]
   choice: free
   by: GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, for supported-boolean-complete-predecessor; checked and
@@ -191,7 +312,7 @@ arguments:
     entity there.
 
 - id: component-distinctness
-  when: {frame: s5-component}
+  when: {frame: [s5-component, orbit-cluster]}
   requires: [component-evaluation]
   holds: [necessary-distinctness-necessary-r]
   choice: free
@@ -262,6 +383,18 @@ arguments:
   lean:
   - holds: necessary-rigid-power-r
     ref: Classicism.Map.Arguments.externally_supported_action_models.rigid_power.necessary_rigid_power_r
+- id: weak-subrelations-at-words
+  when:
+    frame: free-words
+  holds:
+  - necessary-weakly-rigid-power-r
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: free
+  writeup: free-words-supported-pair-flips
+  text: The direct image and supported inverse image arguments for rigid subrelations also work for
+    weakly rigid ones. At each word uniqueness identifies each such subrelation with the exact profile
+    of its extension.
 - id: suffix-lift-barcan
   when: {frame: free-words}
   holds: [necessary-barcan-r]

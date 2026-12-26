@@ -34,14 +34,15 @@ purpose: >-
 group: symmetric-ideally-full
 settings:
   frame: finite-pins
-  construction: 'A symmetric ideally-full intensional action model over two objects, $E$ and $O$, with
-    individuals $\mathbb N$ at $E$ and $\mathbb N\sqcup\mathbb N''$ at $O$, $\mathbb N''$ a disjoint copy
-    of $\mathbb N$; members of $\mathbb N$ at $O$ are old, members of $\mathbb N''$ new. The arrows are
-    injections: from $E$ to $E$ all injections of $\mathbb N$; from $E$ to $O$ the injections with range
-    among the old individuals; from $O$ to $E$ all injections into $\mathbb N$; from $O$ to $O$ the permutations
-    preserving old and new ($G_O$) and the injections with range among the old ($K$). The symmetry groups
-    are all permutations of $\mathbb N$ at $E$ and $G_O$ at $O$, and both objects carry the ideal of finite
-    sets. The evaluation point is the identity arrow on $E$.'
+  construction:
+    text: 'A symmetric ideally-full intensional action model over two objects, $E$ and $O$, with
+      individuals $\mathbb N$ at $E$ and $\mathbb N\sqcup\mathbb N''$ at $O$, $\mathbb N''$ a disjoint copy
+      of $\mathbb N$; members of $\mathbb N$ at $O$ are old, members of $\mathbb N''$ new. The arrows are
+      injections: from $E$ to $E$ all injections of $\mathbb N$; from $E$ to $O$ the injections with range
+      among the old individuals; from $O$ to $E$ all injections into $\mathbb N$; from $O$ to $O$ the permutations
+      preserving old and new ($G_O$) and the injections with range among the old ($K$). The symmetry groups
+      are all permutations of $\mathbb N$ at $E$ and $G_O$ at $O$, and both objects carry the ideal of finite
+      sets. The evaluation point is the identity arrow on $E$.'
   individuals: base
   sigma: top
 meets:

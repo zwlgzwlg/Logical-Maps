@@ -27,13 +27,14 @@ purpose: >-
 group: symmetric-ideally-full
 settings:
   frame: finite-pins
-  construction: >-
-    Two copies of the natural numbers. The loops at the first object are all permutations. Every
-    function is an entrance to the second object, which has no arrows back. The loops at the
-    second object are all permutations and all functions with finite image. Both symmetry groups
-    are the permutations. Use finite pins at the first object and the improper ideal at the
-    second. Evaluate at the identity of the first object. It changes only the target loops of
-    [[symmetric-two-object-unpinned]], which allows every function there.
+  construction:
+    text: >-
+      Two copies of the natural numbers. The loops at the first object are all permutations. Every
+      function is an entrance to the second object, which has no arrows back. The loops at the
+      second object are all permutations and all functions with finite image. Both symmetry groups
+      are the permutations. Use finite pins at the first object and the improper ideal at the
+      second. Evaluate at the identity of the first object. It changes only the target loops of
+      [[symmetric-two-object-unpinned]], which allows every function there.
   individuals: base
   sigma: top
 meets:

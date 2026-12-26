@@ -1,0 +1,80 @@
+id: hidden-limit-discrete
+name: Grades with a hidden endpoint
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+sigma_scope: any Σ
+purpose: After a shift the endpoint becomes separately testable, so weak rigidity need not persist.
+  Discrete grades give necessary Strong Atomicity and necessary Inextensible Comprehension, whereas
+  rational intervals give necessary atomlessness and failure of Weakly Inextensible Comprehension.
+group: finite-support-one-object
+settings:
+  frame: observations
+  category: One site with grades through $\omega+\omega$. Add in chronological order and cap at the endpoint.
+    Observe both tails separately up to finite bounds, treating all later finite grades alike and all
+    late grades of the second tail like the endpoint.
+  individuals:
+    text: Use one individual.
+  sigma:
+    text: Use the individual and top relations for names.
+meets:
+  two-tails: The two successive tails are the finite grades and the grades from $\omega$ to the endpoint.
+arguments:
+- id: shared-construction
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: hidden-limit
+  holds:
+  - necessary-modal-dot-three
+  - necessary-grz
+  - second-order-analytic-necessitism
+  - modal-well-ordering-r
+  - necessary-axiom-of-infinity-t
+  - no-contingency-signature-r
+  fails:
+  - tame-rigidity-r
+  - weak-rigid-comprehension-r
+  - barcan-t
+  - axiom-of-infinity-e
+  - countable-boolean-completeness-t
+  - functional-choice-r
+  text: A weakly rigid extension need only satisfy the tests visible at the initial position. After shifting
+    by $\omega$ the final limit can be reached by a further isolated grade. An additional endpoint value
+    then violates rigidity. The linear comparison of futures and settlement give .3 and Grz.
+- id: case-discrete
+  when:
+    grades:
+    - plain
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: hidden-limit
+  holds:
+  - necessary-strong-atomicity-r
+  - necessary-inextensible-comprehension-r
+  - forcing-possibilism
+- id: case-rational
+  when:
+    grades:
+    - rational
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: hidden-limit
+  holds:
+  - necessary-atomlessness
+  fails:
+  - weakly-inextensible-comprehension-r

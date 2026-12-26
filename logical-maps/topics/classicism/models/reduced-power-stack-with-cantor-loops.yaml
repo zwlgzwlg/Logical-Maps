@@ -157,3 +157,67 @@ arguments:
     the layer 0 of $q(0)$, whose truth value is 1, so it is not bottom and $q$ is possible there;
     but the image of $w$ is false there, its layer-0 forecast being 0. This holds at every $n$, so
     $\Box(\Diamond q\to w)$ fails, by the lemma on necessity. So the truth $w$ is not ND-necessary.
+- id: two-hat-without-nd-necessity
+  choice: free
+  fails: [two-hat-implies-nd-necessity]
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  writeup: reduced-power-stack-with-cantor-loops
+  text: >-
+    The same $w$ witnesses its own two-hat necessity. A positive number of returns
+    sends it to bottom. Entrances alone push its sole true bit below layer zero.
+    In either case the image has ND-necessary negation, witnessed locally by $w$,
+    since any return needed to expose the bit kills that witness.
+- id: alternating-loop-values
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  fails: [necessary-mckinsey]
+  text: >-
+    Let $a(g)$ be the full stack if $g(0)=0$ and the empty stack otherwise.
+    Every loop translate takes both values. Returns fix each translate, as do
+    entrances using constant full and empty forecasts. Thus at every return depth
+    and on a broad tree of entrance sequences the transported proposition is
+    neither top nor bottom. The necessity lemma gives $\Box\Diamond a$ and
+    $\Box\neg\Box a$. McKinsey fails already at the identity.
+- id: comparable-return-depths
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  holds: [modal-dot-three]
+  text: >-
+    Write $D(a)=\{m:j^m a=\top\}$. Suppose $D(a)\subseteq D(b)$.
+    Loops are invertible, commute with returns and preserve top. Hence
+    $j^m ga=\top$ implies $j^m gb=\top$ for every $g,m$, in which case
+    almost all entrance images of the latter are also top. If $j^m ga\ne\top$,
+    no defined entrance image $h_s j^m ga$ is top, since $j^{|s|}$ recovers
+    $j^m ga$. This proves $\Box(\Box a\to b)$ by the necessity lemma.
+    The depth sets are upward closed, hence comparable by inclusion. Swapping
+    $a,b$ gives the other alternative.
+- id: vicinity-at-the-head
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  holds: [vicinity]
+  text: >-
+    Take the loop-constant stack $w$ with bit one at layer zero, all other
+    bits zero and all forecasts zero. For any true $q$ each translate $gq$
+    is nonbottom by invertibility, so $gw\to\Diamond gq$ holds.
+    A positive number of returns kills $w$. After nonempty entrance sequences
+    the transported $w$ is false at layer zero on a broad tree, also when
+    there were no returns. Thus $\Box(w\to\Diamond q)$, and $w$ is true.
+- id: inverse-loop-test
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  fails: [truth-implies-two-hat-necessity]
+  text: >-
+    For every true $q$ and every loop $g$, $\Diamond_{\ne}(gq)$ holds.
+    Indeed take any local true $r$. The inverse loop sends $gq$ back to
+    $q$ and $r$ to a nonbottom proposition, so it refutes
+    $\Box(\Diamond r\to\neg(gq))$. Thus if $q$ witnesses two-hat
+    necessity of $p$, the loop instances of
+    $\Box(\Diamond_{\ne}q\to p)$ make $gp$ true for every $g$.
+    Taking $p$ full on the clopen set of loops with first bit zero and
+    empty elsewhere contradicts this condition. It is true at the
+    identity and false after flipping the first bit.

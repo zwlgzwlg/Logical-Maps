@@ -1,0 +1,74 @@
+id: class-symmetries-with-exits
+name: Pinned maps of a partition
+about: >-
+  A map need not preserve the partition. The symmetries imposed on the rows do.
+  A fresh class can therefore be detected by a pair test, while no pin of a
+  proposed transversal can keep the selected spelling tied to that class.
+definition: >-
+  Partition the moving points into equally large classes. Both the number
+  and size of classes are infinite and greater than any pin. Give a relation one ordinary
+  row on local tuples per map and auxiliary index. At a fixed index only the
+  images of the pin matter. The row at $gf$ is the $g$-image of that at $f$
+  for each partition automorphism $g$. Transport by right composition.
+  {{construction}} {{exit}}
+parameters:
+  construction:
+    text: The maps and any further indices or stages.
+    generate: true
+    values:
+      permutations:
+        label: permutations
+        text: Use finite pins and all zero-fixing permutations of a countable individual domain, with
+          symmetries preserving the partition. The same verdicts hold for the word-free
+          permutation site on auxiliary points in the write-up, with countable pins, the
+          unique individual and bottom relational names.
+        requires:
+        - permutations
+        sigma_scope: any Σ
+      functions:
+        label: all functions
+        text: Keep the finite pins and symmetries and allow all zero-fixing functions.
+        requires:
+        - permutations
+        sigma_scope: any Σ
+      repeated:
+        label: alternating chain
+        text: Repeat the permutation entrance with finite pins along the natural numbers, alternating
+          singleton and class sites. Use one arrow between any two strictly ordered sites and assign
+          top to relational names. Evaluate at the first singleton.
+        requires:
+        - permutations
+        sigma_scope: any Σ
+  exit:
+    text: The loop monoid, the exits and the interpretation of the signature.
+    generate: true
+    values:
+      signature:
+        requires: [small-site]
+        label: signature component
+        text: >-
+          Use all permutations as loops. Give each relation a whole
+          independent value in [[coalesced-definable-root-signature]].
+          Keep that component's individuals and names, with top current
+          root rows for relational names.
+      forecasts:
+        requires: [small-site]
+        label: entrance trees
+        text: >-
+          Use all surjections as loops, a single individual and top
+          relation names. At every loop add arbitrary entrance rows at
+          every finite word with one common pin. At the first site the
+          return is an ultrapower tag. Each rise retains the whole parent.
+conditions:
+- id: small-site
+  text: Countably many countable classes with finite pins and fixed individuals.
+- id: permutations
+  text: Enter a site with one fixed individual and a designated group of symmetries among the loops.
+    The entrance is fixed by every loop.
+order:
+- class-symmetries
+- permutation-loops-with-stone-exits
+- transformation-tables-with-constant-level
+- isolated-transformation-entrance
+- symmetric-permutation-entrance-without-return
+arguments: []

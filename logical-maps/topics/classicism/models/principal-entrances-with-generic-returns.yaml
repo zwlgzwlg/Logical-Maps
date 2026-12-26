@@ -22,4 +22,27 @@ purpose: >-
   Isolated principal entrances with generic returns over the finite ideal, built to combine
   Boolean Completeness and Weak Rigid Comprehension at the designated point with the failure of
   Tame Rigidity; Rigid Power still holds there, by the finite-bound lemma.
-arguments: []
+arguments:
+- id: disjoint-blocks-at-an-ordinary-site
+  when: {setting: cohen}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  fails: [necessary-countable-boolean-completeness-t]
+  text: >-
+    At an ordinary site the scalar order compares present bits and,
+    modulo finite exceptions, whole root values in the return sequence.
+    Root comparison is internal, testing the current bit, all ordinary
+    bits and forced inclusion at the Cohen coordinate. A cofinite comparison
+    persists on each generic return by Łoś's theorem. An internally infinite
+    set of failures admits a generic return through it and then a root
+    observation of the failure.
+    Internally partition $\omega$ into infinite blocks $B_n$. Let $p_n$
+    have present bit zero and return sequence top on $B_n$, bottom elsewhere.
+    The family and the graph sending $p_n$ to the $n$th Frege numeral
+    at $t$ are actual tables with bottom return. Finite initial segments
+    distinguish the numerals, which count finite extensions by induction.
+    An upper bound must return top cofinitely on each block. Change its
+    return to bottom on the least such index in each block. This leaves
+    an upper bound and strictly lowers it on an infinite set. Hence the
+    ordinary entrance witnesses failure of the boxed principle.

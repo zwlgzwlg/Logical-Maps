@@ -1,0 +1,47 @@
+id: growth-with-returns
+name: Growth with returns
+about: Successive stages enlarge the available actions. A return has to recover a previous value, so
+  the construction specifies which earlier observations the larger stage retains.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+    generate: true
+    values:
+      individuals:
+        label: permuted individuals
+        requires: [merging-blocks]
+        text: >-
+          Use continuum many fixed individuals together with permuted labels. Admit finite old
+          supports at the recurring site and finite support in both blocks at the intermediate site.
+      cohen:
+        label: delayed Cohen extension
+        requires: [merging-blocks]
+        text: >-
+          Use numerical individuals and finite supports over the regular open algebra for Cohen
+          reals indexed by the old block. Delay enlargement until the second intermediate site.
+          Include a direct entrance to its unexpanded copy.
+      propositions:
+        label: one proposition
+        text: Use a singleton root with free loops and an independent entrance to the ordered growth model after each word. Give one propositional constant witnesses at both levels.
+        sigma_scope: One nonlogical constant of type t.
+        requires: [free-arrival]
+      arbitrary:
+        label: arbitrary signature
+        text: Use a singleton root with free loops and an independent entrance to the ordered growth model after each word. Install simultaneous tuples of witnesses at the root.
+        sigma_scope: Any Σ.
+        requires: [free-arrival]
+conditions:
+- id: merging-blocks
+  text: >-
+    On the round trip a countably infinite fresh block joins the old block. Rename any finite
+    parameter list by a common bijection fixing its old support.
+- id: free-arrival
+  text: The root has independent first letters and a singleton individual domain.
+order:
+- terminal-exits-over-growing-stages
+- ascending-tables-with-cofinite-returns
+- growing-return
+- arrival-growth
+- enlarging-blocks-on-return
+arguments: []

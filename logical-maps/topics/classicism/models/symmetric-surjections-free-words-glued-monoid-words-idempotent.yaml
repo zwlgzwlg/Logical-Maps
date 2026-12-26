@@ -23,9 +23,10 @@ source_names:
 group: symmetric-ideally-full
 settings:
   frame: surjection-product
-  construction: >-
-    $K$ is $W\times\{1,d\}$, with $W$ the free monoid of finite words on an alphabet of size $\kappa$ and
-    $d^2=d\ne1$, so that $K$ is not right cancellative; and $G=\operatorname{Sym}(U)$.
+  construction:
+    text: >-
+      $K$ is $W\times\{1,d\}$, with $W$ the free monoid of finite words on an alphabet of size $\kappa$ and
+      $d^2=d\ne1$, so that $K$ is not right cancellative; and $G=\operatorname{Sym}(U)$.
   individuals: singleton
   sigma:
     sigma_scope: "any set-sized Σ"

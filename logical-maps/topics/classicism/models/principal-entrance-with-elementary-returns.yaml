@@ -1,0 +1,55 @@
+id: principal-entrance-with-elementary-returns
+name: Elementary returns (large-cardinal assumption)
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent checks of the names, shifted embeddings, finite fragments, selection, joins, weak rigidity, omitted point, powers and CH, 26 December 2026.
+  date: '2026-12-26'
+  lean: stated
+sources:
+- GPT-6.3 Astra (OpenAI) in New R-to-T and API Caller, prompted by Daniel Kodsi, Elementary returns and Inextensible Comprehension, 26 December 2026.
+source_names:
+- Astra via Kodsi, 26 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: Appendix E, action-model semantics.
+purpose: >-
+  Under a large-cardinal hypothesis, separate necessary Weak Rigid Comprehension
+  from even local Inextensible Comprehension in the presence of Functional Choice
+  and Modal Well-Ordering. An entrance can track the direct image of a field
+  whose elementary image acquires a new member on return.
+group: principal-entrances
+settings:
+  return: elementary
+  setting: elementary
+notes: >-
+  This model uses an extra hypothesis in the metatheory. For each finite $n$
+  assume an elementary embedding $e:V_\alpha\to V_\beta$ whose critical point
+  and its first $n$ iterates are strongly inaccessible and below $\alpha$.
+  I3 suffices. Consistency of the stated theory over ZFC suffices for the
+  refutations. See [[inextensibility-strength|the lower bound]] and the
+  comparison with this model omitted in [[elementary-returns|the model guide]].
+arguments:
+- id: entrance-and-return
+  holds: [functional-choice-r, modal-well-ordering-r, necessary-weak-rigid-comprehension-r]
+  fails: [inextensible-comprehension-r, rigid-power-r]
+  choice: uses
+  writeup: elementary-returns
+  text: >-
+    The entrance injects whole arguments, so a selector can prescribe one
+    forecast per input. Order both rows locally and take direct images for
+    weak rigidity. At the next root the image of the individual field
+    contains the critical point, which no old individual reaches.
+    A new real at the site similarly escapes the direct image of the
+    old rigid subfields of the integers.
+- id: cohen-factor
+  fails: [atomicity-t, non-contingency-of-ch]
+  choice: uses
+  writeup: elementary-returns
+  text: >-
+    Fresh Cohen bits split every nonzero part of the entrance proposition.
+    The first collapse gives CH at the root and the Cohen factor adds
+    enough reals to falsify it at the site.

@@ -1,0 +1,75 @@
+id: reflecting-surjections-with-words
+name: 'Class-reflecting surjections with free words and a common pin'
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-26'
+sources:
+- >-
+  GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Class-reflecting surjections with free words and a common
+  pin, 26 December 2026.
+- >-
+  Cian Dorr, class-reflecting surjections of infinitely many infinite classes, 16 October 2026, with
+  Claude Opus 5.5 (Anthropic), prompted by Cian Dorr.
+source_names:
+- Astra via Kodsi, 26 Dec
+- Dorr, class-reflecting surjections
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+- paper: dorr-bc-not-rc
+  role: background
+  locator: §3, Definitions 15–18 and Proposition 20
+purpose: >-
+  Words give simultaneous witnesses for signature requests at K. At the preceding root the images of
+  even an arbitrary set of tuples have a common pin, so exact images yield Rigid Comprehension. The
+  target still has no weakly inextensible copy of a particular set of individuals.
+group: entrance-profiles-and-stabilizers
+settings:
+  construction: target
+meets:
+  shared-finite-pin: Both settings use the same two points with the same signature assignment.
+definition: >-
+  Take countably many infinite classes on a countable set. At K use the product of the free binary
+  monoid and the surjections reflecting class membership. Every table has one finite pin across all
+  words. Glue the signature on word cylinders for finite sets of requests, choosing the common pin
+  at the root large enough for the assigned names. Use compactness with both points named.
+sigma_scope: >-
+  Any set-sized signature Σ.
+arguments:
+- id: scalar-meets
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  choice: uses
+  holds: [necessary-boolean-completeness-t]
+  writeup: reflecting-surjections-with-words
+  text: >-
+    At each word take the lower bound on the pin of the family. Moving private pins apart proves
+    greatestness at K. At the root all projected scalar tables have a common pin.
+- id: witnesses-and-classes
+  when: {construction: target}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  choice: uses
+  holds: [logical-necessity-r]
+  fails: [weakly-inextensible-comprehension-r, relational-choice-r]
+  writeup: reflecting-surjections-with-words
+  text: >-
+    Paste the desired functions and relation tables on disjoint cylinders. A map can split one class
+    while fixing the pin of a proposed weakly inextensible copy. The resulting missing individual
+    rules out such a copy.
+- id: rigid-images
+  when: {construction: source}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  choice: uses
+  holds: [rigid-comprehension-r, relational-choice-r]
+  fails: [necessary-weakly-inextensible-comprehension-r, necessary-relational-choice-r]
+  writeup: reflecting-surjections-with-words
+  text: >-
+    Every direct image is admissible. All current graphs exist at the root, but at K a transposition
+    in a fresh class refutes both choice laws and splitting a class refutes weakly inextensible
+    comprehension.

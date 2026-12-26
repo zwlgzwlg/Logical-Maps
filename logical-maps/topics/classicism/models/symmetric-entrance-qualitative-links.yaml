@@ -27,13 +27,14 @@ purpose: >-
 group: symmetric-ideally-full
 settings:
   frame: finite-pins
-  construction: >-
-    A symmetric ideally-full model on two objects. The tail $B$ has the pinning base, arrows and
-    symmetry group of [[symmetric-qualitative-links]], together with one further point $d$,
-    fixed by every arrow and every symmetry and in the image of no other point. The entrance $A$
-    has pinning base $\{*\}$, trivial symmetry group and the ideal of finite sets, and one arrow
-    $i:A\to B$, sending $*$ to $d$, so that $m\circ i=i$ for every arrow $m$ out of $B$; there
-    are no arrows from $B$ to $A$. Evaluation point: $1_A$.
+  construction:
+    text: >-
+      A symmetric ideally-full model on two objects. The tail $B$ has the pinning base, arrows and
+      symmetry group of [[symmetric-qualitative-links]], together with one further point $d$,
+      fixed by every arrow and every symmetry and in the image of no other point. The entrance $A$
+      has pinning base $\{*\}$, trivial symmetry group and the ideal of finite sets, and one arrow
+      $i:A\to B$, sending $*$ to $d$, so that $m\circ i=i$ for every arrow $m$ out of $B$; there
+      are no arrows from $B$ to $A$. Evaluation point: $1_A$.
   individuals: singleton
   sigma: top
 meets:

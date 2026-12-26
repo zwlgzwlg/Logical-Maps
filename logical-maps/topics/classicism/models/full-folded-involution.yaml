@@ -4,7 +4,8 @@ certificate:
   source_id: misc
   produced_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 7 December 2026
   recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 7 December 2026
-  checked_by: []
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent review of the additional necessary Irrecoverability verdict, 24 December 2026
   date: '2026-12-07'
   lean: stated
 sources:
@@ -19,12 +20,13 @@ references:
   note: Full action models.
 group: full-action-models
 settings:
-  construction: >-
-    Two objects $W_0$ and $W_1$. Out of $W_0$ there are its identity and one arrow $f:W_0\to W_1$; out
-    of $W_1$ there are its identity and an involution $k$, with $k\circ k=1$ and $k\circ f=f$; no arrow
-    leads from $W_1$ to $W_0$. Evaluated at the identity of $W_0$. The worlds there are the identity and
-    $f$, and $f$ sees only itself; the propositions there are the four sets of these two arrows. At
-    $W_1$ the two arrows $1$ and $k$ see each other, and the four propositions there separate them.
+  construction:
+    text: >-
+      Two objects $W_0$ and $W_1$. Out of $W_0$ there are its identity and one arrow $f:W_0\to W_1$; out
+      of $W_1$ there are its identity and an involution $k$, with $k\circ k=1$ and $k\circ f=f$; no arrow
+      leads from $W_1$ to $W_0$. Evaluated at the identity of $W_0$. The worlds there are the identity and
+      $f$, and $f$ sees only itself; the propositions there are the four sets of these two arrows. At
+      $W_1$ the two arrows $1$ and $k$ see each other, and the four propositions there separate them.
   individuals: singleton
   sigma: top
 purpose: >-
@@ -32,6 +34,7 @@ purpose: >-
   point the worlds form a two-element chain, but at the second world new propositions separate two
   worlds, swapped by the involution, that the evaluation point's propositions cannot tell apart.
 meets:
+  fixed-without-return: The sole exit is fixed by the involution and has no return.
   comparable-arrows: >-
     The arrows out of $W_0$ are $1$ and $f=f\circ1$.
   comparable-arrows-everywhere: >-
@@ -89,6 +92,18 @@ arguments:
     at $k\circ k=1$, so at no world where it is true is it necessarily impossible if false. So Grz fails at
     $f$, and □Grz fails. Nor is that singleton ND-necessary at $f$: any proposition true at the identity
     of $W_1$ is possible at $k$, where the singleton is false; so Truths are ND-necessary fails at $f$.
+- id: irrecoverability-even-with-fresh-propositions
+  holds: [necessary-irrecoverability]
+  choice: free
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  text: >-
+    At the first object Grz gives Irrecoverability, since once false the chosen truth
+    cannot return. At the second object both arrows see both arrows. Thus for any
+    currently true $p$, take the present point as witness. Every proposition $q$ true
+    there is possible everywhere in this cluster, even for the new propositions
+    quantified over at this object. This verifies Irrecoverability at both objects,
+    giving its necessity at the first.
 notes: >-
   Built for the discussion of [[grz]] and its necessitation. The arrow $f$ is not an
   epimorphism, and the propositions at $W_1$ are not all transports of propositions at $W_0$: the

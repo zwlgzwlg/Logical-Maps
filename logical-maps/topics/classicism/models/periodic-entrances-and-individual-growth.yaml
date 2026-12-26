@@ -1,0 +1,71 @@
+id: periodic-entrances-and-individual-growth
+name: Growth at a periodic exit
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Growth at a periodic exit, 25 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Barcan across converging entrances and converse
+  witnessing under Grz, 24 December 2026. Elementary binary-shift example only.
+source_names:
+- Astra via Kodsi, 25 Dec
+- Astra via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: Appendix D, action models
+sigma_scope: Any set-sized signature Σ.
+purpose: One individual at the base becomes one among infinitely many at an atomless site. Retaining
+  the translates gives relational Barcan. Identifying them allows joins and inextensible copies at the
+  base.
+group: periodic-integer-entrances
+settings:
+  individuals:
+    text: >-
+      The root has all maps of a countably infinite auxiliary set as loops, with
+      one basic entrance per map. Use finite pins, requiring equivariance of
+      ordinary rows under target permutations. The terminal has periodic
+      sequences of rows on integer loops. All loops fix individuals. Send
+      the single root individual to zero among the natural numbers.
+  diagram: free
+arguments:
+- id: split
+  choice: uses
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  text: Split a row by the equality of two unused images or by doubling the period. The integer site
+    supplies every finite size of individual field.
+  writeup: periodic-entrances-and-individual-growth
+  holds:
+  - necessary-atomlessness
+  - possible-infinity-e
+  fails:
+  - infinity-e
+- id: free
+  choice: uses
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  text: On a finite pin any map can be replaced by a surjection with a section. The periodic projection
+    is unrestricted.
+  writeup: binary-shifts-with-a-new-individual
+  holds:
+  - necessary-barcan-relational
+  when:
+    diagram: free
+- id: collapsed
+  choice: uses
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  text: Amalgamate finite pins to form joins. To copy a current extension, include its images under maps
+    injective on a pin of the argument and use empty entrance rows.
+  writeup: periodic-entrances-and-individual-growth
+  holds:
+  - boolean-completeness-r
+  - inextensible-comprehension-r
+  when:
+    diagram: collapsed
+meets:
+  growing: The root has the full transformation monoid and the exit has natural-number individuals.

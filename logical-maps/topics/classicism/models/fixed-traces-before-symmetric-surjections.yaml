@@ -38,18 +38,20 @@ settings:
       points as the identity, and the pinning sets at $R$ contain no member of $U$. So a root entity's
       extension at $(k,s)\circ e$ depends only on the word $k$, and by symmetry is invariant under every
       permutation of $U$: its old value is an old entity fixed by every permutation.
-  construction: >-
-    Prepend an isolated-identity root to the symmetric surjection product
-    with free words and singleton individuals. The coefficients are
-    surjections on a set of size $\kappa^+$ and pins have size at most
-    $\kappa$. All exits are the new entrance followed by an old arrow.
-    Each root relation consists of an unrestricted actual extension and one
-    old whole entity fixed by every permutation of the coefficient set.
-    The old object is [[symmetric-surjections-free-words-glued]] with Σ top; compare the roots with a
-    single entrance in [[coalesced-sums]], whose entities are not restricted to invariant traces.
+  construction:
+    text: >-
+      Prepend an isolated-identity root to the symmetric surjection product
+      with free words and singleton individuals. The coefficients are
+      surjections on a set of size $\kappa^+$ and pins have size at most
+      $\kappa$. All exits are the new entrance followed by an old arrow.
+      Each root relation consists of an unrestricted actual extension and one
+      old whole entity fixed by every permutation of the coefficient set.
+      The old object is [[symmetric-surjections-free-words-glued]] with Σ top; compare the roots with a
+      single entrance in [[coalesced-sums]], whose entities are not restricted to invariant traces.
   individuals: singleton
   sigma: top
 meets:
+  free-individual-action: The product permits both changes.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-

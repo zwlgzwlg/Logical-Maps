@@ -1,0 +1,242 @@
+id: cuts-on-indexed-pairs
+name: Prefix cuts, columns and labels
+about: >-
+  A cut keeps an initial segment. Comparing these segments compares possible
+  continuations. With pairs at $W$ and an extra singleton at $V$, survival of a
+  pin lets us test 5-necessity against two hats. Filtered copies of a cut keep
+  weakly inextensible extensions finite. Adding labels whose use is delayed
+  defeats Transversal even on a single line without the pairs.
+definition: >-
+  Use tables of extensions on the target argument domains. Transport by
+  precomposition. {{setting}} {{sites}} Use a fixed individual and top relations
+  for the signature.
+parameters:
+  setting:
+    text: The cut and support rules, with the evaluations for ordinal thresholds.
+    generate: true
+    values:
+      paired:
+        label: paired
+        requires: [ordinal-columns]
+        text: Use countable supports and the terminal exit. Evaluate at $W$.
+        meets:
+          at-pairs: The designated site has only ordinary pairs.
+          terminal-priorities: Exit to the ordinal priorities.
+      full:
+        label: full
+        requires: [ordinal-columns]
+        text: Use unrestricted extensions and the terminal exit. Evaluate at $W$.
+        meets:
+          at-pairs: The designated site has only ordinary pairs.
+          terminal-priorities: Exit with trivial symmetry.
+      no-exit:
+        label: no exit
+        requires: [ordinal-columns]
+        text: Use countable supports without the terminal exit. Evaluate at $W$.
+        meets:
+          at-pairs: The designated site has only ordinary pairs.
+          returning-pair: Both sites remain accessible by plain cuts.
+      singleton:
+        label: singleton
+        requires: [ordinal-columns]
+        text: Use countable supports and the terminal exit. Evaluate at $V$.
+        meets:
+          at-star: The extra point can be pinned at the designated site.
+          terminal-priorities: Exit to the ordinal priorities.
+  sites:
+    text: The sites and exits, with the evaluations for delayed labels.
+    generate: true
+    values:
+      paired:
+        label: paired
+        requires: [label-swaps]
+        text: Use pairs at $W$ and add a singleton at $V$. Include the terminal exit and evaluate at $W$.
+        meets:
+          at-pairs: The designated site has only ordinary pairs.
+          terminal-priorities: Exit to the ordinal priorities.
+      line:
+        label: line
+        requires: [label-swaps]
+        text: Use one site without auxiliary pairs, with an absorbing plain bottom.
+      recurrent:
+        label: recurrent
+        requires: [label-swaps]
+        text: Use pairs at $W$ and add a singleton at $V$. Omit the exit and evaluate at $W$.
+        meets:
+          at-pairs: The designated site has only ordinary pairs.
+          returning-pair: Both sites remain accessible by plain cuts.
+      singleton:
+        label: singleton
+        requires: [label-swaps]
+        text: Use pairs at $W$ and add a singleton at $V$. Include the terminal exit and evaluate at $V$.
+        meets:
+          at-star: The extra point can be pinned at the designated site.
+          terminal-priorities: Exit to the ordinal priorities.
+conditions:
+- id: at-pairs
+  text: Evaluate at $W$. Inclusions and returns can preserve prescribed ordinary pairs and restore the singleton pins at $V$.
+- id: paired-columns
+  text: The filtered construction uses auxiliary pairs with one extra point at $V$.
+- id: at-star
+  text: Evaluate at $V$ with a single extra point and cuts collapsing the whole discarded tail.
+- id: countable-pins
+  text: Core moves are compared on countable pins, with exact equality of rows.
+- id: columns
+  text: Each threshold has plain and tagged ranks. Compare whole rows uniformly on a large set of columns.
+- id: ordinal-columns
+  text: Thresholds are countable ordinals with one neutral label. Permutations act only on individuals.
+- id: label-swaps
+  text: Thresholds carry delayed doublet labels over a homogeneous line, and there is one individual.
+- id: terminal-priorities
+  text: The paired sites exit to the ordinal priority model with a free ultrafilter.
+- id: returning-pair
+  text: There are two recurrent sites with no terminal exit.
+order:
+- paired-prefix-cuts
+- countable-pin-cuts
+- dense-paired-cuts
+- tagged-prefix-cuts
+- delayed-labels
+arguments:
+- id: comparable-prefixes
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: paired-prefix-cuts
+  holds: [necessary-modal-dot-three]
+  text: >-
+    Reproduce the shorter prefix after the longer. In [[dense-paired-cuts]] it
+    suffices to do so on the pin of the test. In [[tagged-prefix-cuts]] and
+    [[delayed-labels]] take a common column at a tied rank and prescribe the
+    second output and label. Thus two possible observations cannot each settle
+    a proposition falsified at the other. The same comparison holds at the exits.
+- id: inclusion-at-w
+  requires: [at-pairs]
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: paired-prefix-cuts
+  fails: [five-implies-two-hat-necessity]
+  text: >-
+    At $V$ accept just propositions admitting an ordinary pin. Each original
+    proposition passes the test under two hats by protecting its pairs.
+    Barcan for 5-necessity applies, but the universal test fails at the
+    inclusion, where every true guard is still ND-possible.
+- id: countable-recovery
+  requires: [countable-pins]
+  by: GPT-6.3 Astra (OpenAI) via Codex and the API, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: paired-prefix-cuts
+  holds: [two-hat-implies-nd-necessity]
+  text: >-
+    Protect the pairs of the two-hat witness. Wherever they survive, a
+    return restores the witness with any given local truth still possible.
+- id: shared-construction
+  requires: [columns]
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: tagged-prefix-cuts
+  holds: [necessary-finite-weak-inextensibility-r, necessary-axiom-of-infinity-t,
+          necessity-of-second-order-analysis, necessary-atomicity-r, necessary-truth-implies-five-necessity]
+  fails: [analytic-necessitism, self-atomicity-t]
+  text: >-
+    Postcomposing a late cut with a slightly earlier one erases its column.
+    Thus each tuple can hit at most one of a list of distinct omissions.
+    A single occupied orbit per good column gives an atom. Countable supports
+    admit real structures, while the omissions prevent rigid copies.
+    The pair guards give 5-necessity of truths, and a bound suffices on the line.
+- id: terminal
+  requires: [terminal-priorities]
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: tagged-prefix-cuts
+  holds: [necessary-mckinsey]
+  fails: [pure-b-r]
+  text: Old propositions settle at exit. Failure of Countable Boolean Completeness at $t$ is then impossible.
+- id: recurrent
+  requires: [returning-pair]
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: tagged-prefix-cuts
+  holds: [signature-b-r]
+  fails: [mckinsey]
+  text: Both sites stay reachable. The site bit never settles and any true signature sentence can recur.
+- id: losing-a-pair
+  requires: [paired-columns]
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: tagged-prefix-cuts
+  fails: [countable-boolean-completeness-t, irrecoverability]
+  text: >-
+    Bottom cuts can regain the site bit while losing a pair forever.
+    Distinct outputs at tagged bottom permit a diagonal deletion from any
+    proposed join.
+- id: case-singleton
+  requires: [at-star]
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: tagged-prefix-cuts
+  holds: [truth-implies-two-hat-necessity]
+  fails: [two-hat-implies-nd-necessity, necessary-five-implies-two-hat-necessity]
+  text: >-
+    Returning a displaced singleton destroys its temporary pair. A local
+    guard detects this for two hats. Late cuts can still restore the original
+    guard. The counterexample at the inclusion remains accessible.
+- id: ordinary-labels
+  requires: [ordinal-columns]
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: tagged-prefix-cuts
+  holds: [necessary-axiom-of-infinity-e, necessity-of-arithmetic, necessary-intensional-choice-r, necessary-transversal-r]
+  text: >-
+    A common countable reserve supports one witness per occupied extension.
+    Use target-only names to represent extensions canonically.
+- id: case-full
+  when: {setting: full}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: tagged-prefix-cuts
+  holds: [modal-well-ordering-r]
+  text: With trivial symmetry use one well-order per target.
+- id: supported-individuals
+  when: {setting: [paired, no-exit, singleton]}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: tagged-prefix-cuts
+  fails: [relational-choice-r]
+  text: A transposition fixes a fresh pair of individuals while moving either answer.
+- id: delayed-use
+  requires: [label-swaps]
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: delayed-labels
+  holds: [forcing-possibilism]
+  fails: [possible-infinity-e, intensional-choice-r, relational-choice-r, transversal-r]
+  text: >-
+    Moving a label test close to its own index forces an interchange to
+    preserve a supposed representative. At bottom no singleton from a
+    family of such tests can be selected. The singleton individual bounds
+    the algebras required for Mathematical Possibilism.
+- id: case-line
+  when: {sites: line}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: delayed-labels
+  holds: [necessary-mckinsey, no-contingency-signature-r, everything-entails-its-nd-necessity,
+          necessary-countable-boolean-completeness-t]
+  fails: [independence-signature-r, boolean-completeness-t]
+  text: >-
+    The bottom settles every scalar. There are only finitely many labels per
+    threshold. Countably many protection intervals admit a common shortening,
+    but an upper bound for one fixed label can always be decreased.

@@ -26,15 +26,16 @@ purpose: >-
 group: symmetric-ideally-full
 settings:
   frame: finite-pins
-  construction: 'A symmetric ideally-full model on two objects. Partition a countably infinite set $N$ into
-    infinitely many infinite blocks $B_i$, and let $Q$ be a set of labels: $q_i$ for each block, $q_D$ for
-    each finite $D\subseteq N$, and $q_\top$, with fibres $R(q_i)=B_i$, $R(q_D)=D$, $R(q_\top)=N$. The root
-    $A$ has base $N$, the tail $B$ has base $N\sqcup Q$. The arrows $A\to A$ are the surjections of $N$;
-    the arrows $A\to B$ are the surjections of $N$ onto the $N$ summand; there are none from $B$ to $A$;
-    and an arrow $B\to B$ is a pair $(f,g)$ of a surjection $f$ of $N$ and a map $g:Q\to Q$ fixing
-    $q_\top$ with $f[R(q)]\subseteq R(g(q))$ for every label $q$. The symmetry group at $A$ is all
-    permutations of $N$; at $B$ it is the permutations of $N$ permuting the blocks, acting on the labels
-    accordingly. Both objects carry the ideal of finite sets. Evaluation point: $1_A$.'
+  construction:
+    text: 'A symmetric ideally-full model on two objects. Partition a countably infinite set $N$ into
+      infinitely many infinite blocks $B_i$, and let $Q$ be a set of labels: $q_i$ for each block, $q_D$ for
+      each finite $D\subseteq N$, and $q_\top$, with fibres $R(q_i)=B_i$, $R(q_D)=D$, $R(q_\top)=N$. The root
+      $A$ has base $N$, the tail $B$ has base $N\sqcup Q$. The arrows $A\to A$ are the surjections of $N$;
+      the arrows $A\to B$ are the surjections of $N$ onto the $N$ summand; there are none from $B$ to $A$;
+      and an arrow $B\to B$ is a pair $(f,g)$ of a surjection $f$ of $N$ and a map $g:Q\to Q$ fixing
+      $q_\top$ with $f[R(q)]\subseteq R(g(q))$ for every label $q$. The symmetry group at $A$ is all
+      permutations of $N$; at $B$ it is the permutations of $N$ permuting the blocks, acting on the labels
+      accordingly. Both objects carry the ideal of finite sets. Evaluation point: $1_A$.'
   sigma: top
 meets:
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026 (agent M6): stated for the

@@ -26,12 +26,13 @@ purpose: >-
 group: symmetric-ideally-full
 settings:
   frame: finite-pins
-  construction: A symmetric ideally-full intensional action model over two objects, each a copy of the
-    natural numbers. The arrows from the first object to itself are the permutations; the arrows from
-    the first to the second and from the second to itself are all the functions; there are none back.
-    Both symmetry groups are all the permutations. The first object carries the ideal of finite sets,
-    the second the improper ideal, so at the second object every symmetric intension belongs to the domain.
-    The evaluation point is the identity arrow on the first object.
+  construction:
+    text: A symmetric ideally-full intensional action model over two objects, each a copy of the
+      natural numbers. The arrows from the first object to itself are the permutations; the arrows from
+      the first to the second and from the second to itself are all the functions; there are none back.
+      Both symmetry groups are all the permutations. The first object carries the ideal of finite sets,
+      the second the improper ideal, so at the second object every symmetric intension belongs to the domain.
+      The evaluation point is the identity arrow on the first object.
   individuals: base
   sigma: top
 meets:

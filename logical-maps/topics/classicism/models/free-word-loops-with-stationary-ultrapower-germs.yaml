@@ -1,0 +1,36 @@
+id: free-word-loops-with-stationary-ultrapower-germs
+name: Free-word loops with stationary ultrapower germs
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Ultrapower countermodels for Arithmetic Necessitism,
+  25 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Disjoint word cones supply the witnesses for Logical Necessity. Each word also carries a separate
+  ultrapower value, retaining countable propositional joins while the new numerical elements defeat
+  Arithmetic Necessitism.
+group: well-founded-ultrafilter-fronts
+settings:
+  paths: stationary
+sigma_scope: At the initial point for every instance of the fixed-signature Logical Necessity and Modal
+  Freedom schemas. Scalar completeness and relational atomicity hold throughout. Arithmetic Necessitism
+  fails at σ = t.
+arguments:
+- id: construction
+  choice: uses
+  holds: [necessary-countable-boolean-completeness-t]
+  writeup: a-compressed-terminal-ultrapower
+  text: >-
+    In the equivalent iterated ultrapower presentation, each scalar
+    algebra is internally the power set of two copies of the words.
+    All the indicated joins exist internally.

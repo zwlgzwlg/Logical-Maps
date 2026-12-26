@@ -1,0 +1,57 @@
+id: bounded-reals-and-finite-positive-conditions
+name: Finite positive decisions on bounded-stage reals
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 26 December 2026
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent checks of the ground and its CH argument, and of the product forcing and Boolean interpretation, 26 December 2026
+  date: '2026-12-26'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Changing CH while preserving propositional completeness and necessary distinctness, 26 December 2026.
+- Andrew Bacon, Could the truths of mathematics have been different?, online appendix §B.2, for the Boolean-valued interpretation.
+source_names:
+- Astra via Kodsi, 26 Dec
+- Bacon, Boolean-valued models
+references:
+- paper: bacon-mathematical-contingency
+  role: background
+  locator: Online appendix §B.2, Lemmas B.1–B.4
+purpose: >-
+  CH changes even with necessary propositional completeness and necessary distinctness.
+  The real numbers stay the same. A new infinite subset of them has no countably infinite subset.
+group: full-boolean-valued
+settings:
+  algebra:
+    text: >-
+      In $W$ take $A=\mathrm{RO}(P)$ where conditions of $P$ specify a finite set
+      of reals to include and a disjoint at most countable set to exclude.
+      Strengthening enlarges both sets.
+  individuals:
+    text: Take the disjoint union of the natural numbers and the reals of $W$.
+  signature: mixed
+  universe: bounded
+meets:
+  bounded-positives: A real outside both parts can be included or excluded, giving incompatible refinements.
+  infinitely-many-individuals: The first summand is infinite.
+  preserves-regular-opens: >-
+    Decisions on a countable stage settle any sequence of truth values and, for the product
+    forcing, any name for a regular open. The truth values of membership in the generic set
+    distinguish the reals. A well-order of them would persist, contradicting the existence
+    of the new infinite Dedekind-finite set.
+sigma_scope: >-
+  Every fixed set-sized signature Σ. CH changes at each type. The full hierarchy is
+  computed in a ZF ground obtained by forcing over ZFC.
+arguments:
+- id: change-of-ch
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  choice: free
+  holds: [analytic-necessitism]
+  fails: [non-contingency-of-ch]
+  writeup: bounded-reals-and-finite-positive-conditions
+  text: >-
+    Every uncountable set of ground reals in the ground contains a copy of the continuum.
+    Forcing adds no reals, so the same rigid structure works throughout at each type.
+    The generic set meets each ground countable set in only finitely many points,
+    refuting CH in the extension.

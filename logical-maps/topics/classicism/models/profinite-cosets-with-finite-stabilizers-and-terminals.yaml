@@ -23,6 +23,9 @@ references:
 # premises of the `profinite` frame's shared arguments, all of which are gated to that frame); its
 # definition became the frame and details settings.
 group: externally-supported-action-models
+meets:
+  explicit-world: The member specifies the worlds.
+  explicit-arrows: The member specifies the arrows.
 settings:
   frame:
     text: >-

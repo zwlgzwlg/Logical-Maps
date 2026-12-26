@@ -24,7 +24,8 @@ references:
   note: The coalesced sum, here of a single one-world component.
 purpose: >-
   Separates Relational Choice with Intensional Choice from Modalized Relational Choice: choice
-  holds at the free root while the choice-free component refutes it.
+  holds at the free root while the choice-free component refutes it. The fixed labels also
+  give rigid represented powers at every type admitting a real structure.
 group: coalesced-sums
 settings:
   root-arrows: distinguished
@@ -207,6 +208,23 @@ arguments:
       Analysis), in place of complete ordered fields. The swaps act trivially on a structure because
       each fixes its zero and preserves its successor and membership; the argument had been that each is
       an automorphism of a complete ordered field. The verdict is unchanged.
+- id: represented-powers
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  choice: uses
+  holds: [second-order-analytic-necessitism]
+  text: >-
+    As in second-order-analysis, any real structure at either point contains a full continuum of
+    reals. Hence none exists at the countable individual type, nor at the finite types built from
+    $t$ alone. Every relational type involving $e$ has continuum many pointwise fixed entities in
+    $H$. Indeed, starting with the countably many fixed $L_i$, at each step take arbitrary subsets
+    of a countable set of fixed argument tuples, varying an argument involving $e$. Use fixed
+    defaults for the other arguments. Lift these entities with empty current rows at the root.
+    On the resulting labels put the ordinary real structure, using exact direct images in $H$.
+    For every arity do the same for all relations on these labels and for the field of those
+    relations. Their images consist of fixed tuples, so are admitted. Exact images give persistence
+    and inextensibility, and every restriction at either point is represented. This calculation
+    and the missing join also work with individual names interpreted by $L_0$.
 notes: >-
   Recorded for the separation of Relational Choice with Intensional Choice from Modalized Relational
   Choice: Relational Choice holds at the root by choice in the metatheory (the group's argument

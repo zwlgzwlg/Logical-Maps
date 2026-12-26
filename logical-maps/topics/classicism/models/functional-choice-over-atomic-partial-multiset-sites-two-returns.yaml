@@ -17,7 +17,7 @@ references:
   role: background
   locator: Appendix D, action models.
 group: atomic-partial-injection-and-multiset-returns
-settings: {stages: atomic-multiset, point: root, returns: two}
+settings: {case: {text: Individuals form a singleton throughout.}, stages: atomic-multiset, point: root, returns: two}
 purpose: >-
   Varies [[functional-choice-over-atomic-partial-multiset-sites]] with two returns from the first site, so that the
   unique true atom at the root fails to be strong (Strong Actuality fails).

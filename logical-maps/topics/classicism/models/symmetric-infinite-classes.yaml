@@ -30,13 +30,14 @@ purpose: >-
 group: symmetric-ideally-full
 settings:
   frame: finite-pins
-  construction: >-
-    A symmetric ideally-full intensional action model over one object, the set of natural
-    numbers, equipped with an equivalence relation that has infinitely many classes, each
-    infinite. Its arrows are all the surjections of that set, as in Base 1 of the draft
-    ([[symmetric-all-surjections]]), and its symmetry group is the automorphism group of the
-    equivalence relation: the permutations that map classes onto classes. The evaluation point
-    is the identity arrow.
+  construction:
+    text: >-
+      A symmetric ideally-full intensional action model over one object, the set of natural
+      numbers, equipped with an equivalence relation that has infinitely many classes, each
+      infinite. Its arrows are all the surjections of that set, as in Base 1 of the draft
+      ([[symmetric-all-surjections]]), and its symmetry group is the automorphism group of the
+      equivalence relation: the permutations that map classes onto classes. The evaluation point
+      is the identity arrow.
   individuals: base
   sigma: top
 meets:

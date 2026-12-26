@@ -1,0 +1,347 @@
+id: recurrent-arithmetic-and-returns
+name: Recurrent arithmetic and returns
+about: >-
+  In the arithmetic constructions the two universes of
+  [[recurrent-worlds-with-disagreeing-arithmetic]] assign opposite
+  truth values to an arithmetic sentence. Shifts let us transport witnesses.
+  Arrays and priority rows
+  control how long a forecast can vary. Label permutations restrict
+  which subsets of numbers can be represented by objects, and sampling
+  a subtree lets us lift a tester of rigidity through the return.
+definition: >-
+  Use the arithmetic excursion of [[recurrent-worlds-with-disagreeing-arithmetic]].
+  The positive universe presents a negative one, which in turn presents
+  a positive return. An elementary map takes the origin into that return.
+  A positive relation has both its local data and a test on negative arguments.
+  Negative data specify a local reading and the value after returning.
+  Thus the positive test must accept even negative arguments outside the
+  image of the entrance. {{theory}} {{construction}} {{visits}} {{site}}
+parameters:
+  theory:
+    generate: true
+    text: The negative theory and the method for admitting readings at the negative world.
+    values:
+      original:
+        requires: [direct-comparison]
+        text: >-
+          Use the original recursive theory $S$. With a countably saturated
+          return at negative, fold the return onto the origin after elementary
+          enlargement. Negative tests use programs and numerical tables.
+      opposite:
+        requires: [direct-comparison]
+        label: opposite continua
+        text: >-
+          Add the opposite CH verdict to the recursive theory with the required
+          ranks. Use a countable return inside the negative universe, homogeneous
+          over bounded ranks. All local extensions are available at both worlds.
+          Only the tests entering from positive require bounded labels.
+        meets:
+          opposite-continua: >-
+            The negative universe satisfies $\chi$ and the positive return
+            satisfies the theory of $H_\lambda$.
+  site:
+    text: The world of evaluation.
+    generate: true
+    values:
+      positive:
+        requires: [direct-comparison]
+        label: positive
+        text: Evaluate at the positive world.
+        meets:
+          positive-start: The chosen point precedes the visit to negative.
+      negative:
+        label: negative
+        requires: [opposite-continua]
+        text: Evaluate at the negative world.
+  visits:
+    generate: true
+    text: How local arguments at the negative world vary before the return.
+    values:
+      plain:
+        requires: [direct-comparison]
+        label: single reading
+        text: Use one local reading at negative.
+      stack:
+        label: negative stack
+        requires: [opposite-continua, positive-start]
+        text: >-
+          At negative let the local reading vary on a reduced-power stack,
+          keeping every entered row constant across the stack.
+  construction:
+    text: The construction and its parameters at the designated point.
+    generate: true
+    values:
+      translations:
+        label: integer translations at positive
+        requires: [commuting-shifts]
+        text: >-
+          At both sites use shifts by the local integers. Designate the
+          positive site. Interpret relational constants as top.
+      words:
+        label: free words at negative
+        requires: [commuting-shifts]
+        text: >-
+          Use internally finite binary words at both sites. Designate the
+          negative site and realize the witness requests on disjoint
+          subtrees, using compactness.
+      advancing:
+        label: advancing arrays
+        requires: [arrays]
+        text: >-
+          At positive use unrestricted arrays with natural indices and all
+          left shifts. A jump reads the initial forecast and its return
+          data are the elementary image of the array shifted by one.
+          Negative has a single local reading.
+      discrete:
+        label: unrestricted integer arrays
+        text: At the positive point use unrestricted arrays indexed by the internal integers, with all
+          translations. A jump to the negative point carries the image of the current array unchanged
+          by any additional translation. The negative point has a single local reading.
+        requires:
+        - arrays
+      periodic:
+        label: periodic integer arrays
+        text: Take the positive point of the translation construction with an internal period for each
+          array. Use periodic integer rows also at the negative point, with a common future test and
+          return independent of the local shift.
+        requires:
+        - arrays
+      real:
+        label: real translations at the negative point
+        text: Use the positive point with unrestricted integer arrays. At the negative point translate
+          the local rows by symmetric difference in the group of all local reals, retaining a single
+          future test and return.
+        requires:
+        - arrays
+      both-labelled:
+        requires: [labelled-permutations]
+        label: permutations at both sites
+        text: >-
+          Use finitely supported Boolean rows at both sites, with a register
+          transporting the positive permutation through the negative site.
+      negative-labelled:
+        requires: [labelled-permutations]
+        label: permutations at negative only
+        text: >-
+          Use full positive extensions and a Boolean row at negative.
+          Require the entered negative rows to be invariant under all
+          local permutations. There is no register.
+# The priority and branching constructions both use the array comparison. Keep the two
+# ways of restricting real codes by generic labels together.
+order:
+- recurrent-worlds-with-disagreeing-arithmetic
+- recurrent-arithmetic-with-shifts
+- recurrent-discrete
+- recurrent-priorities
+- priority-exits
+- duplicated-generic-rows
+- recurrent-labelled-partitions
+- branching-forecasts-with-barcan
+conditions:
+- id: direct-comparison
+  text: There are no independent local shifts at positive. Negative reads the
+    entering parameters directly and keeps their elementary images as return values.
+- id: positive-start
+  text: Evaluate the finite bounds with the positive world as origin.
+- id: opposite-continua
+  text: The two set universes give opposite answers to the continuum hypothesis.
+- id: labelled-permutations
+  text: >-
+    Use recurrent universes with natural numbers as individuals. A Boolean
+    row uses finite labelled partitions with their permutation action.
+    Evaluate at positive with zero and top for the fixed names.
+- id: commuting-shifts
+  text: >-
+    The two shift monoids use numerical codes. The entrance and return
+    carry the shift by the corresponding numeral maps. There is one individual.
+- id: arrays
+  text: >-
+    Each positive entry pairs a current extension with a code for the
+    negative site. The return uses a fixed translation of the array.
+- id: mixed-return
+  text: >-
+    The opposite-CH excursion has numerical individuals, unrestricted
+    positive current extensions and the two sets of parameters of the
+    mixed witness lemma. Constant local numerical tables with empty
+    forecast or tail are available at both kinds of site.
+arguments:
+- id: recurrent-arithmetic-disagreement
+  requires: [direct-comparison]
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  date: '2026-11-28'
+  choice: uses
+  writeup: recurrent-worlds-with-disagreeing-arithmetic
+  fails: [necessity-of-arithmetic]
+  text: >-
+    The consistency of each finite fragment of the positive theory is a true
+    universal arithmetic assertion available at negative. At both worlds
+    local induction holds for every admitted numerical extension. The local
+    successor relation identifies each local Peano presentation with Frege
+    arithmetic at counting type $e$. Both guards hold, and either verdict
+    on $\theta$ remains reachable after every move.
+- id: well-ordering-at-the-positive-world
+  when: {theory: original, site: positive}
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  date: '2026-11-28'
+  choice: uses
+  writeup: recurrent-worlds-with-disagreeing-arithmetic
+  holds: [well-ordering-r]
+  text: >-
+    In the positive set universe well-order the quotient of admissible
+    representatives by whole identity at each type. Pull the order back
+    to the representatives for its actual extension and use a constantly false
+    outgoing program. Every inhabited admitted extension has a least member.
+- id: no-operation-for-the-truth-tests
+  when: {theory: original, site: positive}
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  date: '2026-11-28'
+  choice: uses
+  writeup: recurrent-worlds-with-disagreeing-arithmetic
+  fails: [plenitude-r]
+  text: >-
+    An admitted local graph assigns each numerical formula code its
+    higher-type test on the current numerical extension of a predicate.
+    On fresh negative predicates one operation representing the graph
+    would uniformly evaluate these tests from a single program and a real
+    parameter. Diagonal substitution contradicts its value at that real.
+- id: alternating-bits
+  when: {visits: plain}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: recurrent-opposite-continua
+  holds:
+  - necessary-atomicity-t
+  - necessary-boolean-completeness-t
+  - necessary-modal-dot-three
+  - necessary-truth-implies-five-necessity
+  - necessary-axiom-of-infinity-e
+  - necessary-weakly-inextensible-comprehension-r
+  - necessary-self-atoms-are-strong-atoms-t
+  - signature-b-r
+  fails:
+  - necessary-two-hat-implies-nd-necessity
+  - necessary-irrecoverability
+  text: >-
+    In either theory the two recurrent bits at positive acquire one
+    independent initial bit at negative. Thus the scalar algebras have
+    four and eight elements respectively. A true atom masks a current
+    extension for weak inextensibility. Recurrence gives Signature B.
+    At positive the current atom returns unchanged and fails ND necessity,
+    while at negative the initial atom dies on departure. Neither test
+    uses a continuum verdict.
+- id: opposite-continua
+  when: {theory: opposite}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: recurrent-opposite-continua
+  fails: [non-contingency-of-ch]
+  text: >-
+    Adding $\chi$ changes the negative theory without changing the finite
+    consistency tests for the positive return. Local sets of numbers and
+    relations on their reals have admitted presentations in each universe,
+    so the CH disagreement survives.
+- id: case-positive
+  when: {site: positive, visits: plain}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: recurrent-opposite-continua
+  holds:
+  - modal-five
+  text: Both positive and negative readings of any current proposition recur indefinitely.
+- id: case-negative
+  when: {theory: opposite, site: negative}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: recurrent-opposite-continua
+  holds:
+  - truths-are-nd-necessary
+  - inextensible-comprehension-r
+  fails:
+  - irrecoverability
+  text: >-
+    Every negative extension has a copy with empty positive return.
+    A proposition true precisely on the negative visits recurs, but each
+    new initial atom there disappears permanently.
+- id: orders-at-both-worlds
+  when: {theory: opposite}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  choice: uses
+  writeup: homogeneous-arithmetic-returns
+  holds: [necessary-well-ordering-r]
+  text: >-
+    A permutation of the return fixing a bounded rank fixes all arguments
+    of the specified types, including new subsets. This keeps the supply
+    of incoming tests within the label bound while allowing arbitrary
+    local extensions. At either point take a well-order of the local
+    quotient in its own set universe.
+- id: projected-extensions
+  when: {theory: opposite, site: positive}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  choice: uses
+  writeup: homogeneous-arithmetic-returns
+  holds: [gallin-extensional-comprehension-r, signature-b-r]
+  text: >-
+    At negative, test the transferred positive extension on the return
+    tags. This reading is available even on fresh tuples and preserves
+    either verdict. Closed sentences recur because entered arguments
+    are fixed during the negative visit.
+- id: countable-return
+  when: {theory: opposite, site: positive}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  choice: uses
+  writeup: homogeneous-arithmetic-returns
+  fails: [intensional-choice-r, modal-well-ordering-r, plenitude-r]
+  text: >-
+    At negative the predicates supported on the positive arithmetic
+    verdict are determined by countably many tags. Choosing a single
+    enumeration would violate Cantor’s theorem at positive. An operation
+    representing inversion of masked singletons would have to cover
+    all countable order types with those tags.
+- id: two-finiteness-bounds
+  when: {visits: stack}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  choice: uses
+  holds: [necessary-finite-weak-rigidity-r, necessary-finite-inextensibility-r, necessary-axiom-of-infinity-e]
+  writeup: recurrent-arithmetic-with-a-negative-stack
+  text: >-
+    At positive use the first numerical failure in the negative arithmetic to test for a new
+    projected value. At negative a sequence of distinct tuples gives one tester that every present
+    tuple passes on a broad tree, but which misses a member at almost every immediate branch.
+- id: comparison-on-local-codes
+  requires: [mixed-return]
+  choice: uses
+  writeup: array-shift
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  holds: [signature-b-r, necessary-axiom-of-infinity-e, well-ordering-r]
+  fails: [necessity-of-arithmetic, necessity-of-analysis, non-contingency-of-ch]
+  text: >-
+    Constant local numerical extensions with empty future readings code
+    the reals. All local sets of tuples of these codes occur by positive
+    fullness or by the mixed test of a local numerical extension and empty
+    return. Conversely restriction to canonical codes gives local sets.
+    Thus arithmetic and continuum disagreement survive. Repeated visits
+    with the same names give Signature B. Arbitrary positive current
+    extensions give well-orders on the quotient.
+- id: singleton-forecasts
+  requires: [mixed-return]
+  choice: uses
+  writeup: array-shift
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  holds: [intensional-choice-r]
+  text: >-
+    In each inhabited forecast use the mixed witness lemma to isolate
+    a single quotient tuple. Choose the codes jointly for the entries
+    of one given property. Choose once per period in the periodic case
+    and repeat the current choice beyond a cutoff in the priority case.
+    The tests for necessity at the positive point inspect exactly these
+    local and forecast readings, including their specified repetitions.

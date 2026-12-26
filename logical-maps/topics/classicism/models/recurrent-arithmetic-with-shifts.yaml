@@ -1,0 +1,63 @@
+id: recurrent-arithmetic-with-shifts
+name: Recurrent arithmetic with shifts
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-26'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Recurrent arithmetic with shifts, 26 December 2026.
+source_names:
+- Astra via Kodsi, 26 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: >-
+  Shifts at both sites allow independent requests on disjoint subtrees.
+  Reversible shifts give a different result at the positive site. An
+  extension can be read after undoing the shift, so both membership
+  decisions persist despite the disagreement about arithmetic.
+sigma_scope: any Σ
+group: recurrent-arithmetic-and-returns
+settings:
+  theory:
+    text: Use the original arithmetic diagram with the local monoids coded on numbers.
+  visits:
+    text: Carry the local shift on the negative rows as well as on the return.
+  site:
+    text: Use the point specified by the shift construction.
+  construction: translations
+meets:
+  commuting-shifts: >-
+    Use numerical codes for internally finite words or signed integers.
+    The numeral maps take the codes and the shift operation to their
+    counterparts in the next universe.
+arguments:
+- id: numerical-shifts
+  choice: uses
+  fails: [necessity-of-arithmetic]
+  writeup: recurrent-arithmetic-with-shifts
+  text: >-
+    The two sites can always be revisited. Indicators of separate shifts
+    carry the local Peano systems at $t$ with opposite arithmetic verdicts.
+- id: inverse-shifts
+  when: {construction: translations}
+  choice: uses
+  holds: [forcing-possibilism, gallin-extensional-comprehension-r]
+  writeup: recurrent-arithmetic-with-shifts
+  text: >-
+    Read the original extension after inverse translation, projecting
+    negative tuples to the return first. Shifts cancel and the return
+    reflects identity. Fixed names allow recurrence for the signature.
+    Finite sets of translations supply the required Boolean intervals.
+- id: disjoint-prefixes
+  when: {construction: words}
+  choice: uses
+  holds: [pure-b-r, possibly-witnessed-possibility-r]
+  writeup: recurrent-arithmetic-with-shifts
+  text: >-
+    At negative prescribe local witnesses on disjoint prefixes. In the
+    positive tail prescribe their returns on those prefixes and positive
+    witnesses on spare prefixes. Apply compactness.

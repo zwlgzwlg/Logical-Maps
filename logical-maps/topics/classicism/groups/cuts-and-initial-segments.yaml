@@ -1,0 +1,45 @@
+id: cuts-and-initial-segments
+name: Marked lines and cuts
+about: Compare support by a finite set of cuts and individual grades with support by clopen parts
+  of marked Cantor sets. The latter permits a simultaneous move of tuple supports into the past.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+    generate: true
+    values:
+      single:
+        label: single sites
+        requires:
+        - cut-pins
+        text: Put one site at each grade. Evaluate at the root.
+      twins:
+        label: twins
+        requires:
+        - cut-pins
+        text: Put two incomparable sites at each grade and allow independent swaps of the two sites.
+          Evaluate at the root.
+      labelled:
+        label: labelled moves
+        requires:
+        - cantor
+        text: Represent ordinary and marked times by one point each. Keep the symmetry taking the
+          source to or before the destination as a label on the move. Allow arbitrary rows depending
+          on the images of a finite support, and add one common terminal with full domains.
+      restriction:
+        label: restriction to the future
+        requires:
+        - cantor
+        text: Keep every time and just one arrow to each later time. Take restrictions of global
+          tables equivariant under the stabilizer of a finite support.
+conditions:
+- id: cantor
+  text: The line carries disjoint Cantor sets, one inside every interval. A finite support names
+    cuts and compact clopen parts of those sets.
+- id: cut-pins
+  text: The root can name finitely many cuts but no individual grades. Later sites may also pin finitely
+    many grades.
+order:
+- dense-grades
+- ordered-tree-exits
+arguments: []

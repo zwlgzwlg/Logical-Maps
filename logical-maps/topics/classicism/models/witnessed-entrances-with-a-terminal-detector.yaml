@@ -1,0 +1,54 @@
+id: witnessed-entrances-with-a-terminal-detector
+name: Witnessed entrances with a terminal detector
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Witnessed entrances with a terminal detector, 25
+  December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: A terminal detector encodes the marked point by a proposition, so Inextensible Comprehension
+  fails for a property of propositions at an upper site. Independent word labels realize Witnessed Possibility
+  while preserving Strong Atomicity at the root.
+group: symmetric-ideally-full
+settings:
+  frame: supported
+  individuals:
+    text: Use countable pins on the auxiliary sets, and adjoin the word monoid acting on itself by
+      appending labels. Pinning the empty word sees the whole label, hence the entire action on individuals.
+  sigma:
+    text: Interpret the signature by the disjoint first-letter construction.
+  construction:
+    text: Four sites R,E,O,D with countable pins on auxiliary sets of size ℵ₁, unrestricted entrances
+      from R, old-range entrances at the upper pair, and a terminal marked detector D. Arrows carry free-word
+      labels acting on a separate constant individual domain. Signature values at R simultaneously encode
+      witnesses on disjoint first-letter cones.
+sigma_scope: Every set-sized signature Σ of typed nonlogical constants, including individual constants;
+  all relational types, including t.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - strong-atomicity-r
+  - witnessed-possibility-r
+  - barcan-t
+  - necessary-boolean-completeness-r
+  fails:
+  - necessary-inextensible-comprehension-r
+  writeup: witnessed-entrances-with-a-terminal-detector
+  text: A single interpretation satisfies Witnessed Possibility and Strong Atomicity at every relational
+    type, but an upper site has no inextensible coextension of a certain property of propositions.
+
+meets:
+  fixed-maps: Use the maps specified here.
+  fixed-site: The construction specifies the evaluation point.
+  fixed-names: Use the stated interpretation.

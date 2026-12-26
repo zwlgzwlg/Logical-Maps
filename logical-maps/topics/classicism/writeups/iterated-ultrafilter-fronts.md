@@ -5,6 +5,16 @@ model of Logical Necessity in which $\Box I^*_e$ holds and the property
 $\mathbb N_e$ is not weakly inextensible at the designated point.
 Consequently Logical Necessity does not imply Arithmetic Necessitism.
 
+**Scope of the front argument.** The construction through the numerical
+counterexample also gives the [branching-only model](ultrapower-fronts-with-unrestricted-residual-trees.html).
+There one drops the deterministic letters, takes a single individual
+and counts at $t$. The proofs of separation, abstraction and Łoś also cover
+[restricted profiles and labelled branching](#path-equations-and-labelled-branching). The numerical argument uses
+just an infinite counting domain with all current subsets available,
+and the one-step branching front. The signature argument for Logical
+Necessity below uses the extra letters. The branching-only application
+is due to GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 25 December 2026.
+
 ## Worlds and ultrafilters
 
 Fix a nonprincipal ultrafilter $U$ on $\mathbb N$ and an infinite set $A$
@@ -143,6 +153,50 @@ reading by separation. This proves term closure, including modal
 formulas, and hence gives a C action model. In particular every object
 has the same complete pure theory as $o$.
 
+## Path equations and labelled branching
+
+The front proof extends to profiles required to respect a monoid
+congruence on paths compatible with the individual action. Prefixing
+respects the equations, so sections are admitted. Equivalent paths
+remain equivalent after appending any common suffix, so the residual
+parameter tables are identical and the current rules agree even on
+all fresh bound tuples. Front refinements remain unrestricted, allowing
+a different separating test at each offending leaf.
+
+Two applications use one individual and deterministic markers $a$.
+Write $z_i$ for branching edges. The [column rules](ultrafilter-trees-with-grafting.html#reset-columns)
+choose either $z_i z_j=z_i,\ z_i a=a$ or $z_i z_j=z_j,\ z_i a=z_i$.
+Comparison on all fronts is exactly equality on marker words $w$ and
+equality for $U$-almost all $i$ at $w z_i$, separately per $w$.
+One direction uses deterministic paths followed by zero or one branching
+step. Conversely this comparison implies equality of current rows,
+is preserved by every marker, and passes to the residuals on a large
+set of immediate branching edges by the column calculation. Induction
+on any well-founded front gives agreement at almost all leaves.
+In either case the normal forms prefixed by a fixed marker form a
+free copy of all normal forms, disjoint for distinct initial markers.
+Thus the signature proof below applies. The later argument for lifting
+arbitrary relations by grafting requires unrestricted profiles.
+
+Alternatively allow each branching node to choose a letter $a$,
+with edges $(a,i)$, and omit deterministic steps. A front records
+this choice at every nonleaf. All proofs above are unchanged. In this
+case the [address construction](ultrapower-branches-with-signature-gluing.html)
+identifies fronts modulo almost-everywhere agreement of their subfronts.
+A nontrivial front with first letter $a$ and child addresses $w_i$ has
+address $a[w_i]$. Every address is obtained in this way by induction
+on rank. For profiles, agreement on all fronts implies equal root rows
+and, for each $a$, agreement of child profiles at almost all $i$ by
+separation by refinement. Conversely any equivalence with these properties
+gives agreement on every front by well-founded induction. Hence the
+profile quotient is exactly the tree quotient used there. Along a
+branch labelled $a$ the leaf ultrafilter is the $U$-sum of the child
+filters, giving the same coordinate projections. The additional address
+argument establishes the lifting of rigid relations.
+
+These extensions of the front argument are by GPT-6.3 Astra (OpenAI),
+prompted by Daniel Kodsi.
+
 ## The numerical counterexample
 
 The root admits any specified current subset of any baseline sort:
@@ -178,9 +232,19 @@ ultrapower element $b=[i\mapsto\text{the }i\text{th numeral}]$ is a
 number by Łoś. At this front $X$ fails of $b$ at every leaf, hence at
 the object. This witnesses failure of weak inextensibility at $o$.
 
+For singleton-individual versions count at $t$ instead. The
+proposition domain is infinite by using different word lengths in
+the unrestricted models and distinct marker words in the column
+models. Use the same omission at a first branching edge $i$ (choose
+one letter when branching is labelled), with the omission at all
+paths reducing to that edge when there are path equations. For fixed
+$m$, discard edge $m$ at every branching node. This keeps almost
+all leaves by induction on the front, and a path avoiding $m$ cannot
+reduce to $z_m$. Thus the same argument works in every case.
+
 ## Logical Necessity
 
-At $o$ assign distinct individuals to the individual names. For each
+In the labelled version at $o$ assign distinct individuals to the individual names. For each
 signature sentence realized at $o$ under some assignment select a
 witnessing assignment. Choose a distinct deterministic letter $j$
 whose mark sends the finitely many individual names' initially
@@ -201,6 +265,8 @@ to assigning their transported values at each object.
 
 
 ## Further consequences in this model
+
+Return to the unrestricted labelled construction. In the column variants the path equations can obstruct arbitrary lifts.
 
 Every specified front transports onto each relational type. A target
 family assigns one raw representative to every leaf. Put that profile

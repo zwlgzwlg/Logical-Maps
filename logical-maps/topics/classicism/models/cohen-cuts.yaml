@@ -1,0 +1,99 @@
+id: cohen-cuts
+name: Coloured cofinite cuts with an arithmetic exit
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review of the original disagreement model, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Arithmetic disagreement with Grz and no possible continuum,
+  24 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Cohen cuts with an elementary arithmetic exit, 24 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Arithmetic exits, finite vetoes and reversible classes, 25 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Complete scalar algebras at a restricted arithmetic exit, 26 December 2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+- Astra via Kodsi, 24 Dec
+- Astra via Kodsi, 25 Dec
+- Astra via Kodsi, 26 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: >-
+  A new number can arrive even with agreement on every arithmetic sentence. Conversely a separate
+  finite exit can block necessary Peano arithmetic while another exit changes arithmetic truth.
+  Maximal deletion preserves Grz in each case. Restricting what passes through the disagreement exit
+  retains the arithmetic change with necessarily complete scalar algebras.
+group: generic-labelled-classes
+settings:
+  entrances: absorbing
+  sigma: top
+  individuals:
+    text: All individual maps are identities.
+  construction: disagreement
+meets:
+  cofinite: The cuts and exit equations are common to all settings.
+definition: >-
+  Use colour-preserving bijections of cofinite subsets onto the entire auxiliary set, with a separate
+  coordinate at each exit, unrestricted except in the fixed setting. Test equality on all transported
+  observations at the chosen generic.
+sigma_scope: Any signature Σ with a fixed individual and top relation names. The arithmetic failures are at t.
+arguments:
+- id: fixed-exit
+  when: {construction: fixed}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  choice: uses
+  holds: [necessary-boolean-completeness-t, necessary-modal-dot-two]
+  fails: [arithmetic-necessitism, necessity-of-arithmetic]
+  writeup: cohen-cuts-fixed-exit
+  text: >-
+    On the ordinary rows the possible patterns on a family pin determine its scalar join. Requiring
+    the exit value to be fixed leaves one more bit. The pure proof test is still available and rules
+    out arithmetic rigidity at t.
+- id: cuts
+  choice: uses
+  holds: [grz, necessary-grz]
+  writeup: cohen-cuts
+  text: >-
+    Delete maximally many pinned sites retaining truth, or continue
+    in an exit where the scalar can hold. Within the source, truth depends
+    only on the surviving pins, which cannot be recovered once deleted.
+- id: infinite-domain
+  when: {construction: [disagreement, agreement]}
+  choice: uses
+  holds: [necessary-modal-dot-two, necessary-barcan-r, necessary-axiom-of-infinity-e,
+    necessary-inextensible-comprehension-r, necessary-atomlessness,
+    necessary-rigid-rigidity-r]
+  fails: [arithmetic-necessitism]
+  writeup: cohen-cuts
+  text: >-
+    Permutations invert the ordinary moves on any finite pin. At
+    the sole exit unrestricted coordinates give lifts and inverse
+    images lift rigid relations. Source numbers still miss an exit
+    number despite necessary infinity.
+- id: inconsistency-sentence
+  when: {construction: [disagreement, veto]}
+  choice: uses
+  fails: [necessity-of-arithmetic]
+  writeup: cohen-cuts
+  text: The exit negates the consistency sentence true at the source.
+- id: elementary
+  when: {construction: agreement}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  holds: [necessity-of-arithmetic]
+  writeup: cohen-cuts
+  text: At every type arithmetic is standard at the source and elementarily equivalent at the exit.
+- id: veto
+  when: {construction: veto}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  holds: [arithmetic-necessitism]
+  writeup: cohen-cuts
+  text: The finite exit defeats every necessary Peano guard.

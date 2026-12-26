@@ -19,11 +19,12 @@ references:
   note: Full action models.
 group: full-action-models
 settings:
-  construction: >-
-    Two objects $R$ and $T$. The arrows out of $R$ are its identity, an involution $k$ with $k\circ k=1$,
-    and one exit $f:R\to T$ with $f\circ k=f$; $T$ has only its identity. Evaluated at the identity of
-    $R$. The worlds are $1$ and $k$, which see each other, and $f$, which both see and which sees only
-    itself: a two-world cluster below a dead end.
+  construction:
+    text: >-
+      Two objects $R$ and $T$. The arrows out of $R$ are its identity, an involution $k$ with $k\circ k=1$,
+      and one exit $f:R\to T$ with $f\circ k=f$; $T$ has only its identity. Evaluated at the identity of
+      $R$. The worlds are $1$ and $k$, which see each other, and $f$, which both see and which sees only
+      itself: a two-world cluster below a dead end.
   individuals: singleton
   sigma: top
 purpose: >-
@@ -32,6 +33,11 @@ purpose: >-
   where the whole cluster is visible. It mirrors [[full-folded-involution]], with the cluster before the
   dead end instead of after it.
 meets:
+  # GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026.
+  epic-arrows: >-
+    Precomposing with the involution permutes the two loops and fixes the exit. Only the
+    terminal identity follows the exit. Every arrow acts identically on the individuals.
+    Thus each singleton tagged tuple transports to a singleton or the empty relation.
   comparable-arrows: >-
     Out of $R$ the arrows are $1$, $k=k\circ1$ and $f=f\circ k$.
   comparable-arrows-everywhere: >-

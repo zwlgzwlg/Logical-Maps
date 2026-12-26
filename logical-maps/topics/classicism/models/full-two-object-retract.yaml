@@ -18,7 +18,8 @@ references:
   locator: §3.5, p. 59, fifth paragraph and n. 81; p. 61
 group: full-action-models
 settings:
-  construction: Use the source’s category with h:W0→W1, j:W1→W0 and k:W1→W1, evaluated at W0.
+  construction:
+    text: Use the source’s category with h:W0→W1, j:W1→W0 and k:W1→W1, evaluated at W0.
   individuals: singleton
   sigma: top
 # Purpose added 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr).

@@ -28,13 +28,14 @@ purpose: >-
 group: symmetric-ideally-full
 settings:
   frame: finite-pins
-  construction: >-
-    A symmetric ideally-full intensional action model over one object, the set of natural
-    numbers, equipped with an equivalence relation that has infinitely many classes, each
-    infinite. Its arrows are all the permutations of that set, and its symmetry group is the
-    automorphism group of the equivalence relation: the permutations that map classes onto
-    classes. The object carries the ideal of finite sets. The evaluation point is the identity
-    arrow. With all surjections as arrows this is [[symmetric-infinite-classes]].
+  construction:
+    text: >-
+      A symmetric ideally-full intensional action model over one object, the set of natural
+      numbers, equipped with an equivalence relation that has infinitely many classes, each
+      infinite. Its arrows are all the permutations of that set, and its symmetry group is the
+      automorphism group of the equivalence relation: the permutations that map classes onto
+      classes. The object carries the ideal of finite sets. The evaluation point is the identity
+      arrow. With all surjections as arrows this is [[symmetric-infinite-classes]].
   sigma: top
 meets:
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation

@@ -1,0 +1,33 @@
+id: boolean-completeness-and-necessary-relational-choice-imply-necessary-transversal-choice
+premises:
+- boolean-completeness-r
+- necessary-relational-choice-r
+conclusion: necessary-transversal-choice-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, extending the fixed point argument of GPT-6 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 26 December 2026
+  checked_by: []
+  date: '2026-12-26'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Choosing representatives at later points, 26 December 2026.
+- GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, Modal transversals from current Boolean completeness, 26 October 2026.
+source_names:
+- Astra via Kodsi, 26 Dec
+- Astra via Kodsi 26 Oct
+proof: >-
+  Keep the selector and the equivalence relation as arguments of a single partial transversal.
+  Require separation in each section where the selector is functional and the relation is an
+  equivalence. Boolean Completeness gives joins of chains in this order. The [[bourbaki-witt|Bourbaki–Witt lemma]]
+  gives a fixed point of the operation that adds the selector's choice from the missed classes.
+  At any accessible point use Relational Choice there to obtain a selector. The fixed point
+  identity applies even to this new argument, so every section for it and an equivalence is
+  a transversal. See the write-up.
+notes: >-
+  The [[boolean-completeness-and-modalized-relational-choice-imply-necessary-transversal|proof for Modalized Relational Choice]]
+  uses a lower completeness type and obtains one necessarily correct transversal for coextension.
+  Here the selector may differ from point to point. At $\sigma$, Boolean Completeness at
+  $((\sigma t)\sigma t)(\sigma\sigma t)\sigma t$ alone gives the necessity of the implication
+  from Relational Choice at $(\sigma t,\sigma)$ to Transversal Choice at $\sigma$.
+references: []

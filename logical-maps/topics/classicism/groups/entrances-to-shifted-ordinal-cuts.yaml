@@ -1,0 +1,21 @@
+id: entrances-to-shifted-ordinal-cuts
+name: Entrances to shifted ordinal cuts
+about: The target monoid shifts ordinal cuts and roots differ in the restrictions placed on the entrance
+  profiles.
+definition: '{{entrance}}'
+parameters:
+  entrance:
+    text: The choice of entrance.
+    generate: true
+    values:
+      unrestricted:
+        label: unrestricted
+        text: At the first entrance object retain the countable pins and drop target equivariance. A
+          fresh group coordinate splits any occupied scalar row.
+      equivariant:
+        label: equivariant
+        text: At the first entrance object use countable group and site pins and impose target equivariance
+          on all entrance objects. The shift-and-cut object witnesses failure of the hat implication.
+order:
+- shifted-ordinal-cuts
+arguments: []

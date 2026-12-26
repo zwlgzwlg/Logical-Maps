@@ -1,0 +1,12 @@
+id: shifts-over-limits
+name: Shifts over limits
+about: The root requires the terminal forecast to be the eventual value of its ordinary shift rows.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+order:
+- atomic-tail
+- countably-supported-atomic-entrance
+- atomic-returns
+arguments: []

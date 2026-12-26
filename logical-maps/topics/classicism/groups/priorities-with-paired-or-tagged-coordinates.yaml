@@ -1,0 +1,226 @@
+id: priorities-with-paired-or-tagged-coordinates
+name: Priority rows on maps reflecting edges
+about: >-
+  In a matching, a star or a directed graph, arrange that a move still
+  fixes the pin of a field but misses a chosen vertex. A tester then
+  forces deletion of that vertex to fix every member. The argument for
+  the remaining vertices depends on the graph. In a descending star,
+  two tips let us factor a move through one avoiding both. Newly available
+  sinks at a later site can instead destroy weak inextensibility while
+  leaving weak rigidity at the original site.
+definition: >-
+  Use ordinary maps reflecting edges. An edge between two images requires
+  the corresponding edge between the inputs. Combine these maps with
+  priority words. An ordinary test depending on finitely many point
+  images must respect the indicated target symmetries and the comparison
+  on priority words. {{construction}} {{markers}}
+parameters:
+  markers:
+    text: The interpretation of the star site, with or without an entrance from a separate base.
+    generate: true
+    values:
+      plain:
+        requires: [descending-stars]
+        label: plain
+        text: Evaluate at a base whose entrance reads a sequence of invariant extensions and whose entire
+          value is recovered by return. Use the return over three-point stars using an ultrafilter at
+          the entrance without the marker group.
+      marked:
+        requires: [descending-stars]
+        label: marked
+        text: Evaluate at a base whose entrance reads a sequence of invariant extensions and whose entire
+          value is recovered by return. Use the return over three-point stars using an ultrafilter at
+          the entrance with the marker group.
+      cofinite:
+        requires: [descending-stars]
+        label: marked, cofinite entrance
+        text: Evaluate at a base whose entrance reads a sequence of invariant extensions and whose entire
+          value is recovered by return. Use the marked return and compare the entrance rows modulo finite
+          differences. Keep the separate ultrafilter on priority columns.
+      single:
+        requires: [descending-stars]
+        label: one ordinary site
+        text: Evaluate at the star site alone, with arbitrary current extensions and no additional coordinates.
+      cohen:
+        requires: [descending-stars]
+        label: one site in the Cohen interpretation
+        text: Evaluate at the star site in the Cohen interpretation with countable label support and
+          Boolean-valued rows.
+  construction:
+    text: The particular action and its interpretation.
+    generate: true
+    values:
+      directed:
+        label: directed edges and sinks
+        requires: [directed-maps]
+        text: >-
+          Use a countable universal homogeneous directed graph with an isolated point at W. At V add
+          sinks. Use ordinary edge-reflecting maps and independent priorities below the first
+          uncountable ordinal, comparing whole columns modulo one free ultrafilter. Evaluate at W.
+      henkin:
+        label: universal Henkin coordinates
+        requires: [unpaired-maps]
+        text: >-
+          Use the priority words and mate-reflecting ordinary maps of the paired
+          and unpaired construction. Enlarge the set of unpaired points to name the
+          individuals and carry a vector of Henkin values for every signature request
+          in each row. Compare the entire vectors on the same broad tree as the rows.
+      terminals:
+        label: moving labels and finite terminals
+        requires: [unpaired-maps]
+        text: >-
+          Keep the paired and unpaired points as labels. Use one individual,
+          and compare the ordinary maps simultaneously over a broad tree of
+          priority words. Add countably many full one-world coordinates over
+          that individual with relation names top, fixed under ordinary shifts.
+      homogeneous:
+        label: homogeneous priorities
+        requires: [unpaired-maps]
+        text: >-
+          Combine the mate-reflecting maps with the least-priority rule of
+          [[homogeneous-priority-tables]]. At each priority compare entire functions
+          of the ordinary map modulo one free ultrafilter. Impose finite pins and
+          equivariance for permutations of the target blocks. Use the distinguished
+          fixed individual and top relation names.
+conditions:
+- id: descending-stars
+  text: Each block consists of an isolated point and a three-point star. Maps can only move points down.
+- id: directed-maps
+  text: >-
+    Between two sites, an edge between images requires an edge between the original vertices. The
+    isolated point is fixed.
+- id: unpaired-maps
+  text: >-
+    The ordinary maps fix a distinguished unpaired point and reflect the mate relation.
+order:
+- priority-rows-on-mate-reflecting-maps
+- star-return-plain
+arguments:
+- id: pinning
+  requires: [descending-stars]
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: three-point-stars-ordinal-priority
+  text: At the star site first pin every tuple in a weakly rigid field on the same blocks. Omit a different
+    pinned tuple in each column. At an added base use the return projection instead. In all cases the
+    isolated points give an infinite inextensible field at the star site.
+  holds:
+  - necessary-finite-weak-rigidity-r
+  fails:
+  - necessary-finite-inextensibility-r
+- id: isolation
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: descending-star-returns
+  text: At a star site reached from the base, erasing an unpinned isolated point refutes Vicinity. The
+    same freedom splits the ordinary scalar interval. Tests of the first erased point give a countable
+    family with no join.
+  when:
+    markers:
+    - plain
+    - marked
+    - cofinite
+  fails:
+  - necessary-vicinity
+  - necessary-atomicity-t
+  - necessary-countable-boolean-completeness-t
+- id: return
+  choice: uses
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  writeup: descending-star-returns
+  holds:
+  - functional-choice-r
+  text: The projection indexes choice rows and preserves both signs of membership. In the same construction,
+    a different omission in each entrance row rules out infinite weakly rigid fields.
+  when:
+    markers:
+    - plain
+    - marked
+    - cofinite
+- id: ultrafilter-entrance
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: descending-star-returns
+  holds:
+  - strong-actuality
+  - boolean-completeness-t
+  text: The entrance ultrafilter reduces the root scalar algebra to two independent bits. The current
+    atom at the root lifts to the same return atom.
+  when:
+    markers:
+    - plain
+    - marked
+- id: case-plain
+  when:
+    markers:
+    - plain
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: descending-star-returns
+  holds:
+  - modal-well-ordering-r
+- id: case-marked
+  when:
+    markers:
+    - marked
+    - cofinite
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: descending-star-returns
+  fails:
+  - necessary-relational-choice-r
+  - necessary-transversal-r
+  - necessary-intensional-choice-r
+- id: cofinite-entrance
+  choice: uses
+  holds:
+  - necessary-atoms-are-strong-atoms-r
+  writeup: star-return-cofinite-marked
+  text: Every nonzero entrance part splits on two infinite sets of indices, leaving only current singletons
+    as root atoms. Their transports decide every test.
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  when:
+    markers:
+    - cofinite
+- id: unpaired
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: three-point-stars-ordinal-priority
+  text: At the star site itself use the constant field of isolated points. Against a tester choose one
+    isolated point above all the proposed omissions in a countable column family.
+  when:
+    markers:
+    - single
+    - cohen
+  fails:
+  - finite-inextensibility-r
+- id: local-frames
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: three-point-stars-ordinal-priority
+  text: Minimize the pin image at the first priority still witnessing truth. Taking the constant least
+    map at priority zero gives the directedness test.
+  when:
+    markers: single
+  holds:
+  - necessary-grz
+  - necessary-modal-dot-two
+- id: cohen
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: three-point-stars-cohen
+  text: Countable support in the Cohen interpretation excludes a real structure.
+  when:
+    markers: cohen
+  holds:
+  - second-order-analytic-necessitism

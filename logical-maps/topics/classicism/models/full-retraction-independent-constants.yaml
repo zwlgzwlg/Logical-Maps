@@ -31,12 +31,13 @@ group: full-action-models
 # became the settings below, the interpretation of Σ taken from the write-up; the full-model
 # conditions are the group's. Its category is built from its signature, so it has no variants.
 settings:
-  construction: >-
-    Fix a set-sized signature Σ. The category is the product of the two-object retraction
-    $r\mathop{\longrightarrow}^{h}s\mathop{\longrightarrow}^{j}r$, with $jh=1_r$ and $hj\ne1_s$ (the
-    category of [[full-two-object-retract]]), with the one-object group
-    $G=\bigoplus_{c\in\Sigma}C_2$, one group of order two per constant: arrows carry a group element,
-    and composition adds the labels. Evaluated at $r$.
+  construction:
+    text: >-
+      Fix a set-sized signature Σ. The category is the product of the two-object retraction
+      $r\mathop{\longrightarrow}^{h}s\mathop{\longrightarrow}^{j}r$, with $jh=1_r$ and $hj\ne1_s$ (the
+      category of [[full-two-object-retract]]), with the one-object group
+      $G=\bigoplus_{c\in\Sigma}C_2$, one group of order two per constant: arrows carry a group element,
+      and composition adds the labels. Evaluated at $r$.
   individuals:
     text: >-
       Individuals, fixed for this record: at $r$, a fixed base element and a disjoint pair of
@@ -77,16 +78,6 @@ arguments:
     Each name has a root loop moving its value and fixing the other names.
     Every application of a closed pure operation to the other names remains
     fixed along this loop, so it differs from the moving name.
-- id: functional-choice
-  holds: [functional-choice-r]
-  choice: uses
-  writeup: full-retraction-independent-constants
-  text: >-
-    Choose an output for each current input of a serial relation. Each outgoing
-    arrow injects the current inputs, since it has a left inverse. In the
-    operation's extension at that arrow prescribe the transported output for each
-    such transported input. These extensions yield a full operation returning the
-    chosen outputs as entities.
 - id: barcan
   fails: [barcan-r]
   choice: free

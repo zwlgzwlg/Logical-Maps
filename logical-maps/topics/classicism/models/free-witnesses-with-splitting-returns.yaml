@@ -1,0 +1,41 @@
+id: free-witnesses-with-splitting-returns
+name: Free witnesses with splitting returns
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Witnesses, vicinity and split returns, 24 December
+  2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Free letters realize the counterassignments needed for Logical Necessity. Full tables give
+  Rigid Comprehension throughout, but two left inverses split the true atom.
+group: glued-free-monoid
+settings:
+  construction:
+    sigma_scope: any Σ
+    text: >-
+      Use one object and one individual. Take $f,j_0,j_1$ with
+      $j_0f=j_1f=1$ and otherwise free, together with one free letter
+      for each witness requirement in the given set signature.
+      Each word ending on the right with such a letter has a unique
+      left factor. Thus the witness rows can be prescribed independently.
+sigma_scope: any Σ
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - logical-necessity-r
+  - necessary-rigid-comprehension-r
+  fails:
+  - necessary-strong-actuality
+  writeup: free-witnesses-with-splitting-returns
+  text: The construction verifies Logical Necessity, □Rigid Comprehension. It refutes □Strong Actuality.

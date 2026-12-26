@@ -1,0 +1,65 @@
+id: dense-grades
+name: 'A dense order with separate grades and cuts'
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-26'
+sources:
+- >-
+  GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, A dense order with separate grades and cuts, 26 December
+  2026.
+source_names:
+- Astra via Kodsi, 26 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: >-
+  The root can split any occupied interval. With two sites at each grade a predicate at a later
+  point can also split a self-atom concentrated on just one grade.
+group: cuts-and-initial-segments
+settings:
+  construction: single
+meets:
+  cut-pins: Both settings use exactly the indicated stabilizers for the root and all later points.
+definition: >-
+  Colour the rational numbers densely by grades and cuts. Put a root below all grades, with one
+  arrow per comparable pair. Use a single individual, names at top for relations and finite support
+  under order and colour symmetries. Only cuts can be pinned at the root. At proper sites allow
+  grade pins as well.
+sigma_scope: >-
+  Any set-sized signature Σ.
+arguments:
+- id: vanishing
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  choice: uses
+  holds: [necessary-vanishing-actuality]
+  writeup: dense-grades
+  text: >-
+    Each site has a true atom supported only at itself, empty on departure.
+- id: linear
+  when: {construction: single}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  choice: uses
+  holds: [necessary-modal-dot-three]
+  fails: [atomicity-t]
+  writeup: dense-grades
+  text: >-
+    The order is linear at every point. At the root a fresh cut splits each nonempty interval in the
+    proper future.
+- id: twins
+  when: {construction: twins}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  choice: uses
+  holds: [necessary-grz, self-atoms-are-strong-atoms-r]
+  fails: [necessary-self-atoms-are-atoms-r]
+  writeup: dense-grades
+  text: >-
+    The finitely many intervals give a last occupied region for Grz. Future occupancy repeats above
+    every occupied grade for any root relation. A later site can name one pair as well as each of
+    its two members separately.

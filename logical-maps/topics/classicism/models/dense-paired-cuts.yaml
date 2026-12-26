@@ -1,0 +1,52 @@
+id: dense-paired-cuts
+name: Symmetric paired sites with dense cuts
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Symmetric paired sites with dense cuts, 24 December 2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: The surviving initial segments compare the cuts, and homogeneity lets two countable prescriptions
+  be merged to form propositional joins. At the paired site recovery of a pin gives the implication
+  from two-hat to ND-necessity, while added singletons separate 5-necessity from two-hat necessity.
+group: cuts-on-indexed-pairs
+settings:
+  setting:
+    text: >-
+      Use countable pins on a dense homogeneous order. Map surviving pairs
+      bijectively to pairs in increasing order and collapse each remaining
+      block separately. Distinct blocks have distinct target blocks.
+  sites:
+    text: >-
+      Use pairs at $W$ and add continuum many singleton blocks at $V$.
+      Adjoin an increasing chain of further objects. Take one individual
+      throughout and evaluate at $W$.
+meets:
+  at-pairs: Prescriptions on countably many blocks extend, and surviving pairs agree with an automorphism on each pin.
+  countable-pins: Core rows depend on a countable pin and are equivariant under target symmetries.
+sigma_scope: any Σ
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - necessary-boolean-completeness-t
+  - necessary-countable-boolean-completeness-r
+  - necessary-axiom-of-infinity-t
+  - second-order-analytic-necessitism
+  - forcing-possibilism
+  fails:
+  - well-ordering-r
+  writeup: dense-paired-cuts
+  text: >-
+    Amalgamate prescriptions over the pin of an entire family for propositional
+    joins. The terminal chain gives persistent real codes. Moving an unpinned
+    pair permutes a countable orbit, contradicting any proposed well-order.
