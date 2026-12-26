@@ -3247,10 +3247,11 @@ def literature_md(data: dict, prefix: str = "") -> str:
     return "\n".join(lines)
 
 
+# Inline math may cross soft line breaks within a paragraph.
 _MATH_OR_CODE = _re.compile(
     r'(?P<fence>^ {0,3}(?P<ticks>`{3,}|~{3,})[^\n]*\n.*?^ {0,3}(?P=ticks)[ \t]*$)'
     r'|(?P<code>(?P<tick>`+)[^`]*?(?P=tick))'
-    r'|(?P<math>(?<!\\)(?:\$\$[\s\S]*?(?<!\\)\$\$|\\\[[\s\S]*?\\\]|\\\([\s\S]*?\\\)|\$(?!\s)(?:\\.|[^$\n])+?(?<![\\\s])\$(?!\d)))',
+    r'|(?P<math>(?<!\\)(?:\$\$[\s\S]*?(?<!\\)\$\$|\\\[[\s\S]*?\\\]|\\\([\s\S]*?\\\)|\$(?!\s)(?:\\[^\n]|[^\\$\n]|\n(?![ \t]*\n))+?(?<![\\\s])\$(?!\d)))',
     _re.M | _re.S)
 _CROSS_REF_TEXT = _re.compile(r"\[\[([a-z0-9]+(?:-[a-z0-9]+)*)(?:\|([^\]]*))?\]\]")
 
@@ -3666,13 +3667,11 @@ def _markdown_fallback(md: str) -> str:
     marker = 'PMAPMATHTOKEN'
     while marker in md:
         marker += 'X'
-    # Code alternatives come first: examples of TeX remain literal code.
+    # Only a paragraph start can introduce an indented code block.
+    # Indented continuations of list items may still contain math.
     tokens = re.compile(
-        r'(?P<fence>^ {0,3}(?P<ticks>`{3,}|~{3,})[^\n]*\n.*?^ {0,3}(?P=ticks)[ \t]*$)'
-        r'|(?P<indent>^(?: {4}|\t)[^\n]*(?:\n(?: {4}|\t)[^\n]*)*)'
-        r'|(?P<code>(?P<tick>`+)[^`]*?(?P=tick))'
-        r'|(?P<math>(?<!\\)(?:\$\$[\s\S]*?(?<!\\)\$\$|\\\[[\s\S]*?\\\]|\\\([\s\S]*?\\\)|\$(?!\s)(?:\\.|[^$\n])+?(?<![\\\s])\$(?!\d)))',
-        re.M | re.S)
+        r'(?P<indent>(?:\A|(?<=\n\n))(?: {4}|\t)[^\n]*(?:\n(?: {4}|\t)[^\n]*)*)|'
+        + _MATH_OR_CODE.pattern, _MATH_OR_CODE.flags)
     def protect(match):
         if not match.group('math'):
             return match[0]
@@ -3948,6 +3947,47 @@ RANKING_LISTED = 30                   # the rows the viewer lists from a ranking
 PAGE_CHUNKS = {"conjectures": ("lynchpins", "progress")}
 
 
+def _viewer_json(viewer_payload: dict) -> str:
+    """Serialize the private viewer copy. Only above the host limit, shorten its
+    encoded ranking tables and share identical variant fields with the base model.
+    The page and the download use the same layout."""
+    def dump():
+        return json.dumps(viewer_payload, ensure_ascii=False, separators=(",", ":"))
+
+    text = dump()
+    if len(text.encode("utf-8")) <= HOST_FILE_LIMIT:
+        return text
+    for rep in (viewer_payload.get("lynchpins") or {}).get("reports") or []:
+        table = rep.get("rows")
+        if not isinstance(table, dict):
+            continue
+        fields, rows = table["fields"], table["data"]
+        # Frequent fields first. Null padding denotes absent fields, never stored values.
+        order = sorted(range(len(fields)), key=lambda i: -sum(row[i] is not None for row in rows))
+        table["fields"] = [fields[i] for i in order]
+        for row in rows:
+            row[:] = [row[i] for i in order]
+            while row and row[-1] is None:
+                row.pop()
+    # Generated variants often repeat long condition proofs and change histories.
+    # Copy on write: compact_viewer_payload can still share the original records.
+    models = list(viewer_payload.get("models") or [])
+    bases = {m["id"]: m for m in models if not m.get("variant_of")}
+    for i, model in enumerate(models):
+        base = bases.get(model.get("variant_of"))
+        if base is None:
+            continue
+        fields = [k for k in ("meets", "history") if model.get(k) and model[k] == base.get(k)]
+        if fields:
+            variant = dict(model, inherited_fields=fields)
+            for k in fields:
+                del variant[k]
+            models[i] = variant
+    if models:
+        viewer_payload["models"] = models
+    return dump()
+
+
 def write_page_chunks(payload: dict, where: Path) -> dict:
     """The page's payload: `payload` without the PAGE_CHUNKS keys, which go to scripts
     `<name>-<hash>.js` in `where` that set `window.PMAP_CHUNKS[name]`; `chunks` maps each name to
@@ -4157,7 +4197,7 @@ def build_topic(topic_id: str, out: Path | None = None, *, fragment: bool = Fals
     # Compact: the website host serves no file over 25 MiB, and indentation alone added half again.
     # The rankings of open questions are cut first when the page would still come too near it.
     viewer_payload = compact_viewer_payload(truncate_rankings(payload))
-    (outdir / "data.json").write_text(json.dumps(viewer_payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    (outdir / "data.json").write_text(_viewer_json(viewer_payload), encoding="utf-8")
     bundle_topic(topic_id, data=data, an=an, base=base)
     html = TEMPLATE.read_text(encoding="utf-8").replace("<!--__PMAP_THEME__-->", theme_head(topic_id, math_path=None if out else 'math'))
     page_payload = write_page_chunks(viewer_payload, (out or outdir / "index.html").parent)
