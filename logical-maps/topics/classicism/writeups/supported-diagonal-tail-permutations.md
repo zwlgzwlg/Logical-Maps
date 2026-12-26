@@ -3,7 +3,8 @@
 The construction and its verdicts are due to GPT-6 Astra (OpenAI), prompted by Cian Dorr, on
 30 October 2026. Astra was answering a brief by Claude Opus 5.5 (Anthropic) on whether Intensional
 Choice implies Transversal. Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, checked it and adapted
-this text. No independent checker or Lean verification is recorded.
+this text. No independent checker or Lean verification is recorded. OpenAI Codex, prompted by
+Daniel Kodsi, gave the formulation using traces on 25 December 2026.
 
 The model satisfies:
 
@@ -96,22 +97,39 @@ at every world. So □Intensional Choice holds at every type.
 
 ## Transversal fails at type $t$
 
-Fix $w=000\cdots$. For $g\in\Gamma$, let $F_g(p):=g^{-1}[p]$. If $g\in\Gamma_r$, then $K_r$ fixes $F_g$,
-by (1). Its extension at $w$ is given by $w\in F_g(p)\iff g(w)\in p$.
+Here is the argument in a form that also applies when a proposition has more information
+than its truth set on Cantor space. Write $P(p)$ for its **trace**, a subset of $W$. The
+finite prefix permutations act on the objects of types $t,tt,(tt)t$, with
+$P(hp)=h[P(p)]$. The traces separate points. Each property of propositions and each
+property of such properties is fixed by some $K_n$. Write $\models$ for truth at the
+point being tested, and fix $w\in W$. We need only these two facts about application.
 
-Suppose $K_n$ fixes $\Phi\in D_{(tt)t}$ and $\Phi$ witnesses Transversal at $w$. Let $g$ flip coordinate
-$n+1$, and $v:=g(w)$. Let $Y$ be the unique $\Phi$-selected property coextensive with $F_g$ at $w$, so
-that
+* If $h(w)=w$, then translating both inputs by $h$ preserves the truth of $Y(p)$
+  and of $\Phi(Y)$.
+* For every one-bit flip $g$ there is an admitted property $F_g$ with
+  $\models F_g(p)$ iff $g(w)\in P(p)$ for every $p$.
 
-$$w\in Y(p)\iff v\in p\qquad(p\in B).\tag{3}$$
+In the present model $P(p)=p$ and $\models$ reads truth at $w$. For $g\in\Gamma_r$ use
+$F_g(p)=g^{-1}[p]$, fixed by $K_r$ by (1). More generally the second condition holds
+whenever we may use the table testing $g(z)\in P(p)$ at a Cantor point $z$ and set all
+other coordinates to bottom. Indeed, that table is equivariant under $K_r$ by (1),
+and has clopen fibres whenever the traces are clopen.
+
+Suppose $K_n$ fixes $\Phi$ witnessing Transversal. Let $g$ flip coordinate $n+1$,
+and $v=g(w)$. The unique selected representative $Y$ of the current coextension
+class of $F_g$ satisfies
+
+$$\models Y(p)\iff v\in P(p)\qquad(p\in D_t).\tag{3}$$
 
 **Step 1: $Y$ is fixed by the elements of $K_n$ that fix $w$ and $v$.** Let
 $L:=\{h\in K_n:h(w)=w,\ h(v)=v\}$. Each $h\in L$ fixes $\Phi$ and $w$, so $h\cdot Y$ is also selected at
-$w$. It also satisfies (3), because $h(v)=v$. By uniqueness, $h\cdot Y=Y$.
+the point being tested. It satisfies (3) since $v\in P(h^{-1}p)$ iff $h(v)\in P(p)$
+and $h(v)=v$. By uniqueness, $h\cdot Y=Y$.
 
 **Step 2: an element fixing $Y$ and $w$ but moving $v$.** Choose $m\ge n+1$ such that $K_m$ fixes $Y$. Let
-$k\in K_m$ flip coordinate $m+1$, and put $w':=k(w)$, $v':=k(v)$. All four points lie in $[0^n]$, and
-their tails after coordinate $n$ begin as follows, with $j:=m-n$:
+$k\in K_m$ flip coordinate $m+1$, and put $w':=k(w)$, $v':=k(v)$. All four points lie in the same
+length-$n$ cylinder. With $j=m-n$, write their next $j+2$ bits relative to those of
+$w$, using $0$ for agreement and $1$ for disagreement.
 
 | point | tail prefix |
 |---|---|
@@ -120,15 +138,20 @@ their tails after coordinate $n$ begin as follows, with $j:=m-n$:
 | $w'$ | $0^j10$ |
 | $v'$ | $10^{j-1}10$ |
 
-Let $l\in K_n$ apply, in every cylinder of length $n$, the transposition of the tail prefixes
-$10^{j-1}10$ and $10^{j-1}11$. Then $l$ fixes $w$, $v$ and $w'$ and moves $v'$, so $l\in L$. Since $k$ and
+Let $l\in K_n$ apply, in every cylinder of length $n$, the transposition of the two tail prefixes
+coded by $10^{j-1}10$ and $10^{j-1}11$ in this same notation. Then $l$ fixes $w$, $v$ and $w'$ and moves $v'$, so $l\in L$. Since $k$ and
 $l$ both fix $Y$, so does $s:=k^{-1}lk$. Moreover $s(w)=w$ and $s(v)\ne v$.
 
-**Step 3: the contradiction.** Applying $s\cdot Y=Y$ to (3) gives, for every clopen $p$,
-$$v\in p\iff w\in Y(p)\iff w\in Y(s^{-1}p)\iff v\in s^{-1}p\iff s(v)\in p.$$
-Clopen sets separate the points of Cantor space, so $s(v)=v$, a contradiction.
+**Step 3: the contradiction.** Applying $s\cdot Y=Y$ to (3) gives, for every proposition $p$,
+$$
+v\in P(p)\iff {\models Y(p)}\iff {\models Y(s^{-1}p)}
+\iff v\in P(s^{-1}p)\iff s(v)\in P(p).
+$$
+The traces separate points, so $s(v)=v$, a contradiction.
 
-So Transversal fails at $w$, at type $t$.
+Thus Transversal fails at the point being tested, at type $t$. If that point is merely
+accessible from the designated one, the conclusion there is failure of **necessary**
+Transversal.
 
 ## Boolean Completeness at type $t$, necessarily
 

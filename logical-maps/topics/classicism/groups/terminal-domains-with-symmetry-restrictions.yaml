@@ -1,0 +1,52 @@
+id: terminal-domains-with-symmetry-restrictions
+name: Terminal domains with symmetry restrictions
+about: A subgroup acts on a later domain. Profiles reaching that domain carry the invariance required
+  by the entrance. Locally available relations may have smaller stabilizers.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+    generate: true
+    values:
+      basis:
+        label: basis swaps
+        text: At a root with unrestricted current extensions and one individual, allow as exit values
+          the tables on a countable binary vector space supported by finitely many basis pairs. Use the
+          full translation model at the exit.
+        requires:
+        - pair-at-an-exit
+      exchange:
+        label: one exchange
+        text: Use a root with unrestricted current extensions. Use [[coalesced-pinned-interpretations-root]]
+          as an unrestricted exit, with the same individuals and signature interpretation at the source.
+          At a second exit take a full one-world model on three individuals. Send all source individuals
+          to the first and require invariance under exchange of the other two.
+        requires:
+        - pair-at-an-exit
+      fixed:
+        label: fixed supports
+        text: Take the chain R < S < H < T of §1. Terminal rows have finite block supports. At R fix
+          one point, at S allow finite supports in ordinary blocks, and at H also allow finitely many
+          red pins in the distinguished ordered block. Take the indicated inclusion maps. Evaluate at
+          R.
+        requires:
+        - support-chain
+      movable:
+        label: movable supports
+        text: Take the chain R < S < H < T of §1. Terminal rows have finite block supports. At R fix
+          one point, at S allow finite supports in ordinary blocks, and at H also allow finitely many
+          red pins in the distinguished ordered block. Take the indicated inclusion maps. Evaluate at
+          S.
+        requires:
+        - support-chain
+order:
+- independent-pair-terminals
+- indistinguishable-pairs-at-an-exit
+- nested-terminal-supports-on-a-four-site-chain
+arguments: []
+conditions:
+- id: pair-at-an-exit
+  text: Unrestricted current rows with a distinguished exit on which all allowed subgroups interchange
+    a pair in one row.
+- id: support-chain
+  text: The four-site block model, read from either of its first two sites.

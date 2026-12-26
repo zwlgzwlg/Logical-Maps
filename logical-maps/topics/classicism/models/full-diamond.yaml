@@ -29,6 +29,14 @@ purpose: >-
   The simplest full model of .2 without .3: the two branches converge, so .2 and □.2 hold, but they are
   incomparable, so .3 fails.
 meets:
+  # OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026.
+  # OpenAI API researchers, prompted by Daniel Kodsi, gave the singleton
+  # argument for Strong Atomicity at t, 24 December 2026.
+  epic-arrows: >-
+    There is at most one arrow between any two objects. Two continuations of the same
+    arrow with equal composites therefore coincide. The two factorizations of $d$ have
+    different first arrows. Every arrow acts identically on the individuals.
+    Thus each singleton tagged tuple transports to a singleton or the empty relation.
   sigma-apart: The construction does not mention Σ.
   individuals-apart: The construction does not specify the individuals.
   nonidentity-arrow: $h_1$.

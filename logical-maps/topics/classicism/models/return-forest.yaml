@@ -1,0 +1,30 @@
+id: return-forest
+name: Forests returning to a root
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  - OpenAI Codex, prompted by Daniel Kodsi, independent checks of the order and exit variants, 25 December
+    2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, countable joins and return forests with exits, 25 December
+  2026.
+source_names:
+- Codex via Kodsi, 24 Dec
+- Codex via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+sigma_scope: any Σ
+purpose: Exact returns and converging entrances lift witnesses and test the size of inextensible extensions.
+  Changing the support order, the available mates and the exits separates countable completeness from
+  Transversal, finite rigidity from finite inextensibility, and local Barcan from necessity of arithmetic.
+group: forests-returning-to-a-root
+settings:
+  domains: full
+arguments: []

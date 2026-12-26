@@ -1,0 +1,41 @@
+id: countably-supported-block-surjections
+name: Countably supported block surjections
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Small algebras, support and modal separation, 25
+  December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Countable pins leave room to move a finite block into a larger one and return. This separates
+  two-hat necessity from ND-necessity despite necessary Boolean Completeness and Barcan for relational
+  types.
+group: block-maps-and-their-images
+settings:
+  construction:
+    text: One recurrent object with uncountably many blocks of each positive finite size, block-preserving
+      surjections, countable pins and block automorphisms, together with countably many separate one-world
+      exits. Individuals form a singleton.
+sigma_scope: Every signature Σ, with relational names interpreted by top and individual names by the
+  unique individual.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - forcing-possibilism
+  - necessary-boolean-completeness-r
+  - necessary-barcan-relational
+  fails:
+  - two-hat-implies-nd-necessity
+  writeup: countably-supported-block-surjections
+  text: Countable support excludes infinite small carriers, while reversible moves into larger blocks
+    separate the two modalities and unrestricted collapses defeat Vicinity.

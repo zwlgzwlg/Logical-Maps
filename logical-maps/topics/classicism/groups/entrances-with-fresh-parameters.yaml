@@ -1,0 +1,13 @@
+id: entrances-with-fresh-parameters
+name: Entrances with fresh parameters
+about: An extra coordinate can be chosen outside finitely many prescribed parameters. Compare using it
+  to meet witness requests and to repeat counterexamples to universal statements.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+order:
+- generic-slots-over-a-singleton
+- coloured-entrances-realizing-possible-witnesses
+- ultraproduct-of-generic-slot-entrances
+arguments: []

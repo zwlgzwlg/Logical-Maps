@@ -1,0 +1,43 @@
+id: necessary-countable-boolean-completeness-and-rigid-power-imply-necessity-of-analysis
+premises:
+- necessary-countable-boolean-completeness-r
+- rigid-power-r
+conclusion: necessity-of-analysis
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, two countable joins for each property of the Frege numbers, 24 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Andrew Bacon, Rigid Power and the necessity of second-order analysis, 18 December 2026, §§1–4.
+- Cian Dorr, 30 October 2026, the argument with an infinity premise, using Neil Barton and Zachary Goodsell, Continuum Contingency, §§5.6–5.9.
+- Andrew Bacon, Could the truths of mathematics have been different?, draft of 9 October 2025, Appendix C.2.
+source_names:
+- Codex via Kodsi, 24 Dec
+- Astra via Bacon, 18 Dec
+- Dorr 30 Oct
+- Bacon, Appendix C.2
+references:
+- paper: bacon-mathematical-contingency
+  role: background
+  locator: Appendix C.2, Theorem C.2, Lemmas C.3–C.7
+  note: Restricting the points where distinctness must persist.
+- paper: barton-goodsell-continuum-contingency
+  role: background
+  locator: §§5.6–5.9, Theorems 3–7
+  note: The representation of reals by rigid properties and the induction on analytical formulas.
+proof: >-
+  Use Sections 1–4 of the write-up for [[necessary-boolean-completeness-and-rigid-power-imply-necessity-of-second-order-analysis]].
+  By [[weakly-inextensible-numbers]] the Frege numbers are rigid under necessary
+  Countable Boolean Completeness. At each point where the Axiom of Infinity is
+  possible the haecceities of nonblank number labels inject into the numbers
+  by their unique indices. Thus both joins representing the two sides of a
+  partition exist there. Add the blank by binary disjunction. Rigid Power at
+  the initial point gives the rigid real domain. Frege sum and product persist
+  on numbers in C by Lemma 3 of [[c5-implies-necessity-of-arithmetic]], so
+  the formula induction for first-order analysis needs only this one power.
+notes: ''

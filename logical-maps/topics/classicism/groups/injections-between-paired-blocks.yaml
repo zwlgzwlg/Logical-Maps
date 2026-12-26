@@ -1,0 +1,23 @@
+id: injections-between-paired-blocks
+name: Injections between paired blocks
+about: Use a one-way entrance to a site of block injections with a zero endomorphism. Compare evaluation
+  before and after that entrance.
+definition: '{{arrows}}'
+parameters:
+  arrows:
+    text: The evaluation point in the one-way category.
+    generate: true
+    values:
+      one-way:
+        label: entrance
+        text: Use the one-way entrance to the supported block-injection site, with a zero endomorphism
+          at the latter site, and evaluate at the entrance.
+      returning:
+        label: injection site
+        text: Evaluate at the block-injection site of the one-way construction, retaining its zero endomorphism
+          and the two finite-support conditions on tables.
+        sigma_scope: The fixed signature Σ, with coherent interpretations; all types and all finite represented-power
+          arities.
+order:
+- one-way-entrance-to-paired-blocks
+arguments: []

@@ -1,0 +1,35 @@
+id: free-growth
+name: Growing stages with free loops
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Logical Necessity while every number of individuals is possible,
+  24 December 2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Separate first letters realize each finite list of counterassignments. Compactness gives Logical
+  Necessity with arbitrarily large finite individual counts available throughout, while no possible
+  domain satisfies the Axiom of Infinity for individuals.
+group: elementary-growth-stages
+settings: {stages: generic, individuals: segment, loops: words}
+sigma_scope: any Σ
+arguments:
+- id: construction
+  choice: uses
+  holds: [logical-necessity-r]
+  writeup: free-growth
+  text: >-
+    For each false universal closure in a finite list, give its counterassignment
+    its own initial letter. Its transformation directs the distinct nonzero individual
+    names to the prescribed values. Copy each required relational profile after
+    that letter. True pure closures hold at every generic size by ultrafilter decision.
+    Compactness gives the full schema.

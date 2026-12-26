@@ -1,0 +1,54 @@
+id: tagged-terminal
+name: "Disagreeing priority components with a finite terminal"
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, construction and initial proof, 24 December 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, extensions and exposition, 24 December 2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+- Codex via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Add a finite terminal tag to every entity of the priority construction. The common terminal
+  gives McKinsey and the finitely many tag cases preserve the finiteness of weakly inextensible relations,
+  while the earlier components still disagree on analysis.
+definition: >-
+  Adjoin the finite one-individual extensional terminal to the priority construction with
+  disagreeing mathematics. Give each object a terminal tag and a list of old coordinates indexed at
+  relation types by tuples of argument tags. Evaluate at the priority root with a single
+  propositional name for top.
+sigma_scope: "Σ consisting of a single propositional constant"
+arguments:
+- id: construction
+  choice: uses
+  holds: [mckinsey, necessary-finite-weak-inextensibility-r]
+  fails: [necessity-of-analysis]
+  writeup: tagged-terminal
+  text: >-
+    Finite case distinctions translate terms to the old sites. A weakly inextensible relation has a
+    weakly inextensible row at each tuple of tags, and finite unions preserve finiteness. The
+    terminal bit yields McKinsey, while the original disagreement on analysis survives.
+- id: further-properties
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  holds: [necessary-mckinsey, necessary-modal-dot-two, necessary-atoms-are-strong-atoms-r,
+    necessary-self-atoms-are-strong-atoms-r, necessary-truth-implies-two-hat-necessity,
+    modal-well-ordering-r, axiom-of-infinity-e, axiom-of-infinity-t, arithmetic-necessitism]
+  fails: [necessity-of-arithmetic, non-contingency-of-ch, necessary-potential-infinity-e,
+    necessary-potential-infinity-t, analytic-necessitism, modal-dot-three, irrecoverability,
+    countable-boolean-completeness-t, two-hat-implies-nd-necessity, atomicity-t,
+    forcing-possibilism, pure-b-r, independence-signature-r, atomlessness]
+  writeup: tagged-terminal
+  text: >-
+    The terminal bit is a common possible settlement for every proposition and a single scalar
+    atom. The old rows split below every nonzero extension. On fixed tag fibers the interpretations
+    of arithmetic and analysis in the distinct grounds persist.

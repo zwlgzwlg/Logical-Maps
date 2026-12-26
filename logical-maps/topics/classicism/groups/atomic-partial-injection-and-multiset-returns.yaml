@@ -11,17 +11,22 @@ about: >-
   reachable from it can be built to make principles fail that hold at the root. Some members are evaluated at a stage instead.
 
 
-  The members vary the stages: tagged partial injections with finite multisets and words (after
-  [[bounded-partial-injections]] and [[finite-multisets-free-words]]), copies of the bounded
-  partial-injection stage with two permutation stages, full transformation monoids, or the integer stages
-  of [[symmetric-integer-paired-stages]]; and the number of returns from the first stage, one or two. The
-  construction was introduced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, in November 2026.
+  At the root, split entrances realize Functional Choice. With a single return,
+  inverse images give Gallin coextensions. For ordinary pointwise stages exact images also
+  give rigid coextensions and both powers. In [[invariant-return-pair]] some stage tests
+  use agreement on a large set of tags. Only weak rigidity at the root follows from
+  the exact images there. At a designated stage the root arguments do not apply.
+
+
+  The construction was introduced by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi,
+  in November 2026.
 definition: >-
   A [[roots-and-entrances|root]] $r$ has an [[roots-and-entrances|entrance]] $h_b$ to each
   [[core-and-stages|stage]] $b$ and a [[loops-and-returns|split return]] $j_b$ from it, with $j_bh_b=1_r$. Every
-  ordinary arrow $m$ from $b$ to $c$ satisfies $mh_b=h_c$ and $j_cm=j_b$; the resets $h_cj_b$ are distinct from the
-  ordinary arrows, and a path through $r$ reduces to the unique such arrow with its endpoints. The individual
-  sort is a singleton at every object. {{stages}} {{coefficients}} {{returns}} At each relational type a root
+  ordinary arrow $m$ from $b$ to $c$ satisfies $mh_b=h_c$. Ordinary transport preserves the return
+  coordinates. With one return this says $j_cm=j_b$. A path passing through $r$ reduces to an
+  entrance, a return, an identity at the root or a reset $h_cj_b$, keeping track of which return
+  was taken. {{stages}} {{coefficients}} {{returns}} {{case}} At each relational type a root
   relation has an unrestricted [[tagged-tuples|actual extension]] and an independent extension at each stage, invariant under the stage's
   designated symmetries. A stage relation has an ordinary profile, as described for the stages, and one
   independent [[roots-and-entrances|whole]] root entity for each of the stage's returns. Ordinary arrows shift the profile and preserve
@@ -33,13 +38,28 @@ definition: >-
 # (atomic-multiset, as before; supported, permutation-pair, integer, transformation-monoid); members
 # gallin-root-over-transformation-monoids, split-return-between-two-permutation-sites,
 # functional-choice-over-supported-stages, functional-choice-with-two-site-returns and
-# split-root-before-integer-stages joined with their own arguments. Every shared argument is gated to
+# split-root-before-integer-stages joined with their own arguments. The original shared arguments are gated to
 # stages: atomic-multiset. The generated parameter coefficients now requires atomic-multiset-stages, so
 # the new members, which set it to prose of their own, generate no variants.
 conditions:
+- id: designated-split-root
+  text: Evaluate at the root with unrestricted current extensions and independent invariant entrance rows.
+- id: paired-extensions
+  text: The stages are the paired sites with delayed labels and large-set tests at the tagged arrows.
+- id: mixed-pairs
+  text: The system has both the finite-image component and the component with old and new individuals.
+- id: transformation-stages
+  text: Stage loops act by all transformations of an auxiliary countable set.
+- id: symmetric-classes
+  text: One stage has a fixed point and countably many countably infinite classes, with the class-preserving permutations as its symmetries.
 - id: atomic-multiset-stages
   text: The stages are the atomic partial-injection and multiset stages, on whose partial injections the coefficients parameter is a restriction.
 order:
+- a-split-root-over-a-pointed-permutation-stage
+- symmetric-class-return
+- paired-reset-root
+- pinned-return-root
+- invariant-return-pair
 - functional-choice-over-supported-stages
 - functional-choice-with-two-site-returns
 - split-return-between-two-permutation-sites
@@ -84,10 +104,43 @@ parameters:
           products of block automorphisms. Profiles are source-pinned on countable pins and target-equivariant.
         brief: The symmetric integer stages of paired points.
       transformation-monoid:
+        meets:
+          transformation-stages: The ordinary loops are all self-maps of the natural numbers.
         text: >-
           There are countably many stages, whose ordinary arrows are the monoid of all maps on the natural numbers,
           with the permutations as symmetries. Profiles are equivariant, with no pin required. Relational names denote top.
         brief: Full transformation monoids on ℕ with no pins.
+      pointed:
+        text: >-
+          Use a single stage with ordinary loops all permutations of the natural numbers.
+          Ordinary profiles have a finite right support and left equivariance for the
+          subgroup fixing zero. This subgroup gives the stage symmetries. Relational names denote top.
+      classes:
+        text: >-
+          At the single stage take the indicated maps fixing zero. The symmetries preserve the partition
+          of the other individuals into countably many infinite blocks, allowing permutations of the blocks.
+          Use finite source pins and target equivariance.
+      paired-maps:
+        text: >-
+          Take countably many copies of the auxiliary sites in [[paired-individuals-two-object]],
+          with all block-respecting maps. Use finite pins for ordinary profiles and trivial
+          target symmetries.
+      old-new:
+        text: >-
+          Use countably many copies of each of two pairs. In the first, allow permutations at S,
+          arbitrary maps from S to U and permutations and finite-image maps at U. In the second,
+          O adds a marker to E. Use injections with image among the old individuals and, at O,
+          also the permutations fixing the marker. All maps fix zero. Use the listed permutations
+          as symmetries and target equivariance, with a finite source pin except at U.
+        meets:
+          mixed-pairs: The two pairs use independent sets of ordinary arrows.
+      recurrent:
+        text: >-
+          Use recurrent paired sites with the protection and large-set conventions of
+          [[delayed-labels]]. The group of rank automorphisms and doublet swaps fixes each
+          component index. The ordinary data use a finite pin, a bound and a countable support.
+        meets:
+          paired-extensions: Use the paired sites with one common parent at the root.
   coefficients:
     text: Which partial injections of the auxiliary index points the ordinary arrows of the atomic-multiset stages may carry.
     generate: true
@@ -109,11 +162,140 @@ parameters:
   point:
     text: Whether the model is evaluated at the root or at the first stage.
     values:
-      root: {text: Evaluate at the root.}
+      root:
+        text: Evaluate at the root.
+        meets:
+          designated-split-root: The evaluation point is the root.
       site: {text: Evaluate at the first stage.}
+  case:
+    text: The individuals and maps and, for the two mixed components, the evaluation point.
+    generate: true
+    values:
+      transformations:
+        label: all transformations
+        requires: [symmetric-classes]
+        text: Take every function fixing zero. The root has one individual 0. The entrance takes it to 0 and the return is constant.
+      permutations:
+        label: reversible ordinary moves
+        requires: [symmetric-classes]
+        text: Take only permutations fixing zero. The root has one individual 0. The entrance takes it to 0 and the return is constant.
+      one:
+        label: one component
+        text: Use one paired component and countably infinite individual domains. All individual maps and
+          symmetries are trivial. Use one fixed individual and top relations as names.
+        requires:
+        - paired-extensions
+      singleton:
+        label: one individual
+        text: Use countably many paired components and singleton individual domains. All individual maps
+          and symmetries are trivial. Use one fixed individual and top relations as names.
+        requires:
+        - paired-extensions
+      many:
+        label: many components
+        text: Use countably many paired components and countably infinite individual domains. All individual
+          maps and symmetries are trivial. Use one fixed individual and top relations as names.
+        requires:
+        - paired-extensions
+      naturals:
+        text: Individuals are the natural numbers. All maps on them are identities. Interpret individual
+          names by zero.
+        label: fixed natural numbers
+        requires:
+        - transformation-stages
+        sigma_scope: any Σ
+      root:
+        text: The root has just 0. At the stages the individuals are countably infinite with distinguished
+          0. Entrance and return preserve 0. Individual constants denote 0 and relational constants denote
+          top. Evaluate at the root.
+        label: root
+        requires:
+        - mixed-pairs
+        meets:
+          designated-split-root: The mixed component system is evaluated at its root.
+      old:
+        text: The root has just 0. At the stages the individuals are countably infinite with distinguished
+          0. Entrance and return preserve 0. Individual constants denote 0 and relational constants denote
+          top. Evaluate at E in one old and new pair.
+        label: old
+        requires:
+        - mixed-pairs
 arguments:
+- id: choices-and-unions
+  requires: [designated-split-root]
+  holds: [functional-choice-r, well-ordering-r, boolean-completeness-r, atomicity-r, modal-five]
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  text: >-
+    Choose literal outputs $d(x)$ for a serial relation at the root. In the actual
+    row use the current extension of $d(x)$ at input $x$. At $b$ use its $b$-extension
+    at $h_bx$, empty off the entrance image. These instructions are unambiguous
+    since $j_bh_b=1$, and invariant since the inputs in that image are fixed pointwise
+    and every output row is invariant. Application recovers all coordinates of $d(x)$.
+    An external well-order is admitted as a current extension. Unions are taken
+    coordinatewise, and any occupied coordinate contains an atom, a single current
+    tuple or a single stage orbit confined to that coordinate. Finally any possibility
+    at the root is still possible after each entrance by returning, which proves 5.
+- id: exact-entrance-images
+  requires: [designated-split-root]
+  holds: [weak-rigid-comprehension-r]
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: free
+  text: >-
+    For a current extension $E$ take the relation $H_E$ with rows $E$ and
+    $h_b[E]$. All members persist from the root. Every tester necessarily
+    accepting each of them includes all these rows, so $H_E$ is weakly rigid.
+    This argument uses only the tests from the root itself.
+- id: return-preimages
+  requires: [designated-split-root]
+  when: {returns: one}
+  holds: [gallin-extensional-comprehension-r]
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: free
+  text: >-
+    Take $E$ and the inverse images $j_b^{-1}[E]$. The return ignores stage
+    symmetries, so these rows are invariant. For every tuple, including a new
+    tuple at a stage, membership is unchanged along ordinary arrows by $j_cm=j_b$,
+    at returns by definition and at entrances by $j_bh_b=1$. This gives persistence
+    for both signs. In the paired model with large-set tests the equalities hold
+    on every tag.
+- id: pointwise-entrance-powers
+  requires: [designated-split-root]
+  when: {stages: [supported, permutation-pair, pointed, transformation-monoid, classes, paired-maps, old-new, atomic-multiset, integer]}
+  holds: [rigid-comprehension-r, tame-rigidity-r, rigid-power-r, weakly-rigid-power-r]
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: free
+  text: >-
+    Here every further box tests individual arrows and every target tuple.
+    Along each arrow after an entrance the current members of $H_E$ map onto
+    its next extension, by the composition identities. Thus the weak argument
+    for exact images applies at every such point, proving rigidity. Two weakly
+    rigid coextensions are equal, by testing each with the other. This gives
+    Tame Rigidity at the root. For either power of $H_E$, every member at an
+    entrance has extension $h_b[D]$ for some $D\subseteq E$, since $h_b$ is
+    injective. It is weakly rigid there and hence identical to the transport
+    of $H_D$. Conversely every such $H_D$ transports into both powers. Their
+    rows are therefore exactly the images of the root family of the $H_D$,
+    which proves rigidity of the powers. This step would require additional
+    justification with a large-set test in place of separate arrows.
+- id: ordinary-source
+  when: {stages: [atomic-multiset, supported, permutation-pair], point: root}
+  holds: [distinctness-necessary-r, actuality, transversal-r]
+  fails: [truths-are-nd-necessary]
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: free
+  writeup: functional-choice-over-supported-stages
+  text: >-
+    Each entrance has a left inverse. Root-only extensions give the true atom
+    and a canonical spelling of every actual field. After entry the root-only
+    scalar is false although any proposed true guard can be recovered on return.
 - id: accessible-even-tags
-  when: {stages: atomic-multiset}
+  when: {stages: [atomic-multiset, supported]}
   fails: [necessary-boolean-completeness-t, necessary-countable-boolean-completeness-r]
   by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
@@ -136,59 +318,90 @@ arguments:
     chosen occupied arrow and tuple. The multiset is isolated by its finite
     support and total degree. The reset factors have independent root atoms.
 - id: arithmetic-and-analysis
-  when: {stages: atomic-multiset}
+  when: {stages: [atomic-multiset, supported, permutation-pair]}
   holds: [second-order-analytic-necessitism, arithmetic-necessitism, necessary-axiom-of-infinity-t]
   by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
-  writeup: atomic-partial-injection-and-multiset-returns
+  writeup: functional-choice-over-supported-stages
   text: >-
     Continuum many relational labels remain distinct across the entire
     category by their root coordinates on the countably many sites.
     Relations on the labels and the power families have exact-image
     profiles. The standard Frege numeral cut is invariant at every point.
 - id: unique-returns
-  when: {stages: atomic-multiset, returns: one}
+  when: {stages: [atomic-multiset, supported, permutation-pair], returns: one}
   holds: [necessary-self-atoms-are-strong-atoms-r]
   by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
-  choice: uses
-  writeup: atomic-partial-injection-and-multiset-returns
+  choice: free
+  writeup: self-atoms-at-split-return-stages
   text: >-
-    Any ordinary instantiation at a site splits on two finite tags.
-    A self-atom can therefore live only on a unique root tuple or on its
-    single return copy. All transports of either are atoms or bottom.
+    An occupied return is a single copy of a root-only atom. An occupied
+    identity at a partial-injection site splits on two finite tags, and
+    an occupied pinned exit splits on two unrestricted addresses. Invertible
+    loops preserve the remaining ordinary atoms.
 - id: source-choice-and-powers
+  when: {stages: [atomic-multiset, supported, permutation-pair], point: root}
+  holds: [forcing-possibilism]
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: functional-choice-over-supported-stages
+  text: >-
+    The pointwise entrance argument gives both powers. The singleton individual
+    bounds the ordinal tables by a finite palette. Full current extensions
+    detect a power-closed countably infinite subset in every infinite field,
+    and the site atoms realize all finite Boolean intervals.
+- id: live-inputs
+  when: {stages: [atomic-multiset, supported], point: root}
+  fails: [necessary-transversal-r, necessary-transversal-choice-r, necessary-relational-choice-r, necessary-actuality, atoms-are-self-atoms-t]
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: functional-choice-over-supported-stages
+  text: >-
+    At a partial-injection site the live-input predicates code infinite
+    classes. Their permutations defeat choice and partial identities defeat
+    a transversal of coextension classes and Actuality. The corresponding
+    site-only scalar atom at the root splits at the site on two tags.
+- id: new-rigid-subset
+  when: {stages: [supported, permutation-pair], point: root}
+  fails: [necessary-rigid-power-r, necessary-weakly-rigid-power-r, necessary-atomicity-r]
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: free
+  writeup: functional-choice-over-supported-stages
+  text: >-
+    The finite-pin stage cannot lift an infinite coinfinite choice of scalar
+    labels made at the unrestricted stage. Each proposed image is fixed by a
+    finite stabilizer. The unrestricted exit also splits on a fresh input.
+- id: multiset-restriction
   when: {stages: atomic-multiset, point: root}
-  holds: [functional-choice-r, forcing-possibilism, boolean-completeness-r, well-ordering-r, rigid-comprehension-r, tame-rigidity-r, rigid-power-r, weakly-rigid-power-r]
-  fails: [necessary-transversal-r, necessary-transversal-choice-r, necessary-relational-choice-r, necessary-rigid-power-r, necessary-weakly-rigid-power-r, necessary-actuality, atoms-are-self-atoms-t, truths-are-nd-necessary]
+  fails: [necessary-rigid-power-r, necessary-weakly-rigid-power-r]
   by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
   writeup: atomic-partial-injection-and-multiset-returns
   text: >-
-    Each source choice can prescribe its outputs on the pointwise fixed
-    entrance images, and every current set has a rigid exact-image relation.
-    Inverse images in a bound lift its rigid subrelations. Free extensions and
-    infinitely many site atoms suffice for revised Mathematical Possibilism.
-    Site-only scalar atoms split at their instantiation; the root-only truth
-    is lost at the entrance although every source truth is recoverable.
-    One accessible site fails the three choices and both rigid powers.
+    At the same partial-injection site a rigid subrelation seen after one
+    word would, before the word, have to distinguish multiset addresses
+    outside every countable pin.
 - id: source-strong-actuality
-  when: {stages: atomic-multiset, point: root, returns: one}
+  when: {stages: [atomic-multiset, supported, permutation-pair], point: root, returns: one}
   holds: [strong-actuality]
   by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: free
-  writeup: atomic-partial-injection-and-multiset-returns
+  writeup: functional-choice-over-supported-stages
   text: The root-only true proposition transports to a single return atom.
 - id: source-split-true-atom
-  when: {stages: atomic-multiset, point: root, returns: two}
+  when: {stages: [atomic-multiset, supported], point: root, returns: two}
   fails: [strong-actuality, self-atoms-are-strong-atoms-t]
   by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: free
-  writeup: atomic-partial-injection-and-multiset-returns
+  writeup: functional-choice-over-supported-stages
   text: The unique true atom splits across the two independent returns at the first site.
 - id: ordinary-site-obstructions
   when: {stages: atomic-multiset, point: site}
@@ -215,7 +428,7 @@ arguments:
     complete and Dedekind finite. It is therefore revised-small, but the
     scalar algebra is atomic and cannot supply its interval.
 - id: source-two-hat-guard
-  when: {stages: atomic-multiset, point: root}
+  when: {stages: [atomic-multiset, supported, permutation-pair], point: root}
   holds: [truth-implies-two-hat-necessity]
   by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-27'
@@ -223,6 +436,17 @@ arguments:
   writeup: class-embeddings-and-two-hat-necessity-at-return-sites
   text: >-
     The root-only current truth can recur from an entrance only on a return to the root. Every such return makes the site's current ordinary truth permanently impossible. Therefore the root-only truth witnesses two-hat necessity of each root truth, also when two returns reach the root.
+- id: separating-unit
+  when:
+    stages: supported
+  fails:
+  - necessary-truth-implies-two-hat-necessity
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: free
+  writeup: class-embeddings-and-two-hat-necessity-at-return-sites
+  text: The same unit at a partial-injection stage can split the images of a pair in one class, while
+    its inverse and replay recover every guard.
 - id: ordinary-units-and-qualitative-truth
   when: {stages: atomic-multiset, coefficients: arbitrary}
   fails: [necessary-truth-implies-two-hat-necessity]

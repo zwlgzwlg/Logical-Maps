@@ -1,0 +1,11 @@
+id: boolean-completeness-by-pin-amalgamation
+requires: [pin-amalgamation]
+holds: [necessary-boolean-completeness-r]
+choice: uses
+writeup: symmetric-integer-paired-stages
+by: OpenAI Codex, prompted by Daniel Kodsi
+date: '2026-12-25'
+text: >-
+  Union members' rows over all arrows agreeing on the family pin. For leastness,
+  amalgamate the pins of an upper bound and a contributing member, moving the
+  member by a symmetry preserving the family. Use direct unions on independent rows.

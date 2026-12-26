@@ -1,0 +1,100 @@
+id: recurrent-discrete
+name: Recurrent arithmetic with shifting arrays
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Recurrent arithmetic with invertible translations, 24 December
+  2026.
+- OpenAI Codex, prompted by Daniel Kodsi, Recurrent arithmetic with array shifts, 24 December 2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+- OpenAI via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: >-
+  Advancing one step on return makes a single occupied row a strong
+  atom. Invertible translations instead bring readings back, while
+  doubling periods splits every occupied row. Translating by reals
+  at the negative site separates Intensional Choice at the root from
+  its necessity.
+group: recurrent-arithmetic-and-returns
+settings: {construction: discrete}
+sigma_scope: any Σ
+meets:
+  arrays: Return takes the elementary image after one shift or none.
+  mixed-return: >-
+    Use the opposite-CH fold and the two sets of parameters of the
+    array construction. Constant rows respect every shift and period
+    condition. Arbitrary current extensions lift by constant arrays.
+arguments:
+- id: advancing
+  when: {construction: advancing}
+  choice: uses
+  holds: [necessary-strong-atomicity-r, necessary-vanishing-actuality, boolean-completeness-t]
+  writeup: array-shift
+  text: >-
+    Every shift preserves a single occupied row or deletes it. A jump
+    places that row in the negative reading or its tail, never both.
+    Current singletons vanish on departure and the scalar order at
+    positive is an internal powerset.
+- id: local-choices
+  when: {construction: [advancing, discrete, periodic]}
+  choice: uses
+  holds: [necessary-axiom-of-infinity-t, necessary-modal-dot-three, necessary-intensional-choice-r]
+  fails: [necessary-relational-choice-r]
+  writeup: array-shift
+  text: >-
+    At negative a singleton current choice or one per position of a
+    period combines with a choice in the positive tail. A selector for
+    all extensions of negative reals to return reals would instead
+    code each negative real by a finite determining block.
+    At positive compare events in order of the shifts, or translate
+    back to the starting position. The scalar indicators at successive
+    indices or periods distinguish the numbers.
+- id: invertible
+  when: {construction: [discrete, periodic, real]}
+  choice: uses
+  writeup: recurrent-translations
+  text: >-
+    An infinite weakly rigid extension sends an injective list into a
+    single forecast. The mixed test finds an index outside the original
+    list of numbers. A tester omits that tuple without omitting any
+    original image. The inverse shifts and elementary return give 5.
+  holds: [finite-weak-rigidity-r, modal-five]
+- id: inverse-translation
+  when: {construction: [discrete, real]}
+  choice: uses
+  holds: [gallin-extensional-comprehension-r]
+  writeup: recurrent-translations
+  text: >-
+    Undo each integer translation on the argument of the chosen
+    extension. Read its elementary image on negative arguments via
+    their tails, which stay fixed under negative shifts.
+- id: discrete
+  when: {construction: discrete}
+  choice: uses
+  holds: [necessary-atomicity-r]
+  writeup: recurrent-translations
+  text: A single occupied entry with one quotient tuple isolates an atom.
+- id: periodic
+  when: {construction: periodic}
+  choice: uses
+  holds: [necessary-atomlessness]
+  writeup: recurrent-translations
+  text: Double a period and retain each of the two copies separately.
+- id: real
+  when: {construction: real}
+  choice: uses
+  fails: [necessary-intensional-choice-r]
+  writeup: recurrent-translations
+  text: >-
+    One future table for the negative translations by symmetric
+    difference would have to give singleton choices on a whole
+    real-indexed family of requests.

@@ -1,0 +1,29 @@
+id: possible-witnessing-and-strong-self-atoms
+premises:
+- possibly-witnessed-possibility-r
+- self-atoms-are-strong-atoms-r
+conclusion: necessary-self-atoms-are-atoms-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI) and OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Self-atoms, invisible passages, and witnessed possibility,
+  25 December 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, Single-constant proof, 25 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+- Codex via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+proof: >-
+  Realize a possible split propositional self-atom at the existential closure of one relational
+  name. Guard its truth by the condition that it is necessarily an atom whenever true. This
+  gives an actual self-atom that would split later, contrary to strength. Existential projection
+  gives the other types.

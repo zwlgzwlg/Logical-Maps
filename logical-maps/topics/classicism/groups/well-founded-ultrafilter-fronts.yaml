@@ -1,0 +1,65 @@
+id: well-founded-ultrafilter-fronts
+name: Ultrafilters on well-founded fronts
+about: >-
+  A front can stop at a different depth on each branch. This freedom lets us
+  test a relation separately below every leaf and lift arbitrary families of
+  relations. The first branching front already acquires a number outside the
+  image of the original numbers. Deterministic edges allow independent
+  interpretations of names, while with just branching and a single individual
+  even the individual transports are onto.
+definition: >-
+  Fix a nonprincipal ultrafilter $U$ on the natural numbers. Objects are
+  well-founded trees of finite paths, called fronts. A branching node has all
+  the children $i\in\mathbb N$, with each edge acting identically on individuals.
+  {{paths}} Evaluate at the trivial front. Arrows graft arbitrary fronts
+  at the leaves. Starting with principal filters at leaves, take the $U$-sum
+  at branching nodes and retain the child's filter at any deterministic step.
+
+
+  At the trivial front a raw relation assigns a whole extension on local tuples
+  to each finite path. Identify two tables if at every front their extensions
+  agree at almost all leaves. At a front take the ultrapowers of the local
+  domains by its leaf ultrafilter. On refinement each factor transports a
+  relation by taking its residual table at each new leaf path, and transports
+  individuals by the actions along that path.
+parameters:
+  paths:
+    text: The allowed steps, the individual domain and the interpretation of names.
+    values:
+      labelled:
+        text: >-
+          Take an infinite individual set $A$ of size at least $|\Sigma|$.
+          Allow also a single child reached by a deterministic letter marked
+          by a map $A\to A$, with at least $\max(\aleph_0,|\Sigma|)$ letters
+          for each map. Give individual names distinct initial values. Install
+          a witnessing assignment for each signature sentence realizable at
+          the trivial front below a separate first letter, choosing its map
+          to realize the individual assignments.
+      branching:
+        text: >-
+          Every nonleaf branches. There is just one individual. Interpret
+          relational names by the everywhere-full tables and individual
+          names by that individual.
+order:
+- iterated-ultrafilter-fronts
+- ultrapower-fronts-with-unrestricted-residual-trees
+arguments:
+- id: numerical-diagonal
+  by: >-
+    OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026,
+    with the branching-only application by GPT-6.3 Astra (OpenAI), prompted
+    by Daniel Kodsi, 25 December 2026
+  date: '2026-11-26'
+  choice: uses
+  writeup: iterated-ultrafilter-fronts
+  fails: [arithmetic-necessitism]
+  text: >-
+    Count at $e$ with labelled paths and at $t$ with branching alone.
+    In the latter case tables true at different fixed depths distinguish
+    infinitely many propositions. In either case every finite size occurs,
+    and the current extension consisting of the ordinary numerals is admitted.
+    Thus these are exactly the root numbers. Łoś gives the necessary Peano
+    guard and makes $[i\mapsto\mathbf i]_U$ a number at the first branching
+    front. A tester omitting only $\mathbf i$ at each one-edge branching
+    path $i$ accepts each fixed numeral necessarily, since any single such
+    leaf is null. It rejects the displayed number there.

@@ -1,0 +1,51 @@
+id: priority-profiles-glued-constants
+name: Priority profiles with glued constants
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Priority profiles with glued constants, 24 December 2026.
+- The priority construction in [[priority-profiles]], 13 December 2026.
+source_names:
+- Codex via Kodsi, 24 Dec
+- Priority profiles
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+group: priority-profiles-with-auxiliary-components
+settings:
+  stack: broad
+  construction: >-
+    Use one individual and no extra coordinates. Add a compulsory letter for
+    every signature sentence. At the first such letter after a word of indexed
+    letters, splice in whole profiles of the names chosen to realize the
+    corresponding sentence if possible.
+purpose: >-
+  A compulsory letter realizes each demand on the names that is witnessed
+  in the pure model. This gives Logical Necessity while retaining necessary
+  Finite Weak Inextensibility.
+sigma_scope: "any Σ"
+arguments:
+- id: mandatory-letters
+  choice: uses
+  holds: [logical-necessity-r]
+  writeup: priority-profiles-glued-constants
+  text: >-
+    A mandatory letter can realize any simultaneous assignment of the names
+    to whole entities. The priority tester becomes permanently full on reading
+    such a letter, so every fixed tuple still passes on a broad tree while the
+    infinite relation fails inclusion on a full row of fresh entrances.
+- id: individual-domain
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  fails: [infinity-e, potential-infinity-e]
+  writeup: priority-profiles-glued-constants
+  text: >-
+    There is just one individual. The second successor of zero at type $e$
+    is a finite cardinality which cannot possibly be instantiated.

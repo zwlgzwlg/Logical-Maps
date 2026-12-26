@@ -1,0 +1,24 @@
+id: vicinity-and-five-necessity-of-truths-imply-actuality
+premises:
+- truth-implies-five-necessity
+- vicinity
+conclusion: actuality
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Vicinity and 5-necessity of truths imply Actuality,
+  24 December 2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+proof: Guard an S5 operator by the assertion that a fixed proposition witnesses Vicinity. Applied to
+  each truth, this yields one true proposition entailing every truth.

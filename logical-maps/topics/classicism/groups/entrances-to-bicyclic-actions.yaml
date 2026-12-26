@@ -1,0 +1,13 @@
+id: entrances-to-bicyclic-actions
+name: Entrances to bicyclic actions
+about: A root sees a bicyclic target with a section having a left inverse but no right inverse, while
+  its own entrances restrict the observed profiles.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+order:
+- a-single-fixed-entrance-to-the-bicyclic-monoid
+- bicyclic-stages-with-branching-entrances
+- dense-strong-atoms-over-a-bicyclic-target
+arguments: []

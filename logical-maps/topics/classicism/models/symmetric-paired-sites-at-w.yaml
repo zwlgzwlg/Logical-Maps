@@ -60,6 +60,18 @@ meets:
     either pattern is block-respecting (one block collapsed onto a point of the image block of the
     other).
 arguments:
+- id: complete-paired-site
+  when: {individuals: base, sigma: top, frame: finite-pins}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  holds: [necessary-boolean-completeness-r, necessary-inextensible-comprehension-r]
+  fails: [five-implies-nd-necessity]
+  writeup: complete-symmetric-paired-sites
+  text: >-
+    Use the paired site without the extra boundary in §§4–6. Moving a finite pin off
+    another pin gives least upper bounds and inextensible representatives at both
+    sites. At W, ending at W is 5-necessary and fails ND-necessity.
 - id: all-truths-five
   holds: [necessary-truth-implies-five-necessity]
   choice: free

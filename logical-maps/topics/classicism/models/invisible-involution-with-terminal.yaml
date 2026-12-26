@@ -1,0 +1,40 @@
+id: invisible-involution-with-terminal
+name: An involution fixing the entrance
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - Original construction (An invisible involution with a terminal). GPT-6.3 Astra (OpenAI), prompted
+    by Daniel Kodsi, independent mathematical review, 24 December 2026
+  - Original construction (An invisible involution with a terminal). GPT-6.3 Astra (OpenAI), prompted
+    by Daniel Kodsi, independent mathematical review, 25 December 2026
+  - Original construction (An invisible involution with return). GPT-6.3 Astra (OpenAI), prompted by
+    Daniel Kodsi, independent mathematical review, 24 December 2026
+  - Original construction (An involutive retraction with a terminal exit). GPT-6.3 Astra (OpenAI), prompted
+    by Daniel Kodsi, independent mathematical review, 25 December 2026
+  - Original construction (Universal exits from an involutive retraction). GPT-6.3 Astra (OpenAI), prompted
+    by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Automorphisms invisible at an earlier point, 24
+  December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Witnessing, sections and involutions in Classicism,
+  25 December 2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: The upper involution fixes each entrance but falsifies a new truth there. A terminal settles
+  propositions, a free return gives Signature B, and a cancelling return separates two-hat from ND necessity
+  even with independent exits witnessing Possibility+.
+group: forks-and-split-returns
+settings:
+  construction: no-return
+sigma_scope: any Σ
+arguments: []
+meets:
+  upper-involution: The ordinary arrows are the identity and the involution at the upper object.

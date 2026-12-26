@@ -1,0 +1,67 @@
+id: protected-shift-letters
+name: An exact shift before the generic returns
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026.
+source_names:
+- Codex via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+group: shifts-with-observations-at-later-stages
+settings:
+  construction: letters
+sigma_scope: any Σ
+arguments:
+- id: common
+  choice: uses
+  writeup: protected-shift
+  text: The first return tests a projection of the original input. The shift makes every input available
+    to that projection, which allows the finite bound after shifting without imposing it on weak rigidity
+    at the source.
+  holds:
+  - necessary-finite-inextensibility-r
+  - necessary-axiom-of-infinity-t
+  - modal-well-ordering-r
+  - necessity-of-second-order-analysis
+  fails:
+  - tame-rigidity-r
+  - finite-weak-rigidity-r
+  - barcan-t
+  - possible-infinity-e
+  - analytic-necessitism
+  - functional-choice-r
+- id: letters
+  choice: uses
+  holds:
+  - logical-necessity-r
+  - necessary-atomicity-r
+  - forcing-possibilism
+  writeup: protected-shift
+  text: Independent subtrees realize the witness assignments. Basic isolated rows supply atoms.
+  when:
+    construction: letters
+- id: cantor
+  choice: uses
+  holds:
+  - no-contingency-signature-r
+  - necessary-mckinsey
+  - necessary-atomlessness
+  writeup: protected-shift
+  text: A further clopen split divides every occupied piece. The absorbing points test McKinsey.
+  when:
+    construction: cantor
+meets:
+  letters: The member uses this construction throughout its variants.
+purpose: The shift gives an infinite weakly rigid property despite necessary Finite Inextensibility.
+  Free letters give an atomic example with Logical Necessity. Cantor decorations give an atomless example
+  with necessary McKinsey.
+definition: Use a single site and one individual. A numerical entrance followed by a return acts as
+  a return followed by the shift. Compare numerical subtrees modulo a free ultrafilter.

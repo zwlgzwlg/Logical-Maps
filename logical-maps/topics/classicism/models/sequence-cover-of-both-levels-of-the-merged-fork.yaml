@@ -50,3 +50,19 @@ arguments:
     algebras large relative to the finite ordinal benchmark; the independent
     isolated sequence indices provide enough scalar atoms to represent every
     finite algebra.
+- id: identity-events-and-five-necessity
+  holds: [necessary-truth-implies-five-necessity]
+  choice: free
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  text: >-
+    At every object $W$ the scalar $s=\{1_W\}$ is admitted. The old domains
+    are full, and at the root take the true actual bit and bottom in every
+    old and sequence coordinate. Every nonidentity arrow goes strictly
+    forward through the levels of the cover and fork, so it transports
+    $\neg s$ to top. For any local $X$ satisfying the necessary N, K and B
+    laws put $Dq=\neg X\neg q$. At every nonidentity arrow N gives $X\neg s$,
+    hence $Ds\le s$. At $W$ the B law gives $XDs$ since $s$ is true. For
+    any local truth $p$ we have $Ds\le s\le p$, so N gives $X(Ds\to p)$
+    and K yields $Xp$. This proves $\Box_5p$ for every such $p$ at every
+    object reached from the root.

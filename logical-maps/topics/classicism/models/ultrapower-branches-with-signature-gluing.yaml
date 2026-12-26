@@ -1,0 +1,40 @@
+id: ultrapower-branches-with-signature-gluing
+name: Ultrapower branches with signature gluing
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Self-similar ultrapower hierarchies, 25 December
+  2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Independent ultrapower branches let the names realize the witnesses for Logical Necessity and
+  permit exact lifts of weakly rigid relations. The new numerical instances still defeat Arithmetic
+  Necessitism.
+group: ultrapower-entrances-and-limit-stages
+settings:
+  construction:
+    text: Use the branching ultrapower hierarchy with singleton individuals, a free ultrafilter on
+      the natural numbers, and one branch letter for every signature test, together with a spare letter.
+      Interpret the constants by simultaneous gluing of witnesses on the test branches.
+sigma_scope: Every standing set-sized signature Σ. The arithmetic failure is at σ = t; the rigidity
+  and Barcan assertions hold at all their indicated types.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - logical-necessity-r
+  - necessary-weakly-rigid-weak-rigidity-r
+  fails:
+  - arithmetic-necessitism
+  writeup: ultrapower-branches-with-signature-gluing
+  text: Every immediate branch is an ultrapower of the entire hierarchy, while independent branch coordinates
+    permit both signature gluing and exact lifting of rigid relations.

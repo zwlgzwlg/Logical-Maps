@@ -1,0 +1,23 @@
+id: necessary-dot-three-and-necessary-finite-rigidity-imply-necessary-finite-inextensibility
+premises:
+- necessary-modal-dot-three
+- necessary-finite-rigidity-r
+conclusion: necessary-finite-inextensibility-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 25 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 25 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, finite fields of possible distinctions under .3, 25 December 2026.
+source_names:
+- Codex via Kodsi, 25 Dec
+references: []
+proof: >-
+  Necessitate the implication in [[dot-three-and-finite-rigidity-imply-finite-inextensibility]] at each fixed tuple type. Apply K to
+  necessary .3 and the two instances of necessary Finite Rigidity for the field of
+  propositions and the field of labels used in that proof.
+notes: ''

@@ -31,20 +31,14 @@ purpose: >-
   algebra instead changes one second-order analytical sentence, keeping CH.
 group: full-boolean-valued
 settings:
-  construction: >-
-    The construction of [[boolean-valued-collapse-without-new-reals]], with the algebra adding a Cohen
-    subset of $\omega_1$: use the full Boolean-valued model on the product $B$ of the two-element algebra
-    and the regular-open algebra $A$ of the countable partial binary functions on $\omega_1$. The
-    individual carrier is a singleton. Evaluate at the two-element coordinate and interpret relational
-    names by top.
+  algebra: cohen-subset
+  individuals: singleton
+  signature: relational
   universe:
     text: >-
       Universe, fixed for this record: first adjoin countably many columns of Cohen subsets of
       $\omega_1$ over $L$ using countable conditions, and carry out the construction in that extension.
 meets:
-  adds-no-countable-sequences: Countable partial functions from $\omega_1$ to 2 form a countably closed forcing.
-  sigma-top: Relational names are interpreted by top.
-  one-individual: The individual carrier is a singleton.
   new-in-l: >-
     Built in $L$ this is the only record of the group with this algebra; inside $L$ the collapse of
     [[boolean-valued-collapse-without-new-reals]] has the same regular-open algebra, so that member's
@@ -105,13 +99,12 @@ arguments:
     complements of omega-one disjoint Boolean cells selected by the generic
     subset would determine that subset by ground comparisons.
 - id: designated-atom
-  holds: [functional-choice-r, rigid-comprehension-r, necessary-intensional-choice-r, modal-well-ordering-r, necessary-distinctness-necessary-r, necessary-barcan-r, strong-actuality]
-  fails: [atomicity-t, forcing-possibilism, infinity-e]
-  choice: uses
+  holds: [rigid-comprehension-r]
+  fails: [infinity-e]
+  choice: free
   writeup: countably-closed-cohen-forcing-and-analysis
   text: >-
-    Crisp ground predicates rigidify actual extensions, and full ground functions
-    admit choice at the designated atom. Disjoint refinement gives modal
-    singleton choices and ground well-orders persist. Ground identity and
-    constant domains give boxed ND and Barcan. There is one atom and an
-    atomless factor, giving no interval representing the four-element algebra.
+    Every designated extension has its crisp ground characteristic function in the full
+    domain. This is a rigid coextension, since both truth values are fixed by necessity
+    and distinct arguments remain distinct. The singleton domain lacks even two
+    distinct individuals.

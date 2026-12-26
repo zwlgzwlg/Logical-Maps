@@ -1,0 +1,26 @@
+id: ordinal-portal-3
+name: Ordinal descent with one mandatory exit
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, A descending ordinal source with one freely chosen exit, 24
+  December 2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+sigma_scope: One propositional constant.
+purpose: Ordinal descent bounds weakly inextensible extensions at the entrance. The permutation exit
+  defeats necessary Finite Rigidity, the collapse exit defeats necessary Rigid Power, and the limit
+  exit combines necessary Grz with failure of necessary Tame Rigidity.
+group: exits-in-ordinal-descent
+settings:
+  exit: permutation
+arguments: []

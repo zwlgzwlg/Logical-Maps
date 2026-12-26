@@ -71,3 +71,19 @@ arguments:
     Both base modes compute the same internal classical arithmetic and
     analytical theories, and their fixed assertions transfer to all later
     elementary ultrapowers.
+- id: opposite-parity-returns
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  fails: [necessary-modal-dot-two]
+  text: >-
+    Enter a site $S(N)$ from $R(M)$. In $N$ form the proposition with
+    present bit zero and return germ alternating between the whole root
+    top on even indices and the whole root bottom on odd indices. Both
+    parity classes are positive modulo the internal finite ideal. Choose
+    low generic ultrafilters through them respectively. Evaluation at
+    their generic coordinates sends this proposition $z$ to top and
+    bottom respectively by Łoś's theorem. By transport, $\Box z$ is
+    nonbottom and $\Diamond z$ is nontop at the site. Thus
+    $\Diamond\Box z\to\Box\Diamond z$ fails there, refuting necessity
+    of the universal sentence at the original root.

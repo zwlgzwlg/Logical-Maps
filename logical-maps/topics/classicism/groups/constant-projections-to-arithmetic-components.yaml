@@ -1,0 +1,59 @@
+id: constant-projections-to-arithmetic-components
+name: Constant projections to arithmetic components
+about: A priority stage projects to constant rows across lower arithmetic components.
+definition: '{{rows}}'
+parameters:
+  rows:
+    text: The choice of rows.
+    generate: true
+    values:
+      discrete:
+        label: discrete
+        text: Use the discrete version of the upper priority site with projections to the arithmetic
+          components.
+      cantor:
+        label: cantor
+        text: Use the Cantor version of the upper priority site with projections to the arithmetic components.
+order:
+- constant-projection-discrete
+arguments:
+- id: shared-construction
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: arithmetic-constant-projections
+  holds:
+  - necessary-finite-weak-inextensibility-r
+  - necessary-boolean-completeness-t
+  - necessary-axiom-of-infinity-e
+  - necessary-truths-are-nd-necessary
+  - necessary-mckinsey
+  fails:
+  - necessity-of-arithmetic
+  - necessity-of-analysis
+  - non-contingency-of-ch
+  text: The constant maps make the values at the two arithmetic components independent of the upper assignment.
+    Calculate the Frege numerals with a single support.
+- id: case-discrete
+  when:
+    rows:
+    - discrete
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: arithmetic-constant-projections
+  holds:
+  - necessary-modal-dot-three
+  - necessary-atomicity-r
+- id: case-cantor
+  when:
+    rows:
+    - cantor
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: arithmetic-constant-projections
+  holds:
+  - necessary-atomlessness
+  fails:
+  - modal-dot-two

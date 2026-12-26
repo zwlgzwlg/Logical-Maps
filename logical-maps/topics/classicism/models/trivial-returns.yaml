@@ -1,0 +1,82 @@
+id: trivial-returns
+name: Growing domains with returns
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Unbounded finite individual domains, including returns, 24
+  December 2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: A common return lifts Functional Choice across ever larger finite individual domains. Identity
+  loops bound the number of propositions, cyclic loops make that number finite but unbounded, and priority
+  rows also allow Vicinity to fail.
+group: returns-to-a-distinguished-site
+settings:
+  construction: identity
+sigma_scope: any Σ
+arguments:
+- id: common
+  choice: uses
+  writeup: growth-with-cyclic-and-priority-returns
+  text: The return recovers each original input. It therefore lifts current choices to whole operations.
+    The same coordinate carries the root well-order, and the unbounded stage sizes realize every standard
+    individual count.
+  holds:
+  - modal-well-ordering-r
+  - necessary-potential-infinity-e
+  fails:
+  - possible-infinity-e
+  - infinity-e
+  - infinity-t
+- id: identity
+  choice: uses
+  holds:
+  - necessary-boolean-completeness-t
+  - necessary-modal-dot-three
+  - necessary-atomicity-r
+  fails:
+  - potential-infinity-t
+  writeup: growth-with-cyclic-and-priority-returns
+  text: With identity loops the scalar domains have sizes four and eight. Full finite rows give atomicity.
+    No nontop proposition becomes necessary on an ordinary loop.
+  when:
+    construction: identity
+- id: cyclic
+  choice: uses
+  holds:
+  - necessary-potential-infinity-t
+  - necessary-boolean-completeness-t
+  - necessary-modal-dot-three
+  - necessary-atomicity-r
+  fails:
+  - possible-infinity-t
+  writeup: growth-with-cyclic-and-priority-returns
+  text: The scalar domains are finite but unbounded in size. A singleton row gives an atom, and invertibility
+    prevents a nontop proposition becoming necessary on an ordinary loop.
+  when:
+    construction: cyclic
+- id: priority
+  choice: uses
+  holds:
+  - necessary-potential-infinity-t
+  fails:
+  - necessary-vicinity
+  - necessary-weakly-inextensible-comprehension-r
+  writeup: growth-with-cyclic-and-priority-returns
+  text: The root identity supports a strongest truth deciding all propositions at every point. The priority
+    rows admit unbounded scalar counts, and the splitting and omission tests apply at a stage.
+  when:
+    construction: priority
+meets:
+  free-return: Use the free ultrafilter on positive stage sizes for each ordinary loop system.
+  identity: Use an ultrafilter on the positive integers to join a singleton root to stages with n individuals,
+    retaining the root value as the return coordinate.

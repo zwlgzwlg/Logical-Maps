@@ -1,0 +1,83 @@
+id: free-choice-orbit
+name: Supported tables on a single cluster
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Choice at a free orbit without necessary transversals,
+  25 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Supported block tables and intensional choice, 25
+  December 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, Mathematical Possibilism at a singleton individual domain,
+  26 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+- Astra via Kodsi, 25 Dec
+- Codex via Kodsi, 26 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+sigma_scope: All simple relational types, including nullary relations, with individuals of type e. Current
+  choice holds for every pair of types. Transversal fails at a single accessible world simultaneously
+  for every σ, including e and t.
+arguments:
+- id: cluster
+  choice: uses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  text: Every domain is constant and every transport is the identity. A constant test excluding one missing
+    tuple is available by support, so weak rigidity is equivalent to constancy of all the fibres.
+  writeup: free-choice-orbit
+  holds:
+  - necessary-barcan-r
+  - necessary-distinctness-necessary-r
+  - necessary-weakly-rigid-weak-rigidity-r
+  - necessary-vicinity
+- id: free
+  choice: uses
+  holds:
+  - relational-choice-r
+  fails:
+  - necessary-transversal-r
+  writeup: free-choice-orbit
+  text: A free orbit admits arbitrary current extensions, while a partition orbit admits properties naming
+    blocks but no supported selection of canonical names for all blocks, even with constant domains and
+    rigid identity.
+  when:
+    world: free
+- id: fixed
+  choice: uses
+  holds:
+  - necessary-intensional-choice-r
+  - rigid-comprehension-r
+  - gallin-extensional-comprehension-r
+  fails:
+  - necessary-transversal-r
+  writeup: supported-block-fixed-point
+  text: The fixed world admits constant copies of all current extensions and representations of all current
+    operations, while supported selections exist throughout the cluster and a moving world has no transversal.
+  when:
+    world: fixed
+- id: markers
+  choice: uses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  text: Marker singletons are atoms. Their block predicates have no supported transversal, although countable
+    supports suffice for the enumerations needed to represent every small Boolean algebra.
+  writeup: free-choice-orbit
+  holds:
+  - forcing-possibilism
+  fails:
+  - transversal-r
+  when:
+    world: markers
+purpose: A free world permits arbitrary choices. A fixed world admits constant copies of supported extensions.
+  Partition worlds obstruct canonical names, even with a single individual if markers supply the addresses.
+group: supported-tables-on-a-single-cluster
+settings:
+  world: free

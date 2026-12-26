@@ -1,0 +1,39 @@
+id: cofinally-invariant-subtrees
+name: Word trees with eventually invariant subtrees
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Relational Choice without Modal Well-Ordering on
+  a tree of words, 24 December 2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Arbitrary current graphs give Relational Choice. An involution fixes the unordered pair on
+  almost all designated subtrees but fixes neither member, defeating Intensional Choice even with Logical
+  Necessity.
+group: invariance-conditions-on-words
+settings:
+  construction: At the root of a full word tree require all but finitely many designated immediate subtrees
+    at each word to be fixed by an involution. Separate ordinary letters realize counterexamples for the
+    named universal formulas.
+sigma_scope: any Σ
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - logical-necessity-r
+  - relational-choice-r
+  - strong-atomicity-r
+  fails:
+  - intensional-choice-r
+  writeup: cofinally-invariant-subtrees
+  text: The construction verifies Logical Necessity, Relational Choice, Strong Atomicity. It refutes
+    Intensional Choice.

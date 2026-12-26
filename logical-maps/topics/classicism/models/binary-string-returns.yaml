@@ -1,0 +1,46 @@
+id: binary-string-returns
+name: A return through sites indexed by binary strings
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, A return through sites indexed by binary strings, 25 December 2026.
+- The construction of [[reduced-power-retraction]].
+source_names:
+- Codex via Kodsi, 25 Dec
+- Reduced powers
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: Appendix D, action models
+sigma_scope: Any Σ, interpreting individual constants by the unique individual and relational constants by top.
+purpose: Independent bit flips leave the propositional algebras atomic but prevent finite supports from
+  singling out a string on arbitrarily long levels. This defeats higher-type atomicity and Intensional
+  Choice even with Gallin Extensional Comprehension.
+group: split-cycles
+settings:
+  construction: From the root enter an ultrapower of the middle site. Its exits are finite
+    binary strings acted on by independent bit flips. A finite set of bit positions
+    supports each sequence of middle extensions at a fixed entrance. The individual
+    domain is a singleton throughout.
+arguments:
+- id: binary-strings
+  choice: uses
+  holds:
+  - forcing-possibilism
+  - gallin-extensional-comprehension-r
+  - necessary-atomicity-t
+  fails:
+  - atomicity-r
+  - intensional-choice-r
+  writeup: binary-string-returns
+  text: >-
+    Return projections give persistent extensions and complements at the root. Every
+    scalar algebra is atomic, but no finite support singles out a string on arbitrarily
+    long levels. This splits every nonzero part of one property of propositions and
+    prevents a unique selection for another. The singleton individual domain bounds
+    the small algebras by the finite ones.

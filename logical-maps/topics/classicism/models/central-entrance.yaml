@@ -1,0 +1,78 @@
+id: central-entrance
+name: Entrance along a central chain
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, construction and initial proof, 24 December 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, extensions and exposition, 24 December 2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+- Codex via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Eventual constancy under powers of a central generator gives .3 at the entrance. At the full
+  word site disjoint left ideals allow opposite settlements, defeating necessary .2 despite strong atoms
+  throughout.
+group: entrance-profiles-and-stabilizers
+settings:
+  construction:
+    text: At $r$ give every relation a free current extension and an entity in the full action of the
+      monoid of integer-graded words at $s$. Some power of the central generator must make this entity
+      fixed by all further moves. Take one individual and interpret relational constants by top.
+sigma_scope: any Σ
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - modal-dot-three
+  - necessary-strong-atomicity-r
+  fails:
+  - necessary-modal-dot-two
+  writeup: central-entrance
+  text: The central powers give a line of tests at the entrance and duplicate the ideal of nonempty
+    words in the limit. Right cancellation preserves one-position atoms. At the full target, disjoint
+    left ideals permit opposite settlements.
+- id: further-properties
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  holds:
+  - necessary-axiom-of-infinity-t
+  - modal-well-ordering-r
+  - self-atoms-are-strong-atoms-r
+  - necessary-vanishing-actuality
+  - necessary-inextensible-comprehension-r
+  - necessary-persistent-comprehension-r
+  - necessary-rigid-power-r
+  - necessity-of-second-order-analysis
+  - necessity-of-arithmetic
+  - arithmetic-necessitism
+  - forcing-possibilism
+  - grz
+  fails:
+  - necessary-self-atoms-are-atoms-t
+  - necessary-mckinsey
+  - infinity-e
+  - countable-boolean-completeness-t
+  - analytic-necessitism
+  - barcan-t
+  - weak-rigid-comprehension-r
+  - tame-rigidity-r
+  - rigid-rigidity-r
+  - pure-b-r
+  - modal-freedom-signature-r
+  - independence-signature-r
+  - distinctness-necessary-t
+  - finite-rigidity-r
+  writeup: central-entrance
+  text: After a finite-power shift and an ideal shift the possible images of a relation obey different
+    exactness requirements. Testing each postimage gives Rigid Power while permitting a weakly rigid
+    field whose image fails rigidity. Single-coordinate and even-power tests give the further modal
+    and order separations.

@@ -1,0 +1,82 @@
+id: nested-terminal-supports-on-a-four-site-chain
+name: Nested terminal supports on a four-site chain
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex with arguments by GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-25'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, A chain with progressively finer observations, 25 December
+  2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two entrances separating rigidity from necessary
+  tame rigidity, 25 December 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, A fixed entrance before removing finite supports, 25 December
+  2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two entrance countermodels and a relational Barcan
+  theorem for tame rigidity, 25 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Four action models separating local and necessary
+  atomicity principles, 25 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Atomicity, self-atoms and selection in two diagram
+  models, 25 December 2026.
+source_names:
+- Codex via Kodsi, 25 Dec
+- Astra via Kodsi, 25 Dec
+- Codex via Kodsi, 25 Dec
+- Astra via Kodsi, 25 Dec
+- Astra via Kodsi, 25 Dec
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: A fixed support admits all subsets of every image. Movable supports instead allow witnesses
+  to be chosen one at a time. The same later site separates three tests for atoms and for rigid parts.
+group: terminal-domains-with-symmetry-restrictions
+settings:
+  construction: fixed
+sigma_scope: Every set-sized signature Σ; interpret relational constants by top and individual constants
+  by d.
+arguments:
+- id: chain
+  choice: uses
+  holds:
+  - necessary-strong-atomicity-t
+  - necessary-modal-dot-three
+  - necessary-barcan-t
+  fails:
+  - necessary-atomicity-r
+  - necessary-atoms-are-strong-atoms-r
+  - necessary-rigid-power-r
+  - necessary-tame-rigidity-r
+  writeup: nested-terminal-supports-on-a-four-site-chain
+  text: Scalar rows are unrestricted. Weak rigidity fails to persist at S. At H a pair splits on transport,
+    the blue field contains no atom and the rigid red field acquires a new rigid part.
+- id: fixed
+  choice: uses
+  holds:
+  - rigid-comprehension-r
+  - weakly-rigid-power-r
+  - tame-rigidity-r
+  fails:
+  - intensional-choice-r
+  writeup: nested-terminal-supports-on-a-four-site-chain
+  text: Every terminal tuple image is fixed by the same subgroup. This gives all exact images and lifts
+    every part of such an image. No terminal witness outside the distinguished point’s block is fixed.
+  when:
+    construction: fixed
+- id: movable
+  choice: uses
+  holds:
+  - intensional-choice-r
+  - strong-atomicity-r
+  fails:
+  - tame-rigidity-r
+  writeup: nested-terminal-supports-on-a-four-site-chain
+  text: Move the finite support of a terminal witness into ordinary blocks. This gives singleton subextensions.
+    But every terminal test from S containing all ordinary individuals contains the entire last domain.
+  when:
+    construction: movable
+meets:
+  support-chain: Read the finite chain at R or S, with the same terminal hierarchy and the same ordered
+    block.

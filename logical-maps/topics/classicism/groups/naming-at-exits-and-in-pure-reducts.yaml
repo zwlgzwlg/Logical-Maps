@@ -1,0 +1,44 @@
+id: naming-at-exits-and-in-pure-reducts
+name: Naming at exits and in pure reducts
+about: Start with a model of the pure language. Use the available exits or choose a fixed interpretation
+  for the constants. The signature conditions are specified separately for each member.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The construction and its parameters at the designated point.
+    generate: true
+    values:
+      different:
+        label: different arithmetic
+        text: Use the external and internal ordinal models of setting 1 as the two bases.
+          Both bases and all positive levels have cofinite priority rows.
+        requires:
+        - different
+      fixed:
+        label: fixed arithmetic
+        text: Use the external and internal ordinal models of setting 3 as the two bases.
+          Both bases and all positive levels have cofinite priority rows.
+        requires:
+        - different
+      free:
+        label: free current rows
+        text: Use the free version of Fitelson bases in the clopen hierarchy. Preserve the common pure
+          theory at positive levels by compactness.
+        requires:
+        - free
+      priorities:
+        label: cofinite priorities
+        text: Use the priority version of Fitelson bases. Each positive level has cofinite ordinal rows
+          and clopen families of projections to all earlier points.
+        requires:
+        - free
+order:
+- priority-profiles-maximalist-exit-top
+- clopen-exits-math-1
+- clopen-exits-fitelson-free
+arguments: []
+conditions:
+- id: different
+  text: Two cofinite priority bases disagree about CH.
+- id: free
+  text: Use a family of two-stack base points and disjoint clopen patches at the entrances.

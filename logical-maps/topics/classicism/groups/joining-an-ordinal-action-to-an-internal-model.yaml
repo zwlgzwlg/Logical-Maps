@@ -1,0 +1,42 @@
+id: joining-an-ordinal-action-to-an-internal-model
+name: Joining an ordinal action to an internal model
+about: The source combines an ordinal-priority table with a whole internal model coordinate, so the
+  two arithmetic or analytical verdicts may differ.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The construction and its parameters at the designated point.
+    generate: true
+    values:
+      fixed-ch:
+        label: fixed CH
+        text: Use setting 2 of the comparison of mathematical universes, with ultrafilter columns and
+          a countable set model sharing the outer verdict on structural CH and satisfying ¬Con(T).
+        requires:
+        - fixed-ch
+      different-ch:
+        label: different CH and arithmetic
+        text: Use setting 1 of the comparison of mathematical universes, with ultrafilter columns and
+          a countable set model satisfying the opposite CH verdict and ¬Con(T).
+        requires:
+        - fixed-ch
+      fixed-arithmetic:
+        label: fixed arithmetic
+        text: Use setting 3 of the comparison of mathematical universes, with ultrafilter columns.
+          In L choose a countable set model with the same first-order arithmetic as L that satisfies
+          ¬CH and the analytical assertion that some real is not constructible.
+        requires:
+        - fixed-ch
+      fixed-reals:
+        label: fixed reals
+        text: Use setting 4 of the comparison of mathematical universes, with ultrafilter columns and
+          the old rank segment inside a countably closed collapse of the continuum onto ω₁.
+        requires:
+        - fixed-ch
+order:
+- ordinal-join-fixed-ch
+- homogeneous-classical-exit
+arguments: []
+conditions:
+- id: fixed-ch
+  text: Each of the two universes uses ordinal priorities and a single ultrafilter on its columns.

@@ -1,0 +1,46 @@
+id: merger-with-possibility-cones
+name: Cantor entrances to possibility cones
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI) and OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review of the stated verdicts, 25
+    December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Self-atoms without strength under maximalism and
+  persistent comprehension, 25 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+sigma_scope: any Σ
+arguments:
+- id: common
+  choice: uses
+  writeup: mergers-and-cantor-entrances
+  text: Choose a cone realizing each consistent instance with the requested individual assignment. The
+    cone sections are locally constant on Cantor space and the additional factors have no atoms.
+  holds:
+  - possibility-plus-signature-r
+- id: merger
+  choice: uses
+  holds:
+  - atoms-are-self-atoms-r
+  fails:
+  - atoms-are-strong-atoms-t
+  writeup: mergers-and-cantor-entrances
+  text: The cones realize all the required possibilities without adding atoms. Singletons on finite arrows
+    satisfy selfhood, but one scalar singleton splits along the merger.
+purpose: Independent entrances realize Possibility+ without adding atoms. A merger splits a propositional
+  atom on transport while preserving selfhood at every type.
+group: finite-diagrams-with-cantor-entrances
+settings:
+  construction: Use a full finite merging diagram with independent Cantor families of entrances into
+    canonical cones at the distinguished initial site U. Keep the cone projections locally constant and
+    the finite tables unrestricted.

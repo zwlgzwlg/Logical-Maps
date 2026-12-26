@@ -1,0 +1,28 @@
+id: shifts-with-observations-at-later-stages
+name: Shifts with observations at later stages
+about: A shift determines the retained earlier information. The additional rows record what can be tested
+  after subsequent departures.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The construction and its parameters at the designated point.
+    generate: true
+    values:
+      letters:
+        label: free letters
+        text: Include a free letter per witness test and prescribe names on its subtree.
+        requires:
+        - letters
+      cantor:
+        label: Cantor group
+        text: Use Cantor group decorations and absorbing points, with top relational names.
+        requires:
+        - letters
+order:
+- free-word-loops-with-stationary-ultrapower-germs
+- protected-shift-letters
+arguments: []
+conditions:
+- id: letters
+  text: Use a single site and one individual. A numerical entrance followed by a return acts as a return
+    followed by the shift. Compare numerical subtrees modulo a free ultrafilter.

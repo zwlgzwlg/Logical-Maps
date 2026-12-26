@@ -1,0 +1,40 @@
+id: atomic-returns-with-terminal
+name: Atomic returns with a terminal point
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Witnesses, vicinity and split returns, 24 December
+  2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: The terminal gives necessary McKinsey, and discrete return rows give atomicity. Two returns
+  split the identity atom at a reachable site, so Self-Atomicity at the root does not secure necessary
+  Strong Actuality.
+group: forks-and-split-returns
+settings:
+  construction:
+    text: At Z use the entrance with two returns, a countably infinite individual domain and a common
+      absorbing terminal point. The two return rows agree on the projected objects.
+sigma_scope: any Σ
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - necessary-axiom-of-infinity-e
+  - necessary-atomicity-r
+  - self-atomicity-r
+  - necessary-mckinsey
+  fails:
+  - necessary-strong-actuality
+  writeup: free-witnesses-with-splitting-returns
+  text: The construction verifies □Axiom of Infinity (type e), □Atomicity, Self-Atomicity, □McKinsey.
+    It refutes □Strong Actuality.

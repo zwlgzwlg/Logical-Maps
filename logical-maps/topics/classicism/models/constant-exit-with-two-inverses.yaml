@@ -1,0 +1,67 @@
+id: constant-exit-with-two-inverses
+name: A fan of constant entrances to transformation monoids
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-25'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, an exit seen only through constant tables, 25 December 2026.
+- The single entrance fixed by every loop is used in [[full-two-object-chain-free-loop]].
+source_names:
+- Codex via Kodsi, 25 Dec
+- Chain with a free loop
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §3.5, pp. 58–61 and Appendix D, pp. 73–74
+group: full-action-models
+settings:
+  construction: >-
+    Use a root with no nonidentity loops and countably infinitely many separate targets.
+    At each target take the monoid of all functions from $\omega$ to itself under composition.
+    The unique entrance from the root to that target is fixed by postcomposition with
+    every loop. There are no further arrows. Evaluate at the root.
+  individuals: singleton
+  sigma:
+    text: Interpret all individual names by the sole individual and all relation names by top.
+sigma_scope: any Σ
+purpose: >-
+  Each entrance hides all the loops at its target, giving Grz at the root. Once there, two
+  left inverses of the same injection rule out Strong Actuality and a permutation refutes
+  the principle that all truths are 5-necessary. The infinitely many entrances supply the
+  intervals needed for Mathematical Possibilism.
+meets:
+  maximal-partial-order: >-
+    Above the root identity each entrance sees only itself. Any set containing an entrance
+    has a maximal member, and the identity alone also has one.
+  dead-end-arrow: Every loop at a target fixes the entrance by postcomposition.
+  actual-world-isolated: The singleton of the root identity entails every truth. No entrance can return.
+  infinitely-many-propositions: Each entrance gives a different singleton proposition at the root.
+  infinitely-many-propositions-everywhere: >-
+    At the root take singletons of entrances. At each target take singletons of constant functions.
+  nonidentity-arrow: Each entrance has a different target from the root.
+  unretracted-arrow: There is no return from any target.
+  nonepic-arrow: Distinct constant functions agree after the same entrance.
+  fixed-arrow: Postcomposition with a transposition fixes each entrance.
+  incomparable-arrows: There are no arrows between different targets.
+arguments:
+- id: full-orders
+  choice: uses
+  holds: [necessary-boolean-completeness-r, modal-well-ordering-r]
+  text: >-
+    At any object the order is a product of powersets, with joins and meets computed
+    separately at each outgoing arrow. At each type fix a well-order at each object and
+    give each arrow the well-order of its target as extension. Fullness admits this table.
+- id: inside-the-target
+  choice: free
+  fails: [necessary-strong-actuality, necessary-truth-implies-five-necessity]
+  text: >-
+    At any target the doubling map has distinct left inverses agreeing on the even numbers
+    and differing at $1$. Every true proposition there transports along doubling to one
+    containing both inverses, which the singleton of either separates. Thus none is strong.
+    For 5-necessity take the operator whose row at every loop tests truth on all permutations.
+    On addresses it quantifies over the equivalence classes under postcomposition by permutations.
+    It is an S5 operator weaker than ordinary necessity, and the true singleton of the identity
+    fails its test. These witnesses at a target are available to the quantifiers inside the box.

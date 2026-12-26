@@ -1,0 +1,12 @@
+id: finite-diagrams-with-cantor-entrances
+name: Finite diagrams with Cantor entrances
+about: A finite diagram is combined with locally constant tables over Cantor space. A merger identifies
+  continuations.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The construction and its parameters at the designated point.
+order:
+- merger-with-a-common-return
+- merger-with-possibility-cones
+arguments: []

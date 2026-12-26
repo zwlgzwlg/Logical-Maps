@@ -1,0 +1,80 @@
+id: independent-diagonal-witness-root
+name: Independent diagonal tails on trees of clusters
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Independent diagonal tails on trees of clusters,
+  25 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: >-
+  With a singleton root, rigid copies exist there even though Transversal fails at a
+  Cantor child. Taking Cantor clusters throughout gives Logical Necessity while
+  Transversal fails already at the root. Both trees have Intensional Choice everywhere.
+group: trees-for-simultaneous-witnessing
+settings:
+  construction: mixed
+definition: >-
+  Take $\kappa$ infinite and at least the size of the signature. Use a tree of finite
+  sequences with a single individual. Each cluster sees itself and all its descendants.
+  At each type take tables on the whole subtree with clopen fibres at each node,
+  supported by the product of independently chosen diagonal tail groups there.
+  Transport by restriction. Assign the signature witnesses on disjoint child cones.
+sigma_scope: Every set-sized relational signature Σ, with a singleton individual domain; all relational
+  types and all matching signature-schema instances.
+meets:
+  independent-clusters: >-
+    Each node has finitely many ancestors and a separate support level. The same
+    restriction and patching operations apply with either choice of clusters.
+  reachable-diagonal-tail-point:
+    when: {construction: mixed}
+    text: >-
+      At a Cantor child use permutations at that node alone. All clopens and the
+      shifted evaluation tables extend by empty rows below it. Each whole property
+      is supported at a finite level in this coordinate.
+  diagonal-tail-point:
+    when: {construction: homogeneous}
+    text: >-
+      At the root use its single-coordinate action on the whole supported domains.
+      The traces include all clopens and the shifted evaluation tables extend by
+      empty rows at proper descendants.
+arguments:
+- id: cluster-laws
+  choice: uses
+  holds: [necessary-vicinity, necessary-intensional-choice-r, necessary-rigid-rigidity-r]
+  writeup: independent-diagonal-witness-root
+  text: >-
+    The current cluster is a vicinity. Compactness gives a finite clopen choice
+    partition in each cluster. Only finitely many ancestral partitions and their
+    chosen objects constrain the support at any node. Rigid profiles are the direct
+    images of supported extensions, so surjective restriction lifts every rigid
+    profile and makes the rigidity predicate rigid throughout.
+- id: singleton-root
+  when: {construction: mixed}
+  choice: uses
+  holds: [rigid-comprehension-r, possibly-witnessed-possibility-r, vanishing-actuality, pure-b-r]
+  writeup: independent-diagonal-witness-root
+  text: >-
+    The singleton root is isolated and every current extension there is supported.
+    Every node sees a copy of the root cone, giving B for pure sentences. A separate
+    child of the appropriate kind realizes each possible pure existential request
+    at its designated constants.
+- id: homogeneous-cones
+  when: {construction: homogeneous}
+  choice: uses
+  holds: [logical-necessity-r]
+  writeup: independent-diagonal-witness-root
+  text: >-
+    All cones are isomorphic and each pure sentence has a constant value on
+    each cluster by density. A true universal sentence therefore holds everywhere.
+    Each false one has a counterexample at the designated constants on its own
+    child cone.

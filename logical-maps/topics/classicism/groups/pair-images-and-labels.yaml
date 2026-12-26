@@ -1,0 +1,13 @@
+id: pair-images-and-labels
+name: Pair images and labels
+about: A restriction on pairs controls the admissible maps. The constructions distinguish information
+  retained on the image from information available about two original inputs.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+order:
+- decreasing-pair-labels
+- numbered-doublets-and-a-removable-singleton
+- dense-colours-and-linearly-ordered-ultrametric-collapses
+arguments: []

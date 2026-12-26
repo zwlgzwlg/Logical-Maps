@@ -10,14 +10,17 @@ certificate:
   lean: stated
 sources:
 - OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 27 November 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, Fixed individuals over transformation monoids, 24 December 2026.
 source_names:
 - Codex via Kodsi, 27 Nov
+- Codex via Kodsi, 24 Dec
 references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendix D, intensional action models.
 group: atomic-partial-injection-and-multiset-returns
 settings:
+  case: {text: Individuals form a singleton throughout.}
   stages: transformation-monoid
   coefficients: {text: There are no partial-injection coefficients.}
   returns: one
@@ -25,18 +28,18 @@ settings:
 definition: >-
   The split construction of [[functional-choice-over-supported-stages]] with full transformation monoids as its stages.
 purpose: >-
-  Built to show Gallin Extensional Comprehension, with Functional Choice, both rigid powers, Boolean Completeness,
-  Atomicity and Mathematical Possibilism, at a point from which a self-atom that splits is accessible, so that
-  necessarily self-atoms need not be atoms or strong atoms.
+  The same scalar self-atom splits at an accessible stage for both individual domains.
+  Both give Gallin Extensional Comprehension, Functional Choice, both rigid powers,
+  Boolean Completeness and Atomicity at the root. A singleton individual domain gives
+  Mathematical Possibilism. Fixed natural numbers give necessary individual infinity.
 arguments:
 - id: split-root
-  holds: [gallin-extensional-comprehension-r, functional-choice-r, rigid-comprehension-r, tame-rigidity-r, rigid-power-r, weakly-rigid-power-r, boolean-completeness-r, atomicity-r, forcing-possibilism]
+  when: {case: own}
+  holds: [forcing-possibilism]
   choice: uses
   writeup: gallin-root-over-transformation-monoids
   text: >-
-    Pull the actual extension back along each return for its Gallin coextension.
-    Injective entrances realize selectors, and exact images of all current
-    subsets give both rigid powers. The singleton individual domain bounds
+    The singleton individual domain bounds
     the inexact ordinal benchmark by finitely many uniform tables. Distinct
     site atoms represent every finite Boolean algebra.
 - id: split-self-atom
@@ -49,3 +52,15 @@ arguments:
     instantiated transport is a single ordinary orbit with bottom return,
     but the original profile splits into two nonempty invariant pieces.
     The true site atom has this nonatomic transport and hence fails to be strong.
+
+- id: fixed-individuals
+  when: {case: naturals}
+  holds: [necessary-axiom-of-infinity-e]
+  choice: uses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  writeup: gallin-root-over-transformation-monoids
+  text: >-
+    Every finite count of individuals is realized at every object, and all
+    current extensions are available, including the property of being one
+    of the standard numerals.

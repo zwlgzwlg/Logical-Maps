@@ -1,0 +1,12 @@
+id: returns-from-paired-sites
+name: Returns from paired sites
+about: The object entered from the root is built from pairs. A return restricts the information in the
+  whole row at an entrance.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+order:
+- pair-return
+- equivariant-pairs-with-cancellable-entrances
+arguments: []

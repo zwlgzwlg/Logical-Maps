@@ -93,6 +93,17 @@ arguments:
     Closing these preimages under source symmetries fixing the pulled-back
     target pin still maps into the subrelation, by its persistence under
     target surjections. This proves the power assertion at every stage.
+- id: one-pin-for-represented-powers
+  by: OpenAI API researchers, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  holds: [second-order-analytic-necessitism]
+  writeup: injective-stages-with-surjections
+  text: >-
+    At each type take continuum many labels sharing a pin and remaining distinct under all
+    transports. Use ordinary individuals at $e$ and word lengths testing infinitely repeated bits
+    at relational types. Direct images give the structure, the representatives of all its
+    finite-arity relations and the properties collecting them, with that same pin.
 # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026 (agent M6), for the general
 # argument finite-rigidity-invariant-proposition-classes.
 meets:

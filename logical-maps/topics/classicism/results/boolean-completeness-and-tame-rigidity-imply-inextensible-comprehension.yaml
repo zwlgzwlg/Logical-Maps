@@ -1,0 +1,36 @@
+id: boolean-completeness-and-tame-rigidity-imply-inextensible-comprehension
+premises:
+- boolean-completeness-r
+- tame-rigidity-r
+conclusion: inextensible-comprehension-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, with the local weakening by OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Boolean meets, inextensible comprehension and rigid
+  powers, 24 December 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, restriction to local Tame Rigidity, 25 December 2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+- Codex via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+proof: >-
+  Take the meet of all tests necessarily accepting the current instances. The meet is
+  weakly rigid, so Tame Rigidity at that type makes it rigid. Restrict it to the
+  given extension wherever this restriction still generates the meet. See the write-up.
+changes:
+- date: '2026-12-25'
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  summary: >-
+    Weakened Weakly Rigid Weak Rigidity to local Tame Rigidity. The independent
+    mathematical review by GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi,
+    on 24 December 2026 covered the original implication. Its stronger premise
+    gives even necessary Tame Rigidity by
+    [[weakly-rigid-weak-rigidity-implies-necessary-tame-rigidity]].

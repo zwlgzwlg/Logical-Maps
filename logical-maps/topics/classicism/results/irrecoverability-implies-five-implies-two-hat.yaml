@@ -1,0 +1,33 @@
+id: irrecoverability-implies-five-implies-two-hat
+premises:
+- irrecoverability
+conclusion: five-implies-two-hat-necessity
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, recurrence and Irrecoverability, 24 December 2026.
+- Dorr and Claude Opus 5.5, formulation of Irrecoverability, 7 December 2026.
+- Christopher Sun, Vicinity and two-hat necessity, 19 October 2026.
+source_names:
+- Codex via Kodsi, 24 Dec
+- Dorr and Claude, 7 Dec
+- Sun, 19 Oct
+references: []
+proof: >-
+  Suppose $A:=\Box_5 p\land\neg\hat{\hat\Box}p$ is true. Wherever $A$ holds,
+  $\Diamond(\neg p\land\Diamond A)$ holds. Indeed, use $A$ itself as the proposed
+  true witness for two-hat necessity. Its failure gives $\Diamond(\neg p\land\Diamond_{\ne} A)$,
+  and $\Diamond_{\ne} A$ implies $\Diamond A$. Since $A$ implies $p$, this gives
+  $\Diamond(\neg A\land\Diamond A)$ wherever $A$ holds.
+  By Irrecoverability applied to $A$, we can therefore reason at a possible point
+  where $A$ and $b:=\Diamond(\neg A\land\Diamond A)$ hold and every truth $q$ there
+  satisfies $\Box(\neg A\to\Box(A\to\Diamond q))$. For each such $q$ we have
+  $\Box((\neg A\land\Diamond A)\to\Diamond q)$ by 4, and hence
+  $\Box(b\to\Diamond q)$ by 4 again. Thus $b$ witnesses Vicinity there.
+  This contradicts $A$ by [[vicinity-implies-five-implies-two-hat]].

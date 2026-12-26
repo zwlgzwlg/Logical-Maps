@@ -1,0 +1,58 @@
+id: ground-forecasts-with-frozen-stack-returns
+name: Ground forecasts with frozen stack returns
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Ground forecasts with frozen stack returns, 24 December
+  2026.
+- OpenAI Codex (New R-to-T), prompted by Daniel Kodsi, Reusing the analysis models, 25 December 2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+- Codex via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: >-
+  A ground value retained through every shift identifies the chosen whole
+  output and lets a tester omit different tuples at different entrances.
+  Thus Functional Choice and both finite bounds coexist with disagreement
+  about constructibility and CH.
+group: forecasts-and-stacks-with-returns
+meets:
+  direct: Omit in the initial row of each forced forecast. Every shift preserves the old return and the other rows stay full.
+settings:
+  construction: At the ground point use sequences of names for forcing-layer stack tables modulo an ultrafilter.
+    A stack entity retains a ground return coordinate throughout its shifts.
+sigma_scope: any Σ
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - functional-choice-r
+  - necessary-finite-rigidity-r
+  fails:
+  - non-contingency-of-ch
+  writeup: ground-forecasts-with-frozen-stack-returns
+  text: >-
+    On any stack input use the output prescribed at its frozen ground
+    value. Application recovers the entire output. The two layers
+    disagree on CH and the omission tests bound every rigid extension.
+- id: finite-at-both-layers
+  choice: uses
+  by: OpenAI Codex (New R-to-T), prompted by Daniel Kodsi
+  date: '2026-12-26'
+  writeup: ground-forecasts-with-frozen-stack-returns
+  holds: [necessary-finite-weak-rigidity-r, necessary-finite-inextensibility-r]
+  fails: [necessity-of-analysis]
+  text: >-
+    An inextensible field has to be covered by returns of the next field.
+    Otherwise delete a missed tuple only on return. The varying omission
+    test now works for these fields as well as for weakly rigid ones,
+    in the ground and on the stack. The real structures at $et$ disagree
+    on whether every real is constructible.

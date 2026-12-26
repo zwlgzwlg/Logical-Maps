@@ -6,41 +6,38 @@ certificate:
   recorded_by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   checked_by:
   - Independent OpenAI Codex (GPT-6) researchers, prompted by Daniel Kodsi, checked the set-theoretic construction, higher-type admission, arithmetic guards and local choice.
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review of the opposite-continua setting, 24 December 2026.
   date: '2026-11-28'
   lean: stated
 sources:
 - OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, recurrent two-world arithmetic countermodel and independent mathematical review, 27–28 November 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, Recurrent arithmetic with opposite continua, 24 December 2026.
 source_names:
 - Codex via Kodsi, 27–28 Nov
+- OpenAI via Kodsi, 24 Dec
 references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendix E, action-model semantics.
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+# Opposite-continua variant by OpenAI Codex, prompted by Daniel Kodsi,
+# 24 Dec. Both positive settings use the original return program.
+sigma_scope: any Σ
 purpose: >-
   Built to show that Necessity of Arithmetic can fail at a point where Gallin Extensional
   Comprehension, local Well-Ordering and Necessary Distinctness hold, with B for pure and signature
   sentences: the two worlds see each other, so either arithmetic verdict stays reachable.
-definition: >-
-  Two mutually accessible worlds carry Peano presentations on the individuals.
-  Their set universes disagree on one fixed arithmetic consistency statement.
-  The return to the positive world acts by an elementary map. Relations have
-  an actual extension and a description of their behaviour on future arguments.
-  At the negative world a relation reads one set of numerical answers from
-  a table in the presented positive successor. Countable saturation inside
-  the negative universe gives comprehension at every finite relational type.
-  Evaluate at the positive world. Individual constants may denote zero
-  and relational constants may denote the everywhere-true relations.
+  The stronger negative theory makes CH change in the same excursion. Starting at the
+  negative point exposes a truth that can recur after its actual-world atom vanishes.
+group: opposite-continuum-verdicts-in-recurrent-arithmetic
+settings:
+  theory: original
+  site: positive
 arguments:
-- id: recurrent-arithmetic-disagreement
-  fails: [necessity-of-arithmetic]
-  choice: uses
-  writeup: recurrent-worlds-with-disagreeing-arithmetic
-  text: >-
-    At both worlds local induction holds for every admitted numerical extension.
-    The mixed successor relation identifies each local Peano presentation
-    with the Frege arithmetic at counting type $e$. Both guards hold, and
-    after every move either arithmetic verdict is reachable.
 - id: gallin-at-the-positive-world
+  when: {site: positive}
   holds: [gallin-extensional-comprehension-r]
   choice: uses
   writeup: recurrent-worlds-with-disagreeing-arithmetic
@@ -49,22 +46,3 @@ arguments:
     of that extension on the arguments projected to the positive return. The
     negative table implements this test on fresh arguments too. Both
     membership and nonmembership persist.
-- id: well-ordering-at-the-positive-world
-  holds: [well-ordering-r]
-  choice: uses
-  writeup: recurrent-worlds-with-disagreeing-arithmetic
-  text: >-
-    In the positive set universe well-order the quotient of admissible
-    representatives by whole identity at each type. Pull the order back
-    to the representatives for its actual extension and use a constantly false
-    outgoing program. Every inhabited admitted extension has a least member.
-- id: no-operation-for-the-truth-tests
-  fails: [plenitude-r]
-  choice: uses
-  writeup: recurrent-worlds-with-disagreeing-arithmetic
-  text: >-
-    An admitted local graph assigns each numerical formula code its
-    higher-type test on the current numerical extension of a predicate.
-    On fresh negative predicates one operation representing the graph
-    would uniformly evaluate these tests from a single program and a real
-    parameter. Diagonal substitution contradicts its value at that real.

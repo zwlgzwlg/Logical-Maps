@@ -1,0 +1,41 @@
+id: paired-sites-with-possibility-cones
+name: Paired sites with canonical possibility cones
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Inextensible comprehension and maximal possibility
+  without the two-hat bound, 25 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+sigma_scope: any Σ
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - inextensible-comprehension-r
+  - possibility-plus-signature-r
+  - two-hat-implies-nd-necessity
+  fails:
+  - five-implies-two-hat-necessity
+  writeup: paired-sites-with-possibility-cones
+  text: Inextensible coextensions can be empty in the cones realizing Possibility+. Partial returns on
+    pins give the two-hat bound by ND. A new singleton at V separates 5-necessity from two-hat necessity
+    by Barcan for 5-necessity.
+purpose: The canonical cones realize signature Possibility+ and can be left empty in inextensible copies.
+  Partial returns on pins give the implication from two-hat necessity to ND-necessity, while an extra
+  singleton separates 5-necessity from two-hat necessity.
+group: paired-sites-at-a-boundary-of-pure-theories
+settings:
+  construction: Use a site W of doublets, a site V with one extra singleton, and all block-preserving
+    maps, including collapses. Add canonical cones with all assignments into them. Use countably pinned
+    target-equivariant profiles at the paired sites. Evaluate at W.

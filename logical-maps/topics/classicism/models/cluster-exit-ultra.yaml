@@ -1,0 +1,84 @@
+id: cluster-exit-ultra
+name: Arithmetic exits with and without real structures at the source
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex and OpenAI API researchers, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex and OpenAI API researchers, prompted by Daniel Kodsi, Arithmetic exits with and without
+  real structures at the source, 24 December 2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: >-
+  An arithmetic consistency sentence changes on exit to a site with no
+  real structure. Full outer extensions preserve Necessity of Second-Order
+  Analysis, while Cohen classes exclude real structures even at the source.
+  A single exit preserves .3 and clopen projections supply possible witnesses.
+group: arithmetic-comparisons-through-exits
+settings: {construction: ultra}
+sigma_scope: any Σ
+meets:
+  consistency-test: >-
+    The group and Boolean cores provide standard examples of the
+    respective exit theories. Their supported numeral orbits identify
+    the standard numbers at all the new sites.
+arguments:
+- id: arithmetic
+  choice: uses
+  writeup: return-series-arithmetic
+  holds: [necessary-axiom-of-infinity-t, axiom-of-infinity-e, finite-weak-inextensibility-r]
+  fails: [necessity-of-arithmetic]
+  text: >-
+    Enumerate the consequences at counting type $t$ of the selected
+    recursive theory. Its standard example certifies consistency, but
+    second incompleteness gives an exit denying that very sentence.
+    The added stages have natural individuals and scalar row indicators.
+    Moving omissions along a higher priority row exclude infinite weakly
+    inextensible extensions at the source.
+- id: group-exit
+  when: {construction: [ultra, cofinite]}
+  choice: uses
+  writeup: return-series-arithmetic
+  holds: [necessity-of-second-order-analysis, well-ordering-r, truths-are-nd-necessary]
+  fails: [necessary-axiom-of-infinity-e, necessary-relational-choice-r]
+  text: >-
+    Full outer extensions give well-orders and full second-order analysis.
+    Projection guards give ND necessity. The group exit has no real
+    structures, only one individual, and no Relational Choice on scalars.
+- id: cohen-exit
+  when: {construction: [direct, hierarchy]}
+  choice: uses
+  writeup: return-series-arithmetic
+  holds: [second-order-analytic-necessitism, necessary-finite-weak-inextensibility-r,
+    necessary-atomlessness, necessary-axiom-of-infinity-e]
+  text: >-
+    A fresh Cohen class splits nonzero rows and escapes any proposed
+    coding of all reals. Absence of real structures, the finite omission
+    bound and individual infinity also hold throughout the chosen exit.
+- id: single-projection
+  when: {construction: [ultra, direct]}
+  choice: uses
+  writeup: return-series-arithmetic
+  holds: [necessary-modal-dot-three, independence-signature-r]
+  text: >-
+    A non-top exit coordinate prevents a box on every outer shift.
+    With both coordinates top, compare the first defective priority.
+    Where both are non-top use .3 at the exit. Finite avoidance interprets
+    the signature independently.
+- id: clopen-projections
+  when: {construction: [cofinite, hierarchy]}
+  choice: uses
+  writeup: return-series-arithmetic
+  holds: [possibly-witnessed-possibility-r, necessary-atomlessness]
+  text: >-
+    A possible pure existential assertion reaches a witness at some level
+    or the base. Assign finitely many witnesses on disjoint clopen cylinders
+    and apply compactness. Clopen splitting handles nonzero projections,
+    row splitting handles occupied local tables, and the base is atomless.

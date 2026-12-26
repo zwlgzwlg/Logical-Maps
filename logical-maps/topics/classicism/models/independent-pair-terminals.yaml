@@ -1,0 +1,41 @@
+id: independent-pair-terminals
+name: Independent pairs at terminal points
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Independent pairs at terminal points, 24 December 2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Each terminal witness can be lifted separately for Barcan. An intensional selection at the root
+  would have to distinguish members of infinitely many independent pairs, beyond any finite support.
+group: terminal-domains-with-symmetry-restrictions
+settings:
+  construction:
+    text: Use a root with countably many three-individual terminal exits. Root individuals are eventually
+      the distinguished individual, and all relation profiles have finite support for the independent
+      swaps at the exits.
+sigma_scope: any Σ
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - necessary-grz
+  - necessary-strong-atomicity-r
+  - necessary-barcan-r
+  - necessary-rigid-comprehension-r
+  - axiom-of-infinity-t
+  fails:
+  - intensional-choice-r
+  - modal-dot-two
+  writeup: independent-pair-terminals
+  text: A unique choice at every terminal would have to break the symmetry of infinitely many pairs. Every
+    admissible choice has finite support.

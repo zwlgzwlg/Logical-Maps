@@ -1,0 +1,37 @@
+id: cocountable-entrances-with-ultrapower-return
+name: Cocountable entrances with an ultrapower return
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Strong atomhood without Tame Rigidity, 24 December
+  2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Cocountable agreement covers every individual at once, making the full individual field weakly
+  rigid. A varying omission in its ultrapower return destroys weak inextensibility, refuting Tame Rigidity
+  despite Functional Choice.
+group: ultrapower-entrances-and-limit-stages
+settings:
+  construction:
+    text: At R use entrance families modulo countable exceptions, with a common diagonal parent. At
+      S take a current extension and an ultrapower return to R.
+sigma_scope: any Σ
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - functional-choice-r
+  - necessary-atoms-are-strong-atoms-r
+  fails:
+  - tame-rigidity-r
+  writeup: random-graph-embeddings-with-marker
+  text: The construction verifies Functional Choice, □Atoms are strong atoms. It refutes Tame Rigidity.

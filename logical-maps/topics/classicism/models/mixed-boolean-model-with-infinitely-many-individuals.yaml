@@ -1,0 +1,42 @@
+id: mixed-boolean-model-with-infinitely-many-individuals
+name: Mixed Boolean model with infinitely many individuals
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Homogeneous and mixed Boolean models for analytic
+  necessitism and the continuum hypothesis, 25 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+meets:
+  new-in-zfc: Of the two members using this forcing, only this one has a countably infinite individual domain.
+purpose: Taking the natural numbers as individuals gives Potential Infinity. The forcing both reverses
+  CH and adds a real, so Analytic Necessitism fails even with Barcan for relational types.
+group: full-boolean-valued
+settings:
+  algebra: reverse-with-cohen
+  individuals: natural-numbers
+  signature: mixed
+sigma_scope: All admitted types and the full fixed signature Σ. Potential Infinity holds at e; the three
+  negative principles fail at σ=t, with every n≥1 for the second-order principle.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - potential-infinity-e
+  writeup: homogeneous-cohen-model-with-witnessed-evaluation
+  text: >-
+    At the atom the crisp characteristic function of the standard numerals is an
+    available inductive predicate. Thus the numbers counted at $e$ are precisely
+    those numerals, and each holds of a finite initial segment of $\omega$ at the
+    atom itself. At $t$ the forcing reverses CH and adds a real. The obstruction
+    to rigidity persists at every arity bound since a structure with represented
+    powers would already supply a rigid continuum.

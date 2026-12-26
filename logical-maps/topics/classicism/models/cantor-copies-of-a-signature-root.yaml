@@ -25,11 +25,13 @@ settings:
   names:
     text: The public names have their old values at every entrance.
 definition: >-
-  The copies are of a fixed signature Possibility+ model, for instance the signature-definable root
-  [[coalesced-definable-root-signature]]; the loops are those of [[stone-terminal-cantor]].
+  The copies are of the signature-definable root
+  [[coalesced-definable-root-signature]], built with countably many extra individual names
+  and then restricted to Σ. The loops are those of [[stone-terminal-cantor]].
 purpose: >-
   Built to show signature Possibility+ with Atomlessness (so with Actuality failing), together with failures of
-  Boolean Completeness at t and Countable Boolean Completeness.
+  Boolean Completeness at t and Countable Boolean Completeness. Swapping pairs of labels
+  in the old root gives failure of Rigid Power in the same model.
 sigma_scope: "any Σ"
 arguments:
 - id: two-clopen-splittings
@@ -42,3 +44,13 @@ arguments:
     clopen subsets. The loop cylinders also have a countable family lacking
     a join. Full actual extensions admit well-orders, and the identity on
     individuals at each old entrance preserves every eligible named tuple.
+- id: swapping-labels
+  choice: uses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  fails: [rigid-power-r]
+  writeup: swapping-labels-at-canonical-exits
+  text: >-
+    Each label varies with one Cantor bit. All labels together have constant image. No rigid
+    subfamily can pick out the even labels at a given copy since that image must be locally
+    constant too. A tester omitting just that subfamily witnesses failure of weak inextensibility.

@@ -1,0 +1,44 @@
+id: recurrent-approximations-to-cantor-many-split-entrances
+name: Recurrent approximations to Cantor-many split entrances
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Approximating split entrances and separating self-atoms,
+  25 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Discrete approximations supply self-atoms at the root, while Cantor variation keeps the limiting
+  rows from being atoms. Recurrence gives Signature B even though the split entrances defeat necessary
+  Strong Actuality.
+group: forks-and-split-returns
+settings:
+  construction:
+    text: A three-object action category with a Cantor-indexed family of split entrances, two returns,
+      discrete approximating arrows, and a free arrow back to the evaluation point. Admit locally constant
+      entrance rows and eventually matching approximation rows at every relational type.
+sigma_scope: Every fixed signature Σ, with singleton individual domain, individual names denoting its
+  member and relational names denoting top. Evaluate at Z.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - signature-b-r
+  - self-atomicity-r
+  - atomicity-t
+  - necessary-atoms-are-self-atoms-t
+  - necessary-axiom-of-infinity-t
+  - second-order-analytic-necessitism
+  fails:
+  - necessary-strong-actuality
+  writeup: recurrent-approximations-to-cantor-many-split-entrances
+  text: Recurrence validates both closed B schemas, while discrete approximations give self-atomicity
+    at the evaluation point and Cantor variation prevents stabilized arrows from being atoms anywhere.

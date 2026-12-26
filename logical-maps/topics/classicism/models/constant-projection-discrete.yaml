@@ -1,0 +1,26 @@
+id: constant-projection-discrete
+name: Constant projections to arithmetic components
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Changing mathematics with constant projections, 24 December
+  2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+sigma_scope: any Σ
+purpose: Constant projections keep the arithmetic components independent of the upper assignment, allowing
+  disagreement on arithmetic, analysis and CH. Discrete rows give necessary Atomicity and .3, while
+  Cantor rows give necessary Atomlessness and refute .2.
+group: constant-projections-to-arithmetic-components
+settings:
+  rows: discrete
+arguments: []

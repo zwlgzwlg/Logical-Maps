@@ -1099,7 +1099,11 @@ function decodeLynchpins(LP) {
     if (t && !Array.isArray(t) && t.fields) {
       rep.rows = t.data.map(a => {
         const r = {};
-        t.fields.forEach((f, i) => { if (a[i] !== null) r[f] = ID_FIELDS.has(f) ? dec(a[i]) : a[i]; });
+        // A row may omit trailing nulls for absent fields.
+        a.forEach((v, i) => {
+          const f = t.fields[i];
+          if (v !== null) r[f] = ID_FIELDS.has(f) ? dec(v) : v;
+        });
         return r;
       });
     }
@@ -1125,6 +1129,14 @@ function restoreLeanUrls(D) {
   decodeLynchpins(D.lynchpins);
   restoreLeanUrls(D);
   delete D.lean_url_base;
+  // The largest maps store repeated variant fields on the original model alone.
+  const models = new Map((D.models || []).map(m => [m.id, m]));
+  for (const m of models.values()) {
+    if (!m.inherited_fields) continue;
+    const base = models.get(m.variant_of);
+    for (const k of m.inherited_fields) m[k] = JSON.parse(JSON.stringify(base[k]));
+    delete m.inherited_fields;
+  }
   const shared = D.shared_arguments;
   if (shared) {
     for (const m of D.models || []) {

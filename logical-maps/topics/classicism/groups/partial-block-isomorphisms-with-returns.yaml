@@ -1,0 +1,21 @@
+id: partial-block-isomorphisms-with-returns
+name: Partial block isomorphisms with returns
+about: A return collapses added individuals while ordinary partial isomorphisms preserve and reflect
+  the block relation on survivors.
+definition: '{{return}}'
+parameters:
+  return:
+    text: How the return is defined.
+    generate: true
+    values:
+      principal:
+        label: principal
+        text: Evaluate at R with countably many old individuals and a principal ultrafilter. Ordinary
+          moves at V can erase extras and preserve and reflect the block relation on survivors.
+      free:
+        label: free
+        text: Evaluate at R with a singleton old domain and a free ultrafilter on entrance indices. The
+          ordinary site permits erasures and partial block isomorphisms.
+order:
+- partial-block-isomorphisms-with-a-principal-return
+arguments: []

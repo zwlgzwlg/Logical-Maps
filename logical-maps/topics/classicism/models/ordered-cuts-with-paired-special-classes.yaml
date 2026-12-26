@@ -1,0 +1,38 @@
+id: ordered-cuts-with-paired-special-classes
+name: Ordered cuts with paired special classes
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Ordered cuts with paired special classes, 24 December
+  2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Pairing special classes restricts symmetries without restricting the finite exceptional injections.
+  The two halves can therefore obstruct Transversal while the cut argument still gives propositional
+  completeness and finite weakly inextensible extensions.
+group: maps-allowing-finite-exceptions
+settings:
+  construction:
+    text: Use a single object with ordinally ordered levels and paired halves of special components.
+      Symmetries respect the pairs while the finite exceptional injections at cuts are unrestricted.
+sigma_scope: any Σ
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - necessary-boolean-completeness-t
+  - necessary-finite-weak-inextensibility-r
+  fails:
+  - transversal-r
+  writeup: ordered-cuts-with-paired-special-classes
+  text: The construction verifies □Boolean Completeness (type t), □Finite Weak Inextensibility. It refutes
+    Transversal.

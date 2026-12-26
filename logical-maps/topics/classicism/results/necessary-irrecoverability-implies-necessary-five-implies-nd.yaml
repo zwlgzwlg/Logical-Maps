@@ -1,0 +1,34 @@
+id: necessary-irrecoverability-implies-necessary-five-implies-nd
+premises:
+- necessary-irrecoverability
+conclusion: necessary-five-implies-nd-necessity
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026, with the common proof
+    by OpenAI Codex, prompted by Daniel Kodsi, 25 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026 (original proof only)
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, recurrence and Irrecoverability, 24 December 2026.
+- Dorr and Claude Opus 5.5, formulation of Irrecoverability, 7 December 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, Irrecoverability and the loss of a truth, 25 December 2026.
+source_names:
+- Codex via Kodsi, 24 Dec
+- Dorr and Claude, 7 Dec
+- Codex via Kodsi, common proof, 25 Dec
+references: []
+proof: >-
+  Under necessary Irrecoverability, $\forall p\,\Box\neg L(p)$ holds everywhere by
+  instantiation and 4, where $L$ is defined in the
+  [[irrecoverability-and-barcan-t-imply-necessary-irrecoverability|common proof]].
+  By (2), $N=\Box_{\ne}$ necessarily satisfies $\forall a\,(a\to N\Diamond_{\ne}a)$.
+  Since $N$ necessarily satisfies the N and K laws as well, it is necessarily an
+  S5 operator, giving $\Box_5 b\to N b$ necessarily.
+changes:
+- date: '2026-12-25'
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  summary: >-
+    Shared the proof that the ND operator satisfies B with the two-hat arguments.

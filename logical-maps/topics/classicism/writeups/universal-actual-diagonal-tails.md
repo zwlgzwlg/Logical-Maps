@@ -42,9 +42,13 @@ The universal list therefore includes this action on $B$. On its distinguished c
 
 ## Failure of necessary Transversal
 
-Take $w=0^\omega$ in the old Cantor component. Suppose a profile $\Phi$ supported by $K_n$ picks one representative per coextension class of properties of propositions there. Let $g$ flip digit $n+1$, set $v=g(w)$, and use the admitted property $F_g(p)=g^{-1}[p]$ on the enlarged proposition domain. It has clopen fibres, and $g$ commutes with all sufficiently deep $K_l$. The chosen representative $Y$ of this property satisfies $w\in Y(p)$ exactly when $v\in p$.
-
-The remaining contradiction is the [diagonal-tail permutation argument](supported-diagonal-tail-permutations.html). Every $h\in K_n$ fixing $w,v$ fixes $Y$ by uniqueness. Choose $m\ge n+1$ supporting $Y$ and let $k\in K_m$ flip digit $m+1$. A finite permutation of tail prefixes in $K_n$ can fix $w,v,k(w)$ and move $k(v)$: these are four distinct points in the same $n$-cylinder, so use sufficiently long distinct tail prefixes and swap the last such prefix with an unused one. Call that permutation $l$. Both $l$ and $k$ fix $Y$. Thus $k^{-1}lk$ fixes $w,Y$ and moves $v$, contradicting the displayed characterization since the Cantor clopens still distinguish the two images of $v$. This refutes necessary Transversal while local Transversal holds at $\star$.
+The isolated point sees $w=0^\omega$ in the Cantor component. Apply the
+[diagonal tail argument](supported-diagonal-tail-permutations.html) there, taking
+$P(p)=p\cap C$. Every Cantor clopen occurs by extending it by the empty set.
+Use the shifted evaluation table on $C$ and empty extensions on every other
+component. It has clopen fibres and is supported beyond the flipped bit since
+the action preserves $C$. This refutes necessary Transversal while local
+Transversal holds at $\star$.
 
 ## Choice failures and mathematical structures
 

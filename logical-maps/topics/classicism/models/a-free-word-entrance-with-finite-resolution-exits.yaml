@@ -1,0 +1,42 @@
+id: a-free-word-entrance-with-finite-resolution-exits
+name: A free-word entrance with finite-resolution exits
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two entrances separating rigidity from necessary
+  tame rigidity, 25 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Finite partitions at the entrances preserve exact rigid copies, and disjoint word sectors realize
+  possible witnesses. At the limit a weakly rigid field can lose weak inextensibility, defeating necessary
+  Tame Rigidity.
+group: word-actions-with-terminal-fans
+settings:
+  construction: Use a free-word entrance R with exits of every finite resolution to a convergent-sequence
+    fan S → H → T. At S require eventual constancy of terminal rows, including their limit value; at each
+    entrance exit require constancy on its specified finite partition. All other rows are unrestricted.
+    Interpret the signature by simultaneous coding in disjoint one-letter subtrees. Evaluate at R.
+sigma_scope: Every set-sized signature Σ, with the coding interpretation specified in the proof; singleton
+  individuals throughout.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - rigid-comprehension-r
+  - weakly-rigid-power-r
+  - self-atomicity-r
+  - possibly-witnessed-possibility-r
+  fails:
+  - necessary-tame-rigidity-r
+  writeup: nested-terminal-supports-on-a-four-site-chain
+  text: Finite-resolution exits give rigid comprehension and relational self-atoms, while independent
+    subtrees realize all possible pure witness demands and the limit branch refutes necessary tame rigidity.

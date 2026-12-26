@@ -1,0 +1,25 @@
+id: potential-infinity-t-and-atoms-are-strong-atoms-t-imply-axiom-of-infinity-t
+premises:
+- potential-infinity-t
+- atoms-are-strong-atoms-t
+conclusion: axiom-of-infinity-t
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  - Independent OpenAI API reviewer, prompted by Daniel Kodsi, unboxed Strong Atomicity case only, Campaign 282, 10 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Short consequences of counting, 24 December 2026.
+- OpenAI API investigators, prompted by Daniel Kodsi, uniform bounds for finite joins of strong atoms,
+  Campaign 246 and the unboxed theorem under Strong Atomicity in Campaign 282, 10 December 2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+- OpenAI via Kodsi, 10 Dec
+references: []
+proof: If the scalar algebra is finite then every nonzero part contains an atom. The strength assumption
+  yields Strong Atomicity, and the finite bound contradicts Potential Infinity. The same reasoning applies
+  under a box. See the write-up.

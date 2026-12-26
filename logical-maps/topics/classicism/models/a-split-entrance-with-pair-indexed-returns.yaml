@@ -1,0 +1,40 @@
+id: a-split-entrance-with-pair-indexed-returns
+name: A split entrance with pair-indexed returns
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Intensional selection at free and split entrances,
+  25 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: A split entrance lets the root realize current selections intensionally. At the other site
+  the returns indexed by unordered pairs would require choosing a member of each pair, which finite
+  support prevents.
+group: forks-and-split-returns
+settings:
+  construction:
+    text: Two sites r and w with an arrow a:r→w and retractions b_i:w→r indexed by unordered pairs
+      of atoms, subject only to b_i a=1_r. Use all finitely supported extension tables under simultaneous
+      permutations of atoms and arrow indices, evaluating at r.
+sigma_scope: C(Σ), for any fixed set-sized typed nonlogical signature Σ; Intensional Choice at every
+  admitted type and Plenitude at every admitted input and relational output type.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - intensional-choice-r
+  - plenitude-r
+  fails:
+  - necessary-intensional-choice-r
+  writeup: free-substitutions-with-a-fixed-entrance-and-a-stone-alphabet
+  text: The split entrance permits literal representation of actual functions, while an inaccessible
+    family of pair choices at the successor defeats necessary Intensional Choice.

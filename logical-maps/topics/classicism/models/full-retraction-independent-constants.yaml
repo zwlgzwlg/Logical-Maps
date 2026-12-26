@@ -77,16 +77,6 @@ arguments:
     Each name has a root loop moving its value and fixing the other names.
     Every application of a closed pure operation to the other names remains
     fixed along this loop, so it differs from the moving name.
-- id: functional-choice
-  holds: [functional-choice-r]
-  choice: uses
-  writeup: full-retraction-independent-constants
-  text: >-
-    Choose an output for each current input of a serial relation. Each outgoing
-    arrow injects the current inputs, since it has a left inverse. In the
-    operation's extension at that arrow prescribe the transported output for each
-    such transported input. These extensions yield a full operation returning the
-    chosen outputs as entities.
 - id: barcan
   fails: [barcan-r]
   choice: free

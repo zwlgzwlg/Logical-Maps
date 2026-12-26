@@ -1,0 +1,38 @@
+id: decreasing-symmetries-on-an-integer-line
+name: Decreasing symmetries on an integer line
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, A line of decreasing symmetries without Rigid Power,
+  24 December 2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: As the line advances, permutations must fix more blocks pointwise. A newly rigid subset need
+  have no supported antecedent, defeating necessary Rigid Power even with linearly ordered stages and
+  signature noncontingency.
+group: shifts-with-changing-individuals
+settings:
+  construction: Evaluate at 0 on the integer chain decorated by binary translations. Above block k the allowed
+    permutations fix that block pointwise, releasing new rigid subsets.
+sigma_scope: any Σ
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - atomlessness
+  - modal-dot-three
+  - no-contingency-signature-r
+  fails:
+  - necessary-rigid-power-r
+  writeup: decreasing-symmetries-on-an-integer-line
+  text: The construction verifies Atomlessness, .3, No Contingency (signature Σ). It refutes □Rigid
+    Power.

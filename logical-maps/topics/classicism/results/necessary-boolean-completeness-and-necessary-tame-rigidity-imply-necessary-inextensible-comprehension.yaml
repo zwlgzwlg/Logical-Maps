@@ -1,0 +1,26 @@
+id: necessary-boolean-completeness-and-necessary-tame-rigidity-imply-necessary-inextensible-comprehension
+premises:
+- necessary-boolean-completeness-r
+- necessary-tame-rigidity-r
+conclusion: necessary-inextensible-comprehension-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-25'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, necessitation of the local argument in [[boolean-completeness-and-tame-rigidity-imply-inextensible-comprehension]], 25 December 2026.
+source_names:
+- Codex via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.5, pp. 16–17
+  note: Necessitation of theorems and K.
+proof: >-
+  For each $\bar\sigma t$, [[boolean-completeness-and-tame-rigidity-imply-inextensible-comprehension]]
+  uses just the two premise instances at that type. Necessitate the closed conditional and
+  apply K to the boxed premises. The box encloses the existential conclusion, so the meet
+  and its restriction may be chosen afresh at each point.

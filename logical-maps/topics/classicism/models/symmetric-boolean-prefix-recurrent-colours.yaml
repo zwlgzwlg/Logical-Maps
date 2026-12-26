@@ -228,6 +228,20 @@ arguments:
     arrow into $V_0$, colours being preserved and $C_0=\{0,1\}$, so $\neg p$ is ND-necessary there and
     $\Diamond_{\ne}p$ fails outside $p$. So at $V_0$ two-hat necessity, and hence 5-necessity and
     truth, do not imply ND-necessity, and the boxed forms fail at $A$.
+- id: incompatible-tail-evaluations
+  by: OpenAI API researchers, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  fails: [necessary-modal-dot-two]
+  text: >-
+    Reach $V_0$ from $A$ by a surjection killing infinitely many free generators and sending the
+    rest onto the $d_n$. Its kernel is dense, since one of the killed generators absent from any
+    given nonzero finite expression can be met with it to give a nonzero part. At $V_0$ the
+    proposition $P$ testing $h(d_0)=0$ is symmetric and pinned by $d_0$. The two endomorphisms
+    $f_i$ sending $d_0$ to $i=0,1$ and $d_{n+1}$ to $d_n$ are onto and preserve the trivial
+    colour subalgebra. Every continuation of $f_0$ gives $P$ and every continuation of $f_1$
+    gives its negation. Thus $\Diamond\Box P$ holds but $\Box\Diamond P$ fails. The test uses
+    only the arrow bases.
 notes: >-
   Separates Rigid Comprehension, □BF and □Rigid Power from Weakly Rigid Power and □Tame Rigidity,
   strengthening symmetric-recurrent-colours, which has Tame Rigidity in place of Rigid Comprehension. So Rigid

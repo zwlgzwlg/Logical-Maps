@@ -1,0 +1,143 @@
+id: well-ordered-priorities
+name: Well-ordered priorities
+about: An ordinal cut retains lower rows and freezes higher rows at one selected column, with equality
+  tested by a filter separately at each rank.
+definition: Use letters indexed by a countable ordinal and a numerical column. Reduce a word to its first
+  letter of least ordinal. {{columns}}
+parameters:
+  columns:
+    text: Column comparison and restrictions on extensions.
+    generate: true
+    values:
+      cofinite-full:
+        label: cofinite full
+        text: The priority rows equal the current row above a countable bound and are compared separately
+          at each ordinal modulo a column filter. Evaluate at the empty word. Use the cofinite filter
+          with unrestricted extensions. Use a fixed individual and top relations as names.
+      ultra-full:
+        label: ultrafilter full
+        text: The priority rows equal the current row above a countable bound and are compared separately
+          at each ordinal modulo a column filter. Evaluate at the empty word. Use a free ultrafilter
+          on the natural numbers with unrestricted extensions. Use a fixed individual and top relations
+          as names.
+      cofinite-supported:
+        label: cofinite supported
+        text: The priority rows equal the current row above a countable bound and are compared separately
+          at each ordinal modulo a column filter. Evaluate at the empty word. Use the cofinite filter
+          with countable supports under permutations of individuals. Use a fixed individual and top relations
+          as names.
+      ultra-supported:
+        label: ultrafilter supported
+        text: The priority rows equal the current row above a countable bound and are compared separately
+          at each ordinal modulo a column filter. Evaluate at the empty word. Use a free ultrafilter
+          on the natural numbers with countable supports under permutations of individuals. Use a fixed
+          individual and top relations as names.
+      markers:
+        label: markers
+        text: At each fixed cut the priority rows equal the current row above a countable bound and are
+          compared separately at each ordinal modulo a column filter. Evaluate at the empty word. Use
+          the cofinite filter with an uncountable family of integer blocks, block translations and finite
+          marker cores. Use a fixed individual and top relations as names.
+order:
+- ordinal-priority-cofinite-full
+arguments:
+- id: shared-construction
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: ordinal-priority
+  holds:
+  - necessary-grz
+  - necessary-finite-weak-inextensibility-r
+  - necessary-axiom-of-infinity-t
+  - necessary-axiom-of-infinity-e
+  - necessity-of-second-order-analysis
+  - no-contingency-signature-r
+  - necessary-self-atoms-are-strong-atoms-r
+  fails:
+  - independence-signature-r
+  - analytic-necessitism
+  - boolean-completeness-t
+  text: The least priority with a possible true occurrence gives Grz. Two high priorities and a sequence
+    of varying omissions witness failure of weak inextensibility for every infinite extension. The ability
+    to decide a set of columns determines the atomicity and scalar completeness tests.
+- id: case-cofinite-full-ultra-full-cofinite-supported-ultra-supported
+  when:
+    columns:
+    - cofinite-full
+    - ultra-full
+    - cofinite-supported
+    - ultra-supported
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: ordinal-priority
+  holds:
+  - necessary-transversal-r
+  - necessary-intensional-choice-r
+- id: case-cofinite-full-cofinite-supported-markers
+  when:
+    columns:
+    - cofinite-full
+    - cofinite-supported
+    - markers
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: ordinal-priority
+  holds:
+  - necessary-atomlessness
+  - necessary-atoms-are-strong-atoms-r
+  fails:
+  - countable-boolean-completeness-t
+  - modal-dot-two
+- id: case-cofinite-full-ultra-full
+  when:
+    columns:
+    - cofinite-full
+    - ultra-full
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: ordinal-priority
+  holds:
+  - modal-well-ordering-r
+- id: case-ultra-full-ultra-supported
+  when:
+    columns:
+    - ultra-full
+    - ultra-supported
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: ordinal-priority
+  holds:
+  - necessary-modal-dot-three
+  - necessary-atomicity-r
+  - necessary-countable-boolean-completeness-t
+  fails:
+  - self-atomicity-t
+  - countable-boolean-completeness-r
+- id: case-cofinite-supported-ultra-supported-markers
+  when:
+    columns:
+    - cofinite-supported
+    - ultra-supported
+    - markers
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: ordinal-priority
+  fails:
+  - relational-choice-r
+- id: case-markers
+  when:
+    columns:
+    - markers
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: ordinal-priority
+  fails:
+  - transversal-r
+  - intensional-choice-r

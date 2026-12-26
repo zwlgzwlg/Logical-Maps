@@ -1,0 +1,25 @@
+id: symmetric-maps-between-two-bases
+name: Symmetric maps between finite and infinite bases
+about: With all maps of the specified kind, a finite prescription extends whenever it respects the distinguished
+  point, if any. This controls what can be forced by an occurrence at a finite base.
+definition: Use two bases, one finite and one countably infinite. Require finite source pins and target
+  equivariance. Transport takes a pin to its image. The union of the parameter pins determines the whole
+  transported parameters, so it pins abstractions. {{maps}}
+parameters:
+  maps:
+    text: Choice of maps and individual domains.
+    generate: true
+    values:
+      pointed:
+        label: pointed sets
+        text: Take all pointed maps between a singleton and a countably infinite pointed set. Individuals
+          are the base points. Use every pointed target permutation and evaluate at the singleton.
+      all:
+        label: all maps
+        text: Take every map between the bases, with a doubleton as finite base. The symmetry group is
+          trivial at the doubleton and full at the infinite base. Use singleton individual domains and
+          evaluate at the infinite base.
+        sigma_scope: any Σ
+order:
+- a-pointed-singleton-with-an-infinite-retracting-extension
+arguments: []

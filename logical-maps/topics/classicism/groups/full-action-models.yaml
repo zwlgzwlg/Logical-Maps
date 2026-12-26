@@ -111,7 +111,7 @@ parameters:
           infinitely-many-individuals-everywhere: $D$ is infinite and the individuals at every object.
           homogeneous-individuals: >-
             A permutation of $D$ commutes with every arrow's action, the identity,
-            so it is an automorphism at type $e$ and extends, by conjugation, to the full domains
+            so in the pure reduct it acts at type $e$ and extends, by conjugation, to the full domains
             of the other types, carrying each individual to its image.
   sigma:
     text: The interpretation of Σ. A member whose construction leaves Σ free is recorded with Σ top
@@ -150,6 +150,15 @@ parameters:
         requires: [sigma-apart, actuality-contingent]
         meets:
           sigma-true-atom: This is the interpretation.
+      one-moving:
+        sigma_scope: "any Σ"
+        text: >-
+          Choose one relational constant, full at the identity and empty at the other arrow.
+          Interpret all other relational constants by top. If there are individual constants,
+          interpret them all by one fixed individual.
+        label: one varying relation name
+        brief: just one constant varies, interpreted by the true atom at every argument
+        requires: [two-arrow-monoid]
       opposite-singletons:
         sigma_scope: "Σ consisting of two propositional constants"
         text: >-
@@ -254,14 +263,21 @@ order:
 - full-two-object-retract
 - full-infinite-s5
 - full-two-object-chain-free-loop
+- constant-exit-with-two-inverses
+- transformations-with-many-returns
 - full-two-object-double-retraction
 - full-three-object-fork
 - full-monoid-ac-equals-bc
+- suffix-merger
+- two-generators-square-zero
+- directed-merger
 - full-two-object-chain-new-individual
+- singleton-entrance-to-infinite-individuals
 - full-omega-chain-new-individuals
 - countable-terminal-fan-new-individual
 - countably-many-sections
 - full-retraction-independent-constants
+- free-generators-with-a-finite-return-site
 
 meets:
   rigid-haecceity-disjunctions: >-
@@ -291,6 +307,8 @@ meets:
     $1\in k\cdot a$ would need $1\circ k=1$.
 
 conditions:
+- id: two-arrow-monoid
+  text: There is one object and exactly two arrows, both acting identically on individuals.
 - id: two-element-arrow-group
   text: The category has one object and its arrows form a group of order two.
 - id: sigma-apart
@@ -329,3 +347,42 @@ arguments:
     subset of each infinite carrier. This subset is power-closed with full current
     extensions and exceeds the benchmark. Thus every revised-small algebra is finite.
     Infinitely many singleton-arrow atoms supply all finite Boolean intervals.
+- id: one-moving-name
+  holds:
+  - modal-freedom-signature-r
+  - necessary-modal-dot-three
+  fails:
+  - no-contingency-signature-r
+  writeup: signature-b-r-and-mckinsey-imply-no-contingency-signature-r
+  text: Of two disjoint tuples of names, one is fixed by both arrows. A pure formula with those parameters
+    has the same truth value at both arrows, so the other possibility suffices for joint possibility.
+    The sentence that the designated relation has an instance is contingent (use the name itself at type
+    $t$). The two arrows are comparable by continuation at the sole object, giving necessary .3.
+  when:
+    sigma: one-moving
+  choice: free
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+- id: one-moving-name-in-a-group
+  requires:
+  - two-element-arrow-group
+  holds:
+  - signature-b-r
+  text: The inverse returns every denotation to itself, including that of the varying constant.
+  when:
+    sigma: one-moving
+  choice: free
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+- id: one-moving-name-at-an-idempotent
+  requires:
+  - unretracted-arrow
+  fails:
+  - signature-b-r
+  text: The second arrow must be idempotent. At that arrow the designated relation is permanently empty,
+    although it has an instance at the identity.
+  when:
+    sigma: one-moving
+  choice: free
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'

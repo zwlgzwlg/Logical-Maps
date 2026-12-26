@@ -119,3 +119,19 @@ arguments:
     groups. All current graphs on word codes and the closed ordinal
     thresholds are admitted. They present the small atomless Cantor algebra
     while every nonzero principal scalar interval has an atom.
+- id: a-preorder-of-cycle-lengths
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  fails: [zorn-r]
+  text: >-
+    At stage zero give the points of the cycle $C_d$ of length $d$
+    in $A_0$ rank $d$, and all other individuals rank zero. Compare
+    ranks by $\le$ at every arrow. All coefficients preserve rank, so
+    the constant table is equivariant and fixed by the source units.
+    For any admitted chain its whole profile has finite $H_0$-orbit.
+    Some positive multiple $kq_0$ fixes it, so its extension is invariant
+    under rotation by $k$ steps. If the chain meets $C_d$, antisymmetry
+    forces such a point to coincide with its rotate. Thus $d$ divides
+    $k$. Any point of $C_k$ bounds the chain, whereas no individual
+    is maximal since the next rank is always inhabited.

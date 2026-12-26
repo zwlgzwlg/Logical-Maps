@@ -1,0 +1,40 @@
+id: permutation-loops-with-stone-exits
+name: Permutation loops with Stone exits
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Permutation loops with Vicinity and no Transversal,
+  24 December 2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Invertible loops give Vicinity and the full terminals give McKinsey. Only class-preserving
+  permutations constrain current extensions, so a fresh class can be moved while fixing the support
+  of its proposed representative.
+group: entrance-profiles-and-stabilizers
+settings:
+  construction:
+    text: At the ordinary point use permutation loops with class-preserving symmetries and absorbing
+      exits to full extensional terminals over a countably infinite individual domain.
+sigma_scope: any Σ
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - necessary-vicinity
+  - necessary-mckinsey
+  - forcing-possibilism
+  - necessary-axiom-of-infinity-e
+  fails:
+  - transversal-r
+  writeup: permutation-loops-with-stone-exits
+  text: The construction verifies □Vicinity, □McKinsey, Mathematical Possibilism, □Axiom of Infinity
+    (type e). It refutes Transversal.

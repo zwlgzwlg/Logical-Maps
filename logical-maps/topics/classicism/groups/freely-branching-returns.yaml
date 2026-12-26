@@ -1,0 +1,77 @@
+id: freely-branching-returns
+name: Freely branching returns
+about: Words of independent returns share the same predecessor after every entrance while the entrance
+  forecasts agree on ultrafilter trees.
+definition: Use return words over an alphabet including a letter for each syntactic test of a pure formula
+  at distinct names. Keep numerical entrance histories and compare forecasts on trees branching on a
+  set in a fixed free ultrafilter at each retained node. Interpret the names by gluing in witnesses on
+  their assigned returns. {{domain}}
+parameters:
+  domain:
+    text: The choice of domain.
+    generate: true
+    values:
+      symmetric:
+        label: symmetric
+        text: Take individuals to be countably supported functions on return words with values in an
+          uncountable pointed set. Use all permutations fixing its distinguished point.
+      singleton:
+        label: singleton
+        text: Use a singleton value set and trivial group.
+order:
+- free-returns
+arguments:
+- id: shared-construction
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: free-returns
+  holds:
+  - logical-necessity-r
+  - necessary-finite-inextensibility-r
+  - necessary-finite-weak-rigidity-r
+  - necessary-axiom-of-infinity-t
+  - necessity-of-second-order-analysis
+  - necessary-actuality
+  - necessary-truth-implies-two-hat-necessity
+  - necessary-intensional-choice-r
+  - necessary-atomicity-r
+  fails:
+  - analytic-necessitism
+  - countable-boolean-completeness-t
+  - mckinsey
+  - modal-dot-two
+  - irrecoverability
+  - two-hat-implies-nd-necessity
+  - self-atoms-are-strong-atoms-t
+  - self-atoms-are-atoms-t
+  - functional-choice-r
+  - atoms-are-self-atoms-t
+  text: Returns from a new generic history agree, although arbitrary initial parameters can distinguish
+    their returns. Gluing therefore realizes the signature tests. The common return from a generic history
+    also allows a tester to omit varying instances of any infinite extension.
+- id: case-symmetric
+  when:
+    domain:
+    - symmetric
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: free-returns
+  holds:
+  - necessary-axiom-of-infinity-e
+  fails:
+  - relational-choice-r
+- id: case-singleton
+  when:
+    domain:
+    - singleton
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: free-returns
+  holds:
+  - forcing-possibilism
+  - modal-well-ordering-r
+  fails:
+  - possible-infinity-e

@@ -1,0 +1,140 @@
+id: reserve-markers
+name: Reserve markers
+about: Block translations move markers outside the countably supported data while preserving the restrictions
+  imposed at a chosen block.
+definition: At one individual take markers in blocks indexed by an uncountable set. Within each block
+  use translations by an uncountable abelian group. A cut deletes arbitrary markers in finitely many
+  blocks. Tables have countable marker cores. Evaluate at the empty cut. {{heads}}
+parameters:
+  heads:
+    text: The number of heads and any further exits.
+    generate: true
+    values:
+      single:
+        label: single
+        text: Take a single head with cuts alone. Use the unique individual and top relations for the
+          signature.
+      multiple:
+        label: multiple
+        text: Use countably many interchangeable heads with a common core. Use the unique individual
+          and top relations for the signature.
+      priorities:
+        label: priorities
+        text: Add ordinal priorities with cofinite column comparison. Use the unique individual and top
+          relations for the signature.
+      exit:
+        label: exit
+        text: Add cofinite ordinal priorities and a terminal ultrafilter component. Use the unique individual
+          and top relations for the signature.
+order:
+- reserve-markers-plain
+arguments:
+- id: shared-construction
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: reserve-markers
+  holds:
+  - necessary-intensional-choice-r
+  - necessary-axiom-of-infinity-t
+  fails:
+  - transversal-r
+  - relational-choice-r
+  - axiom-of-infinity-e
+  text: Unused markers let the spelling of a selector retain the information needed at every cut. Independent
+    translations still prevent a transversal. In the versions with priorities the varying-column omission
+    test also excludes infinite weakly inextensible extensions.
+- id: case-single-multiple-priorities
+  when:
+    heads:
+    - single
+    - multiple
+    - priorities
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: reserve-markers
+  holds:
+  - necessary-atomlessness
+  - no-contingency-signature-r
+  - necessity-of-second-order-analysis
+  fails:
+  - mckinsey
+- id: case-single-multiple-exit
+  when:
+    heads:
+    - single
+    - multiple
+    - exit
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: reserve-markers
+  holds:
+  - necessary-modal-dot-two
+- id: case-single
+  when:
+    heads:
+    - single
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: reserve-markers
+  holds:
+  - everything-entails-its-nd-necessity
+- id: case-single-multiple
+  when:
+    heads:
+    - single
+    - multiple
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: reserve-markers
+  holds:
+  - necessary-countable-boolean-completeness-r
+- id: case-multiple
+  when:
+    heads:
+    - multiple
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: reserve-markers
+  holds:
+  - second-order-analytic-necessitism
+  fails:
+  - truths-are-nd-necessary
+- id: case-priorities-exit
+  when:
+    heads:
+    - priorities
+    - exit
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: reserve-markers
+  holds:
+  - necessary-finite-weak-inextensibility-r
+- id: case-exit
+  when:
+    heads:
+    - exit
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: reserve-markers
+  holds:
+  - necessary-mckinsey
+  - forcing-possibilism
+- id: case-priorities
+  when:
+    heads:
+    - priorities
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: reserve-markers
+  fails:
+  - modal-dot-two
+  - countable-boolean-completeness-t

@@ -1,0 +1,37 @@
+id: settlement-by-returns
+name: Settlement by returns
+about: After sufficiently many returns the empty cut settles each proposition. Compare individual bit
+  tables with a domain of paired and unpaired points, using the same three choices of marker symmetries
+  and names.
+definition: '{{individuals}} {{presentation}}'
+parameters:
+  individuals:
+    text: The individual domain and ordinary maps.
+    values:
+      tables:
+        label: bit tables
+        text: Use the one-site marker and priority construction with empty ordinary pins. From each state
+          require settlement after some $R_0^m S_\varnothing$. Individuals have their own bit tables.
+          Evaluate at the empty path.
+      pairs:
+        label: paired and unpaired points
+        text: Add ordinary maps on an infinite set of pairs and unpaired points, fixing a distinguished
+          unpaired point and reflecting the mate relation. Reset letters may use arbitrary maps fixing
+          the distinguished point. Evaluate at the single site.
+  presentation:
+    text: The restrictions on profiles and interpretation of names.
+    generate: true
+    values:
+      glued:
+        label: glued
+        text: Retain marker symmetries and glue the names at resets.
+      full:
+        label: full
+        text: Take the trivial marker group and glue the names at resets.
+      uniform:
+        label: uniform
+        text: Retain the marker symmetries and use fixed names, with top at every relation type.
+order:
+- return-settled-priority
+- return-settled-unpaired
+arguments: []

@@ -1,0 +1,31 @@
+id: finite-rigidity-excludes-a-necessary-real-structure
+premises:
+- analytic-necessitism
+- finite-rigidity-r
+conclusion: second-order-analytic-necessitism
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 25 December 2026
+  checked_by: []
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Finiteness, atomlessness and the contingency of
+  CH, 25 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two sufficient conditions for Necessity of Second-Order
+  Analysis, 24 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+- Astra via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+proof: >-
+  Fix a type. A possible real-number structure would give a rigid one
+  that is necessarily a real-number structure. At the current point its
+  number predicate would be finite by Finite Rigidity, but successor would
+  inject it into itself missing zero. This is impossible by finite induction.
+  Thus the possibility antecedent of Second-Order Analytic Necessitism fails
+  at this type for every arity bound.

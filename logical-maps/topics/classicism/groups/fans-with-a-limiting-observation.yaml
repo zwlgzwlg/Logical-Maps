@@ -1,0 +1,279 @@
+id: fans-with-a-limiting-observation
+name: Fans with a limiting observation
+about: >-
+  In the basic fan a relation observed from W has a prescribed value at the limit exit.
+  At V a tester can change that value alone. The gap between those two
+  operations obstructs rigidity and the power laws. Placing an entrance
+  before W restricts the available tests once more. The alternative in
+  §7 restricts supports instead of fixing a limit.
+definition: >-
+  Use the fan W to V with numbered exits and one limit exit.
+  The limit exit factors through V. The numbered exits usually do
+  as well, but in the two settings of §8 they start directly at W. Except in the finite-support setting, give each relation a free
+  current extension at W and another on all arguments at V. In those settings at W
+  prescribe the limit of the numbered whole exit values, and leave the
+  limit coordinate independent of the numbered values at V.
+  If the limit arrow absorbs all translations, its value must be
+  translation invariant. {{limit}}
+parameters:
+  limit:
+    text: The terminal calculation and any additional entrances.
+    generate: true
+    values:
+      single:
+        label: single
+        requires: [ordinary-terminal]
+        text: >-
+          Take singleton individuals and the full classical terminal.
+          Use a free ultrafilter limit. Evaluate at W.
+      paired:
+        label: paired
+        requires: [ordinary-terminal]
+        text: >-
+          In the single fan insert an intermediate site with two terminal
+          arrows. The passages to it correspond to pairs of different
+          numbered exits, with one extra passage taking both arrows to
+          the limit. Use the product ultrafilter. Evaluate at W.
+      integer:
+        label: integer shifts
+        requires: [ordinary-terminal]
+        text: >-
+          Use integer translations at the terminal and singleton individuals.
+          At W require eventual constancy of the whole terminal values with
+          that value at the limit. Evaluate at W.
+      stone:
+        label: Stone sinks
+        requires: [ordinary-terminal]
+        text: >-
+          Take constant natural individuals with a classical terminal and
+          eventual constancy as in the integer setting. At W add a continuous
+          coordinate over the Stone space of the product in §6. Evaluate at W.
+      homogeneous:
+        label: homogeneous entrances
+        requires: [ordinary-terminal]
+        text: >-
+          Evaluate at a new root before countably many copies of the single
+          fan. Use unrestricted current extensions but identical terminal
+          values within each copy, including at infinity.
+      diagonal:
+        label: internal middle
+        requires: [ordinary-terminal]
+        text: >-
+          Take an ultrapower of a free entrance to the single fan. Evaluate
+          one step earlier, with free current extensions and only those
+          entrance values projecting into the diagonal copy of the fan.
+      clock:
+        label: additive clock
+        requires: [internal-terminal]
+        text: >-
+          Use additive natural-number loops on natural individuals. At the
+          extra exit take the ultrapower of the ordinary terminal, with
+          diagonal individual transport. Evaluate at W.
+      quotient:
+        label: quotient on individuals
+        requires: [internal-terminal]
+        sigma_scope: >-
+          Evaluation at the root; arbitrary standing signature Σ, with individual names interpreted
+          by the constant zero sequence and relational names by top. The failure is at σ = e.
+        text: >-
+          Start the numbered exits directly at W, taking the full classical
+          hierarchy on the naturals at each. Only the limit exit passes
+          through V. Give it the many-sorted ultrapower, and use sequences
+          of individuals at W and their quotient at V. Evaluate at W.
+      collapsed:
+        label: finite middle
+        requires: [ordinary-terminal]
+        text: >-
+          Start the numbered exits directly at W. Use one individual
+          and all integer translations at the terminal. The limit arrow
+          from V absorbs those translations, so its values are fixed.
+          Require eventual equality to the whole limit. Evaluate at W.
+      support:
+        label: finite support
+        requires: [ordinary-terminal]
+        text: >-
+          Use the single fan with one individual. At W replace the limit
+          condition and unrestricted rows by finite support of the entire
+          table under permutations of the exit indices, including infinity.
+          Retain all tables at V and T. Evaluate at W.
+conditions:
+- id: internal-terminal
+  text: The limit observation uses a separate ultrapower of the numbered terminal.
+- id: ordinary-terminal
+  text: >-
+    At the fan itself, the numbered and limit observations have the same
+    target. In particular all its argument domains are the same.
+order:
+- limit-fan
+- ultrapower-clock-fan
+arguments:
+- id: shared-construction
+  when: {limit: [single, paired]}
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: fans-with-limit-observations
+  holds: [modal-well-ordering-r, necessary-grz, necessary-weak-rigid-comprehension-r]
+  text: >-
+    Take direct images at the independent rows and recompute the limit rows.
+    The finite targets give the simultaneous repetition used in §3.
+- id: singleton-domain
+  when: {limit: [single, paired, integer, homogeneous, diagonal, support, collapsed]}
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: fans-with-limit-observations
+  fails: [potential-infinity-e]
+  text: Two individuals cannot be realized at any point.
+- id: numbered-exits
+  when: {limit: [single, paired, integer, stone, clock]}
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: fans-with-limit-observations
+  holds: [axiom-of-infinity-t]
+  fails: [barcan-t, modal-dot-two]
+  text: >-
+    Infinitely many distinct exit propositions and full current extensions
+    give Infinity. A scalar supported at the limit alone at V cannot lift.
+    One numbered exit makes its own proposition permanent and another makes
+    it impossible.
+- id: case-single
+  when: {limit: [single, integer, clock]}
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: fans-with-limit-observations
+  holds: [necessary-strong-atomicity-r]
+  text: >-
+    A singleton on an independent row remains a singleton or vanishes.
+    Distinct continuations stay distinct by cancellation.
+- id: case-paired
+  when: {limit: paired}
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: fans-with-limit-observations
+  holds: [strong-atomicity-r, necessary-atomicity-r]
+  fails: [necessary-atoms-are-strong-atoms-t]
+- id: missing-lift
+  when: {limit: [single, integer, stone, clock]}
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: fans-with-limit-observations
+  fails: [tame-rigidity-r, rigid-power-r, weakly-rigid-power-r]
+  text: >-
+    In §2 the numbered singleton propositions have only bottom as their
+    image at infinity. Any weakly rigid copy must include top there as well.
+    Adjoining top to the field gives a rigid bound with a subrelation at V
+    admitting no weakly rigid lift.
+- id: stable-labels
+  when: {limit: integer}
+  by: OpenAI Codex (New R-to-T), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: fans-with-limit-observations
+  holds: [second-order-analytic-necessitism]
+  text: >-
+    Terminal translations preserve all distinctions between the labels
+    for numbers and reals. Their subset tables can be repeated at every exit.
+- id: restricted-entrance
+  when: {limit: [homogeneous, diagonal]}
+  by: OpenAI Codex (New R-to-T), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: fans-with-limit-observations
+  fails: [necessary-tame-rigidity-r, necessary-rigid-power-r, necessary-weakly-rigid-power-r]
+  text: >-
+    Restrict the values available from the new root as in §5. At the
+    fan or its elementary ultrapower the obstruction in §2 still applies.
+- id: homogeneous-images
+  when: {limit: homogeneous}
+  by: OpenAI Codex (New R-to-T), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: fans-with-limit-observations
+  holds: [rigid-comprehension-r]
+  text: Exact images are admissible since the terminal images agree within each copy.
+- id: finite-diagonal
+  when: {limit: diagonal}
+  by: OpenAI Codex (New R-to-T), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: fans-with-limit-observations
+  holds: [necessary-strong-atomicity-r, weakly-rigid-power-r, rigid-power-r]
+  text: >-
+    An internal set of diagonal tuples is externally finite. Every
+    subrelation of the resulting finite bound lifts through the entrance.
+    Strong atoms lift separately in the three coordinates.
+- id: ordinal-bound
+  when: {limit: [stone, homogeneous]}
+  by: OpenAI Codex (New R-to-T), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: fans-with-limit-observations
+  holds: [forcing-possibilism]
+  text: >-
+    In §6 bound the inexact ordinal benchmark first. Full current graphs
+    then give the power-closed subfields needed to bound small algebras.
+- id: infinite-individuals
+  when: {limit: stone}
+  by: OpenAI Codex (New R-to-T), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: fans-with-limit-observations
+  holds: [necessary-axiom-of-infinity-e]
+  text: The individuals are the natural numbers at every site and current tests are unrestricted.
+- id: supported-images
+  when: {limit: support}
+  by: OpenAI Codex (New R-to-T), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: fans-with-limit-observations
+  holds: [necessary-strong-atomicity-t, necessary-rigid-comprehension-r,
+          necessary-grz, necessary-boolean-completeness-r, necessary-transversal-r,
+          axiom-of-infinity-t]
+  fails: [barcan-t, modal-dot-two, intensional-choice-r, atomicity-r, rigid-power-r,
+          relational-choice-r]
+  text: >-
+    Direct images of a supported field are supported. Individual scalar
+    occurrences are strong atoms, but no supported choice at the middle site
+    can pick a scalar with infinitely many true and infinitely many false
+    terminal bits. The same obstruction prevents lifting a rigid part.
+- id: free-numbered-entrances
+  when: {limit: [collapsed, quotient]}
+  by: OpenAI Codex (New R-to-T) and GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: fans-with-limit-observations
+  holds: [strong-atomicity-r, axiom-of-infinity-t]
+  text: >-
+    A nonzero relation has a tuple in a current row or at a numbered
+    entrance. A singleton there has empty limit and remains a singleton
+    or vanishes under every projection. Distinct entrances give infinitely
+    many propositions at W.
+- id: finite-middle
+  when: {limit: collapsed}
+  by: OpenAI Codex (New R-to-T), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: fans-with-limit-observations
+  holds: [necessary-potential-infinity-t]
+  fails: [necessary-axiom-of-infinity-t, necessary-atoms-are-self-atoms-t]
+  text: >-
+    V has only four propositions but all its numbers count extensions
+    at the infinite terminal. The scalar atom confined to the terminal
+    becomes top there and splits.
+- id: internal-limit
+  when: {limit: [clock, quotient]}
+  by: OpenAI Codex and GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: fans-with-limit-observations
+  holds: [boolean-completeness-r, necessary-axiom-of-infinity-e]
+  text: >-
+    The limit takes ultraproducts of the numbered values. Inclusion
+    there is automatic, so meets at W use just the independent powerset
+    rows. Individuals are infinite at the ordinary sites and the
+    terminal assertion transfers.

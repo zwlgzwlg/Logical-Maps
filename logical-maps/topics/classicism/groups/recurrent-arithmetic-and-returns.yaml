@@ -1,0 +1,91 @@
+id: recurrent-arithmetic-and-returns
+name: Recurrent arithmetic and returns
+about: >-
+  In the arithmetic constructions the two universes of
+  [[recurrent-worlds-with-disagreeing-arithmetic]] assign opposite
+  truth values to a fixed consistency sentence. Arrays, trees and
+  priority rows specify what a parameter at one site can read at the
+  other.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The construction and its parameters at the designated point.
+    generate: true
+    values:
+      advancing:
+        label: advancing arrays
+        requires: [arrays]
+        text: >-
+          At positive use unrestricted arrays with natural indices and all
+          left shifts. A jump reads the initial forecast and its return
+          data are the elementary image of the array shifted by one.
+          Negative has a single local reading.
+      discrete:
+        label: unrestricted integer arrays
+        text: At the positive point use unrestricted arrays indexed by the internal integers, with all
+          translations. A jump to the negative point carries the image of the current array unchanged
+          by any additional translation. The negative point has a single local reading.
+        requires:
+        - arrays
+      periodic:
+        label: periodic integer arrays
+        text: Take the positive point of the translation construction with an internal period for each
+          array. Use periodic integer rows also at the negative point, with a common future test and
+          return independent of the local shift.
+        requires:
+        - arrays
+      real:
+        label: real translations at the negative point
+        text: Use the positive point with unrestricted integer arrays. At the negative point translate
+          the local rows by symmetric difference in the group of all local reals, retaining a single
+          future test and return.
+        requires:
+        - arrays
+order:
+- recurrent-discrete
+- duplicated-generic-rows
+- branching-forecasts-with-barcan
+- finite-column-recurrence
+- recurrent-priorities
+conditions:
+- id: arrays
+  text: >-
+    Each positive entry pairs a current extension with a code for the
+    negative site. The return uses a fixed translation of the array.
+- id: mixed-return
+  text: >-
+    The opposite-CH excursion has numerical individuals, unrestricted
+    positive current extensions and the two sets of parameters of the
+    mixed witness lemma. Constant local numerical tables with empty
+    forecast or tail are available at both kinds of site.
+arguments:
+- id: comparison-on-local-codes
+  requires: [mixed-return]
+  choice: uses
+  writeup: array-shift
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  holds: [signature-b-r, necessary-axiom-of-infinity-e, well-ordering-r]
+  fails: [necessity-of-arithmetic, necessity-of-analysis, non-contingency-of-ch]
+  text: >-
+    Constant local numerical extensions with empty future readings code
+    the reals. All local sets of tuples of these codes occur by positive
+    fullness or by the mixed test of a local numerical extension and empty
+    return. Conversely restriction to canonical codes gives local sets.
+    Thus arithmetic and continuum disagreement survive. Repeated visits
+    with the same names give Signature B. Arbitrary positive current
+    extensions give well-orders on the quotient.
+- id: singleton-forecasts
+  requires: [mixed-return]
+  choice: uses
+  writeup: array-shift
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  holds: [intensional-choice-r]
+  text: >-
+    In each inhabited forecast use the mixed witness lemma to isolate
+    a single quotient tuple. Choose the codes jointly for the entries
+    of one given property. Choose once per period in the periodic case
+    and repeat the current choice beyond a cutoff in the priority case.
+    The tests for necessity at the positive point inspect exactly these
+    local and forecast readings, including their specified repetitions.

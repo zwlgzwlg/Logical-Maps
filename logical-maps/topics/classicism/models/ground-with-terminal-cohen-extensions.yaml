@@ -1,0 +1,51 @@
+id: ground-with-terminal-cohen-extensions
+name: Ground with terminal Cohen extensions
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two-level action models for the contingency of analysis,
+  25 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Witness assignments at the ground persist through the terminal construction. A Cohen real changes
+  analysis at an extension which cannot return to the ground.
+group: entrances-through-forcing-extensions
+settings:
+  construction: terminal
+meets:
+  free-two-level: The ground has independent edges to each extension and to itself. There are no return
+    edges.
+definition: At each relational type take the greatest closed system of represented path behaviours. Use
+  the simultaneous witness assignment at the ground.
+sigma_scope: Every countable typed signature Σ. Analysis fails at σ = et.
+arguments:
+- id: common
+  choice: uses
+  holds:
+  - possibly-witnessed-possibility-r
+  fails:
+  - necessity-of-analysis
+  writeup: ground-with-terminal-cohen-extensions
+  text: A distinct first ground edge realizes each possible witness demand. The ground and an extension
+    disagree on the existence of a nonconstructible real.
+- id: terminal-images
+  when:
+    construction: terminal
+  choice: uses
+  holds:
+  - rigid-comprehension-r
+  - necessary-weak-rigid-comprehension-r
+  fails:
+  - pure-b-r
+  writeup: ground-with-terminal-cohen-extensions
+  text: Without returns every forward image stays in its own universe. An extension where the ground
+    verdict fails cannot regain it.

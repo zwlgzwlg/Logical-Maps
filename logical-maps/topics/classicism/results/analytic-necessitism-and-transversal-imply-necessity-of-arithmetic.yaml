@@ -1,0 +1,42 @@
+id: analytic-necessitism-and-transversal-imply-necessity-of-arithmetic
+premises:
+- analytic-necessitism
+- transversal-r
+conclusion: necessity-of-arithmetic
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, the passage from a single real number structure to the necessity of arithmetic, 24 December 2026.
+- OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, the Frege number coding by haecceities and a transversal, 26 November 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Andrew Bacon, the local comparison under an infinity condition, 18 December 2026.
+source_names:
+- Codex via Kodsi, 24 Dec
+- Codex via Kodsi, 26 Nov
+- Astra via Bacon, 18 Dec
+references:
+- paper: goodsell-arithmetic-necessary
+  role: formulation
+  locator: Definitions 3–9, arithmetical sentences and their interpretation
+proof: >-
+  Fix $\sigma$, write $\nu=(\sigma t)t$ and take an arithmetical sentence $A$.
+  If $I_\sigma$ is impossible the conclusion is immediate. Otherwise $I_\sigma$ and
+  $I^*_\sigma$ hold now by [[potential-infinity-forms]]. As in
+  [[necessary-transversal-and-necessity-of-analysis-imply-necessity-of-arithmetic]],
+  use Transversal for properties of $\nu$ here, so the representatives have type $\nu t$. Take the haecceities of the Frege numbers as
+  numbers and the representatives holding only of numbers as reals, with $h_n$ a
+  member of $X$ iff $Xn$. Pullback to the numbers, extended by false elsewhere,
+  gives a unique real for each property of the $h_n$. Thus a real number structure
+  at $\nu t$ is possible. Analytic Necessitism supplies one that is necessarily a
+  real number structure at that type. By [[analytic-necessitism-implies-necessity-of-analysis]]
+  the numerical translation of $A$ has a fixed verdict there. Wherever $I_\sigma$
+  holds, the least relation matching zeros and successors identifies its number sort
+  with the Frege numbers. The recursion laws transfer sums and products along this
+  bijection. This comparison is a theorem of C with the structure as parameter,
+  so it applies under the box. Thus $\Box(I_\sigma\to A)\lor\Box(I_\sigma\to\neg A)$.
+notes: ''

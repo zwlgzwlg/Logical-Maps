@@ -1,0 +1,89 @@
+id: paired-sites-with-a-common-endpoint
+name: Paired sites with a common endpoint
+about: Countably pinned tables are evaluated along block maps that preserve both members and are injective
+  on blocks away from finitely many defects.
+definition: '{{exit}}'
+parameters:
+  exit:
+    text: The exit system.
+    generate: true
+    values:
+      terminal:
+        label: terminal
+        text: Use stages −1, 0 and 1 with one individual, countably pinned equivariant tables, and block
+          maps with finitely many defects. Adjoin one common terminal T with a full extensional hierarchy and
+          countably many incomparable immediate predecessors of T, reached uniquely from every
+          stage, with one free row per new point. Evaluate at 0.
+      invariant-cluster:
+        label: invariant cluster
+        text: Evaluate at R in the invariant entrance construction with the common terminal replaced
+          by a countable final cluster. The cluster has full tables and identical transports between
+          its sites.
+      invariant-terminal:
+        label: invariant terminal
+        text: Precede the paired sites and their common terminal by R with a single arrow to each. Evaluate
+          at R with unrestricted current rows and invariant projections to the ordinary sites.
+order:
+- paired-terminal
+arguments:
+- id: case-terminal-invariant-terminal
+  when:
+    exit:
+    - terminal
+    - invariant-terminal
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: paired-terminal
+  holds:
+  - necessary-mckinsey
+- id: shared-construction
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: paired-terminal
+  holds:
+  - necessary-modal-dot-two
+  - necessary-inextensible-comprehension-r
+  - necessary-weakly-rigid-power-r
+  text: Amalgamate the finite defects to obtain the rigidity tests. The common end gives directedness.
+    The proof treats the invariant entrance and the two final structures separately.
+- id: case-terminal
+  when:
+    exit:
+    - terminal
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: paired-terminal
+  holds:
+  - necessary-barcan-r
+  - necessary-intensional-choice-r
+  fails:
+  - five-implies-two-hat-necessity
+  - two-hat-implies-nd-necessity
+- id: case-invariant-cluster
+  when:
+    exit:
+    - invariant-cluster
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: paired-terminal
+  holds:
+  - second-order-analytic-necessitism
+- id: case-invariant-cluster-invariant-terminal
+  when:
+    exit:
+    - invariant-cluster
+    - invariant-terminal
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: paired-terminal
+  holds:
+  - transversal-choice-r
+  - vanishing-actuality
+  fails:
+  - intensional-choice-r
+  - necessary-five-implies-two-hat-necessity

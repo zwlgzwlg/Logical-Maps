@@ -1,0 +1,68 @@
+id: grades-with-a-hidden-endpoint
+name: Grades with a hidden endpoint
+about: Truncated ordinal addition through two successive tails imposes eventual equality of whole extensions
+  without displaying every limit separately.
+definition: Use the grades through $\omega+\omega$ with chronological ordinal addition capped at the
+  endpoint. Impose whole-extension stabilization along each of the two tails, with the second settling
+  to the endpoint. Use one site, one individual and top relations as names. {{grades}}
+parameters:
+  grades:
+    text: The choice of grades.
+    generate: true
+    values:
+      discrete:
+        label: discrete
+        text: Use one arrow per grade.
+      rational:
+        label: rational
+        text: Below the endpoint decorate every grade by the rational unit interval and admit finite
+          step functions on each grade.
+order:
+- hidden-limit-discrete
+arguments:
+- id: shared-construction
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: hidden-limit
+  holds:
+  - necessary-modal-dot-three
+  - necessary-grz
+  - second-order-analytic-necessitism
+  - modal-well-ordering-r
+  - necessary-axiom-of-infinity-t
+  - no-contingency-signature-r
+  fails:
+  - tame-rigidity-r
+  - weak-rigid-comprehension-r
+  - barcan-t
+  - axiom-of-infinity-e
+  - countable-boolean-completeness-t
+  - functional-choice-r
+  text: A weakly rigid extension need only satisfy the tests visible at the initial position. After shifting
+    by $\omega$ the final limit can be reached by a further isolated grade. An additional endpoint value
+    then violates rigidity. The linear comparison of futures and settlement give .3 and Grz.
+- id: case-discrete
+  when:
+    grades:
+    - discrete
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: hidden-limit
+  holds:
+  - necessary-strong-atomicity-r
+  - necessary-inextensible-comprehension-r
+  - forcing-possibilism
+- id: case-rational
+  when:
+    grades:
+    - rational
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: hidden-limit
+  holds:
+  - necessary-atomlessness
+  fails:
+  - weakly-inextensible-comprehension-r

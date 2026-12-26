@@ -27,10 +27,12 @@ If $Z$ projected to $U$ in $K_0$, its actual extension would thus be exactly $\{
 
 ## Mathematical Possibilism and choice
 
-At the inexact ordinal type $\rho=(eet)(et)t$, let $Z$ consist of source entities whose current application depends only on the actual order and field on $A$, whose three old coordinates are arbitrary, and whose ordinary Stone section is constant. Their number is bounded by the number of extensional tables on $A$ times the sizes of the three prechosen $\rho$-domains and of the common finite leaf domain. The new Stone space has not entered this bound.
-
-The current predicate of membership in $Z$ is admitted. Zero and successor preserve its extensional table and constant section conditions by their well-order and initial segment definitions. If a rigid family consists currently of members of $Z$, their constant Stone values form a finite set $S$. Take a tester with top current and old coordinates and with constant leaf predicate $S$. It necessarily holds of the current members. Weak inextensibility therefore bounds the family by $S$ everywhere in the Stone section, and persistence gives the reverse inclusion. Its limit uses the same finite list at every leaf and is extensional at the source. This puts the ordinal benchmark inside $Z$.
-
-Choose a strong limit $\mu$ above the stated bound and let the Stone space represent the product of the nontrivial complete Boolean algebras of size less than $\mu$. Full actual extensions make every internally complete algebra ordinarily complete. A carrier of size at least $\mu$ contains a set $Y$ of size $\mu$ exceeding the benchmark, and any smaller subset of $Y$ has its full powerset coded on a smaller subset of $Y$ by the strong limit condition. All these graphs are admitted, contradicting revised smallness. Each smaller complete algebra has its own Stone factor, whose unit with all other coordinates bottom has exactly the required algebra as its principal interval. This proves revised Mathematical Possibilism.
+Use the [ordinal bound and Boolean intervals](stone-terminal-maximalist.html)
+for a singleton Stone catalogue. There are three fixed old coordinates.
+They contribute the product of the three old ordinal-type domain sizes
+to the bound, independently of the Stone space. The tester enforcing
+the constant finite set of leaf values can be top in all three old
+coordinates. Hence the correlation at the two special entrances imposes
+no extra requirement on the ordinal calculation.
 
 The identity-only proposition at $o$ is a true strong atom and is impossible after every exit, witnessing distinctness-preserving necessity of each current truth. Every external well-order and every coextension selector is represented in the unrestricted actual extensions. At $K_1$, however, an equivalence transversal for the individual pairs would choose one member from each, which no finite support permits. For Relational Choice, use the serial relation requiring a member of each two-point pair property and allowing arbitrary outputs for other inputs. An unused pair flip fixes its input and swaps its two possible outputs. For the same reason an admitted well-order of individuals is impossible, since a nonidentity permutation cannot preserve a well-order. Thus even though the source admits well-orders, it does not satisfy Modal Well-Ordering.

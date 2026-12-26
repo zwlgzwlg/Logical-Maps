@@ -1,0 +1,13 @@
+id: cuts-and-initial-segments
+name: Cuts and initial segments
+about: The evaluation depends on the position of an endpoint or a cut in an ordered set. The permitted
+  maps determine which of these positions can still be distinguished after a move.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+order:
+- final-ray-entrances-with-a-movable-lower-endpoint
+- dense-pivot-cuts-with-class-labels
+- initial-segment-arrows-with-endpoint
+arguments: []

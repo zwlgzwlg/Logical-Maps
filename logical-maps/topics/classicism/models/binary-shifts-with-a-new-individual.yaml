@@ -1,0 +1,36 @@
+id: binary-shifts-with-a-new-individual
+name: Binary shifts with a new individual
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Barcan across converging entrances and converse
+  witnessing under Grz, 24 December 2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Unused binary coordinates split propositions and allow relational witnesses to lift through
+  the entrance. A new individual at the target refutes unrestricted Barcan despite necessary Barcan
+  for relational types.
+group: shifts-with-changing-individuals
+settings:
+  construction: At R use finite-coordinate tables on binary shifts with an entrance to S adding one individual.
+    Loops preserve individuals, and each crossing acts by inclusion.
+sigma_scope: any Σ
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - necessary-atomlessness
+  - necessary-barcan-relational
+  fails:
+  - barcan-r
+  writeup: binary-shifts-with-a-new-individual
+  text: The construction verifies □Atomlessness, □BF (relational types). It refutes BF.

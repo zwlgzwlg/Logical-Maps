@@ -1,0 +1,69 @@
+# A stationary floor under unrestricted reduced-power layers
+
+OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026.
+
+The construction modifies the [reduced-power stack](reduced-power-stack.html) and the [stack over an index-symmetric base](index-symmetric-stack-base.html).
+
+The designated stage satisfies **5, Atomicity at every relational type and Weak Rigid Comprehension**, yet **Finite Inextensibility, .3, Strong Actuality, truth implying two-hat necessity and Intensional Choice all hold necessarily**, with both base types necessarily infinite. Relational Choice fails. Dropping the support restriction yields the same conclusions except that Modal Well-Ordering replaces the choice failure. Results are local at the designated stage unless explicitly necessitated.
+
+The floor is a single stage. Going down again at the floor does nothing. Its tables have one entry for each future depth and no finer information. At every positive depth, new entries can vary with a sequence of indices. An entrance need not act on classes there. There is **no** test for an infinite relation at the floor with varying omissions indexed by its immediately following entrances. But the first higher stage has such tests, and must remember the entire floor on a mandatory return.
+
+## 1. Domains
+
+Work in ZFC. Stages are depths $d=0,1,\ldots$ and evaluation is at 0. At type $e$ use the same uncountable set $D$ at every depth and identity transport. Use all permutations of $D$ as an external symmetry group. A set or row is supported if it is fixed by every permutation fixing a given countable subset of $D$ pointwise. This group acts on output subsets by relabelling their elements, never by changing a depth or entrance index. All actions at higher types below are componentwise, including on representatives of forecasts.
+
+Construct the domains $K_{d,\tau}$ simultaneously at each type, inducting on types. For $\tau=\bar\sigma t$, write $A_d$ for the product of the domains of the arguments at depth $d$, a singleton in the propositional case. An extension at depth $d$ is a supported subset of $A_d$. Use the broad trees of the reduced-power stack, on finite words of naturals including the empty word, prefix closed with cofinitely many children at each retained node.
+
+* A floor object $x\in K_{0,\tau}$ is a sequence $(E_0,E_1,\ldots)$ with each $E_i$ an extension at depth $i$.
+* For $d>0$ an object in $K_{d,\tau}$ is a triple $(E,[G],z)$, where $E$ is an extension at $d$, $z\in K_{d-1,\tau}$, and $G$ gives at each nonempty finite word $s$ an extension $G(s)$ at depth $d+|s|$. Two forecasts agree in class if they agree on all nonempty nodes of some broad tree.
+
+Every object has countable support since each raw description uses countably many rows. Changing representatives of a forecast commutes with relabelling. At each depth every supported current subset has a name by making all other rows empty. In particular unequal objects are distinguishable by singleton predicates.
+
+Read $E_0$ or $E$ currently. Return $j$ takes $z$ at positive depth. No further return is needed at 0. Entrance $h_n$ raises the depth by one:
+$$
+\begin{aligned}
+ h_n (E_0,E_1,\ldots)&=(E_1,[s\mapsto E_{1+|s|}],(E_0,E_1,\ldots)),\\
+ h_n x&=(G(n),[s\mapsto G(n^\frown s)],x) \qquad (d>0).
+\end{aligned}
+$$
+Write $h_s$ for the sequence of entrances read in order, using coherent restrictions of the same forecast. Thus $jh_n x=x$ exactly for each raw choice. Floor lifts are independent of the entrance word of a given length. Write their classes as $u_i x$ at depth $i$ with $u_0 x=x$. At positive depth different choices of representatives yield the same classes $h_s x$ on some broad tree, by prefix closure and continuation. For tuples and assignments take the finite intersection. These observations apply also to the symmetry action on raw descriptions. Individual names may all be one fixed element of $D$, and relational signature names top.
+
+## 2. C and the modal test
+
+As in the reduced-power stack, a current rule with supported relational outputs, equivariant on a finite tuple of parameters, gives the rows of a relational object. At depth $d$, for each $m=0,\ldots,d$, use the current rule on $j^m$ of the parameters in that predecessor's extension. At a positive predecessor use it on $h_s j^m$ of them in the forecast at $s$. At the floor use it on $u_i j^d$ of them for the entry at depth $i$. Use raw representatives when needed. Support follows by equivariance, and the previous paragraph gives independence of representatives. There is one tree for the whole output subset even with unboundedly many bound arguments. An occurrence of a signature name counts as a parameter.
+
+Variables use their given values. Give logical constants the ordinary Boolean, identity and quantifier rows on the domain at each depth. At each indicated shifted assignment, application slices the extension of the operator at the operand's value. Abstraction gives the set of tuples satisfying the body there, over the entire bound domain. Equivariance and availability follow by induction from the current-rule observation. Applying $j$ to such a denotation evaluates at the returned assignment. Applying $h_s$ evaluates at the corresponding lifted assignment on one broad tree, by concatenation in the upper forecast and $jh_n=1$ in the remembered part. At a floor input this is exact as classes for every uniform lift, by the rule for floor rows. Thus substitution holds also under binders, and application and abstraction satisfy beta and eta at all rows up to precisely the specified forecast congruence. For eta on a variable or arbitrary argument use that its shifted extension is its prescribed row. Current classical clauses and singleton separation then give H. An H-equivalence holds on all shifted assignments and all bound arguments, giving identical classes of abstracts. This proves Logical Equivalence and C.
+
+In particular, $\Box B$ at $d$ requires and suffices that $B$ hold at every $j^m$ for $0\le m\le d$, on a broad tree of further entrances for each positive predecessor, and at every uniform lift from the floor predecessor. This test applies to fixed representatives, including in formulas with inner quantifiers and boxes. At depth 0 order is exactly coordinatewise inclusion. At every depth Frege finiteness is ordinary finiteness of the current extension: successor adds one tuple, and the invariant set of standard iterates is an available inductive predicate contained in each inductive predicate.
+
+## 3. Necessary Finite Inextensibility
+
+Suppose $F$ is inextensible at $d>0$ and has infinite current extension $E$. Represent its forecast by $G$. In particular $F$ is weakly inextensible and $h_nF$ is weakly inextensible for cofinitely many $n$.
+
+If $\bar a\in E-j[G(n)]$, the tester at depth $d+1$ full except for omission of $\bar a$ at the current row of its immediate predecessor necessarily accepts every member of $G(n)$. Indeed the only row to check is that single returned row. All forecast entries there and all other rows are full. Yet the return of $h_nF$ is $F$, so the tester does not contain $h_nF$ in necessary order. Thus $E\subseteq j[G(n)]$ cofinitely.
+
+For those $n$ choose pairwise distinct $\bar a_n\in E$ and $\bar b_n\in G(n)$ returning to $\bar a_n$. Make a tester full except at the single-letter rows $(n)$ of its top forecast, where it omits $\bar b_n$. This is admitted by the countably many supports. Each fixed tuple hits an omission for at most one $n$, since its return from each entrance is itself. Deleting that one child gives necessary acceptance. No broad tree gives inclusion of $F$, a contradiction.
+
+At the floor an inextensible $F$ must have $u_1 F$ inextensible by the modal test and transitivity of necessity. Its current extension $E_1$ is finite by the preceding argument. The immediate-return tester at depth 1, with its one omission now in the floor's current entry and all later floor entries full, gives $E_0\subseteq j[E_1]$ by precisely the first argument above. Hence $E_0$ is finite as well. This establishes the necessary scheme at all types.
+
+At the floor any supported set $S$ has a weakly rigid spelling with entries $u_i[S]$, taking lifts componentwise. These rows are supported since the lifts are equivariant. Weak persistence is explicit and any tester necessarily accepting each member must contain each of the indicated images. Thus Weak Rigid Comprehension holds and Finite Weak Rigidity fails already on the full individual field. Every nonzero relation contains an atom consisting of just one tuple in one nonempty row. That row can be named with the tuple's support. Hence Atomicity at all relational types, including $t$.
+
+## 4. Modal signs
+
+At the floor every possible proposition remains possible at each lift by returning. Hence **5**. For **.3** at any depth suppose both $\Diamond(\Box p\land\neg q)$ and $\Diamond(\Box q\land\neg p)$ held. Each has witnesses after a fixed number $m$ of returns and then entrances meeting every broad tree, allowing the empty word, or a single uniform lift at the floor. This follows by negating the modal test. Take the smaller of the two return counts, say $m$ for the first witness. Retracting all of its entrances shows $\Box p$ at $j^m$. Thus all further returns still have $\Box p$, excluding any second witness at equal or greater return count, by the same broad-tree test. Hence necessary .3.
+
+At each depth let $a$ be true at the current row alone, with even the remembered part false if present. After any transport $a$ is either bottom or has one true row reached by mandatory returns, all its forecasts and all its other entries being false. For a floor start this true row at a lift is its remembered floor entry. Every such residual entails each proposition or its negation, so Strong Actuality holds necessarily.
+
+To see that every truth $p$ is two-hat necessary at any depth, take $a$ as witness. At a residual where $p$ is false, $a$ is bottom or its single true row is a strict predecessor. In the bottom case $\top$ witnesses $\Box_{\ne}\neg a$. Otherwise take the fresh current-only truth $v$ at the residual's depth. At the strict predecessor and subsequently $v$ is bottom. Thus $\Box(\Diamond v\to\neg a)$ there, as the only row with $a$ is at that predecessor. This proves $\Box(\neg\Box_{\ne}\neg a\to p)$ at the starting depth. The assertion here uses the transported $a$ at each residual, and a fresh $v$ there. At depth 0, $a$ itself fails ND-necessity since at the first lift $a$ is false but every original truth is possible by return. Also $\Box\Diamond a$ and $\neg\Diamond\Box a$, refuting McKinsey.
+
+Irrecoverability fails at depth 1. Use the uniform lift of the floor bit with just entry 1 true. It is true precisely at the depth-1 occurrences along its paths. At each such occurrence the fresh current-only truth $v$ has bottom return at the floor. Return makes the original proposition false and the next uniform lift makes it true again while $v$ remains impossible. Thus no possible true occurrence satisfies the required universal condition. Depth 1 is itself reached by the floor lift. This refutes necessary Irrecoverability.
+
+## 5. Set size, choice and completeness
+
+At any depth a necessarily instantiated property has a selector by choosing a single member separately in each nonempty row, leaving empty rows empty. The supports of these choices have countable union. The modal test guarantees singletonhood throughout the required trees and floor entries. This proves necessary Intensional Choice. In contrast the current relation with literal arguments $F^{et}$ and $y^e$ requiring $Fy$ if $F$ is inhabited, and allowing all answers otherwise, has no functional selection. A countable support of one would miss two points whose transposition fixes their literal pair predicate (only current row occupied). Neither eligible answer is fixed. This proves failure of Relational Choice.
+
+With the trivial group instead, every extension is available. Take a well-order at each row, including each floor depth. The assembled binary relation proves Modal Well-Ordering. All other arguments except the relational choice failure still hold.
+
+At depth 1 split the first entrance indices into infinitely many infinite blocks $B_k$. Take propositions with only the first-letter forecast rows $(n)$ for $n\in B_k$ occupied. This countable family and its assignment to the distinct $t$-numerals are available at the current row, since the propositions and the numerals are fixed by the group. Each upper bound has a representative true at some chosen $(n_k)$ in each block. Delete its truth at all those rows. For each $k$ a single first child can be discarded to preserve the comparison, while the infinitely many deletions make the result strictly smaller. This refutes necessary Countable Boolean Completeness at $t$.
+
+There are infinitely many propositions at every depth by the remembered floor entries, and infinitely many individuals. Every relational type likewise has infinitely many members, using full-or-empty rows. The standard numerals are invariant, and all relations on them available currently. This gives both necessary infinities and the usual arithmetic agreement. For analysis, at any depth the successor orbit in a real number structure is available by countable support, so its numbers are standard. Every subset of these numbers is available. The pointwise stabilizer of a support of the structure fixes all numbers and then all reals by extensionality, so all finite relations on them are admitted. This gives Necessity of Second-Order Analysis. Reals exist using, for example, the copy of the subsets of the naturals in the propositional floor entries. Analytic Necessitism fails since no such structure can have a rigid infinite number domain under necessary Finite Inextensibility.

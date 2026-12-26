@@ -1,0 +1,42 @@
+id: retractions-with-varying-entrance-data
+name: Retractions with varying entrance data
+about: These models compare sections of a retraction. The choice of the section may be visible in the
+  whole transported relation even when the composite back to the source is fixed.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The construction and its parameters at the designated point.
+    generate: true
+    values:
+      source:
+        label: source
+        text: At 0 take a section with two retractions and decorate arrows by finite binary flips. Rows
+          depend on finitely many bits of the decoration.
+        requires:
+        - source
+      branch:
+        label: branch
+        text: At 1 in the category decorated by finite binary flips, the two retractions have disjoint
+          continuation cones. Use the tables with finite bit dependence.
+        requires:
+        - source
+      predecessor:
+        label: union predecessor
+        text: Evaluate at the predecessor R with loops acting by union of finite subsets. Its arrows
+          to the decorated retraction sites ignore precomposition by these loops. The later section has
+          two retractions and every base arrow carries a finite-flip decoration.
+        requires:
+        - source
+order:
+- decorated-retractions-at-the-source
+- cantor-sections-with-unique-retraction
+- asymmetric-support-retraction
+- cantor-family-of-retractions
+- an-atomic-entrance-to-a-tower-of-split-retractions
+- double-retractions-with-a-movable-rational-cut
+- split-entrance-to-a-limit-fan
+arguments: []
+conditions:
+- id: source
+  text: Above the optional predecessor every base arrow of the two-retraction diagram carries the finite-flip
+    decoration.

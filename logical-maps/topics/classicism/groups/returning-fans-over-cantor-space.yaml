@@ -1,0 +1,58 @@
+id: returning-fans-over-cantor-space
+name: Returning fans over Cantor space
+about: Locally constant whole-entity projections over a Cantor fan permit isolated entrance refinements
+  and a shared return.
+definition: '{{names}}'
+parameters:
+  names:
+    text: How the constants are interpreted.
+    generate: true
+    values:
+      top:
+        label: top
+        text: Keep the returning fan and the evaluation at R. Interpret every relational constant by
+          top and all individual constants by the sole individual.
+      witnesses:
+        label: witnesses
+        text: Evaluate at R in the two-object fan indexed by Cantor space and an isolated point. Require
+          locally constant transports along the fan and eventual equality along the indexed exits. Use
+          separate free loops to realize the pure existential requests for the signature.
+order:
+- returning-fan-top
+arguments:
+- id: shared-construction
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: returning-fan
+  holds:
+  - strong-atomicity-r
+  - necessary-vanishing-actuality
+  - modal-well-ordering-r
+  - necessary-axiom-of-infinity-t
+  fails:
+  - necessary-atomicity-t
+  - necessary-atoms-are-self-atoms-t
+  text: The return establishes B for closed pure sentences. The two interpretations of the constants
+    give separate signature conclusions.
+- id: case-top
+  when:
+    names:
+    - top
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: returning-fan
+  holds:
+  - signature-b-r
+- id: case-witnesses
+  when:
+    names:
+    - witnesses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: returning-fan
+  holds:
+  - pure-b-r
+  - possibly-witnessed-possibility-r

@@ -1,0 +1,348 @@
+id: forks-and-split-returns
+name: Entrances, forks and split returns
+about: An entrance fixed by an entire ordinary action hides that action from transported parameters.
+  With a unique left inverse the base recovers those parameters, giving Functional Choice in full tables.
+  Several left inverses split the identity atom. Free returns, which need not recover anything, behave
+  differently. The first two families vary the category above the base and its returns. The remaining
+  constructions vary the available rows or the signature assignments.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The ordinary arrows, returns, exits and evaluation point.
+    generate: true
+    values:
+      fork:
+        text: Use full action tables with a singleton individual, individual names unique and relational
+          names top. The base has one entrance to each ordinary object, preserved under every ordinary
+          arrow. Take the ordinary fork $i:W\to V$, $j_0,j_1:V\to W$, subject just to $j_0i=j_1i=1_W$.
+          From each ordinary object add one return to the base, cancelling its entrance. Evaluate at
+          the base.
+        label: finite fork
+        requires:
+        - fork-or-loops
+        sigma_scope: any Σ
+        meets:
+          finitely-many-arrows-everywhere: The finite ordinary category, base arrows, composites through
+            the base and any terminal arrows exhaust the possibilities.
+          coherent-retractions: The only arrow back to the base is a left inverse and is preserved by
+            precomposition.
+          retractions: The unique arrow back to the base cancels each entrance.
+          full-singleton: Unrestricted tables and a single individual at each object.
+      infinite:
+        text: Use full action tables with a singleton individual, individual names unique and relational
+          names top. The base has one entrance to each ordinary object, preserved under every ordinary
+          arrow. Take the ordinary fork $i:W\to V$, $j_0,j_1:V\to W$, subject just to $j_0i=j_1i=1_W$.
+          Include countably many further isolated ordinary objects. From each ordinary object add one
+          return to the base, cancelling its entrance. Evaluate at the base.
+        label: countably many additional objects
+        requires:
+        - fork-or-loops
+        sigma_scope: any Σ
+        meets:
+          coherent-retractions: The only arrow back to the base is a left inverse and is preserved by
+            precomposition.
+          retractions: The unique arrow back to the base cancels each entrance.
+          full-singleton: Unrestricted tables and a single individual at each object.
+      loops:
+        text: Use full action tables with a singleton individual, individual names unique and relational
+          names top. The base has one entrance to each ordinary object, preserved under every ordinary
+          arrow. At a single ordinary object take the free monoid on two generators. From each ordinary
+          object add one return to the base, cancelling its entrance. Evaluate at the base.
+        label: two independent loops
+        requires:
+        - fork-or-loops
+        sigma_scope: Every fixed signature Σ, with singleton individual domain, individual names denoting
+          its member and relational names denoting top. Evaluate at r; choice and plenitude range over
+          all admitted input and relational output types.
+        meets:
+          unique-retractions-everywhere: An ordinary arrow can retract only inside the ordinary category,
+            which here has at most one inverse on the left. Each entrance has at most one return. Arrows
+            through the base between ordinary objects cannot retract, nor can returns or terminal exits.
+          coherent-retractions: The only arrow back to the base is a left inverse and is preserved by
+            precomposition.
+          retractions: The unique arrow back to the base cancels each entrance.
+          full-singleton: Unrestricted tables and a single individual at each object.
+      terminal:
+        text: Use full action tables with a singleton individual, individual names unique and relational
+          names top. The base has one entrance to each ordinary object, preserved under every ordinary
+          arrow. Take the ordinary fork $i:W\to V$, $j_0,j_1:V\to W$, subject just to $j_0i=j_1i=1_W$.
+          Add a return from $W$ cancelling its entrance. The returns via $j_0,j_1$ remain distinct.
+          Adjoin a common terminal with one arrow to it per object. Evaluate at $W$.
+        label: two retractions below a terminal
+        requires:
+        - fork-or-loops
+        sigma_scope: any Σ
+        meets:
+          finitely-many-arrows-everywhere: The finite ordinary category, base arrows, composites through
+            the base and any terminal arrows exhaust the possibilities.
+          separated-retractions: $i$ has two left inverses separated by the singleton of $j_0$.
+          comparable-arrows: From $W$ the identity and $i$ factor through each other. The return to
+            the base and its two prolongations factor through one another and through $i$. The terminal
+            arrow factors through all.
+          full-singleton: Unrestricted tables and a single individual at each object.
+          terminal-object: All terminal composites from a given source coincide.
+      no-return:
+        text: Use full action tables with a singleton individual, individual names unique and relational
+          names top. The base has one entrance to each ordinary object, preserved under every ordinary
+          arrow. Take an involution $g$ at $s$ fixing the entrance $f$ from the base $r$. Do not add
+          a return. Adjoin a common terminal with one arrow to it per object. Evaluate at $r$.
+        label: terminal without return
+        requires:
+        - upper-involution
+        sigma_scope: any Σ
+        meets:
+          finitely-many-arrows-everywhere: The finite ordinary category, base arrows, composites through
+            the base and any terminal arrows exhaust the possibilities.
+          unique-retractions-everywhere: An ordinary arrow can retract only inside the ordinary category,
+            which here has at most one inverse on the left. Each entrance has at most one return. Arrows
+            through the base between ordinary objects cannot retract, nor can returns or terminal exits.
+          full-singleton: Unrestricted tables and a single individual at each object.
+          terminal-object: All terminal composites from a given source coincide.
+      free:
+        text: Use full action tables with a singleton individual, individual names unique and relational
+          names top. The base has one entrance to each ordinary object, preserved under every ordinary
+          arrow. Take an involution $g$ at $s$ fixing the entrance $f$ from the base $r$. Add a free
+          return $j:s\to r$, with no cancellation. Evaluate at $r$.
+        label: free return
+        requires:
+        - upper-involution
+        sigma_scope: any Σ
+        meets:
+          full-singleton: Unrestricted tables and a single individual at each object.
+      split:
+        text: Use full action tables with a singleton individual, individual names unique and relational
+          names top. The base has one entrance to each ordinary object, preserved under every ordinary
+          arrow. Take an involution $g$ at $s$ fixing the entrance $f$ from the base $r$. Add a return
+          $j$ with $jf=1_r$ and $jg=j$. Adjoin a common terminal with one arrow to it per object. Evaluate
+          at $r$.
+        label: split return and terminal
+        requires:
+        - upper-involution
+        sigma_scope: Every set-sized signature Σ.
+        meets:
+          finitely-many-arrows-everywhere: The finite ordinary category, base arrows, composites through
+            the base and any terminal arrows exhaust the possibilities.
+          unique-retractions-everywhere: An ordinary arrow can retract only inside the ordinary category,
+            which here has at most one inverse on the left. Each entrance has at most one return. Arrows
+            through the base between ordinary objects cannot retract, nor can returns or terminal exits.
+          full-singleton: Unrestricted tables and a single individual at each object.
+          terminal-object: All terminal composites from a given source coincide.
+      components:
+        text: The base has one entrance to each ordinary object, preserved under every ordinary arrow.
+          Take an involution $g$ at $s$ fixing the entrance $f$ from the base $r$. Add a return $j$
+          with $jf=1_r$ and $jg=j$. Use distinct individual names and separate Henkin exits for every
+          eligible tuple and locally consistent signature instance. Give each relation arbitrary ordinary
+          rows and a whole value in each component. Evaluate at $r$.
+        label: split return and independent Henkin exits
+        requires:
+        - upper-involution
+        sigma_scope: Every set-sized signature Σ.
+order:
+- finite-fork-over-unique-return
+- invisible-involution-with-terminal
+- free-witnesses-with-splitting-returns
+- atomic-returns-with-terminal
+- a-split-entrance-with-pair-indexed-returns
+- free-witnesses-over-continuous-entrances
+- recurrent-approximations-to-cantor-many-split-entrances
+- recurrent-fork
+arguments:
+- id: full-tables
+  by: OpenAI Codex and GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: finite-fork-over-unique-return
+  text: Use one well-order per target and take unions of sets of outgoing arrows.
+  when:
+    construction:
+    - fork
+    - infinite
+    - loops
+    - terminal
+    - no-return
+    - free
+    - split
+  holds:
+  - modal-well-ordering-r
+  - necessary-boolean-completeness-t
+- id: lift-operations
+  by: OpenAI Codex and GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: finite-fork-over-unique-return
+  text: Index the desired output row by the return of its input. Composition with the entrance recovers
+    every input and hence the entire chosen output.
+  when:
+    construction:
+    - fork
+    - infinite
+    - loops
+  holds:
+  - functional-choice-r
+- id: parallel-arrows
+  by: OpenAI Codex and GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: finite-fork-over-unique-return
+  text: The two ordinary returns of the fork, or the two free generators, form a non-atomic self-atom.
+    No nonidentity postcomposition of one can be either of them.
+  when:
+    construction:
+    - fork
+    - infinite
+    - loops
+  fails:
+  - necessary-self-atoms-are-atoms-r
+- id: fork-at-the-base
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: finite-fork-over-unique-return
+  text: At the base each self-atom is confined to the identity by the nonidentity post-stabilizers of
+    the entrances. It remains a singleton on the unique return. Higher up two retractions split the
+    identity singleton.
+  when:
+    construction:
+    - fork
+    - infinite
+  holds:
+  - self-atoms-are-strong-atoms-r
+  fails:
+  - necessary-strong-actuality
+- id: infinite
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: folded-finite-actions
+  text: Arrows to the isolated objects give infinitely many propositions everywhere.
+  when:
+    construction:
+    - infinite
+  holds:
+  - necessary-axiom-of-infinity-t
+- id: loss-at-the-middle
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: finite-actions-with-retractions
+  text: The truth consisting of the identity and the composite through the base is lost and regained
+    without recovering the identity singleton.
+  when:
+    construction:
+    - terminal
+  fails:
+  - irrecoverability
+- id: involution
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: witnessing-excludes-the-second-hat-gap
+  text: The operator testing all automorphisms of the target is S5. At the upper object the true identity
+    singleton fails this test. Use identity operators inside the independent components.
+  when:
+    construction:
+    - no-return
+    - free
+    - split
+    - components
+  fails:
+  - necessary-truth-implies-five-necessity
+- id: settled
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: witnessing-excludes-the-second-hat-gap
+  text: Use the terminal if the root truth holds there. Otherwise any loss and recovery must restore
+    the root identity.
+  when:
+    construction:
+    - no-return
+    - split
+  holds:
+  - irrecoverability
+- id: vanishing
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: stopping-histories-with-involution
+  text: The root singleton vanishes at each proper move. If the terminal bit of a truth is false, any
+    loss is permanent since the involution fixes the entrance.
+  when:
+    construction:
+    - no-return
+  holds:
+  - grz
+  - vanishing-actuality
+- id: length
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: stopping-histories-with-involution
+  text: Zero length guards ND-necessity because length is additive and the target involution fixes all
+    entrances. Returning restores the interpretation of the signature.
+  when:
+    construction:
+    - free
+  holds:
+  - everything-entails-its-nd-necessity
+  - signature-b-r
+- id: section
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: witnessing-excludes-the-second-hat-gap
+  text: The root identity singleton has exactly one return at the entrance. Recovery there prevents
+    ND-necessity, while a new target truth is permanently lost on return and gives the two-hat test.
+  when:
+    construction:
+    - split
+    - components
+  holds:
+  - strong-actuality
+  fails:
+  - two-hat-implies-nd-necessity
+- id: component-values
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: witnessing-excludes-the-second-hat-gap
+  text: Independent component values of the names realize the prescribed consistent instances.
+  when:
+    construction:
+    - components
+  holds:
+  - possibility-plus-signature-r
+conditions:
+- id: fork-or-loops
+  text: The ordinary diagram is a fork with two retractions or a free pair of loops.
+- id: upper-involution
+  text: The ordinary diagram is the two-element group on one object.
+- id: full-singleton
+  text: Full action tables on a singleton individual domain at every object.
+- id: terminal-object
+  text: There is one arrow from every object to a common terminal.
+meets:
+  full-model:
+    text: Every intension is admitted.
+    requires:
+    - full-singleton
+  full-action-model:
+    text: All relational tables on this category are present.
+    requires:
+    - full-singleton
+  identity-singletons:
+    text: Each identity singleton is a full table.
+    requires:
+    - full-singleton
+  finitely-many-individuals-everywhere:
+    text: Every object has one individual.
+    requires:
+    - full-singleton
+  dead-end-arrows-everywhere:
+    text: Every object has an arrow to the terminal.
+    requires:
+    - terminal-object
+  directed-arrows-everywhere:
+    text: Two arrows from the same source have the same terminal composite.
+    requires:
+    - terminal-object

@@ -44,6 +44,7 @@ purpose: >-
   One of the examples of full action models in Classicism (§3.5, p. 59, first paragraph): one
   object with a single non-identity arrow $k$, idempotent, so that the world $k$ sees only itself.
 meets:
+  two-arrow-monoid: The identity and the one other arrow act identically on the fixed domain.
   comparable-arrows: >-
     The arrows are $1$ and $k=k\circ1$.
   comparable-arrows-everywhere: >-

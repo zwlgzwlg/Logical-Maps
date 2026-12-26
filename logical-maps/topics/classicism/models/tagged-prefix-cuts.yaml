@@ -1,0 +1,25 @@
+id: tagged-prefix-cuts
+name: Filtered copies of paired prefix cuts
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026.
+source_names:
+- Codex via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+sigma_scope: any Σ
+purpose: Filtered copies of each cut keep weakly inextensible extensions finite while preserving arithmetic
+  and Transversal. Varying the support, the terminal exit and the extra singleton tests Relational Choice,
+  McKinsey and the comparison between 5-necessity and two-hat necessity.
+group: filtered-copies-of-paired-prefix-cuts
+settings:
+  setting: paired
+arguments: []

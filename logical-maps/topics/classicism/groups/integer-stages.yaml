@@ -257,6 +257,127 @@ conditions:
     Met by no member: a glued interpretation is part of its member's construction, so no member has a
     variant at another member's glued interpretation.
 arguments:
+# The two injection presentations have the same kind calculation. The extra
+# surjection coordinate requires a different join and splitting argument.
+- id: marker-kinds
+  when:
+    arrows: injections
+    coordinates:
+    - marker-per-coordinate
+    - marker-blocks
+  holds:
+  - necessary-strong-actuality
+  - necessary-boolean-completeness-r
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: injective-integer-stages
+  text: All source markers fit in one pin. The scalar atom keeping them all becomes a single return
+    kind or bottom. Each kind has a representative onto its permitted range. Conjugation on this range
+    extends the union of a family’s representative rows with one common pin.
+- id: gluing-on-marked-stages
+  when:
+    arrows: injections
+    coordinates:
+    - marker-per-coordinate
+    - marker-blocks
+    sigma: glued-name
+  holds:
+  - logical-necessity-r
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: injective-integer-stages
+  text: Translation identifies all pure stage theories. Assign the single propositional name on disjoint
+    final-letter sectors to realize the witnesses.
+- id: omission-at-the-next-stage
+  when:
+    arrows: injections
+    coordinates:
+    - marker-per-coordinate
+    - marker-blocks
+  fails:
+  - inextensible-comprehension-r
+  - tame-rigidity-r
+  - weakly-rigid-power-r
+  - barcan-t
+  - relational-choice-r
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: injective-integer-stages
+  text: In a pool receiving a new marker, a tester cannot omit an ordinary image attainable off its
+    pin. But after entry the missing marker can be excluded throughout, even though its return image
+    reappears in every proposed inextensible representative. A fresh transposition obstructs selection,
+    and a proposition about the new marker cannot be lifted.
+- id: marked-arithmetic
+  when:
+    arrows: injections
+    coordinates:
+    - marker-per-coordinate
+    - marker-blocks
+  holds:
+  - necessary-axiom-of-infinity-e
+  - necessary-axiom-of-infinity-t
+  - arithmetic-necessitism
+  - necessity-of-arithmetic
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: free
+  writeup: injective-integer-stages
+  text: The standard numeral extensions are invariant at every stage. Both individuals and propositions
+    are infinite, and under the Peano guard the numeral extensions have exactly their coherent images.
+- id: marked-selections
+  when:
+    arrows: injections
+    coordinates:
+    - marker-per-coordinate
+    - marker-blocks
+  holds:
+  - necessary-atomicity-r
+  - necessary-transversal-r
+  - necessary-intensional-choice-r
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: injective-integer-stages
+  text: One kind and one transported tuple give an atom by interpolation. Intersections of two supports
+    yield equivariant coextension representatives. In choosing one tuple at every kind the same reserve
+    of source probes can be reused, no matter how many kinds there are.
+- id: marked-intervals
+  when:
+    arrows: injections
+    coordinates:
+    - marker-per-coordinate
+    - marker-blocks
+  fails:
+  - forcing-possibilism
+  by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: countable-bases-and-mathematical-possibilism
+  text: Word events code reals on fixed scalar labels. Arbitrary graphs on them and the fixed ordinal
+    thresholds are admitted. The resulting small complete atomless algebra cannot occur in an atomic
+    scalar interval.
+- id: marker-returns-and-two-hat-necessity
+  when: {arrows: injections, coordinates: [marker-per-coordinate, marker-blocks]}
+  holds: [necessary-truth-implies-two-hat-necessity]
+  choice: uses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  text: >-
+    At stage $n$ let $s_n$ consist of the empty-word endomorphisms preserving
+    every source marker. The markers form a pin of size at most $\kappa$ and target symmetries
+    preserve this event. For every local truth $p$, $s_n\le p$. Indeed each
+    such endomorphism agrees on a pin of $p$ with a symmetry, by extending
+    partial bijections of size at most $\kappa$ in ordinary pools of size
+    $\kappa^+$. Now take $h:n\to m$ outside $s_n$. If $kh\in s_n$, both words
+    are empty and $h$ preserves every original marker since ordinary points
+    stay ordinary. Thus $m>n$, as equality would put $h$ in $s_n$. The return
+    $k:m\to n$ permanently loses a marker added at $n+1$, so $k(s_m)=\bot$. Hence
+    $\Diamond s_m\le\neg h(s_n)$ at $m$, where the local truth $s_m$ witnesses
+    $\Box_{\ne}\neg h(s_n)$. It follows that $\Diamond_{\ne}s_n\le s_n\le p$,
+    so $s_n$ witnesses $\hat{\hat\Box}p$ at every stage.
 - id: logical-necessity
   when: {coordinates: doublets-and-singletons, sigma: [glued-name, glued-signature]}
   holds: [logical-necessity-r]

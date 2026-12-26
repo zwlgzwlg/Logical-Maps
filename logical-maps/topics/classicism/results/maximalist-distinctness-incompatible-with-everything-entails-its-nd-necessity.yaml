@@ -1,0 +1,34 @@
+id: maximalist-distinctness-incompatible-with-everything-entails-its-nd-necessity
+premises:
+- distinctness-schema-r
+- everything-entails-its-nd-necessity
+conclusion: 'false'
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, the four-proposition test on Bacon and Dorr's two-object retract, 24 December 2026.
+source_names:
+- Codex via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §3.5, p. 59, fifth paragraph, the two-object retract
+proof: >-
+  Let $P$ be the closed pure sentence that there are at most four propositions,
+  saying that among any five two are identical. In [[full-two-object-retract]]
+  it is true at $W_0$ and false after $h$ at $W_1$, since propositions are all
+  subsets of the outgoing arrows, two arrows at $W_0$ and three at $W_1$.
+  Every $q$ true at $W_0$ is still possible at $h$ since $jh=1_{W_0}$.
+  Thus no such $q$ satisfies $\Box(\Diamond q\to P)$.
+  So $P\land\neg\Box_{\ne}P$ is C-consistent. Pure Maximalism makes this very
+  sentence possible. Instantiating Everything Entails Its ND-Necessity with
+  $P$ gives $\Box(P\to\Box_{\ne}P)$, a contradiction.
+notes: >-
+  The pure sentence is fixed before the possibility is taken. The argument
+  requires no exchange of a propositional quantifier with a box.

@@ -1,0 +1,26 @@
+id: self-atomicity-t-and-self-atoms-are-atoms-t-imply-modal-dot-three
+premises:
+- self-atomicity-t
+- self-atoms-are-atoms-t
+conclusion: modal-dot-three
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, connectedness from the disjunction of two self-atoms, 24 December 2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+references: []
+proof: >-
+  If .3 fails for $p,q$, choose self-atoms $u\le\Box p\land\neg q$ and
+  $v\le\Box q\land\neg p$ by Self-Atomicity at $t$. Then $u\le\Box\neg v$ and
+  $v\le\Box\neg u$. Wherever $u$ holds, $v$ is bottom, so $u\lor v$ is identical to $u$
+  and is an atom there. Likewise wherever $v$ holds. Thus the possible proposition $u\lor v$
+  is a self-atom. The second premise makes it an atom now, although $u$ and $v$ are
+  disjoint nonzero parts.
+notes: ''

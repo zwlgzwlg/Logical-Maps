@@ -1,0 +1,61 @@
+id: old-and-new-individuals-with-a-terminal
+name: Old and new individuals with a terminal
+about: Ordinary embeddings land in the old part of a marked site, where an extra point can still be used
+  in a fresh test.
+definition: '{{site}}'
+parameters:
+  site:
+    text: The choice of site.
+    generate: true
+    values:
+      root:
+        label: root
+        text: Add the initial site R with a single arrow to each other site of the old and new individual
+          construction. At R the current row is arbitrary and the projected rows are invariant under
+          the target symmetries.
+      old:
+        label: old
+        text: At E use the ordinary individuals and a dummy. O adds one marked individual. The core uses
+          injections into the old part and marker-preserving symmetries at O, with a common terminal
+          collapsing everyone to the dummy.
+order:
+- invariant-old-new-r
+arguments:
+- id: shared-construction
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: invariant-old-new
+  holds:
+  - necessary-atomicity-r
+  - necessary-strong-actuality
+  - necessary-weak-rigid-comprehension-r
+  - necessary-mckinsey
+  - necessary-modal-dot-two
+  text: Compare the images of a pinned current extension at the two stages of the construction. The additional
+    individual permits a new test.
+- id: case-root
+  when:
+    site:
+    - root
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: invariant-old-new
+  holds:
+  - rigid-comprehension-r
+  - transversal-choice-r
+  fails:
+  - necessary-inextensible-comprehension-r
+  - necessary-relational-choice-r
+- id: case-old
+  when:
+    site:
+    - old
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: invariant-old-new
+  fails:
+  - inextensible-comprehension-r
+  - relational-choice-r

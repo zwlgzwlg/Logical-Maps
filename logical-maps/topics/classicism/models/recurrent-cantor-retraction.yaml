@@ -1,0 +1,46 @@
+id: recurrent-cantor-retraction
+name: A recurrent Cantor family of retractions
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  - OpenAI Codex, prompted by Daniel Kodsi, independent check of the choice obstruction, 25 December
+    2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, The recurrent Cantor model, 25 December 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, obstruction to choice at the clopen stage, 25 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+- Codex via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: Appendix D, action models
+sigma_scope: Any Σ, with singleton individuals and all relational constants denoting top.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - necessary-rigid-comprehension-r
+  - gallin-extensional-comprehension-r
+  - functional-choice-r
+  fails:
+  - necessary-atomicity-t
+  - necessary-relational-choice-r
+  writeup: recurrent-cantor-retraction
+  text: The images of any supported extension at B form a locally constant family. Exact images therefore
+    give rigid representatives throughout. A common return gives Gallin representatives at A, and both
+    outgoing maps admit arbitrary prescribed sections on the image of A. An interval at B is the atomless
+    algebra of clopen subsets of Cantor space. Swapping two clopen halves of a cell prevents selection
+    at B.
+purpose: A common return and locally constant Cantor families let the entrance lift choice functions
+  and give rigid coextensions throughout the cycle. At the intermediate site, swapping clopen halves
+  obstructs Relational Choice.
+group: cantor-entrances-and-symmetries
+settings:
+  construction: Evaluate at A in a cycle from A to B to C and back to A. The arrows from B to C are indexed
+    by Cantor space. At B take extensions supported by finite clopen partitions and locally constant
+    families of C-extensions. Each circuit acts identically on A.

@@ -17,7 +17,7 @@ references:
   role: background
   locator: Appendix D, action models.
 group: atomic-partial-injection-and-multiset-returns
-settings: {stages: atomic-multiset, point: site, returns: one, coefficients: arbitrary}
+settings: {case: {text: Individuals form a singleton throughout.}, stages: atomic-multiset, point: site, returns: one, coefficients: arbitrary}
 purpose: >-
   The accessible site of [[functional-choice-over-atomic-partial-multiset-sites]], evaluated there: every relation
   algebra is atomic while Actuality, the three choice principles, both rigid powers, both Boolean Completeness

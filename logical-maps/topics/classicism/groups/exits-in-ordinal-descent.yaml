@@ -1,0 +1,85 @@
+id: exits-in-ordinal-descent
+name: Ordinal descent with one mandatory exit
+about: An entrance lowers an ordinal. Different choices of a single exit model change the available witnesses
+  without changing the ordinal argument.
+definition: '{{exit}}'
+parameters:
+  exit:
+    text: The exit system.
+    generate: true
+    values:
+      permutation:
+        label: permutation
+        text: Use substitution 3, the finite-support permutation model with one individual.
+      collapse:
+        label: collapse
+        text: Use substitution 1, the exit to the finite-support action by pair injections or collapses.
+      limit:
+        label: limit
+        text: Use substitution 2, the exit to the hidden limit line.
+order:
+- ordinal-portal-3
+arguments:
+- id: shared-construction
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: ordinal-descent-over-exits
+  holds:
+  - finite-weak-inextensibility-r
+  - modal-well-ordering-r
+  - necessary-atomlessness
+  - necessity-of-second-order-analysis
+  - possibly-witnessed-possibility-r
+  text: Use ordinal descent for the common laws. The chosen exit preserves the indicated obstruction
+    when the assignment is transported there.
+- id: case-permutation-limit
+  when:
+    exit:
+    - permutation
+    - limit
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: ordinal-descent-over-exits
+  holds:
+  - axiom-of-infinity-e
+  fails:
+  - necessary-axiom-of-infinity-e
+- id: case-permutation
+  when:
+    exit:
+    - permutation
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: ordinal-descent-over-exits
+  holds:
+  - necessary-weakly-rigid-power-r
+  fails:
+  - necessary-finite-rigidity-r
+- id: case-collapse
+  when:
+    exit:
+    - collapse
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: ordinal-descent-over-exits
+  holds:
+  - necessary-tame-rigidity-r
+  - necessary-axiom-of-infinity-e
+  fails:
+  - necessary-rigid-power-r
+- id: case-limit
+  when:
+    exit:
+    - limit
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: ordinal-descent-over-exits
+  holds:
+  - necessary-grz
+  fails:
+  - necessary-tame-rigidity-r

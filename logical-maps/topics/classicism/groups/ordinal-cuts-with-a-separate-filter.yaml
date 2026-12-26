@@ -1,0 +1,49 @@
+id: ordinal-cuts-with-a-separate-filter
+name: Priority cuts with two kinds of return
+about: >-
+  Both marked sites can restore bounded observations from the unmarked site.
+  Only one permits the mark itself to be recovered after leaving. This separates
+  5-necessity, two-hat necessity and ND-necessity independently of the extra coordinates.
+definition: >-
+  Take the ordinal sites $W=\omega_1$ and $V,U$ each with an additional point.
+  Use inclusions from $W$, prefix projections, and returns sending the mark to
+  the cutoff ordinal. Only $V$ admits the map back taking that ordinal to the mark.
+  Independently keep the first grade of least priority under composition. At each
+  relational type take bounded tables of extensions on the target sorts. Compare
+  whole tables exactly at unit grade and modulo finitely many columns at each
+  priority, with exact agreement on the extra data. Use full ordinary rows for
+  relational names and evaluate at $W$. {{terms}}
+parameters:
+  terms:
+    text: The extra data fixed by the ordinary moves and the choice of individuals.
+    generate: true
+    values:
+      signature:
+        label: signature terms
+        text: >-
+          Use the terms of the signature with infinitely many spare individual
+          names, modulo provable identity. Individuals are the individual tokens.
+          Each name has its own syntactic coordinate.
+      cantor:
+        label: Cantor families
+        text: >-
+          Use locally constant families of these terms over Cantor space.
+          Give names constant families. Add two further individuals projected
+          to the same spare token.
+      bare:
+        label: no extra data
+        text: Use a singleton individual domain with no extra data.
+      terminals:
+        label: finite terminals
+        text: >-
+          Use one individual and countably many whole coordinates in the full
+          one-world model on that individual, with relation names top.
+      mates:
+        label: paired and unpaired individuals at the exit
+        text: >-
+          Use one individual projected to the fixed unpaired point of the
+          paired and unpaired priority model. At every relational type take
+          one whole value of that model, with relation names top.
+order:
+- priority-profiles-maximalist-exit
+arguments: []

@@ -1,0 +1,167 @@
+id: returns-on-three-point-stars
+name: Descending maps on three-point stars
+about: Two tips allow an erasure to factor through a move whose image avoids both. This forces every
+  weakly rigid field to share a finite pin, so the priority columns make that field finite. The isolated
+  points still form an infinite inextensible field. The same test works in the Cohen interpretation
+  and at the upper site of a retraction, where independent marker cuts can obstruct choice.
+definition: Order $\omega_1$ consecutive blocks consisting of one isolated point and a three-point star.
+  Use every adjacency-reflecting map satisfying $h(x)\le x$ for every point. Rows at fixed priorities
+  have a common finite pin on the maps. Compare each priority on a free-ultrafilter-large set of columns,
+  uniformly over ordinary moves. {{markers}}
+parameters:
+  markers:
+    text: The interpretation of the star site, with or without an entrance from a separate base.
+    generate: true
+    values:
+      plain:
+        label: plain
+        text: Evaluate at a base whose entrance reads a sequence of invariant extensions and whose entire
+          value is recovered by return. Use the return over three-point stars using an ultrafilter at
+          the entrance without the marker group.
+      marked:
+        label: marked
+        text: Evaluate at a base whose entrance reads a sequence of invariant extensions and whose entire
+          value is recovered by return. Use the return over three-point stars using an ultrafilter at
+          the entrance with the marker group.
+      cofinite:
+        label: marked, cofinite entrance
+        text: Evaluate at a base whose entrance reads a sequence of invariant extensions and whose entire
+          value is recovered by return. Use the marked return and compare the entrance rows modulo finite
+          differences. Keep the separate ultrafilter on priority columns.
+      single:
+        label: one ordinary site
+        text: Evaluate at the star site alone, with arbitrary current extensions and no additional coordinates.
+      cohen:
+        label: one site in the Cohen interpretation
+        text: Evaluate at the star site in the Cohen interpretation with countable label support and
+          Boolean-valued rows.
+order:
+- star-return-plain
+arguments:
+- id: pinning
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: three-point-stars-ordinal-priority
+  text: At the star site first pin every tuple in a weakly rigid field on the same blocks. Omit a different
+    pinned tuple in each column. At an added base use the return projection instead. In all cases the
+    isolated points give an infinite inextensible field at the star site.
+  holds:
+  - necessary-finite-weak-rigidity-r
+  fails:
+  - necessary-finite-inextensibility-r
+- id: isolation
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: descending-star-returns
+  text: At a star site reached from the base, erasing an unpinned isolated point refutes Vicinity. The
+    same freedom splits the ordinary scalar interval. Tests of the first erased point give a countable
+    family with no join.
+  when:
+    markers:
+    - plain
+    - marked
+    - cofinite
+  fails:
+  - necessary-vicinity
+  - necessary-atomicity-t
+  - necessary-countable-boolean-completeness-t
+- id: return
+  choice: uses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  writeup: descending-star-returns
+  holds:
+  - functional-choice-r
+  text: The projection indexes choice rows and preserves both signs of membership. In the same construction,
+    a different omission in each entrance row rules out infinite weakly rigid fields.
+  when:
+    markers:
+    - plain
+    - marked
+    - cofinite
+- id: ultrafilter-entrance
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: descending-star-returns
+  holds:
+  - strong-actuality
+  - boolean-completeness-t
+  text: The entrance ultrafilter reduces the root scalar algebra to two independent bits. The current
+    atom at the root lifts to the same return atom.
+  when:
+    markers:
+    - plain
+    - marked
+- id: case-plain
+  when:
+    markers:
+    - plain
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: descending-star-returns
+  holds:
+  - modal-well-ordering-r
+- id: case-marked
+  when:
+    markers:
+    - marked
+    - cofinite
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: descending-star-returns
+  fails:
+  - necessary-relational-choice-r
+  - necessary-transversal-r
+  - necessary-intensional-choice-r
+- id: cofinite-entrance
+  choice: uses
+  holds:
+  - necessary-atoms-are-strong-atoms-r
+  writeup: star-return-cofinite-marked
+  text: Every nonzero entrance part splits on two infinite sets of indices, leaving only current singletons
+    as root atoms. Their transports decide every test.
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  when:
+    markers:
+    - cofinite
+- id: unpaired
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: three-point-stars-ordinal-priority
+  text: At the star site itself use the constant field of isolated points. Against a tester choose one
+    isolated point above all the proposed omissions in a countable column family.
+  when:
+    markers:
+    - single
+    - cohen
+  fails:
+  - finite-inextensibility-r
+- id: local-frames
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: three-point-stars-ordinal-priority
+  text: Minimize the pin image at the first priority still witnessing truth. Taking the constant least
+    map at priority zero gives the directedness test.
+  when:
+    markers: single
+  holds:
+  - necessary-grz
+  - necessary-modal-dot-two
+- id: cohen
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: three-point-stars-cohen
+  text: Countable support in the Cohen interpretation excludes a real structure.
+  when:
+    markers: cohen
+  holds:
+  - second-order-analytic-necessitism

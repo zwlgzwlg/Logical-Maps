@@ -1,0 +1,59 @@
+id: filters-on-columns-and-return-trees
+name: Filters on columns and return trees
+about: Rows are compared on a large set of columns or branches. The composition rule determines how this
+  comparison survives restriction along a return.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The return paths, the individual domains and any additional exit.
+    generate: true
+    values:
+      plain:
+        label: plain retraction
+        text: There are no ordinary site loops beyond the identity. Use the natural numbers as individuals
+          throughout.
+        requires:
+        - split-columns
+      fixed:
+        label: stack with fixed individuals
+        text: Add a stack at the site. Every stack move is absorbed on entry and ignored on return. All
+          individual maps are identities on the natural numbers.
+        requires:
+        - split-columns
+      growing:
+        label: stack with growing individuals
+        text: Add a stack at the site with natural numbers as individuals. Every stack move is absorbed
+          on entry and ignored on return. The root has only zero. Entrances are inclusions, the return
+          is constant and the stack acts trivially on individuals.
+        requires:
+        - split-columns
+      swaps:
+        label: stack with pair symmetries
+        text: Add the stack with identity individual maps on countably many pairs
+          and a fixed point. Use whole tables with finite support under independent
+          flips. Name the fixed point and the top relations.
+        requires: [split-columns]
+      reversible:
+        label: stack with reversible moves
+        text: Use the stack with one individual. Adjoin involutions at the root
+          with countable supports and the upper and lower restrictions of the
+          reversible case. Keep these moves on every branch.
+        requires: [reversible-columns]
+      stone-exit:
+        label: singleton individuals with a Stone exit
+        text: Use no stack and one individual at both sites. Give every relation a further independent
+          coordinate in the root of [[stone-retract]], fixed under all entrances and returns.
+          At that exit use the entire Stone model with its own quantifiers.
+        requires:
+        - split-columns
+order:
+- ultrafilter-retraction
+- reset-columns-with-independent-marker-entrances
+arguments: []
+conditions:
+- id: split-columns
+  text: Within the retraction every entrance has the same left inverse. From its root all paths
+    confined to the retraction reduce to the identity or an entrance.
+
+- id: reversible-columns
+  text: Before taking an entrance, a reduced path from the root may include an arbitrary word in the involutions.

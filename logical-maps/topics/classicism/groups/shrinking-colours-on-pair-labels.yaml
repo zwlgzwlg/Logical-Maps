@@ -1,0 +1,20 @@
+id: shrinking-colours-on-pair-labels
+name: Shrinking colours on pair labels
+about: Arrows are surjections that can only decrease the homogeneous labels on pairs.
+definition: '{{names}}'
+parameters:
+  names:
+    text: How the constants are interpreted.
+    generate: true
+    values:
+      uniform:
+        label: uniform
+        text: At the sole object use surjections decreasing pair labels and shrinking finite colours.
+          Interpret relational constants by top and individual constants by one point of singleton colour.
+      glued:
+        label: glued
+        text: Take the compactness model of the coloured-pair theory with Logical Necessity at its root.
+          Finite sets of naming requirements are realized using disjoint marker colours.
+order:
+- coloured-pair-labels-with-uniform-names
+arguments: []

@@ -1,0 +1,13 @@
+id: stone-components-and-terminal-families
+name: Stone components and terminal families
+about: The terminal information is indexed by a Stone space. The condition on its sections determines
+  which tests extend to the whole diagram.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+order:
+- supported-infinite-stone-terminals
+- free-substitutions-with-a-fixed-entrance-and-a-stone-alphabet
+- paired-sites-with-classical-stone-components
+arguments: []

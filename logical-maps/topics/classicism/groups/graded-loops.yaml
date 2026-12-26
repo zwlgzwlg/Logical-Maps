@@ -1,0 +1,21 @@
+id: graded-loops
+name: Graded loops
+about: A freely translating root action splits every root support and the graded target monoid can split
+  a transported singleton.
+definition: '{{grading}}'
+parameters:
+  grading:
+    text: The grading of the target monoid and its action on the entrances.
+    generate: true
+    values:
+      length:
+        label: positive lengths
+        text: At R use profiles invariant under a small open subgroup of the loop group. The full site
+          W has a graded loop monoid retaining the bit of the rightmost nonidentity factor.
+      collapse:
+        label: collapsing bit
+        text: Evaluate at R with finitely pinned translation profiles. The monoid at W identifies the
+          two bit labels at every positive level and retains a group coordinate.
+order:
+- positive-length-loops-at-a-full-site
+arguments: []

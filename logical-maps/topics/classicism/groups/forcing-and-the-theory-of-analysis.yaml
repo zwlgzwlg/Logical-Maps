@@ -1,0 +1,40 @@
+id: forcing-and-the-theory-of-analysis
+name: Forcing and the theory of analysis
+about: Compare forcing extensions that preserve the theory of analysis with extensions that change it.
+  The constructions use different arrangements of extensions and different ways of changing cardinal
+  arithmetic.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+    generate: true
+    values:
+      switching:
+        label: changing analysis with witnesses
+        requires: [recurrent-cones]
+        text: >-
+          Use the same Boolean profiles on a tree with stationary copies.
+          Accumulate finite products of forcings over $L$, alternately
+          adding many Cohen reals and making their index set countable.
+          Settle finite lists of pure B instances on
+          incomparable cones and give the names witnesses on stationary
+          copies.
+      fixed-names:
+        label: changing analysis with signature B
+        requires: [recurrent-cones]
+        text: >-
+          Use the same recurrent profiles over alternating Cohen additions
+          and collapses to countable sets in $L$. Give each constant its
+          zero profile and settle finite lists of B instances for the entire
+          signature on incomparable cones.
+conditions:
+- id: recurrent-cones
+  text: >-
+    Both base domains consist of Boolean profiles on a tree with
+    stationary copies, with complete embeddings along branches and
+    enough distinct children for the signature and all real names.
+order:
+- two-atomless-coordinates-without-new-reals
+- recurrent-boolean-profiles-with-constant-analytical-theory
+- profile-towers-with-a-continuum-collapse-entrance
+arguments: []

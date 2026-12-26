@@ -1,0 +1,42 @@
+id: generic-classes-with-additional-exits
+name: Generic classes with colour-preserving cuts
+about: >-
+  Actual moves preserve the real attached to each surviving class.
+  Cofinite deletions permit simultaneous lifting at every type. Principal
+  final segments instead give atoms and comparable observations.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The cuts, individual domain and choice of arithmetic exit.
+    generate: true
+    values:
+      disagreement:
+        label: arithmetic disagreement
+        requires: [cofinite]
+        text: >-
+          With infinitely many individuals, add a single exit to a
+          countable model of the recursive action theory disagreeing
+          on its arithmetic consistency sentence.
+      agreement:
+        label: arithmetic agreement
+        requires: [cofinite]
+        text: >-
+          Use the infinite domain and a single exit to a countable
+          elementary equivalent of the original action, with an extra
+          number fixed by every move.
+      veto:
+        label: finite veto
+        requires: [cofinite]
+        text: >-
+          Use a single individual. Add a disagreement exit and also
+          an independent exit to the full classical singleton model.
+conditions:
+- id: cofinite
+  text: >-
+    The source uses cofinite-domain colour-preserving bijections onto all
+    sites, with the same individual domain as every exit. Each basic exit
+    absorbs every ordinary source move.
+order:
+- atomic-cohen-cuts
+- cohen-cuts
+arguments: []

@@ -12,8 +12,8 @@ about: >-
 
 
   The members vary the core (two independent coordinates, or one coordinate whose arrows fix or collapse
-  each pair), the old models entered (the signature-definable point, the complete family of the
-  finite-descriptor-support model, or a Cantor family of copies of the pinned-substitution root, whose
+  each pair, or one symmetric coordinate), the old models entered (the signature-definable point, the complete family of the
+  finite-descriptor-support model, or a Cantor family of copies of a pinned root, whose
   values then form a [[terminals|locally constant section]]), whether a [[terminals|Stone catalogue]] of
   one-individual terminals is added, as in [[stone-terminal-maximalist]], and an optional further entrance
   into a one-individual model with an idempotent arrow.
@@ -24,11 +24,10 @@ definition: >-
   singleton block. {{core}} The index points only support relational tables; the individuals are those of
   the old components, and core arrows act identically on them. From every core object add
   [[loops-and-returns|absorbing]] [[roots-and-entrances|entrances]], with all their old continuations, as
-  follows. {{old}} {{stone}} {{extra}} A core relational value has an arbitrary table of
+  follows. {{old}} {{stone}} {{extra}} A core relational value has a table of
   [[core-and-stages|extensions at core arrows]] with a finite [[pins-and-supports|pin]] of source index points, together
-  with its whole values at the entrances, all parts independent. Core transport precomposes the table and
-  fixes the entrance values. Use one public proposition name, with its old interpretation, constant core
-  extensions and constant values at the other entrances.
+  with its whole values at the entrances. Accept all such tables, imposing target equivariance only for the symmetric core. Core transport precomposes the table and
+  fixes the entrance values. Keep the old interpretation at each copy and take constant core rows. Outside the symmetric case use one propositional name and constant values at any other entrances.
 # Created 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the six paired-site models with
 # absorbing exits, recorded separately on 27 November 2026, as members. Their identical arguments became
 # shared: the strict modal separations of the two-coordinate core (five-and-two-hat, two-hat-and-nd,
@@ -43,6 +42,7 @@ definition: >-
 # display name, template and parameter texts now say "index point" for a site and "entrance" for an
 # exit, with glossary links; member names say "entrance".
 order:
+- symmetric-paired-sites-with-cantor-entrances
 - stone-terminals-paired-sites
 - stone-terminals-paired-sites-at-v
 - paired-descriptor-sites
@@ -64,6 +64,10 @@ parameters:
           The two core objects are W and V. A core arrow fixes each ordinary pair pointwise or collapses it to one
           point, and may send the singleton to any target index point. Evaluate at V.
         brief: One coordinate of fixed-or-collapsed pairs and a free singleton, evaluated at V.
+      symmetric:
+        text: Use all block maps in one coordinate, with equivariance under every target block
+          permutation as in [[symmetric-paired-sites-at-w]]. Evaluate at W.
+        brief: One symmetric coordinate, evaluated at W.
   old:
     text: The entrances into old models.
     values:
@@ -86,6 +90,11 @@ parameters:
           ([[coalesced-pinned-substitutions-root]]) for the signature, acting identically on its individuals. A
           relation has a [[terminals|locally constant section]] of whole old entities over the Cantor space.
         brief: A Cantor family of copies of the pinned substitution root.
+      interpretations:
+        text: Use a locally constant section over Cantor space of copies of
+          [[coalesced-pinned-interpretations-root]] for the given signature, acting identically
+          on individuals. Use top for the core rows of relational names.
+        brief: Cantor copies of the interpretation root.
   stone:
     text: Whether a Stone catalogue of terminals is added.
     values:
@@ -110,6 +119,33 @@ parameters:
           {1, z}, z² = z, with unrestricted typed arrow tables; a relation has an arbitrary whole value there.
         brief: A full one-object, one-individual model with an idempotent.
 arguments:
+- id: cantor-lifts
+  when: {old: [cantor-pinned, interpretations]}
+  choice: uses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  holds: [barcan-r]
+  writeup: paired-sites-with-barcan
+  text: Lift each core witness by inverting an embedding on its pin. A constant section
+    lifts an old witness after using Barcan at the old root.
+- id: cantor-gap
+  when: {old: [cantor-pinned, interpretations]}
+  choice: free
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  fails: [boolean-completeness-t]
+  writeup: paired-sites-with-barcan
+  text: Alternate disjoint clopen cylinders converging to one point. Local constancy at
+    that point prevents a least upper section.
+- id: cantor-splitting
+  when: {old: [cantor-pinned, interpretations], stone: none}
+  choice: free
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  holds: [atomlessness]
+  writeup: paired-sites-with-barcan
+  text: Split a core occurrence by collapsing a fresh doublet and a nonzero section
+    on two clopen patches.
 - id: inherited-possibilities
   holds: [possibility-plus-signature-r]
   by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
@@ -122,6 +158,7 @@ arguments:
     instances. With the descriptor family, the complete old components witness each eligible individual tuple;
     with the Cantor copies, each old entrance preserves the individual tuple and public signature interpretation.
 - id: current-graphs
+  when: {core: [one-coordinate, two-coordinate]}
   holds: [well-ordering-r]
   by: OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi
   date: '2026-11-26'

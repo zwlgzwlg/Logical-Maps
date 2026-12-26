@@ -1,0 +1,39 @@
+id: generic-labelled-classes-with-absorbing-entrance
+name: One absorbing entrance from generic labelled classes
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, One absorbing entrance from generic labelled classes,
+  25 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: A single absorbing entrance allows inverse images to lift rigid relations, and the invertible
+  loops give necessary Vicinity. The exit disagrees with the source on arithmetic although neither admits
+  a real structure.
+group: generic-labelled-classes
+settings: {entrances: one-arithmetic, individuals: singleton, sigma: top}
+sigma_scope: All types and all represented-power arities in the positive schemas; the negative instance
+  is at counting type t. Singleton individuals, with the unique interpretation of individual names and
+  top for every relational name.
+arguments:
+- id: construction
+  choice: uses
+  holds: [necessary-vicinity, rigid-rigidity-r]
+  writeup: generic-labelled-classes-with-absorbing-entrance
+  text: >-
+    A guard true just at the source loops witnesses Vicinity by inversion. At the
+    old point use top. For any rigid old relation, take its current inverse image
+    under the projection and give the lift the original relation as old coordinate.
+    This ground inverse image has empty support and maps onto the old extension by
+    surjectivity. Along loops rigidity gives exact images by inversion. The lift
+    therefore has exact images and is rigid. Every old rigid relation thus has a
+    rigid preimage, giving exact images also for the predicate of rigidity.

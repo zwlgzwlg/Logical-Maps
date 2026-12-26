@@ -1,0 +1,83 @@
+id: priority-profiles-disagreeing-mathematics
+name: Priority profiles with disagreeing mathematics
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, priority profiles with disagreeing mathematics, 24 December 2026.
+- The internal grounds of [[stone-terminals-disagreeing-arithmetic]] and the testers of [[priority-profiles]].
+source_names:
+- Codex via Kodsi, 24 Dec
+- Stone terminals and priority profiles
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+group: priority-profiles-with-auxiliary-components
+settings:
+  stack: broad
+  construction: >-
+    Without extra letters put a priority model with natural-number individuals inside each of three countable models
+    of Zermelo set theory with Choice. One believes that theory inconsistent, and the other two
+    disagree on CH. A new priority root has ordinary natural numbers as individuals. Each
+    relational entity there carries, in addition to its priority profile, a whole denotation
+    from each of the three components. Truth uses the root row. Identity also tests the components.
+purpose: >-
+  Necessary Finite Weak Inextensibility is compatible with disagreement on arithmetic,
+  analysis, second-order analysis and CH.
+sigma_scope: "any Σ"
+arguments:
+- id: individuals
+  choice: uses
+  holds: [necessary-axiom-of-infinity-e]
+  writeup: priority-profiles-disagreeing-mathematics
+  text: The individuals at each point form the natural numbers of its own ground.
+- id: arithmetic
+  choice: uses
+  fails: [necessity-of-arithmetic, necessity-of-analysis]
+  writeup: priority-profiles-disagreeing-mathematics
+  text: >-
+    Consistency of Zermelo set theory with Choice is true in the root arithmetic and false in
+    one component. Use $e$ for the Frege numbers and $et$ for a labelled real structure.
+- id: continuum
+  choice: uses
+  fails: [non-contingency-of-ch]
+  writeup: priority-profiles-disagreeing-mathematics
+  text: >-
+    Two components with opposite answers to CH have their internal full real structures
+    at the same type $et$. Each refutes one of the boxes.
+- id: pure-disagreement
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  fails: [pure-b-r]
+  text: >-
+    Use the closed pure sentence $A$ saying that some family $L$ of
+    individual properties contains exactly one property of each current
+    extension, and every subfamily of $L$ either injects into the
+    individuals or is in bijection with $L$. Express both comparisons by
+    relational graphs. Internally in each ordinary component the constant
+    profiles give such representatives, and taking extensions identifies
+    any such system with the internal power set of $\omega$. Current
+    fullness realizes all internal subfamilies and comparison graphs.
+    Hence $A$ expresses the component's continuum hypothesis. It holds in
+    $K^+$ and fails in $K^-$. Thus $P=\neg\Box A\wedge\neg\Box\neg A$
+    is true at the enlarged root. In $K^+$ a closed pure sentence has
+    constant profile by the shift law on the empty environment, so $A$
+    is top and $P$ is bottom. The $K^+$ coordinate of $\Diamond P$
+    therefore prevents $\Box\Diamond P$ at the root.
+- id: incompatible-component-values
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  fails: [necessary-modal-dot-two]
+  text: >-
+    Take $p$ with constant false priority profile, top in $K^0$ and
+    bottom in $K^+$ and $K^-$. The $K^0$ coordinate of $\Box p$ is top,
+    so $\Diamond\Box p$ holds. The $K^+$ coordinate of $\Diamond p$
+    is bottom, so $\Box\Diamond p$ fails. This refutes the universal
+    sentence at the root and therefore its necessity.

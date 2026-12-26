@@ -1,0 +1,49 @@
+id: settling-words
+name: Settling words
+about: A letter chooses the interpretation of the names. Settlement along each branch makes this compatible
+  with McKinsey. The ordinary words give Grz. An absorbing coefficient separates atomicity from strong
+  atomicity, reversible moves defeat Grz, and partial isomorphisms separate the two necessity tests.
+definition: Work at one site with one individual. Use extension tables transported by appending continuations
+  to the history. {{construction}} Give each realizable sentence a letter of its own. After that first
+  letter the names take a realizing assignment, independently of any preceding move. Use empty rows on
+  the unused sectors. In each case the whole extension must stabilize along every infinite branch of
+  letters, separately for the two coefficients when these are used.
+parameters:
+  construction:
+    text: The history monoid and any additional admissibility conditions.
+    generate: true
+    values:
+      involution:
+        label: involution
+        text: Alternate letters with moves in the two-element group. Multiply adjacent moves when concatenating
+          histories.
+        requires:
+        - moves
+      partial:
+        label: partial isomorphisms
+        text: Alternate letters with partial isomorphisms of the leaf structures in the proof. Multiply
+          adjacent moves by composition. At each prefix impose finite support for the whole residual
+          as a function of the next move.
+        requires:
+        - moves
+order:
+- settling-words-glued-constants
+- settling-doublet
+- settling-words-with-a-composite-limit
+- settling-words-with-intervening-moves
+arguments:
+- id: settlement
+  choice: uses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  text: The last of finitely many stopping stages fixes whole transported parameters. Each witness sector
+    therefore admits the prescribed tables. A constant residual decides a proposition, and a constant
+    order works at every observation.
+  writeup: settling-words-glued-constants
+  holds:
+  - logical-necessity-r
+  - necessary-mckinsey
+  - modal-well-ordering-r
+conditions:
+- id: moves
+  text: Moves can be interleaved freely with letters.

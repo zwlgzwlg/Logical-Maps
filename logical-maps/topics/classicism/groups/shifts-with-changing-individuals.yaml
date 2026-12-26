@@ -1,0 +1,12 @@
+id: shifts-with-changing-individuals
+name: Shifts of sites and marked points
+about: Shifts can change either the available individuals or the arrangement of auxiliary pairs used
+  to test them.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+order:
+- binary-shifts-with-a-new-individual
+- decreasing-symmetries-on-an-integer-line
+arguments: []

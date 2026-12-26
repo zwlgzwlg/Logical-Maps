@@ -1,0 +1,40 @@
+id: settling-words-with-a-composite-limit
+name: Settling words with a composite limit
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Composite limits and the local character of tame
+  rigidity, 25 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Independent letters converge to a two-letter word, allowing a weakly rigid property to gain
+  a value after two steps. Eventual settlement along each path gives Grz despite the failure of Tame
+  Rigidity.
+group: settling-words
+settings:
+  construction:
+    text: One object with singleton individuals and a free word monoid. The letters c_n converge observationally
+      to the two-letter word ad. Profiles respect this convergence in all word contexts and settle on
+      cones along every infinite path. Additional free letters realize the signature assignments.
+sigma_scope: Every fixed set-sized signature Σ, with sufficiently many free letters for its schema instances.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - necessary-grz
+  - necessary-strong-atomicity-r
+  fails:
+  - necessary-tame-rigidity-r
+  writeup: settling-words-with-a-composite-limit
+  text: A composite observation is approximated by independent letters, allowing a weakly rigid property
+    of propositions to acquire an extra value after two steps, while settlement gives Grz and free initial
+    letters realize Logical Necessity.

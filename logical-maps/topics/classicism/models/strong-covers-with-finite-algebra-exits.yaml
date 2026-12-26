@@ -1,0 +1,40 @@
+id: strong-covers-with-finite-algebra-exits
+name: Strong covers with finite-algebra exits
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Strong covers and the separation of the two hats,
+  25 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Freely amalgamating the supported tables gives joins, and a special label separates 5-necessity
+  from two-hat necessity while the latter still implies ND-necessity. Independent finite-algebra exits
+  supply Mathematical Possibilism.
+group: small-algebras-and-internal-universes
+settings:
+  construction: Two sites with countably supported tables on freely assignable labelled functions, recording
+    surjectivity of the strong part, and countably many independent singleton-individual terminal hierarchies.
+    Designate the site without a special label.
+sigma_scope: Every fixed nonlogical signature Σ; interpret individual names by the unique individual
+  and relational names by top.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - necessary-boolean-completeness-r
+  - two-hat-implies-nd-necessity
+  - forcing-possibilism
+  fails:
+  - five-implies-two-hat-necessity
+  writeup: strong-covers-with-finite-algebra-exits
+  text: Free amalgamation gives joins at every relational type, while lifting along strong covers gives
+    weakly inextensible comprehension; the special label separates 5-necessity from two hats.

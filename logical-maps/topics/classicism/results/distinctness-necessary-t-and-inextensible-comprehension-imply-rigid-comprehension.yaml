@@ -1,0 +1,34 @@
+id: distinctness-necessary-t-and-inextensible-comprehension-imply-rigid-comprehension
+premises:
+- distinctness-necessary-t
+- inextensible-comprehension-r
+conclusion: rigid-comprehension-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, rigidity of inextensible relations under ND at type t, 24 December 2026.
+- GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, separation under ND at type t, 22 October 2026. Rewritten by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 24 October 2026.
+source_names:
+- Codex via Kodsi, 24 Dec
+- Astra via Kodsi, 22 Oct
+references: []
+proof: >-
+  By Lemma 1 of [[distinctness-necessary-t-and-inextensible-comprehension-imply-weakly-rigid-power]],
+  [[distinctness-necessary-t-implies-modal-five]] and [[modal-five-implies-modal-b]],
+  local ND at $t$ gives local ND at every type and Modal B. For an inextensible $X$
+  fix a current instance $\bar a$. Every current instance $\bar b$ satisfies
+  $\Box(\bar a=\bar b)\lor\Box(\bar a\ne\bar b)$, by necessity of identity and ND.
+  This disjunction persists by 4. Weak inextensibility in $\bar b$ therefore gives it
+  necessarily for every instance of $X$, even where $X[\bar a]$ fails. At such a point
+  every local instance of $X$ would necessarily differ from $\bar a$, so weak
+  inextensibility there would give $\Box\neg X[\bar a]$. But Modal B gives
+  $\Box\Diamond X[\bar a]$ here. Thus $X$ is weakly persistent and hence persistent
+  by [[weakly-rigid-persistent]]. It is rigid. Apply this to each witness of
+  Inextensible Comprehension.
+notes: ''

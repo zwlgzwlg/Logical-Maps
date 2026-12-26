@@ -1,0 +1,93 @@
+id: extensions-of-finite-defect-stages
+name: Entrances and returns at paired stages
+about: A countable set of blocks can support each argument separately, or all images at an entrance
+  together. The latter makes it possible to realize all the demanded witnesses on free words. Attaching
+  returning trees instead forces finite weakly rigid fields while keeping the same comparison of necessities.
+definition: Use the three paired sites of [[paired-terminal]] with countably pinned rows and only finitely
+  many defective images of doublets, without any terminal. {{extension}}
+parameters:
+  extension:
+    text: How objects are transported into or out of the stages.
+    generate: true
+    values:
+      supported:
+        label: movable supports
+        text: Precede stage 0 by R with one entrance and its ordinary continuations. Use all supported
+          current rows and all stage-0 objects at the entrance. Individuals are the natural numbers
+          with identity transport, and names zero and top. Evaluate at R.
+        sigma_scope: any Σ
+      words:
+        label: witnesses on free words
+        text: Precede the stages by R with free words and one independent exit to stage 0 after each
+          word. Allow unrestricted root rows, but require every landing object to be pinned by a single
+          prescribed countable set of blocks. Use one individual and the simultaneous witness assignment.
+          Evaluate at R.
+        sigma_scope: Every permitted set-sized signature Σ with one simultaneous assignment for that
+          signature.
+      trees:
+        label: branching excursions
+        text: Use one individual and top relational names. Attach at every stage a tower of countable
+          branches, each returning to its parent. Compare the branches on cofinite sets at each node.
+          Evaluate at stage 0.
+        sigma_scope: any Σ
+order:
+- supported-predecessor-of-finite-defect-stages
+arguments:
+- id: ordinary-test
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: supported-predecessor-of-finite-defect-stages
+  text: Recover each old guard at the inclusion, and collapse an unmentioned pair to refute Vicinity.
+    Only ordinary arrows are needed.
+  when:
+    extension:
+    - supported
+    - words
+  fails:
+  - necessary-five-implies-two-hat-necessity
+  - necessary-vicinity
+- id: rigid-fields
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: supported-predecessor-of-finite-defect-stages
+  text: At the predecessor use all images compatible with the support. When the support is fixed in
+    advance for every argument, direct images alone suffice.
+  when:
+    extension:
+    - supported
+    - words
+  holds:
+  - rigid-comprehension-r
+  - necessary-inextensible-comprehension-r
+- id: witnesses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: supported-predecessor-of-finite-defect-stages
+  text: Move a finite tuple of landing objects into the common pin. Independent initial letters then
+    support all required assignments. Exact images of subfields give the power calculation.
+  when:
+    extension: words
+  holds:
+  - possibly-witnessed-possibility-r
+  - necessary-weakly-rigid-power-r
+  fails:
+  - barcan-t
+- id: excursions
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: supported-predecessor-of-finite-defect-stages
+  text: An empty forecast preserves the ordinary comprehension test. A varying omission at the first
+    children excludes infinite weakly rigid fields. The ordinary modal comparison survives on the very
+    same stages.
+  when:
+    extension: trees
+  holds:
+  - necessary-weakly-inextensible-comprehension-r
+  - necessary-finite-weak-rigidity-r
+  fails:
+  - five-implies-two-hat-necessity
+  - vicinity

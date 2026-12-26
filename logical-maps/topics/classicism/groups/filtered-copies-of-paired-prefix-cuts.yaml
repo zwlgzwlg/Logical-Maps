@@ -1,0 +1,128 @@
+id: filtered-copies-of-paired-prefix-cuts
+name: Filtered copies of paired prefix cuts
+about: Initial-segment cuts on an ordinal array of doublets preserve the data on a countable pin and
+  permit comparisons on the remaining tail.
+definition: Take doublets indexed by countable ordinals at $W$ and adjoin a singleton at $V$. Use the
+  inclusion and cuts fixing an initial segment and collapsing its complement. Compare tagged copies of
+  each threshold on a common ultrafilter of columns. Individuals form a separate uncountable set. {{setting}}
+parameters:
+  setting:
+    text: The site, exit and restrictions on extensions.
+    generate: true
+    values:
+      paired:
+        label: paired
+        text: Use countable supports and the terminal exit, evaluating at $W$. Interpret names by a fixed
+          individual and top relations.
+      full:
+        label: full
+        text: Use unrestricted extensions and the terminal exit, evaluating at $W$. Interpret names by
+          a fixed individual and top relations.
+      no-exit:
+        label: no exit
+        text: Use countable supports without the terminal exit and evaluate at $W$. Interpret names by
+          a fixed individual and top relations.
+      singleton:
+        label: singleton
+        text: Use countable supports and the terminal exit, evaluating at $V$, which has an extra singleton
+          block. Interpret names by a fixed individual and top relations.
+order:
+- tagged-prefix-cuts
+arguments:
+- id: shared-construction
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: tagged-prefix-cuts
+  holds:
+  - necessary-finite-weak-inextensibility-r
+  - necessary-axiom-of-infinity-e
+  - necessary-axiom-of-infinity-t
+  - necessity-of-second-order-analysis
+  - necessity-of-arithmetic
+  - necessary-modal-dot-three
+  - necessary-atomicity-r
+  - necessary-intensional-choice-r
+  - necessary-transversal-r
+  - necessary-truth-implies-five-necessity
+  fails:
+  - analytic-necessitism
+  - countable-boolean-completeness-t
+  - self-atomicity-t
+  - irrecoverability
+  text: Finite pins distinguish the singleton at the inclusion. The filtered copies allow omissions at
+    two sufficiently high thresholds, preserving Finite Weak Inextensibility. The plain ranks and the
+    tagged ranks give the comparison of possible continuations.
+- id: case-paired-full-singleton
+  when:
+    setting:
+    - paired
+    - full
+    - singleton
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: tagged-prefix-cuts
+  holds:
+  - necessary-mckinsey
+  fails:
+  - pure-b-r
+- id: case-full
+  when:
+    setting:
+    - full
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: tagged-prefix-cuts
+  holds:
+  - modal-well-ordering-r
+- id: case-no-exit
+  when:
+    setting:
+    - no-exit
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: tagged-prefix-cuts
+  holds:
+  - signature-b-r
+  fails:
+  - mckinsey
+- id: case-singleton
+  when:
+    setting:
+    - singleton
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: tagged-prefix-cuts
+  holds:
+  - truth-implies-two-hat-necessity
+  fails:
+  - necessary-five-implies-two-hat-necessity
+  - two-hat-implies-nd-necessity
+- id: case-paired-full-no-exit
+  when:
+    setting:
+    - paired
+    - full
+    - no-exit
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: tagged-prefix-cuts
+  fails:
+  - five-implies-two-hat-necessity
+- id: case-paired-no-exit-singleton
+  when:
+    setting:
+    - paired
+    - no-exit
+    - singleton
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: tagged-prefix-cuts
+  fails:
+  - relational-choice-r

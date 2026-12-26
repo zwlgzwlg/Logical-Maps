@@ -1,0 +1,21 @@
+id: modal-b-and-atoms-are-self-atoms-t-imply-atoms-are-self-atoms-r
+premises:
+- modal-b
+- atoms-are-self-atoms-t
+conclusion: atoms-are-self-atoms-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Reflecting witnesses along a scalar self-atom, 24 December
+  2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+references: []
+proof: Use B to reflect a possible witness whose success is persistent. Restrict the tuple singleton
+  to the scalar self-atom.

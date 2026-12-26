@@ -1,0 +1,106 @@
+id: stage-translations-at-an-entrance
+name: Stage translations at an entrance
+about: Each component receives a single invariant row at stage zero and its translates at every other
+  integer stage.
+definition: Add an isolated root to integer stages. All arrows out of a stage carry its entrance to the
+  next indicated entrance. An incoming value is given by one invariant extension at stage zero and its
+  translates. Take the only individual and top relation names. Evaluate at the root. {{stages}}
+parameters:
+  stages:
+    text: The choice of stages.
+    generate: true
+    values:
+      truncated:
+        label: truncated
+        text: Use one copy of the paired stages with truncated ordinal cutoffs.
+      symmetric:
+        label: symmetric
+        text: Use one copy of the symmetric integer stages with countable pins.
+      many:
+        label: many
+        text: Use countably many disjoint copies of the symmetric stages.
+order:
+- translation-entrance-truncated
+arguments:
+- id: shared-construction
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: translation-entrance
+  holds:
+  - grz
+  - rigid-comprehension-r
+  - transversal-choice-r
+  - atomicity-r
+  - strong-actuality
+  - boolean-completeness-r
+  - necessity-of-second-order-analysis
+  fails:
+  - necessary-five-implies-two-hat-necessity
+  - necessary-grz
+  - necessary-two-hat-implies-nd-necessity
+  - necessary-strong-actuality
+  - necessary-mckinsey
+  - necessary-modal-dot-two
+  - barcan-t
+  - analytic-necessitism
+  - possible-infinity-e
+  text: Stage translation commutes with the term clauses on incoming values, even with unrestricted local
+    quantification. Every root proposition is constant throughout each old component. The unrestricted
+    old tests still give both strict separations between the three necessity operators there.
+- id: case-truncated
+  when:
+    stages:
+    - truncated
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: translation-entrance
+  holds:
+  - necessary-countable-boolean-completeness-r
+  - modal-well-ordering-r
+  - necessary-atomicity-r
+  fails:
+  - necessary-boolean-completeness-t
+  - necessary-weakly-inextensible-comprehension-r
+- id: case-truncated-symmetric
+  when:
+    stages:
+    - truncated
+    - symmetric
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: translation-entrance
+  holds:
+  - modal-dot-three
+  fails:
+  - axiom-of-infinity-t
+- id: case-symmetric-many
+  when:
+    stages:
+    - symmetric
+    - many
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: translation-entrance
+  holds:
+  - necessary-boolean-completeness-r
+  - necessary-inextensible-comprehension-r
+  fails:
+  - necessary-atomicity-t
+  - necessary-relational-choice-r
+- id: case-many
+  when:
+    stages:
+    - many
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: translation-entrance
+  holds:
+  - forcing-possibilism
+  - necessary-axiom-of-infinity-t
+  fails:
+  - modal-dot-two

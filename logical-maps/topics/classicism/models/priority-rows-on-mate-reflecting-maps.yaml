@@ -1,0 +1,75 @@
+id: priority-rows-on-mate-reflecting-maps
+name: Priority rows on mate-reflecting maps
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent checks of the Henkin and homogeneous variants, 25 December 2026
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Henkin and homogeneous variants of paired and unpaired priorities, 25 December 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, Priority profiles with paired and unpaired individuals, 24 December 2026.
+- GPT-6.3 Astra (OpenAI Codex), prompted by Daniel Kodsi, priority profiles, 13 December 2026.
+- OpenAI Codex (New R-to-T), prompted by Daniel Kodsi, Terminal exits on paired priorities, 25 December 2026.
+source_names:
+- Codex via Kodsi, 25 Dec
+- Codex via Kodsi, 24 Dec
+- Astra via Kodsi, 13 Dec
+- Codex (New R-to-T) via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+group: priorities-with-paired-or-tagged-coordinates
+settings:
+  construction: homogeneous
+purpose: >-
+  Reflecting pairs forces one finite pin for every weakly rigid family,
+  yet the unpaired points give an infinite inextensible property. Using
+  the points as labels instead of individuals lets finite terminals add
+  Arithmetic Necessitism and Mathematical Possibilism.
+sigma_scope: "any Σ"
+meets:
+  unpaired-maps: >-
+    The monoid has both properties by definition in each version.
+arguments:
+- id: universal-coordinates
+  when: {construction: henkin}
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  holds: [possibility-plus-signature-r, finite-weak-rigidity-r]
+  fails: [finite-inextensibility-r]
+  writeup: unpaired-priorities-with-henkin-coordinates
+  text: >-
+    Use bottom at every added coordinate of the infinite property of unpaired
+    points, and top for the two omission tests. This preserves the proof of
+    inextensibility and the local finite bound on weakly rigid relations.
+- id: homogeneous-joins
+  when: {construction: homogeneous}
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  holds: [necessary-boolean-completeness-t, necessary-finite-weak-rigidity-r]
+  fails: [finite-inextensibility-r]
+  writeup: homogeneous-unpaired-priorities
+  text: >-
+    For a fixed pin only finitely many orbits of restrictions of the ordinary
+    map occur. This lets one take the ultrafilter value of the entire function
+    of that map and construct the least scalar upper bound. The diagonal
+    omission uses one common pin and two successive priority tests.
+- id: terminal-labels
+  when: {construction: terminals}
+  by: OpenAI Codex (New R-to-T), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  holds: [arithmetic-necessitism, forcing-possibilism, necessary-finite-weak-rigidity-r]
+  fails: [finite-inextensibility-r, finite-weak-inextensibility-r]
+  writeup: paired-and-unpaired-priorities
+  text: >-
+    The propositions tracking unpaired points form an infinite inextensible
+    property with empty terminal parts. Both omission tests use full terminal
+    parts. Terminal bits realize the finite Boolean algebras allowed by the
+    singleton bound, and each terminal defeats every Peano guard.

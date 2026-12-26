@@ -1,0 +1,39 @@
+id: suffix-observations-and-returns
+name: Suffix observations and returns
+about: At the point reading a block modulo eventual agreement the sharp bound for having an inextensible
+  coextension is strictly below the cofinality of the index order. Below that size separate eventual
+  agreements synchronize. At and above it one tester can omit a different lift at each of cofinally
+  many indices.
+definition: A block consists of exact suffixes at $K_i$ for $i<\kappa$ and one point $H$ that retains
+  a present row and all the suffix rows modulo eventual equality. At $K_i$ keep the rows from $i$ onwards
+  and the row at $H$. Where the block returns to a parent, retain that same whole parent at every position.
+  {{blocks}}
+parameters:
+  blocks:
+    text: Block length, individuals and whether the block has a parent.
+    generate: true
+    values:
+      iterated:
+        label: successive countable blocks
+        text: Use $\kappa=\omega$. Use sites $R,H,K_n$ with one individual. Take return times at $R$
+          to be finite nondecreasing words of countable ordinals in reverse-letter lexicographic order.
+          Retain exact observations at $R$ and forecast classes at $H$. Evaluate at $R$ with uniform
+          names.
+      single:
+        label: one uncountable block
+        text: Use $\kappa=\omega_1$ with no parent and the same natural-number individuals throughout.
+          Evaluate at $K_0$ with constant signature values.
+order:
+- ordered-returns
+arguments:
+- id: suffixes
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  writeup: ordered-returns
+  text: Any prescribed suffix or forecast lifts at the evaluation point. In a single block compare observations
+    by the suffix order, and across blocks by parent returns. Repeat a fixed well-order for each target.
+  holds:
+  - barcan-r
+  - necessary-modal-dot-three
+  - modal-well-ordering-r

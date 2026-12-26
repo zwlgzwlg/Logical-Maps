@@ -1,0 +1,51 @@
+id: a-single-fixed-entrance-to-the-bicyclic-monoid
+name: A single fixed entrance to the bicyclic monoid
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Entrance constructions for atomicity, choice and
+  narrower modalities, 25 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Grz, witnessing and strong atomic refinements, 25
+  December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: The unique entrance makes every incoming proposition constant at the bicyclic site, giving
+  universal entailment of ND-necessity at the root. A local move with a left inverse but no inverse
+  separates 5-necessity from ND-necessity at that site.
+group: entrances-to-bicyclic-actions
+settings:
+  construction: The bicyclic endomorphism monoid with a single entrance fixed by the entire monoid, unrestricted
+    profiles, and singleton individual domains.
+sigma_scope: Any signature allowed by the map, with the unique individual and top relations as names.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - everything-entails-its-nd-necessity
+  - necessary-rigid-comprehension-r
+  fails:
+  - necessary-five-implies-nd-necessity
+  writeup: bicyclic-stages-with-branching-entrances
+  text: Every initial proposition becomes constant at the second object, although its local propositional
+    domain contains a witness to the modal separation.
+- id: absorbing-entrance
+  choice: uses
+  holds:
+  - grz
+  - necessary-strong-actuality
+  writeup: an-absorbing-entrance-to-the-bicyclic-monoid
+  text: >-
+    Section 1 uses the same full profiles, with $a,b$ renamed $b,c$. Its tests are pure, so
+    changing the relational names from bottom to top preserves the conclusions. Every initial
+    truth is either permanent or lost forever at the unique entrance. At the target, the identity
+    singleton transports to the set of left inverses, always empty or a singleton.

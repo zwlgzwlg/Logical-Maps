@@ -1,0 +1,106 @@
+id: forecasts-above-a-floor
+name: Forecasts above a floor
+about: Each depth retains the preceding entries and has a forecast compared on a tree with a large set
+  of children at each node.
+definition: At depth zero use a current extension and a forecast on all nonempty finite numerical words.
+  Compare forecasts on trees retaining a large set of children at every node. At higher depths remember
+  the predecessor as well. Evaluate at zero with uncountably many individuals. {{table}}
+parameters:
+  table:
+    text: The comparison filter and the allowed extensions.
+    generate: true
+    values:
+      cofinite-full:
+        label: cofinite full
+        text: Use the cofinite filter with unrestricted extensions. Use one fixed individual and top
+          relations for the signature.
+      cofinite-supported:
+        label: cofinite supported
+        text: Use the cofinite filter with countable supports under permutations of individuals. Use
+          one fixed individual and top relations for the signature.
+      ultra-full:
+        label: ultrafilter full
+        text: Use a free ultrafilter on the natural numbers with unrestricted extensions. Use one fixed
+          individual and top relations for the signature.
+      ultra-supported:
+        label: ultrafilter supported
+        text: Use a free ultrafilter on the natural numbers with countable supports under permutations
+          of individuals. Use one fixed individual and top relations for the signature.
+order:
+- forecast-floor-cofinite-full
+arguments:
+- id: shared-construction
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: forecast-floor-stack
+  holds:
+  - necessary-finite-inextensibility-r
+  - necessary-axiom-of-infinity-t
+  - necessary-axiom-of-infinity-e
+  - necessary-finite-weak-rigidity-r
+  - necessity-of-second-order-analysis
+  - necessary-modal-dot-three
+  - modal-five
+  - necessary-strong-actuality
+  - necessary-truth-implies-two-hat-necessity
+  - necessary-intensional-choice-r
+  fails:
+  - countable-boolean-completeness-t
+  - mckinsey
+  - necessary-irrecoverability
+  - analytic-necessitism
+  - two-hat-implies-nd-necessity
+  text: A return undoes each generic step. An infinite family permits varying omissions on the first
+    forecast, even at depth zero. Returning a purportedly omitted argument identifies its original value.
+    The column filter determines whether a choice of one occupied coordinate on each branch gives an
+    atom.
+- id: case-cofinite-full-cofinite-supported
+  when:
+    table:
+    - cofinite-full
+    - cofinite-supported
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: forecast-floor-stack
+  holds:
+  - necessary-atoms-are-strong-atoms-r
+  fails:
+  - atomicity-t
+- id: case-cofinite-full-ultra-full
+  when:
+    table:
+    - cofinite-full
+    - ultra-full
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: forecast-floor-stack
+  holds:
+  - modal-well-ordering-r
+  - functional-choice-r
+- id: case-ultra-full-ultra-supported
+  when:
+    table:
+    - ultra-full
+    - ultra-supported
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: forecast-floor-stack
+  holds:
+  - necessary-atomicity-r
+  fails:
+  - self-atomicity-t
+- id: case-cofinite-supported-ultra-supported
+  when:
+    table:
+    - cofinite-supported
+    - ultra-supported
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: forecast-floor-stack
+  fails:
+  - relational-choice-r

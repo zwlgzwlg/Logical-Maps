@@ -1,0 +1,41 @@
+id: asymmetric-support-retraction
+name: Retraction with asymmetric support
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Classifying current truth and transferring scalar
+  atomicity, 24 December 2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: The root has rigid copies and Gallin extensions, but a new field at the return site would require
+  an unsupported parent to have a rigid copy. The same support restriction leaves the propositions atomic
+  while a property of individuals has no atom below it.
+group: retractions-with-varying-entrance-data
+settings:
+  construction:
+    text: At the singleton root R impose joint finite support on the two extension rows. At the return
+      site T admit arbitrary current extensions of tuples and retain a supported root parent.
+sigma_scope: any Σ
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - necessary-boolean-completeness-t
+  - rigid-comprehension-r
+  - gallin-extensional-comprehension-r
+  - atomicity-t
+  fails:
+  - atomicity-r
+  - necessary-rigid-comprehension-r
+  writeup: plenitude-and-necessary-rigid-comprehension-imply-scalar-atomicity
+  text: The construction verifies □Boolean Completeness (type t), Rigid Comprehension, Gallin Extensional
+    Comprehension, Atomicity (type t). It refutes Atomicity, □Rigid Comprehension.

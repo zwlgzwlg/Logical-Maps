@@ -1,0 +1,42 @@
+id: irrecoverability-propagates-by-delayed-recurrence
+premises:
+- irrecoverability
+- possibly-witnessed-possibility-r
+conclusion: necessary-irrecoverability
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, for the original proof. OpenAI Codex,
+    prompted by Daniel Kodsi, for the shorter proof.
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Witnesses, recurrence and Boolean intervals in C,
+  25 December 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, propagation using the witnessing lemma, 25 December 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, Irrecoverability and the loss of a truth, 25 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+- Codex via Kodsi, 25 Dec
+- Codex via Kodsi, common proof, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+proof: >-
+  Witnessed Possibility and Irrecoverability exclude later failures on original propositions by
+  [[witnessing-excludes-the-second-hat-gap|the one-name argument]]. Possibly Witnessed Possibility
+  turns a possible failure on any proposition into such a failure on the closure of that name.
+notes: >-
+  The independent mathematical review by GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, on 25
+  December 2026 covered the original delayed-recurrence argument. The shorter argument uses
+  Witnessed Possibility as well as the transfer of a possible witness. See
+  [[irrecoverability-and-barcan-t-imply-necessary-irrecoverability]] for a separate proof under
+  propositional Barcan.
+changes:
+- date: '2026-12-25'
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  summary: >-
+    Separated the exclusion on original propositions from the appeal to Possibly Witnessed
+    Possibility.

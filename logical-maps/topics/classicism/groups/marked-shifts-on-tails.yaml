@@ -1,0 +1,12 @@
+id: marked-shifts-on-tails
+name: Marked shifts on tails
+about: A marked tail shift carries an isolated truth whose behavior after a move depends on which marker
+  is observable.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+order:
+- a-predecessor-blind-to-marked-tail-shifts
+- marked-tail-shifts-with-universal-exits
+arguments: []

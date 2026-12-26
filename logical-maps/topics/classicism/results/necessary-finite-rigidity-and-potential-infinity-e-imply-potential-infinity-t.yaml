@@ -1,0 +1,25 @@
+id: necessary-finite-rigidity-and-potential-infinity-e-imply-potential-infinity-t
+premises:
+- necessary-finite-rigidity-r
+- potential-infinity-e
+conclusion: potential-infinity-t
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex (New R-to-T), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 25 December 2026
+  checked_by: []
+  date: '2026-12-25'
+sources:
+- OpenAI Codex (New R-to-T), prompted by Daniel Kodsi, Splitting on returns, 25 December 2026.
+source_names:
+- Codex via Kodsi, 25 Dec
+references: []
+proof: >-
+  If Potential Infinity fails at $t$, go to a point still satisfying
+  Potential Infinity at $e$ where some count of propositions is realized
+  but its successor cannot be realized at any further such point.
+  A rigid copy of the propositions there must remain full wherever a
+  return to the true atom is possible. Consequently the returning atoms
+  are self-atoms, giving Inextensible Comprehension there. Finite Rigidity
+  now contradicts Potential Infinity at $e$. See the write-up.

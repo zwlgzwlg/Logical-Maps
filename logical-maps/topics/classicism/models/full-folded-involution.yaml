@@ -4,7 +4,8 @@ certificate:
   source_id: misc
   produced_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 7 December 2026
   recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 7 December 2026
-  checked_by: []
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent review of the additional necessary Irrecoverability verdict, 24 December 2026
   date: '2026-12-07'
   lean: stated
 sources:
@@ -89,6 +90,18 @@ arguments:
     at $k\circ k=1$, so at no world where it is true is it necessarily impossible if false. So Grz fails at
     $f$, and □Grz fails. Nor is that singleton ND-necessary at $f$: any proposition true at the identity
     of $W_1$ is possible at $k$, where the singleton is false; so Truths are ND-necessary fails at $f$.
+- id: irrecoverability-even-with-fresh-propositions
+  holds: [necessary-irrecoverability]
+  choice: free
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  text: >-
+    At the first object Grz gives Irrecoverability, since once false the chosen truth
+    cannot return. At the second object both arrows see both arrows. Thus for any
+    currently true $p$, take the present point as witness. Every proposition $q$ true
+    there is possible everywhere in this cluster, even for the new propositions
+    quantified over at this object. This verifies Irrecoverability at both objects,
+    giving its necessity at the first.
 notes: >-
   Built for the discussion of [[grz]] and its necessitation. The arrow $f$ is not an
   epimorphism, and the propositions at $W_1$ are not all transports of propositions at $W_0$: the

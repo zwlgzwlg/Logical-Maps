@@ -1,0 +1,37 @@
+id: maps-allowing-finite-exceptions
+name: Maps allowing finite exceptions
+about: The maps need only agree with the prescribed block or order behaviour away from a controlled
+  set of inputs. The exceptions govern which inequalities persist.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+    generate: true
+    values:
+      site:
+        label: ordinary site
+        requires:
+        - losses
+        text: One-object symmetric ideally-full action model on a distinguished point and countably
+          many countably infinite blocks. Arrows fix the distinguished point, send finitely many other
+          points to it, and otherwise act injectively according to a permutation of the blocks, without
+          an onto requirement. Symmetries are all block automorphisms fixing the distinguished point.
+          Individuals are the moving base. Evaluate at the identity.
+        sigma_scope: All admitted relational types, including propositions, for both weak-rigidity schemata.
+          Transversal fails at σ=e, and Relational Choice fails at σ=τ=e.
+      entrance:
+        label: unrestricted predecessor
+        requires:
+        - losses
+        text: Put a new root before the finite-loss action. Allow any root extension and any whole action
+          value at the entrance. Use the same individuals, with the identity as entrance. Evaluate at
+          the root.
+        sigma_scope: any Σ
+order:
+- permuted-blocks-with-finite-losses
+- ordered-cuts-with-paired-special-classes
+- ordered-defect-many
+arguments: []
+conditions:
+- id: losses
+  text: Use the finite-loss action with a single point fixed by every arrow.

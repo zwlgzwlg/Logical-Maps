@@ -1,0 +1,49 @@
+id: extensions-of-the-two-stack-construction
+name: Extensions of the two-stack construction
+about: The auxiliary comparison in the two-stack interpretation can record a further observation. A single
+  projection carries all signature witnesses. A common terminal settles modal questions. A word parameter
+  keeps observations available after a shift.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The construction and its parameters at the designated point.
+    generate: true
+    values:
+      fixed:
+        label: fixed names
+        text: Choose the auxiliary model by compactness for B on the fixed interpretation. Give the individual
+          names one fixed value and relational names their respective top values.
+        requires:
+        - fixed
+      witnesses:
+        label: witnessing names
+        text: First ensure B on pure sentences by the same compactness argument. For a countable signature
+          assign witnesses by reading the request and candidate index on a marked letter and simulating
+          the corresponding argument on the suffix. For larger signatures use compactness once more.
+        requires:
+        - fixed
+      henkin:
+        label: signature witnesses
+        text: Use [[realizability-two-stack-bottoms]] with one extra coordinate in the ground sorts,
+          valued in [[coalesced-pinned-interpretations-root]]. Compare this coordinate and the individuals
+          at the same atom of the auxiliary four-element Boolean algebra.
+        requires:
+        - projection
+      finite:
+        label: finite terminal projections
+        text: Use a countable vector of singleton terminal models with full finite types. Compare the
+          vector at one auxiliary atom. Choose independently in each terminal model.
+        requires:
+        - projection
+        sigma_scope: Any set-sized signature. Both transversal principles fail at propositional argument
+          type.
+order:
+- two-stack-henkin-exits
+- common-end-priorities
+- two-stack-words
+arguments: []
+conditions:
+- id: fixed
+  text: The auxiliary codes admit a word parameter with an ordinal bound on the letters observed.
+- id: projection
+  text: The ground types carry a coordinate evaluated in an additional interpretation.

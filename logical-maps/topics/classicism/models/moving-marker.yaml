@@ -1,0 +1,39 @@
+id: moving-marker
+name: Moving markers over three objects
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Scalar Barcan with .3, atomlessness and a moving marker, 24
+  December 2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Finite bit decorations let every proposition lift along the three ordered sites. A property
+  tracking the new marker cannot lift, separating propositional from relational Barcan even with necessary
+  atomlessness.
+group: entrances-with-moving-markers
+settings:
+  construction:
+    text: Use the ordered three-object system starting at W, with a moving individual at V.
+sigma_scope: any Σ
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - necessary-barcan-t
+  - necessary-modal-dot-three
+  - necessary-atomlessness
+  fails:
+  - barcan-relational
+  - tame-rigidity-r
+  writeup: moving-marker
+  text: Scalar rows depend only on the target and a finite decoration, so their transports are onto.
+    No source property can be transported to the singleton property of the new marker.

@@ -1,0 +1,44 @@
+id: common-end-priorities
+name: Profile priorities with a common finite end
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Profile priorities with a common finite end, 24 December 2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+- paper: fitelson-rc-without-tc
+  role: background
+  locator: Theorem 1
+purpose: Protecting finitely many profiles preserves the two-stack membership choice while a common
+  finite end gives both .2 and McKinsey necessarily. Transversal still fails.
+group: extensions-of-the-two-stack-construction
+settings:
+  construction:
+    text: Use Fitelson’s auxiliary two-stack interpretation with priority rows protected by finite lists
+      of truth-test profiles. Add one common finite terminal, restrict the auxiliary guard by each finite
+      list of analytical signs and take the indicated ultraproduct at the guarded points.
+sigma_scope: any Σ
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - necessary-modalized-relational-choice-r
+  - necessary-finite-weak-inextensibility-r
+  - necessary-modal-dot-two
+  - necessary-mckinsey
+  - necessity-of-second-order-analysis
+  - arithmetic-necessitism
+  fails:
+  - transversal-r
+  writeup: common-end-priorities
+  text: Finite lists of profiles protect the witnesses needed for the selector. The shared terminal
+    gives a common continuation without providing a transversal.

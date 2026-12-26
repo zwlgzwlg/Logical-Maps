@@ -1,0 +1,27 @@
+id: relational-choice-and-weakly-inextensible-comprehension-imply-actuality
+premises:
+- relational-choice-r
+- weakly-inextensible-comprehension-r
+conclusion: actuality
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, local choice investigations
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review of the two component implications, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Two ways of recovering Transversal Choice from Relational Choice, 24 December 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, Well-ordering of propositions and weak inextensibility give Actuality, 24 December 2026.
+source_names:
+- Codex via Kodsi, 24 Dec
+- OpenAI via Kodsi, 24 Dec
+proof: >-
+  Use the
+  [[relational-choice-and-countable-boolean-completeness-t-imply-transversal-choice|common
+  construction]] with the weakly inextensible name of the losses. This gives Transversal Choice,
+  hence a well-order of the propositions. If Actuality failed, a greedy disjoint family of false
+  propositions would meet every nonzero proposition. A weakly inextensible name of that family
+  yields a truth meeting none of its members.
+references: []

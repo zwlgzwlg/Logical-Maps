@@ -22,7 +22,27 @@ Each arrow $f:E\to V$ preserves distinctness of entities. For every $h:E\to U$ a
 
 The two arrow kinds out of $E$ and the three out of $O$ are the propositional atoms, by the same interpolation. At $E$ the event of ending at $E$ is a true strong atom. Its transports are the atoms of ending at $E$ at either source. At $O$ the automorphism event is a true strong atom; its transports along automorphisms remain this atom, and all its other transports are bottom.
 
-Suppose $Y$ were an inextensible coextension of the universal property of individuals at $E$. Its extension at every $s:E\to E$ is all of $E$, by finite interpolation with permutations. Use the tester whose $E$ extensions are all individuals and whose $O$ extensions are the old individuals. It necessarily accepts every individual at $E$. Weak inextensibility of $Y$ therefore excludes each $d\in B$ from the extension at the inclusion $i:E\to O$. At $O$ fix such a $d$. Every member of $iY$ is necessarily distinct from $d$ because every individual map is injective. For any $m:O\to E$, the extension of $Y$ at $mi$ is all individuals, including $m(d)$. This violates weak inextensibility of $iY$ with the tester $x\ne d$.
+## Missing-marker lemma {#missing-marker-lemma}
+
+*Common formulation by OpenAI Codex, prompted by Daniel Kodsi, 25 December 2026. The individual case is the [corrected old-and-new argument](symmetric-old-new-individuals.html). The section case below is the argument of [Sections and projection](finite-support-sections-and-projection.html).*
+
+Suppose $V\xrightarrow{i}W\xrightarrow{m}D$ are arrows in a table model where transport precomposes rows and entailment is rowwise inclusion. Say that a tester $T$ **accepts** a set $A$ of tuples at $V$ if $f[A]\subseteq T_f$ at every arrow out of $V$.
+
+**Lemma.** Let $Y$ be inextensible with current extension $A$. Suppose each tuple outside a set $L$ at $W$ is excluded at $i$ by some admitted tester accepting $A$. Then
+$$
+Y_i\subseteq L,\qquad Y_{mi}\subseteq U_m
+$$
+for every admitted tester $U$ at $W$ accepting $Y_i$. In particular it suffices that $U$ accept $L$.
+
+Indeed weak inextensibility gives the first inclusion one tester at a time, without any joint name for the tests. The leading box gives weak inextensibility again at $i$, yielding the second inclusion since $(iY)_m=Y_{mi}$.
+
+**Return.** Suppose $D=V$ and $mi$ agrees on a pin of $Y$ with a symmetry preserving $A$, with the same arrow label if required. Then $Y_{mi}=A$ by pinning and equivariance. A second tester excluding even one member of $A$ at $m$ gives a contradiction. Without a return, excluding a member of a prescribed row $Y_{mi}$ still disproves inextensibility of that particular $Y$.
+
+**Section.** If $mi=1_V$, $L=i[A]$ and an admitted $U$ accepting $Y_i$ has $U_m=m[Y_i]$, then $A\subseteq m[Y_i]$. Since $m$ inverts $i$ on $i[A]$, this forces $Y_i=i[A]$.
+
+### Application to old and new individuals
+
+Use the universal individual extension at $E$, the inclusion $i:E\to O$ and any injection $m:O\to E$. The first tester is full at $E$ and allows only old individuals at $O$. It is empty-pinned and accepts every source individual. For $d\in B$ (the new individuals in this model), the second tester $x\ne d$ accepts every old individual by injectivity. It omits $m(d)$ on return. Yet $mi$ agrees on every finite pin with a permutation of $E$. The lemma gives the failure of Inextensible Comprehension at $E$ with the base individuals.
 
 The all-type joins above, together with the inherited upper-point arguments, give the separation in the first paragraph. The earlier single-individual variant of the original model replaces each *entire* individual domain by a singleton; in the present construction both domains are infinite.
 

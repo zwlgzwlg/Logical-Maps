@@ -1,0 +1,94 @@
+id: priority-profiles-with-auxiliary-components
+name: Priority profiles with optional letters and exits
+about: >-
+  A fresh priority can challenge an infinite extension one tuple at a time.
+  The stack proof tolerates extra compulsory letters and independent whole
+  values in other priority models. Recurrent exits use a different comparison
+  and require their own proof.
+definition: '{{stack}} {{construction}}'
+parameters:
+  stack:
+    text: The priority rules and comparison of profiles.
+    values:
+      broad:
+        text: >-
+          At each relational type use all extension profiles on finite words
+          of entrances $H_{i,n}$, returns $R_i$ and the specified extra letters.
+          Individuals are fixed. At each residual a finite cutoff makes all
+          higher indexed letters stutter. An entrance followed by its matching
+          return restores the residual. Immediately after an entrance of index
+          $i$ all higher indexed letters stutter. Extra letters are unindexed.
+          Compare profiles on a prefix tree containing the root and retaining
+          at each node every return and extra letter and, for each $i$, all but
+          finitely many entrances. Evaluate at the empty word. Any extra
+          coordinates are independent whole values in ordinary priority models
+          without further letters or coordinates, possibly internal to a model
+          of Zermelo set theory with Choice. Require equality of these values
+          and keep them fixed throughout the words.
+      recurrent:
+        text: Use the two-site comparison and elementary return of [[recurrent-priorities]].
+  construction:
+    text: The individuals, signature and additional letters or coordinates.
+order:
+- priority-profiles
+- priority-profiles-glued-constants
+- priority-profiles-disagreeing-mathematics
+- priority-exits
+arguments:
+- id: stack-omissions
+  when: {stack: broad}
+  by: OpenAI Codex, prompted by Daniel Kodsi, extending GPT-6.3 Astra (OpenAI Codex), prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  holds: [necessary-finite-weak-inextensibility-r, necessary-axiom-of-infinity-t]
+  fails: [finitude-r, actuality]
+  writeup: priority-profiles
+  text: >-
+    At a fresh priority omit one member of the infinite extension on each
+    entrance. Equality after its mandatory return makes it possible to miss
+    each fixed tuple only finitely often. Give the tester full coordinates
+    and make an extra letter end all omissions. The proof applies also inside
+    each component. Stack tests distinguish infinitely many propositions,
+    and a high entrance defeats any proposed actual world.
+- id: stack-splitting
+  when: {stack: broad}
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: free
+  holds: [necessary-atomlessness, atomlessness]
+  fails: [countable-boolean-completeness-t]
+  writeup: priority-profiles
+  text: >-
+    Two returns above the cutoff preserve a profile and settle a new bit in
+    opposite ways. A nonzero extra coordinate splits internally. For a countable
+    family with no join, partition one entrance row into infinite blocks.
+    Any upper bound can lose one column per block while preserving every separate
+    comparison, leaving all auxiliary coordinates unchanged.
+- id: stack-choice
+  when: {stack: broad}
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  holds: [modal-well-ordering-r, necessary-modalized-relational-choice-r]
+  fails: [functional-choice-r]
+  writeup: priority-profiles
+  text: >-
+    Use constant well-orders of the current domains, independently at the root
+    and in each component. Choose the least output in each inhabited fibre
+    at each word. Yet no operator can send each numeral to the live bit of the
+    corresponding stack, since a high return fixes the operator and numeral
+    and kills that bit.
+- id: stack-returns
+  when: {stack: broad}
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: free
+  holds: [necessary-truth-implies-two-hat-necessity, truth-implies-two-hat-necessity]
+  fails: [two-hat-implies-nd-necessity, vicinity, mckinsey, irrecoverability]
+  writeup: priority-profiles
+  text: >-
+    For a truth use the live base of its cutoff stack. A fresh stack tracks
+    the exposed frame until removal. Give these tests bottom extra coordinates
+    and kill them at any extra letter. A return above the cutoff of a proposed
+    vicinity kills its own live bit. Parity of the indexed zero letters,
+    using the same parity in every component, oscillates on each zero return.

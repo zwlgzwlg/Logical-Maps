@@ -1,0 +1,21 @@
+id: plenitude-and-arithmetic-necessitism-imply-countable-boolean-completeness
+premises: [plenitude-r, arithmetic-necessitism]
+conclusion: countable-boolean-completeness-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-26'
+  lean: stated
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Joins indexed by Frege numbers, 26 December 2026.
+source_names:
+- Codex via Kodsi, 26 Dec
+references: []
+proof: >-
+  A collision of successors makes the number field finite. Otherwise the Peano conditions
+  are necessary, so Arithmetic Necessitism gives rigidity of the numbers. Use Plenitude
+  to turn the enumeration with unused indices blank into one operation. Its existential
+  image on the numbers is the join, by persistence and weak inextensibility.

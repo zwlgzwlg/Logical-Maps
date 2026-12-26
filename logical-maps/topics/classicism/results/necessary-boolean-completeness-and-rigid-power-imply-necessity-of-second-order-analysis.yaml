@@ -1,0 +1,45 @@
+id: necessary-boolean-completeness-and-rigid-power-imply-necessity-of-second-order-analysis
+premises:
+- necessary-boolean-completeness-r
+- rigid-power-r
+conclusion: necessity-of-second-order-analysis
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, paired Boolean joins and the necessity of second-order analysis, 24 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Andrew Bacon, Rigid Power and the necessity of second-order analysis, 18 December 2026, §§1–4.
+- Cian Dorr, 30 October 2026, the argument with an infinity premise, using Neil Barton and Zachary Goodsell, Continuum Contingency, §§5.6–5.9.
+- Andrew Bacon, Could the truths of mathematics have been different?, draft of 9 October 2025, Appendix C.2.
+source_names:
+- Codex via Kodsi, 24 Dec
+- Astra via Bacon, 18 Dec
+- Dorr 30 Oct
+- Bacon, Appendix C.2
+references:
+- paper: bacon-mathematical-contingency
+  role: background
+  locator: Appendix C.2, Theorem C.2, Lemmas C.3–C.7
+  note: Restricting the points where distinctness must persist.
+- paper: barton-goodsell-continuum-contingency
+  role: background
+  locator: §§5.6–5.9, Theorems 3–7
+  note: The representation of reals by rigid properties and the induction on analytical formulas.
+proof: >-
+  See the write-up. Put $H=\Diamond\operatorname{AxInf}_\sigma$ and label number
+  $n$ by $\lambda F.\,H\land nF$. Include a blank label $d$. This rigid domain
+  collapses to $d$ where $H$ fails, and its distinct members remain distinct
+  under $H$. At every point satisfying $H$, take the joins of the haecceities on
+  the two sides of a partition of the nonblank labels, adding $d$ to both.
+  Weak inextensibility transfers coverage and confines overlap to $d$, making
+  both joins rigid. Rigid Power gives a rigid domain of these representatives,
+  with $d$'s haecceity representing the empty real. Repeat on that domain to
+  represent relations on finite tuples by sets of nonempty real codes. The
+  formula induction and comparison of [[necessary-rigid-comprehension-and-rigid-power-imply-necessity-of-second-order-analysis]]
+  now apply under $H$. Rigid Power is used only at the initial point.
+notes: ''

@@ -1,0 +1,69 @@
+id: settling-doublet
+name: Branchwise settlement with two coefficients
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, construction and initial proof, 24 December 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, extensions and exposition, 24 December 2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+- Codex via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Eventual settlement along each word branch gives Irrecoverability. A second coefficient creates
+  an idempotent whose singleton splits under transport, so atoms need not be strong even with Logical
+  Necessity.
+group: settling-words
+settings:
+  construction:
+    text: Multiply words by concatenation and their two-valued coefficients by minimum. Use countably
+      many letters.
+sigma_scope: Σ consisting of a single propositional constant
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - irrecoverability
+  fails:
+  - atoms-are-strong-atoms-r
+  writeup: settling-doublet
+  text: Choose a true observation of least coefficient. After this, repeated loss and recovery must add
+    letters. A singleton at the absorbing coefficient splits under transport.
+- id: further-properties
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  holds:
+  - necessary-grz
+  - necessary-atomicity-r
+  - necessary-vanishing-actuality
+  - necessary-modalized-relational-choice-r
+  - necessary-inextensible-comprehension-r
+  - necessary-persistent-comprehension-r
+  - necessity-of-second-order-analysis
+  - arithmetic-necessitism
+  - necessary-axiom-of-infinity-t
+  - forcing-possibilism
+  - necessary-tame-rigidity-r
+  fails:
+  - atoms-are-self-atoms-t
+  - self-atoms-are-atoms-t
+  - barcan-t
+  - functional-choice-r
+  - modal-dot-two
+  - countable-boolean-completeness-t
+  - infinity-e
+  - possible-infinity-e
+  - analytic-necessitism
+  - rigid-power-r
+  writeup: settling-doublet
+  text: Isolated-row tests force exact images for weakly rigid relations. A rigid family can have a rigid
+    subfamily after projection for which the unique possible lift alternates with the parity of word
+    length. This would violate settlement.

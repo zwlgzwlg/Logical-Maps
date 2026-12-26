@@ -1,0 +1,53 @@
+id: shifted-ordinal-cuts
+name: Entrances to shifted ordinal cuts
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Shifted ordinal cuts and two-hat necessity, 24 December
+  2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+sigma_scope: any Σ
+purpose: Shifting an ordinal cut defeats the implication from 5-necessity to two-hat necessity at a
+  reachable site. Without target equivariance fresh bits split the rows, whereas imposing equivariance
+  gives orbit atoms and permits Plenitude.
+group: entrances-to-shifted-ordinal-cuts
+settings:
+  entrance: unrestricted
+arguments:
+- id: case-unrestricted
+  choice: uses
+  holds:
+  - distinctness-necessary-r
+  - necessary-countable-boolean-completeness-t
+  - necessary-atomlessness
+  fails:
+  - necessary-five-implies-two-hat-necessity
+  writeup: equivariant-entrances-to-shifted-ordinal-cuts
+  text: The construction verifies ND, □Countable Boolean Completeness (type t), □Atomlessness. It refutes
+    □5-necessities are two-hat necessary.
+  when:
+    entrance: unrestricted
+- id: case-equivariant
+  choice: uses
+  holds:
+  - necessary-atoms-are-strong-atoms-r
+  - plenitude-r
+  - necessary-countable-boolean-completeness-t
+  - forcing-possibilism
+  fails:
+  - necessary-five-implies-two-hat-necessity
+  writeup: equivariant-entrances-to-shifted-ordinal-cuts
+  text: The construction verifies □Atoms are strong atoms, Plenitude, □Countable Boolean Completeness
+    (type t), Mathematical Possibilism. It refutes □5-necessities are two-hat necessary.
+  when:
+    entrance: equivariant

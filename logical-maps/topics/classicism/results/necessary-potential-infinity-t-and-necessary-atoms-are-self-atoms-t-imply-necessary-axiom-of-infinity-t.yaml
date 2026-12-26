@@ -1,0 +1,23 @@
+id: necessary-potential-infinity-t-and-necessary-atoms-are-self-atoms-t-imply-necessary-axiom-of-infinity-t
+premises:
+- necessary-potential-infinity-t
+- necessary-atoms-are-self-atoms-t
+conclusion: necessary-axiom-of-infinity-t
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 25 December 2026
+  checked_by: []
+  date: '2026-12-25'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, A finite cover by self-atoms, 25 December 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, Short consequences of counting, 24 December 2026.
+source_names:
+- Codex via Kodsi, 25 Dec
+- OpenAI via Kodsi, 24 Dec
+references: []
+proof: >-
+  Necessitate [[necessary-potential-infinity-t-and-atoms-are-self-atoms-t-imply-axiom-of-infinity-t|the implication for self-atoms]]
+  and use K and 4. The first premise already gives necessary Potential
+  Infinity at every accessible point.

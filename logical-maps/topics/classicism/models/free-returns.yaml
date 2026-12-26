@@ -1,0 +1,25 @@
+id: free-returns
+name: Freely branching returns
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026.
+source_names:
+- Codex via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+sigma_scope: any Σ
+purpose: Freely branching returns let independent assignments witness Logical Necessity while omissions
+  keep weakly rigid and inextensible extensions finite. The symmetric version defeats Relational Choice,
+  and the singleton version gives Modal Well-Ordering and Mathematical Possibilism.
+group: freely-branching-returns
+settings:
+  domain: symmetric
+arguments: []

@@ -1,0 +1,30 @@
+id: finite-individuals-at-a-limit
+name: Finite individuals at a limit
+about: Henkin compactness permits unbounded finite individual sizes while preserving all common instances
+  of the finite factors.
+definition: For each finite fragment of the Infinity schema at $e$, use a sufficiently large finite
+  domain at the source. Apply compactness to the common theory with the whole schema. {{factors}}
+parameters:
+  factors:
+    text: The structure on each positive finite domain.
+    generate: true
+    values:
+      terminal:
+        label: full hierarchies
+        text: Use the compactness limit of ordinary one-point full hierarchies on unbounded finite individual
+          domains.
+      chain:
+        label: two-point chain
+        text: Use full actions on a two-point chain with the same finite domain at both points, identity
+          transport on individuals and evaluation at the lower point.
+      free:
+        label: free action
+        text: Mark letters by arbitrary transformations of each finite individual domain. Impose the
+          required instances before taking the limit.
+      priorities:
+        label: cofinite priorities
+        text: Take the compactness limit of the cofinite priority models with fixed finite individual
+          domains of unbounded sizes.
+order:
+- terminal-finite-limit
+arguments: []

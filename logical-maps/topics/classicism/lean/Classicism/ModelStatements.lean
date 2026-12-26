@@ -69,42 +69,6 @@ open Classicism
 def Models.full_idempotent_monoid.atoms_are_self_atoms_t : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.AtomsAreSelfAtomsT.schemaIn
 
-/-- `full-free-monoid-glued-constants`: Logical Necessity holds. -/
-def Models.full_free_monoid_glued_constants.logical_necessity_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).Admitted ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx (Classicism.Meta.AxiomSet.logicalNecessity _)
-
-/-- `full-free-monoid-glued-constants`: Axiom of Infinity (type e) holds. -/
-def Models.full_free_monoid_glued_constants.axiom_of_infinity_e : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
-
-/-- `full-free-monoid-glued-constants`: BF holds. -/
-def Models.full_free_monoid_glued_constants.barcan_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.Barcan.schemaIn
-
-/-- `full-free-monoid-glued-constants-singleton`: Logical Necessity holds. -/
-def Models.full_free_monoid_glued_constants_singleton.logical_necessity_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).Admitted ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx (Classicism.Meta.AxiomSet.logicalNecessity _)
-
-/-- `full-free-monoid-glued-constants-singleton`: BF holds. -/
-def Models.full_free_monoid_glued_constants_singleton.barcan_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.Barcan.schemaIn
-
-/-- `full-double-retraction-glued-constants`: Witnessed Possibility holds. -/
-def Models.full_double_retraction_glued_constants.witnessed_possibility_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).Admitted ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx (Classicism.Meta.AxiomSet.witnessedPossibility _)
-
-/-- `full-double-retraction-glued-constants`: Possibly Witnessed Possibility fails. -/
-def Models.full_double_retraction_glued_constants.possibly_witnessed_possibility_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).Admitted ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx (Classicism.Meta.AxiomSet.possiblyWitnessedPossibility _)
-
-/-- `full-double-retraction-glued-constants`: B for pure sentences holds. -/
-def Models.full_double_retraction_glued_constants.pure_b_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.signatureB)
-
-/-- `full-free-product-glued-constants`: Logical Necessity holds. -/
-def Models.full_free_product_glued_constants.logical_necessity_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).Admitted ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx (Classicism.Meta.AxiomSet.logicalNecessity _)
-
 /-- `finite-support-permutations`: ND holds. -/
 def Models.finite_support_permutations.distinctness_necessary_r : Prop :=
   (Classicism.Meta.Intensional.Perms.model).IsModel ∧ (Classicism.Meta.Intensional.Perms.model).HoldsAx Classicism.P.NecessityOfDistinctness.schemaIn
@@ -196,6 +160,66 @@ def Models.finite_support_pair_injections_or_collapses.atomlessness : Prop :=
 /-- `finite-support-pair-injections-or-collapses`: Rigid Power fails. -/
 def Models.finite_support_pair_injections_or_collapses.rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx Classicism.P.RigidPower.schemaIn
+
+/-- `symmetric-all-surjections`: Intensional Choice fails. -/
+def Models.symmetric_all_surjections.intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)).HoldsAx Classicism.P.IntensionalChoice.schemaIn
+
+/-- `symmetric-two-object-unpinned`: □Boolean Completeness holds. -/
+def Models.symmetric_two_object_unpinned.necessary_boolean_completeness_r : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).HoldsAx Classicism.P.NecBooleanCompleteness.schemaIn
+
+/-- `symmetric-infinite-classes`: Transversal fails. -/
+def Models.symmetric_infinite_classes.transversal_r : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)).HoldsAx Classicism.P.Transversal.schemaIn
+
+/-- `symmetric-entrance-qualitative-links`: Relational Choice holds. -/
+def Models.symmetric_entrance_qualitative_links.relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model).IsModel ∧ (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model).HoldsAx Classicism.P.RelationalChoice.schemaIn
+
+/-- `symmetric-entrance-qualitative-links`: BF (type t) fails. -/
+def Models.symmetric_entrance_qualitative_links.barcan_t : Prop :=
+  (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model).IsModel ∧ ¬ (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model).HoldsAx Classicism.P.BarcanT.schemaIn
+
+/-- `symmetric-entrance-qualitative-links`: BF (relational types) fails. -/
+def Models.symmetric_entrance_qualitative_links.barcan_relational : Prop :=
+  (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model).IsModel ∧ ¬ (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model).HoldsAx Classicism.P.BarcanRelational.schemaIn
+
+/-- `symmetric-finite-compression-entrance`: Tame Rigidity holds. -/
+def Models.symmetric_finite_compression_entrance.tame_rigidity_r : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.FiniteCompression.base Classicism.Meta.Intensional.FiniteCompression.A)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.FiniteCompression.base Classicism.Meta.Intensional.FiniteCompression.A)).HoldsAx Classicism.P.TameRigidity.schemaIn
+
+/-- `symmetric-finite-compression-entrance`: Rigid Power holds. -/
+def Models.symmetric_finite_compression_entrance.rigid_power_r : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.FiniteCompression.base Classicism.Meta.Intensional.FiniteCompression.A)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.FiniteCompression.base Classicism.Meta.Intensional.FiniteCompression.A)).HoldsAx Classicism.P.RigidPower.schemaIn
+
+/-- `symmetric-finite-compression-entrance`: Weakly Rigid Power fails. -/
+def Models.symmetric_finite_compression_entrance.weakly_rigid_power_r : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.FiniteCompression.base Classicism.Meta.Intensional.FiniteCompression.A)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.FiniteCompression.base Classicism.Meta.Intensional.FiniteCompression.A)).HoldsAx Classicism.P.WeaklyRigidPower.schemaIn
+
+/-- `symmetric-old-new-individuals`: ND holds. -/
+def Models.symmetric_old_new_individuals.distinctness_necessary_r : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.OldNew.base)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.OldNew.base)).HoldsAx Classicism.P.NecessityOfDistinctness.schemaIn
+
+/-- `symmetric-old-new-individuals`: Boolean Completeness holds. -/
+def Models.symmetric_old_new_individuals.boolean_completeness_r : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.OldNew.base)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.OldNew.base)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
+
+/-- `symmetric-old-new-individuals`: □Boolean Completeness fails. -/
+def Models.symmetric_old_new_individuals.necessary_boolean_completeness_r : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.OldNew.base)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.OldNew.base)).HoldsAx Classicism.P.NecBooleanCompleteness.schemaIn
+
+/-- `absorbing-entrance-swappable-pairs`: □Boolean Completeness holds. -/
+def Models.absorbing_entrance_swappable_pairs.necessary_boolean_completeness_r : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.Absorbing.model).IsModel ∧ (Classicism.Meta.Intensional.R4Ext.Absorbing.model).HoldsAx Classicism.P.NecBooleanCompleteness.schemaIn
+
+/-- `absorbing-entrance-swappable-pairs`: □Rigid Comprehension holds. -/
+def Models.absorbing_entrance_swappable_pairs.necessary_rigid_comprehension_r : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.Absorbing.model).IsModel ∧ (Classicism.Meta.Intensional.R4Ext.Absorbing.model).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
+
+/-- `absorbing-entrance-swappable-pairs`: Transversal Choice fails. -/
+def Models.absorbing_entrance_swappable_pairs.transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.Absorbing.model).IsModel ∧ ¬ (Classicism.Meta.Intensional.R4Ext.Absorbing.model).HoldsAx Classicism.P.TransversalChoice.schemaIn
 
 /-- `coalesced-maximalist-root`: Maximalism (signature Σ) holds. -/
 def Models.coalesced_maximalist_root.distinctness_signature_r : Prop :=
@@ -337,65 +361,41 @@ def Models.coalesced_definable_root.necessary_axiom_of_infinity_t : Prop :=
 def Models.coalesced_definable_root.actuality : Prop :=
   (Classicism.Meta.Coalesced.definableRoot).IsModel ∧ (Classicism.Meta.Coalesced.definableRoot).HoldsAx Classicism.P.Actuality.schemaIn
 
-/-- `symmetric-all-surjections`: Intensional Choice fails. -/
-def Models.symmetric_all_surjections.intensional_choice_r : Prop :=
-  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)).HoldsAx Classicism.P.IntensionalChoice.schemaIn
+/-- `full-free-monoid-glued-constants`: Logical Necessity holds. -/
+def Models.full_free_monoid_glued_constants.logical_necessity_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).Admitted ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx (Classicism.Meta.AxiomSet.logicalNecessity _)
 
-/-- `symmetric-two-object-unpinned`: □Boolean Completeness holds. -/
-def Models.symmetric_two_object_unpinned.necessary_boolean_completeness_r : Prop :=
-  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).HoldsAx Classicism.P.NecBooleanCompleteness.schemaIn
+/-- `full-free-monoid-glued-constants`: Axiom of Infinity (type e) holds. -/
+def Models.full_free_monoid_glued_constants.axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
 
-/-- `symmetric-infinite-classes`: Transversal fails. -/
-def Models.symmetric_infinite_classes.transversal_r : Prop :=
-  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)).HoldsAx Classicism.P.Transversal.schemaIn
+/-- `full-free-monoid-glued-constants`: BF holds. -/
+def Models.full_free_monoid_glued_constants.barcan_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.Barcan.schemaIn
 
-/-- `symmetric-entrance-qualitative-links`: Relational Choice holds. -/
-def Models.symmetric_entrance_qualitative_links.relational_choice_r : Prop :=
-  (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model).IsModel ∧ (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model).HoldsAx Classicism.P.RelationalChoice.schemaIn
+/-- `full-free-monoid-glued-constants-singleton`: Logical Necessity holds. -/
+def Models.full_free_monoid_glued_constants_singleton.logical_necessity_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).Admitted ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx (Classicism.Meta.AxiomSet.logicalNecessity _)
 
-/-- `symmetric-entrance-qualitative-links`: BF (type t) fails. -/
-def Models.symmetric_entrance_qualitative_links.barcan_t : Prop :=
-  (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model).IsModel ∧ ¬ (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model).HoldsAx Classicism.P.BarcanT.schemaIn
+/-- `full-free-monoid-glued-constants-singleton`: BF holds. -/
+def Models.full_free_monoid_glued_constants_singleton.barcan_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.Barcan.schemaIn
 
-/-- `symmetric-entrance-qualitative-links`: BF (relational types) fails. -/
-def Models.symmetric_entrance_qualitative_links.barcan_relational : Prop :=
-  (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model).IsModel ∧ ¬ (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model).HoldsAx Classicism.P.BarcanRelational.schemaIn
+/-- `full-double-retraction-glued-constants`: Witnessed Possibility holds. -/
+def Models.full_double_retraction_glued_constants.witnessed_possibility_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).Admitted ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx (Classicism.Meta.AxiomSet.witnessedPossibility _)
 
-/-- `symmetric-finite-compression-entrance`: Tame Rigidity holds. -/
-def Models.symmetric_finite_compression_entrance.tame_rigidity_r : Prop :=
-  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.FiniteCompression.base Classicism.Meta.Intensional.FiniteCompression.A)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.FiniteCompression.base Classicism.Meta.Intensional.FiniteCompression.A)).HoldsAx Classicism.P.TameRigidity.schemaIn
+/-- `full-double-retraction-glued-constants`: Possibly Witnessed Possibility fails. -/
+def Models.full_double_retraction_glued_constants.possibly_witnessed_possibility_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).Admitted ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx (Classicism.Meta.AxiomSet.possiblyWitnessedPossibility _)
 
-/-- `symmetric-finite-compression-entrance`: Rigid Power holds. -/
-def Models.symmetric_finite_compression_entrance.rigid_power_r : Prop :=
-  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.FiniteCompression.base Classicism.Meta.Intensional.FiniteCompression.A)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.FiniteCompression.base Classicism.Meta.Intensional.FiniteCompression.A)).HoldsAx Classicism.P.RigidPower.schemaIn
+/-- `full-double-retraction-glued-constants`: B for pure sentences holds. -/
+def Models.full_double_retraction_glued_constants.pure_b_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.signatureB)
 
-/-- `symmetric-finite-compression-entrance`: Weakly Rigid Power fails. -/
-def Models.symmetric_finite_compression_entrance.weakly_rigid_power_r : Prop :=
-  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.FiniteCompression.base Classicism.Meta.Intensional.FiniteCompression.A)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.FiniteCompression.base Classicism.Meta.Intensional.FiniteCompression.A)).HoldsAx Classicism.P.WeaklyRigidPower.schemaIn
-
-/-- `symmetric-old-new-individuals`: ND holds. -/
-def Models.symmetric_old_new_individuals.distinctness_necessary_r : Prop :=
-  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.OldNew.base)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.OldNew.base)).HoldsAx Classicism.P.NecessityOfDistinctness.schemaIn
-
-/-- `symmetric-old-new-individuals`: Boolean Completeness holds. -/
-def Models.symmetric_old_new_individuals.boolean_completeness_r : Prop :=
-  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.OldNew.base)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.OldNew.base)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
-
-/-- `symmetric-old-new-individuals`: □Boolean Completeness fails. -/
-def Models.symmetric_old_new_individuals.necessary_boolean_completeness_r : Prop :=
-  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.OldNew.base)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.OldNew.base)).HoldsAx Classicism.P.NecBooleanCompleteness.schemaIn
-
-/-- `absorbing-entrance-swappable-pairs`: □Boolean Completeness holds. -/
-def Models.absorbing_entrance_swappable_pairs.necessary_boolean_completeness_r : Prop :=
-  (Classicism.Meta.Intensional.R4Ext.Absorbing.model).IsModel ∧ (Classicism.Meta.Intensional.R4Ext.Absorbing.model).HoldsAx Classicism.P.NecBooleanCompleteness.schemaIn
-
-/-- `absorbing-entrance-swappable-pairs`: □Rigid Comprehension holds. -/
-def Models.absorbing_entrance_swappable_pairs.necessary_rigid_comprehension_r : Prop :=
-  (Classicism.Meta.Intensional.R4Ext.Absorbing.model).IsModel ∧ (Classicism.Meta.Intensional.R4Ext.Absorbing.model).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
-
-/-- `absorbing-entrance-swappable-pairs`: Transversal Choice fails. -/
-def Models.absorbing_entrance_swappable_pairs.transversal_choice_r : Prop :=
-  (Classicism.Meta.Intensional.R4Ext.Absorbing.model).IsModel ∧ ¬ (Classicism.Meta.Intensional.R4Ext.Absorbing.model).HoldsAx Classicism.P.TransversalChoice.schemaIn
+/-- `full-free-product-glued-constants`: Logical Necessity holds. -/
+def Models.full_free_product_glued_constants.logical_necessity_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).Admitted ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx (Classicism.Meta.AxiomSet.logicalNecessity _)
 
 /-- `stone-terminal-bounded-catalogue`: Maximalism (pure) holds. -/
 def Models.stone_terminal_bounded_catalogue.distinctness_schema_r : Prop :=
@@ -957,6 +957,166 @@ def Models.full_idempotent_monoid_sigma_true_atom.modal_freedom_signature_r : Pr
 def Models.full_idempotent_monoid_sigma_true_atom.independence_signature_r : Prop :=
   (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem)).Admitted ∧ (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem)).HoldsAx (Classicism.Meta.AxiomSet.independence _)
 
+/-- `full-idempotent-monoid-sigma-one-moving`: Analytic Necessitism holds. -/
+def Models.full_idempotent_monoid_sigma_one_moving.analytic_necessitism : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.analyticNecessitism)
+
+/-- `full-idempotent-monoid-sigma-one-moving`: Second-Order Analytic Necessitism holds. -/
+def Models.full_idempotent_monoid_sigma_one_moving.second_order_analytic_necessitism : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.secondOrderAnalyticNecessitism)
+
+/-- `full-idempotent-monoid-sigma-one-moving`: Necessity of Second-Order Analysis holds. -/
+def Models.full_idempotent_monoid_sigma_one_moving.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
+/-- `full-idempotent-monoid-sigma-one-moving`: Arithmetic Necessitism holds. -/
+def Models.full_idempotent_monoid_sigma_one_moving.arithmetic_necessitism : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.ArithmeticNecessitism.schemaIn
+
+/-- `full-idempotent-monoid-sigma-one-moving`: Potential Infinity (type t) fails. -/
+def Models.full_idempotent_monoid_sigma_one_moving.potential_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.PotentialInfinityT.schemaIn
+
+/-- `full-idempotent-monoid-sigma-one-moving`: .3 holds. -/
+def Models.full_idempotent_monoid_sigma_one_moving.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `full-idempotent-monoid-sigma-one-moving`: □.3 holds. -/
+def Models.full_idempotent_monoid_sigma_one_moving.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `full-idempotent-monoid-sigma-one-moving`: McKinsey holds. -/
+def Models.full_idempotent_monoid_sigma_one_moving.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `full-idempotent-monoid-sigma-one-moving`: □McKinsey holds. -/
+def Models.full_idempotent_monoid_sigma_one_moving.necessary_mckinsey : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.NecMcKinsey.schemaIn
+
+/-- `full-idempotent-monoid-sigma-one-moving`: .2 holds. -/
+def Models.full_idempotent_monoid_sigma_one_moving.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- `full-idempotent-monoid-sigma-one-moving`: □.2 holds. -/
+def Models.full_idempotent_monoid_sigma_one_moving.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.NecDotTwo.schemaIn
+
+/-- `full-idempotent-monoid-sigma-one-moving`: Finite Weak Inextensibility holds. -/
+def Models.full_idempotent_monoid_sigma_one_moving.finite_weak_inextensibility_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.FiniteWeakInextensibility.listSchemaIn
+
+/-- `full-idempotent-monoid-sigma-one-moving`: □Finite Weak Inextensibility holds. -/
+def Models.full_idempotent_monoid_sigma_one_moving.necessary_finite_weak_inextensibility_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.NecFiniteWeakInextensibility.listSchemaIn
+
+/-- `full-idempotent-monoid-sigma-one-moving`: Finitude holds. -/
+def Models.full_idempotent_monoid_sigma_one_moving.finitude_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.Finitude.listSchemaIn
+
+/-- `full-idempotent-monoid-sigma-one-moving`: Possible Infinity (type t) fails. -/
+def Models.full_idempotent_monoid_sigma_one_moving.possible_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.PossibleInfinityT.schemaIn
+
+/-- `full-idempotent-monoid-sigma-one-moving`: Infinity Schema (type t) fails. -/
+def Models.full_idempotent_monoid_sigma_one_moving.infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
+
+/-- `full-idempotent-monoid-sigma-one-moving`: Axiom of Infinity (type t) fails. -/
+def Models.full_idempotent_monoid_sigma_one_moving.axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
+
+/-- `full-idempotent-monoid-sigma-one-moving`: □Atomicity holds. -/
+def Models.full_idempotent_monoid_sigma_one_moving.necessary_atomicity_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.NecAtomicity.schemaIn
+
+/-- `full-idempotent-monoid-sigma-one-moving`: □Self-atoms are atoms holds. -/
+def Models.full_idempotent_monoid_sigma_one_moving.necessary_self_atoms_are_atoms_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.NecSelfAtomsAreAtoms.schemaIn
+
+/-- `full-idempotent-monoid-sigma-one-moving`: Self-Atomicity (type t) fails. -/
+def Models.full_idempotent_monoid_sigma_one_moving.self_atomicity_t : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.SelfAtomicityT.schemaIn
+
+/-- `full-idempotent-monoid-sigma-one-moving`: Atoms are self-atoms (type t) fails. -/
+def Models.full_idempotent_monoid_sigma_one_moving.atoms_are_self_atoms_t : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.AtomsAreSelfAtomsT.schemaIn
+
+/-- `full-idempotent-monoid-sigma-one-moving`: □Rigid Comprehension holds. -/
+def Models.full_idempotent_monoid_sigma_one_moving.necessary_rigid_comprehension_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
+
+/-- `full-idempotent-monoid-sigma-one-moving`: □Self-atoms are strong atoms holds. -/
+def Models.full_idempotent_monoid_sigma_one_moving.necessary_self_atoms_are_strong_atoms_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.NecSelfAtomsAreStrongAtoms.schemaIn
+
+/-- `full-idempotent-monoid-sigma-one-moving`: □Intensional Choice holds. -/
+def Models.full_idempotent_monoid_sigma_one_moving.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
+/-- `full-idempotent-monoid-sigma-one-moving`: Truths are ND-necessary holds. -/
+def Models.full_idempotent_monoid_sigma_one_moving.truths_are_nd_necessary : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `full-idempotent-monoid-sigma-one-moving`: □Relational Choice holds. -/
+def Models.full_idempotent_monoid_sigma_one_moving.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `full-idempotent-monoid-sigma-one-moving`: □Transversal Choice holds. -/
+def Models.full_idempotent_monoid_sigma_one_moving.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
+
+/-- `full-idempotent-monoid-sigma-one-moving`: Necessity of Arithmetic holds. -/
+def Models.full_idempotent_monoid_sigma_one_moving.necessity_of_arithmetic : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfArithmetic)
+
+/-- `full-idempotent-monoid-sigma-one-moving`: No Pure Contingency holds. -/
+def Models.full_idempotent_monoid_sigma_one_moving.no_pure_contingency_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `full-idempotent-monoid-sigma-one-moving`: Strong Atomicity (type t) fails. -/
+def Models.full_idempotent_monoid_sigma_one_moving.strong_atomicity_t : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.StrongAtomicityT.schemaIn
+
+/-- `full-idempotent-monoid-sigma-one-moving`: Fregean Axiom fails. -/
+def Models.full_idempotent_monoid_sigma_one_moving.fregean_axiom : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.FregeanAxiom.schemaIn
+
+/-- `full-idempotent-monoid-sigma-one-moving`: Infinity Schema (type e) fails. -/
+def Models.full_idempotent_monoid_sigma_one_moving.infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
+
+/-- `full-idempotent-monoid-sigma-one-moving`: Axiom of Infinity (type e) fails. -/
+def Models.full_idempotent_monoid_sigma_one_moving.axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
+
+/-- `full-idempotent-monoid-sigma-one-moving`: Possible Infinity (type e) fails. -/
+def Models.full_idempotent_monoid_sigma_one_moving.possible_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
+
+/-- `full-idempotent-monoid-sigma-one-moving`: Potential Infinity (type e) fails. -/
+def Models.full_idempotent_monoid_sigma_one_moving.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
+
+/-- `full-idempotent-monoid-sigma-one-moving`: Relational Choice holds. -/
+def Models.full_idempotent_monoid_sigma_one_moving.relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.RelationalChoice.schemaIn
+
+/-- `full-idempotent-monoid-sigma-one-moving`: Rigid Power holds. -/
+def Models.full_idempotent_monoid_sigma_one_moving.rigid_power_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.RigidPower.schemaIn
+
+/-- `full-idempotent-monoid-sigma-one-moving`: □Rigid Power holds. -/
+def Models.full_idempotent_monoid_sigma_one_moving.necessary_rigid_power_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `full-idempotent-monoid-sigma-one-moving`: Transversal Choice holds. -/
+def Models.full_idempotent_monoid_sigma_one_moving.transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `full-idempotent-monoid-sigma-one-moving`: ND (type t) fails. -/
+def Models.full_idempotent_monoid_sigma_one_moving.distinctness_necessary_t : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.NecessityOfDistinctnessT.schemaIn
+
 /-- `full-involution-group`: Analytic Necessitism holds. -/
 def Models.full_involution_group.analytic_necessitism : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.analyticNecessitism)
@@ -1212,6 +1372,126 @@ def Models.full_involution_group_sigma_true_atom.modal_freedom_signature_r : Pro
 /-- `full-involution-group-sigma-true-atom`: Independence (signature Σ) fails. -/
 def Models.full_involution_group_sigma_true_atom.independence_signature_r : Prop :=
   (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol)).Admitted ∧ (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol)).HoldsAx (Classicism.Meta.AxiomSet.independence _)
+
+/-- `full-involution-group-sigma-one-moving`: Analytic Necessitism holds. -/
+def Models.full_involution_group_sigma_one_moving.analytic_necessitism : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.analyticNecessitism)
+
+/-- `full-involution-group-sigma-one-moving`: Second-Order Analytic Necessitism holds. -/
+def Models.full_involution_group_sigma_one_moving.second_order_analytic_necessitism : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.secondOrderAnalyticNecessitism)
+
+/-- `full-involution-group-sigma-one-moving`: Necessity of Second-Order Analysis holds. -/
+def Models.full_involution_group_sigma_one_moving.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
+/-- `full-involution-group-sigma-one-moving`: Arithmetic Necessitism holds. -/
+def Models.full_involution_group_sigma_one_moving.arithmetic_necessitism : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.ArithmeticNecessitism.schemaIn
+
+/-- `full-involution-group-sigma-one-moving`: Gallin Extensional Comprehension holds. -/
+def Models.full_involution_group_sigma_one_moving.gallin_extensional_comprehension_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.GallinExtensionalComprehension.schemaIn
+
+/-- `full-involution-group-sigma-one-moving`: Finite Weak Inextensibility holds. -/
+def Models.full_involution_group_sigma_one_moving.finite_weak_inextensibility_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.FiniteWeakInextensibility.listSchemaIn
+
+/-- `full-involution-group-sigma-one-moving`: □Finite Weak Inextensibility holds. -/
+def Models.full_involution_group_sigma_one_moving.necessary_finite_weak_inextensibility_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.NecFiniteWeakInextensibility.listSchemaIn
+
+/-- `full-involution-group-sigma-one-moving`: Finitude holds. -/
+def Models.full_involution_group_sigma_one_moving.finitude_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.Finitude.listSchemaIn
+
+/-- `full-involution-group-sigma-one-moving`: Possible Infinity (type t) fails. -/
+def Models.full_involution_group_sigma_one_moving.possible_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.PossibleInfinityT.schemaIn
+
+/-- `full-involution-group-sigma-one-moving`: Infinity Schema (type t) fails. -/
+def Models.full_involution_group_sigma_one_moving.infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
+
+/-- `full-involution-group-sigma-one-moving`: Axiom of Infinity (type t) fails. -/
+def Models.full_involution_group_sigma_one_moving.axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
+
+/-- `full-involution-group-sigma-one-moving`: □Atomicity holds. -/
+def Models.full_involution_group_sigma_one_moving.necessary_atomicity_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.NecAtomicity.schemaIn
+
+/-- `full-involution-group-sigma-one-moving`: □BF holds. -/
+def Models.full_involution_group_sigma_one_moving.necessary_barcan_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.NecBarcan.schemaIn
+
+/-- `full-involution-group-sigma-one-moving`: □Rigid Comprehension holds. -/
+def Models.full_involution_group_sigma_one_moving.necessary_rigid_comprehension_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
+
+/-- `full-involution-group-sigma-one-moving`: □Intensional Choice holds. -/
+def Models.full_involution_group_sigma_one_moving.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
+/-- `full-involution-group-sigma-one-moving`: □ND holds. -/
+def Models.full_involution_group_sigma_one_moving.necessary_distinctness_necessary_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.NecNecessityOfDistinctness.schemaIn
+
+/-- `full-involution-group-sigma-one-moving`: Truths are ND-necessary fails. -/
+def Models.full_involution_group_sigma_one_moving.truths_are_nd_necessary : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `full-involution-group-sigma-one-moving`: □Relational Choice holds. -/
+def Models.full_involution_group_sigma_one_moving.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `full-involution-group-sigma-one-moving`: □Transversal Choice holds. -/
+def Models.full_involution_group_sigma_one_moving.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
+
+/-- `full-involution-group-sigma-one-moving`: Necessity of Arithmetic holds. -/
+def Models.full_involution_group_sigma_one_moving.necessity_of_arithmetic : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfArithmetic)
+
+/-- `full-involution-group-sigma-one-moving`: No Pure Contingency holds. -/
+def Models.full_involution_group_sigma_one_moving.no_pure_contingency_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `full-involution-group-sigma-one-moving`: Fregean Axiom fails. -/
+def Models.full_involution_group_sigma_one_moving.fregean_axiom : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.FregeanAxiom.schemaIn
+
+/-- `full-involution-group-sigma-one-moving`: Infinity Schema (type e) fails. -/
+def Models.full_involution_group_sigma_one_moving.infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
+
+/-- `full-involution-group-sigma-one-moving`: Axiom of Infinity (type e) fails. -/
+def Models.full_involution_group_sigma_one_moving.axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
+
+/-- `full-involution-group-sigma-one-moving`: Possible Infinity (type e) fails. -/
+def Models.full_involution_group_sigma_one_moving.possible_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
+
+/-- `full-involution-group-sigma-one-moving`: Potential Infinity (type e) fails. -/
+def Models.full_involution_group_sigma_one_moving.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
+
+/-- `full-involution-group-sigma-one-moving`: Relational Choice holds. -/
+def Models.full_involution_group_sigma_one_moving.relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.RelationalChoice.schemaIn
+
+/-- `full-involution-group-sigma-one-moving`: Rigid Power holds. -/
+def Models.full_involution_group_sigma_one_moving.rigid_power_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.RigidPower.schemaIn
+
+/-- `full-involution-group-sigma-one-moving`: □Rigid Power holds. -/
+def Models.full_involution_group_sigma_one_moving.necessary_rigid_power_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `full-involution-group-sigma-one-moving`: Transversal Choice holds. -/
+def Models.full_involution_group_sigma_one_moving.transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.TransversalChoice.schemaIn
 
 /-- `full-involution-group-sigma-opposite-singletons`: Analytic Necessitism holds. -/
 def Models.full_involution_group_sigma_opposite_singletons.analytic_necessitism : Prop :=
@@ -9397,426 +9677,6 @@ def Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_a
 def Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.independence_signature_r : Prop :=
   (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)).Admitted ∧ (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)).HoldsAx (Classicism.Meta.AxiomSet.independence _)
 
-/-- `full-free-monoid-glued-constants`: Arithmetic Necessitism holds. -/
-def Models.full_free_monoid_glued_constants.arithmetic_necessitism : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.ArithmeticNecessitism.schemaIn
-
-/-- `full-free-monoid-glued-constants`: □Atomicity holds. -/
-def Models.full_free_monoid_glued_constants.necessary_atomicity_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.NecAtomicity.schemaIn
-
-/-- `full-free-monoid-glued-constants`: □Rigid Comprehension holds. -/
-def Models.full_free_monoid_glued_constants.necessary_rigid_comprehension_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
-
-/-- `full-free-monoid-glued-constants`: .3 fails. -/
-def Models.full_free_monoid_glued_constants.modal_dot_three : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.DotThree.schemaIn
-
-/-- `full-free-monoid-glued-constants`: □.3 fails. -/
-def Models.full_free_monoid_glued_constants.necessary_modal_dot_three : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.NecDotThree.schemaIn
-
-/-- `full-free-monoid-glued-constants`: Axiom of Infinity (type t) holds. -/
-def Models.full_free_monoid_glued_constants.axiom_of_infinity_t : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
-
-/-- `full-free-monoid-glued-constants`: Infinity Schema (type t) holds. -/
-def Models.full_free_monoid_glued_constants.infinity_t : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
-
-/-- `full-free-monoid-glued-constants`: □Intensional Choice holds. -/
-def Models.full_free_monoid_glued_constants.necessary_intensional_choice_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
-
-/-- `full-free-monoid-glued-constants`: Truths are ND-necessary holds. -/
-def Models.full_free_monoid_glued_constants.truths_are_nd_necessary : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
-
-/-- `full-free-monoid-glued-constants`: □Axiom of Infinity (type e) holds. -/
-def Models.full_free_monoid_glued_constants.necessary_axiom_of_infinity_e : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
-
-/-- `full-free-monoid-glued-constants`: □Axiom of Infinity (type t) holds. -/
-def Models.full_free_monoid_glued_constants.necessary_axiom_of_infinity_t : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.NecAxiomOfInfinityT.schemaIn
-
-/-- `full-free-monoid-glued-constants`: □Relational Choice holds. -/
-def Models.full_free_monoid_glued_constants.necessary_relational_choice_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
-
-/-- `full-free-monoid-glued-constants`: □Transversal Choice holds. -/
-def Models.full_free_monoid_glued_constants.necessary_transversal_choice_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
-
-/-- `full-free-monoid-glued-constants`: Necessity of Arithmetic holds. -/
-def Models.full_free_monoid_glued_constants.necessity_of_arithmetic : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfArithmetic)
-
-/-- `full-free-monoid-glued-constants`: No Pure Contingency holds. -/
-def Models.full_free_monoid_glued_constants.no_pure_contingency_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
-
-/-- `full-free-monoid-glued-constants`: Grz fails. -/
-def Models.full_free_monoid_glued_constants.grz : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.Grz.schemaIn
-
-/-- `full-free-monoid-glued-constants`: Relational Choice holds. -/
-def Models.full_free_monoid_glued_constants.relational_choice_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.RelationalChoice.schemaIn
-
-/-- `full-free-monoid-glued-constants`: Necessity of Second-Order Analysis holds. -/
-def Models.full_free_monoid_glued_constants.necessity_of_second_order_analysis : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
-
-/-- `full-free-monoid-glued-constants`: McKinsey fails. -/
-def Models.full_free_monoid_glued_constants.mckinsey : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.McKinsey.schemaIn
-
-/-- `full-free-monoid-glued-constants`: □McKinsey fails. -/
-def Models.full_free_monoid_glued_constants.necessary_mckinsey : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.NecMcKinsey.schemaIn
-
-/-- `full-free-monoid-glued-constants`: Transversal Choice holds. -/
-def Models.full_free_monoid_glued_constants.transversal_choice_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.TransversalChoice.schemaIn
-
-/-- `full-free-monoid-glued-constants`: .2 fails. -/
-def Models.full_free_monoid_glued_constants.modal_dot_two : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.DotTwo.schemaIn
-
-/-- `full-free-monoid-glued-constants`: □.2 fails. -/
-def Models.full_free_monoid_glued_constants.necessary_modal_dot_two : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.NecDotTwo.schemaIn
-
-/-- `full-free-monoid-glued-constants`: ND (type t) fails. -/
-def Models.full_free_monoid_glued_constants.distinctness_necessary_t : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.NecessityOfDistinctnessT.schemaIn
-
-/-- `full-free-monoid-glued-constants-singleton`: Arithmetic Necessitism holds. -/
-def Models.full_free_monoid_glued_constants_singleton.arithmetic_necessitism : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.ArithmeticNecessitism.schemaIn
-
-/-- `full-free-monoid-glued-constants-singleton`: □Atomicity holds. -/
-def Models.full_free_monoid_glued_constants_singleton.necessary_atomicity_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.NecAtomicity.schemaIn
-
-/-- `full-free-monoid-glued-constants-singleton`: □Rigid Comprehension holds. -/
-def Models.full_free_monoid_glued_constants_singleton.necessary_rigid_comprehension_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
-
-/-- `full-free-monoid-glued-constants-singleton`: .3 fails. -/
-def Models.full_free_monoid_glued_constants_singleton.modal_dot_three : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.DotThree.schemaIn
-
-/-- `full-free-monoid-glued-constants-singleton`: □.3 fails. -/
-def Models.full_free_monoid_glued_constants_singleton.necessary_modal_dot_three : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.NecDotThree.schemaIn
-
-/-- `full-free-monoid-glued-constants-singleton`: Axiom of Infinity (type t) holds. -/
-def Models.full_free_monoid_glued_constants_singleton.axiom_of_infinity_t : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
-
-/-- `full-free-monoid-glued-constants-singleton`: Infinity Schema (type t) holds. -/
-def Models.full_free_monoid_glued_constants_singleton.infinity_t : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
-
-/-- `full-free-monoid-glued-constants-singleton`: □Intensional Choice holds. -/
-def Models.full_free_monoid_glued_constants_singleton.necessary_intensional_choice_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
-
-/-- `full-free-monoid-glued-constants-singleton`: Truths are ND-necessary holds. -/
-def Models.full_free_monoid_glued_constants_singleton.truths_are_nd_necessary : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
-
-/-- `full-free-monoid-glued-constants-singleton`: □Axiom of Infinity (type t) holds. -/
-def Models.full_free_monoid_glued_constants_singleton.necessary_axiom_of_infinity_t : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.NecAxiomOfInfinityT.schemaIn
-
-/-- `full-free-monoid-glued-constants-singleton`: □Relational Choice holds. -/
-def Models.full_free_monoid_glued_constants_singleton.necessary_relational_choice_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
-
-/-- `full-free-monoid-glued-constants-singleton`: □Transversal Choice holds. -/
-def Models.full_free_monoid_glued_constants_singleton.necessary_transversal_choice_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
-
-/-- `full-free-monoid-glued-constants-singleton`: Necessity of Arithmetic holds. -/
-def Models.full_free_monoid_glued_constants_singleton.necessity_of_arithmetic : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfArithmetic)
-
-/-- `full-free-monoid-glued-constants-singleton`: No Pure Contingency holds. -/
-def Models.full_free_monoid_glued_constants_singleton.no_pure_contingency_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
-
-/-- `full-free-monoid-glued-constants-singleton`: Infinity Schema (type e) fails. -/
-def Models.full_free_monoid_glued_constants_singleton.infinity_e : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
-
-/-- `full-free-monoid-glued-constants-singleton`: Axiom of Infinity (type e) fails. -/
-def Models.full_free_monoid_glued_constants_singleton.axiom_of_infinity_e : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
-
-/-- `full-free-monoid-glued-constants-singleton`: Possible Infinity (type e) fails. -/
-def Models.full_free_monoid_glued_constants_singleton.possible_infinity_e : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
-
-/-- `full-free-monoid-glued-constants-singleton`: Potential Infinity (type e) fails. -/
-def Models.full_free_monoid_glued_constants_singleton.potential_infinity_e : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
-
-/-- `full-free-monoid-glued-constants-singleton`: Grz fails. -/
-def Models.full_free_monoid_glued_constants_singleton.grz : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.Grz.schemaIn
-
-/-- `full-free-monoid-glued-constants-singleton`: Relational Choice holds. -/
-def Models.full_free_monoid_glued_constants_singleton.relational_choice_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.RelationalChoice.schemaIn
-
-/-- `full-free-monoid-glued-constants-singleton`: Necessity of Second-Order Analysis holds. -/
-def Models.full_free_monoid_glued_constants_singleton.necessity_of_second_order_analysis : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
-
-/-- `full-free-monoid-glued-constants-singleton`: McKinsey fails. -/
-def Models.full_free_monoid_glued_constants_singleton.mckinsey : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.McKinsey.schemaIn
-
-/-- `full-free-monoid-glued-constants-singleton`: □McKinsey fails. -/
-def Models.full_free_monoid_glued_constants_singleton.necessary_mckinsey : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.NecMcKinsey.schemaIn
-
-/-- `full-free-monoid-glued-constants-singleton`: Transversal Choice holds. -/
-def Models.full_free_monoid_glued_constants_singleton.transversal_choice_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.TransversalChoice.schemaIn
-
-/-- `full-free-monoid-glued-constants-singleton`: .2 fails. -/
-def Models.full_free_monoid_glued_constants_singleton.modal_dot_two : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.DotTwo.schemaIn
-
-/-- `full-free-monoid-glued-constants-singleton`: □.2 fails. -/
-def Models.full_free_monoid_glued_constants_singleton.necessary_modal_dot_two : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.NecDotTwo.schemaIn
-
-/-- `full-free-monoid-glued-constants-singleton`: ND (type t) fails. -/
-def Models.full_free_monoid_glued_constants_singleton.distinctness_necessary_t : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.NecessityOfDistinctnessT.schemaIn
-
-/-- `full-double-retraction-glued-constants`: Arithmetic Necessitism holds. -/
-def Models.full_double_retraction_glued_constants.arithmetic_necessitism : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.ArithmeticNecessitism.schemaIn
-
-/-- `full-double-retraction-glued-constants`: □Atomicity holds. -/
-def Models.full_double_retraction_glued_constants.necessary_atomicity_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.NecAtomicity.schemaIn
-
-/-- `full-double-retraction-glued-constants`: □Rigid Comprehension holds. -/
-def Models.full_double_retraction_glued_constants.necessary_rigid_comprehension_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
-
-/-- `full-double-retraction-glued-constants`: .3 fails. -/
-def Models.full_double_retraction_glued_constants.modal_dot_three : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.DotThree.schemaIn
-
-/-- `full-double-retraction-glued-constants`: □.3 fails. -/
-def Models.full_double_retraction_glued_constants.necessary_modal_dot_three : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.NecDotThree.schemaIn
-
-/-- `full-double-retraction-glued-constants`: Axiom of Infinity (type t) holds. -/
-def Models.full_double_retraction_glued_constants.axiom_of_infinity_t : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
-
-/-- `full-double-retraction-glued-constants`: Infinity Schema (type t) holds. -/
-def Models.full_double_retraction_glued_constants.infinity_t : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
-
-/-- `full-double-retraction-glued-constants`: □Intensional Choice holds. -/
-def Models.full_double_retraction_glued_constants.necessary_intensional_choice_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
-
-/-- `full-double-retraction-glued-constants`: Truths are ND-necessary fails. -/
-def Models.full_double_retraction_glued_constants.truths_are_nd_necessary : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
-
-/-- `full-double-retraction-glued-constants`: □Relational Choice holds. -/
-def Models.full_double_retraction_glued_constants.necessary_relational_choice_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
-
-/-- `full-double-retraction-glued-constants`: □Transversal Choice holds. -/
-def Models.full_double_retraction_glued_constants.necessary_transversal_choice_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
-
-/-- `full-double-retraction-glued-constants`: Necessity of Arithmetic holds. -/
-def Models.full_double_retraction_glued_constants.necessity_of_arithmetic : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfArithmetic)
-
-/-- `full-double-retraction-glued-constants`: Strong Atomicity (type t) fails. -/
-def Models.full_double_retraction_glued_constants.strong_atomicity_t : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.StrongAtomicityT.schemaIn
-
-/-- `full-double-retraction-glued-constants`: Fregean Axiom fails. -/
-def Models.full_double_retraction_glued_constants.fregean_axiom : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.FregeanAxiom.schemaIn
-
-/-- `full-double-retraction-glued-constants`: Infinity Schema (type e) fails. -/
-def Models.full_double_retraction_glued_constants.infinity_e : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
-
-/-- `full-double-retraction-glued-constants`: Axiom of Infinity (type e) fails. -/
-def Models.full_double_retraction_glued_constants.axiom_of_infinity_e : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
-
-/-- `full-double-retraction-glued-constants`: Possible Infinity (type e) fails. -/
-def Models.full_double_retraction_glued_constants.possible_infinity_e : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
-
-/-- `full-double-retraction-glued-constants`: Potential Infinity (type e) fails. -/
-def Models.full_double_retraction_glued_constants.potential_infinity_e : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
-
-/-- `full-double-retraction-glued-constants`: Relational Choice holds. -/
-def Models.full_double_retraction_glued_constants.relational_choice_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.RelationalChoice.schemaIn
-
-/-- `full-double-retraction-glued-constants`: Rigid Power holds. -/
-def Models.full_double_retraction_glued_constants.rigid_power_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.RigidPower.schemaIn
-
-/-- `full-double-retraction-glued-constants`: □Rigid Power holds. -/
-def Models.full_double_retraction_glued_constants.necessary_rigid_power_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.NecRigidPower.schemaIn
-
-/-- `full-double-retraction-glued-constants`: Necessity of Second-Order Analysis holds. -/
-def Models.full_double_retraction_glued_constants.necessity_of_second_order_analysis : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
-
-/-- `full-double-retraction-glued-constants`: Strong Actuality fails. -/
-def Models.full_double_retraction_glued_constants.strong_actuality : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.StrongActuality.schemaIn
-
-/-- `full-double-retraction-glued-constants`: McKinsey fails. -/
-def Models.full_double_retraction_glued_constants.mckinsey : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.McKinsey.schemaIn
-
-/-- `full-double-retraction-glued-constants`: □McKinsey fails. -/
-def Models.full_double_retraction_glued_constants.necessary_mckinsey : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.NecMcKinsey.schemaIn
-
-/-- `full-double-retraction-glued-constants`: Transversal Choice holds. -/
-def Models.full_double_retraction_glued_constants.transversal_choice_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.TransversalChoice.schemaIn
-
-/-- `full-double-retraction-glued-constants`: .2 fails. -/
-def Models.full_double_retraction_glued_constants.modal_dot_two : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.DotTwo.schemaIn
-
-/-- `full-double-retraction-glued-constants`: □.2 fails. -/
-def Models.full_double_retraction_glued_constants.necessary_modal_dot_two : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.NecDotTwo.schemaIn
-
-/-- `full-double-retraction-glued-constants`: ND (type t) fails. -/
-def Models.full_double_retraction_glued_constants.distinctness_necessary_t : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.NecessityOfDistinctnessT.schemaIn
-
-/-- `full-free-product-glued-constants`: Arithmetic Necessitism holds. -/
-def Models.full_free_product_glued_constants.arithmetic_necessitism : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.ArithmeticNecessitism.schemaIn
-
-/-- `full-free-product-glued-constants`: □Atomicity holds. -/
-def Models.full_free_product_glued_constants.necessary_atomicity_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.NecAtomicity.schemaIn
-
-/-- `full-free-product-glued-constants`: Self-Atomicity (type t) fails. -/
-def Models.full_free_product_glued_constants.self_atomicity_t : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.SelfAtomicityT.schemaIn
-
-/-- `full-free-product-glued-constants`: Atoms are self-atoms (type t) fails. -/
-def Models.full_free_product_glued_constants.atoms_are_self_atoms_t : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.AtomsAreSelfAtomsT.schemaIn
-
-/-- `full-free-product-glued-constants`: □Rigid Comprehension holds. -/
-def Models.full_free_product_glued_constants.necessary_rigid_comprehension_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
-
-/-- `full-free-product-glued-constants`: Axiom of Infinity (type t) holds. -/
-def Models.full_free_product_glued_constants.axiom_of_infinity_t : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
-
-/-- `full-free-product-glued-constants`: Infinity Schema (type t) holds. -/
-def Models.full_free_product_glued_constants.infinity_t : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
-
-/-- `full-free-product-glued-constants`: □Intensional Choice holds. -/
-def Models.full_free_product_glued_constants.necessary_intensional_choice_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
-
-/-- `full-free-product-glued-constants`: Truths are ND-necessary fails. -/
-def Models.full_free_product_glued_constants.truths_are_nd_necessary : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
-
-/-- `full-free-product-glued-constants`: □Relational Choice holds. -/
-def Models.full_free_product_glued_constants.necessary_relational_choice_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
-
-/-- `full-free-product-glued-constants`: □Transversal Choice holds. -/
-def Models.full_free_product_glued_constants.necessary_transversal_choice_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
-
-/-- `full-free-product-glued-constants`: Necessity of Arithmetic holds. -/
-def Models.full_free_product_glued_constants.necessity_of_arithmetic : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfArithmetic)
-
-/-- `full-free-product-glued-constants`: No Pure Contingency holds. -/
-def Models.full_free_product_glued_constants.no_pure_contingency_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
-
-/-- `full-free-product-glued-constants`: Strong Atomicity (type t) fails. -/
-def Models.full_free_product_glued_constants.strong_atomicity_t : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.StrongAtomicityT.schemaIn
-
-/-- `full-free-product-glued-constants`: Fregean Axiom fails. -/
-def Models.full_free_product_glued_constants.fregean_axiom : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.FregeanAxiom.schemaIn
-
-/-- `full-free-product-glued-constants`: Infinity Schema (type e) fails. -/
-def Models.full_free_product_glued_constants.infinity_e : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
-
-/-- `full-free-product-glued-constants`: Axiom of Infinity (type e) fails. -/
-def Models.full_free_product_glued_constants.axiom_of_infinity_e : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
-
-/-- `full-free-product-glued-constants`: Possible Infinity (type e) fails. -/
-def Models.full_free_product_glued_constants.possible_infinity_e : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
-
-/-- `full-free-product-glued-constants`: Potential Infinity (type e) fails. -/
-def Models.full_free_product_glued_constants.potential_infinity_e : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
-
-/-- `full-free-product-glued-constants`: Relational Choice holds. -/
-def Models.full_free_product_glued_constants.relational_choice_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.RelationalChoice.schemaIn
-
-/-- `full-free-product-glued-constants`: Rigid Power holds. -/
-def Models.full_free_product_glued_constants.rigid_power_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.RigidPower.schemaIn
-
-/-- `full-free-product-glued-constants`: □Rigid Power holds. -/
-def Models.full_free_product_glued_constants.necessary_rigid_power_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.NecRigidPower.schemaIn
-
-/-- `full-free-product-glued-constants`: Necessity of Second-Order Analysis holds. -/
-def Models.full_free_product_glued_constants.necessity_of_second_order_analysis : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
-
-/-- `full-free-product-glued-constants`: Transversal Choice holds. -/
-def Models.full_free_product_glued_constants.transversal_choice_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.TransversalChoice.schemaIn
-
-/-- `full-free-product-glued-constants`: ND (type t) fails. -/
-def Models.full_free_product_glued_constants.distinctness_necessary_t : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.NecessityOfDistinctnessT.schemaIn
-
 /-- `finite-support-permutations`: Axiom of Infinity (type e) holds. -/
 def Models.finite_support_permutations.axiom_of_infinity_e : Prop :=
   (Classicism.Meta.Intensional.Perms.model).IsModel ∧ (Classicism.Meta.Intensional.Perms.model).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
@@ -12056,350 +11916,6 @@ def Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.in
 /-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: Modal Freedom (signature Σ) fails. -/
 def Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.modal_freedom_signature_r : Prop :=
   (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol))).Admitted ∧ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol))).IsModel ∧ ¬ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol))).HoldsAx (Classicism.Meta.AxiomSet.modalFreedom _)
-
-/-- `coalesced-maximalist-root`: Intensional Choice fails. -/
-def Models.coalesced_maximalist_root.intensional_choice_r : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).HoldsAx Classicism.P.IntensionalChoice.schemaIn
-
-/-- `coalesced-maximalist-root`: Relational Choice holds. -/
-def Models.coalesced_maximalist_root.relational_choice_r : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).HoldsAx Classicism.P.RelationalChoice.schemaIn
-
-/-- `coalesced-maximalist-root`: Actuality holds. -/
-def Models.coalesced_maximalist_root.actuality : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).HoldsAx Classicism.P.Actuality.schemaIn
-
-/-- `coalesced-maximalist-root`: BF (type t) fails. -/
-def Models.coalesced_maximalist_root.barcan_t : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).HoldsAx Classicism.P.BarcanT.schemaIn
-
-/-- `coalesced-maximalist-root`: Atomicity (type t) fails. -/
-def Models.coalesced_maximalist_root.atomicity_t : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).HoldsAx Classicism.P.AtomicityT.schemaIn
-
-/-- `coalesced-maximalist-root`: Boolean Completeness (type t) fails. -/
-def Models.coalesced_maximalist_root.boolean_completeness_t : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).HoldsAx Classicism.P.BooleanCompletenessT.schemaIn
-
-/-- `coalesced-maximalist-root`: Arithmetic Necessitism holds. -/
-def Models.coalesced_maximalist_root.arithmetic_necessitism : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).HoldsAx Classicism.P.ArithmeticNecessitism.schemaIn
-
-/-- `coalesced-maximalist-root`: □Axiom of Infinity (type e) fails. -/
-def Models.coalesced_maximalist_root.necessary_axiom_of_infinity_e : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
-
-/-- `coalesced-maximalist-root`: □Axiom of Infinity (type t) fails. -/
-def Models.coalesced_maximalist_root.necessary_axiom_of_infinity_t : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).HoldsAx Classicism.P.NecAxiomOfInfinityT.schemaIn
-
-/-- `coalesced-maximalist-root`: Self-Atomicity (type t) fails. -/
-def Models.coalesced_maximalist_root.self_atomicity_t : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).HoldsAx Classicism.P.SelfAtomicityT.schemaIn
-
-/-- `coalesced-maximalist-root`: Atoms are self-atoms (type t) fails. -/
-def Models.coalesced_maximalist_root.atoms_are_self_atoms_t : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).HoldsAx Classicism.P.AtomsAreSelfAtomsT.schemaIn
-
-/-- `coalesced-maximalist-root`: Truths are ND-necessary holds. -/
-def Models.coalesced_maximalist_root.truths_are_nd_necessary : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
-
-/-- `coalesced-single-individual-root`: Intensional Choice fails. -/
-def Models.coalesced_single_individual_root.intensional_choice_r : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).HoldsAx Classicism.P.IntensionalChoice.schemaIn
-
-/-- `coalesced-single-individual-root`: Relational Choice holds. -/
-def Models.coalesced_single_individual_root.relational_choice_r : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).HoldsAx Classicism.P.RelationalChoice.schemaIn
-
-/-- `coalesced-single-individual-root`: Actuality holds. -/
-def Models.coalesced_single_individual_root.actuality : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).HoldsAx Classicism.P.Actuality.schemaIn
-
-/-- `coalesced-single-individual-root`: BF (type t) fails. -/
-def Models.coalesced_single_individual_root.barcan_t : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).HoldsAx Classicism.P.BarcanT.schemaIn
-
-/-- `coalesced-single-individual-root`: Atomicity (type t) fails. -/
-def Models.coalesced_single_individual_root.atomicity_t : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).HoldsAx Classicism.P.AtomicityT.schemaIn
-
-/-- `coalesced-single-individual-root`: Boolean Completeness (type t) fails. -/
-def Models.coalesced_single_individual_root.boolean_completeness_t : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).HoldsAx Classicism.P.BooleanCompletenessT.schemaIn
-
-/-- `coalesced-single-individual-root`: Arithmetic Necessitism holds. -/
-def Models.coalesced_single_individual_root.arithmetic_necessitism : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).HoldsAx Classicism.P.ArithmeticNecessitism.schemaIn
-
-/-- `coalesced-single-individual-root`: □Axiom of Infinity (type e) fails. -/
-def Models.coalesced_single_individual_root.necessary_axiom_of_infinity_e : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
-
-/-- `coalesced-single-individual-root`: □Axiom of Infinity (type t) fails. -/
-def Models.coalesced_single_individual_root.necessary_axiom_of_infinity_t : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).HoldsAx Classicism.P.NecAxiomOfInfinityT.schemaIn
-
-/-- `coalesced-single-individual-root`: Self-Atomicity (type t) fails. -/
-def Models.coalesced_single_individual_root.self_atomicity_t : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).HoldsAx Classicism.P.SelfAtomicityT.schemaIn
-
-/-- `coalesced-single-individual-root`: Atoms are self-atoms (type t) fails. -/
-def Models.coalesced_single_individual_root.atoms_are_self_atoms_t : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).HoldsAx Classicism.P.AtomsAreSelfAtomsT.schemaIn
-
-/-- `coalesced-single-individual-root`: Truths are ND-necessary holds. -/
-def Models.coalesced_single_individual_root.truths_are_nd_necessary : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
-
-/-- `coalesced-constant-indexed-root`: Intensional Choice fails. -/
-def Models.coalesced_constant_indexed_root.intensional_choice_r : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).HoldsAx Classicism.P.IntensionalChoice.schemaIn
-
-/-- `coalesced-constant-indexed-root`: Relational Choice holds. -/
-def Models.coalesced_constant_indexed_root.relational_choice_r : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).HoldsAx Classicism.P.RelationalChoice.schemaIn
-
-/-- `coalesced-constant-indexed-root`: Actuality holds. -/
-def Models.coalesced_constant_indexed_root.actuality : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).HoldsAx Classicism.P.Actuality.schemaIn
-
-/-- `coalesced-constant-indexed-root`: BF (type t) fails. -/
-def Models.coalesced_constant_indexed_root.barcan_t : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).HoldsAx Classicism.P.BarcanT.schemaIn
-
-/-- `coalesced-constant-indexed-root`: Atomicity (type t) fails. -/
-def Models.coalesced_constant_indexed_root.atomicity_t : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).HoldsAx Classicism.P.AtomicityT.schemaIn
-
-/-- `coalesced-constant-indexed-root`: Boolean Completeness (type t) fails. -/
-def Models.coalesced_constant_indexed_root.boolean_completeness_t : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).HoldsAx Classicism.P.BooleanCompletenessT.schemaIn
-
-/-- `coalesced-constant-indexed-root`: Arithmetic Necessitism holds. -/
-def Models.coalesced_constant_indexed_root.arithmetic_necessitism : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).HoldsAx Classicism.P.ArithmeticNecessitism.schemaIn
-
-/-- `coalesced-constant-indexed-root`: □Axiom of Infinity (type e) fails. -/
-def Models.coalesced_constant_indexed_root.necessary_axiom_of_infinity_e : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
-
-/-- `coalesced-constant-indexed-root`: □Axiom of Infinity (type t) fails. -/
-def Models.coalesced_constant_indexed_root.necessary_axiom_of_infinity_t : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).HoldsAx Classicism.P.NecAxiomOfInfinityT.schemaIn
-
-/-- `coalesced-constant-indexed-root`: Self-Atomicity (type t) fails. -/
-def Models.coalesced_constant_indexed_root.self_atomicity_t : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).HoldsAx Classicism.P.SelfAtomicityT.schemaIn
-
-/-- `coalesced-constant-indexed-root`: Atoms are self-atoms (type t) fails. -/
-def Models.coalesced_constant_indexed_root.atoms_are_self_atoms_t : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).HoldsAx Classicism.P.AtomsAreSelfAtomsT.schemaIn
-
-/-- `coalesced-constant-indexed-root`: Truths are ND-necessary holds. -/
-def Models.coalesced_constant_indexed_root.truths_are_nd_necessary : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
-
-/-- `coalesced-all-finite-individual-domains`: Relational Choice holds. -/
-def Models.coalesced_all_finite_individual_domains.relational_choice_r : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.RelationalChoice.schemaIn
-
-/-- `coalesced-all-finite-individual-domains`: Actuality holds. -/
-def Models.coalesced_all_finite_individual_domains.actuality : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.Actuality.schemaIn
-
-/-- `coalesced-all-finite-individual-domains`: Arithmetic Necessitism holds. -/
-def Models.coalesced_all_finite_individual_domains.arithmetic_necessitism : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.ArithmeticNecessitism.schemaIn
-
-/-- `coalesced-all-finite-individual-domains`: McKinsey holds. -/
-def Models.coalesced_all_finite_individual_domains.mckinsey : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.McKinsey.schemaIn
-
-/-- `coalesced-all-finite-individual-domains`: □McKinsey holds. -/
-def Models.coalesced_all_finite_individual_domains.necessary_mckinsey : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.NecMcKinsey.schemaIn
-
-/-- `coalesced-all-finite-individual-domains`: B for pure sentences fails. -/
-def Models.coalesced_all_finite_individual_domains.pure_b_r : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.signatureB)
-
-/-- `coalesced-all-finite-individual-domains`: □Atomicity holds. -/
-def Models.coalesced_all_finite_individual_domains.necessary_atomicity_r : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.NecAtomicity.schemaIn
-
-/-- `coalesced-all-finite-individual-domains`: □BF holds. -/
-def Models.coalesced_all_finite_individual_domains.necessary_barcan_r : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.NecBarcan.schemaIn
-
-/-- `coalesced-all-finite-individual-domains`: □Rigid Comprehension holds. -/
-def Models.coalesced_all_finite_individual_domains.necessary_rigid_comprehension_r : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
-
-/-- `coalesced-all-finite-individual-domains`: Axiom of Infinity (type e) holds. -/
-def Models.coalesced_all_finite_individual_domains.axiom_of_infinity_e : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
-
-/-- `coalesced-all-finite-individual-domains`: Infinity Schema (type e) holds. -/
-def Models.coalesced_all_finite_individual_domains.infinity_e : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
-
-/-- `coalesced-all-finite-individual-domains`: Axiom of Infinity (type t) holds. -/
-def Models.coalesced_all_finite_individual_domains.axiom_of_infinity_t : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
-
-/-- `coalesced-all-finite-individual-domains`: Infinity Schema (type t) holds. -/
-def Models.coalesced_all_finite_individual_domains.infinity_t : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
-
-/-- `coalesced-all-finite-individual-domains`: Grz holds. -/
-def Models.coalesced_all_finite_individual_domains.grz : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.Grz.schemaIn
-
-/-- `coalesced-all-finite-individual-domains`: □Grz holds. -/
-def Models.coalesced_all_finite_individual_domains.necessary_grz : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.NecGrz.schemaIn
-
-/-- `coalesced-all-finite-individual-domains`: Truths are ND-necessary holds. -/
-def Models.coalesced_all_finite_individual_domains.truths_are_nd_necessary : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
-
-/-- `coalesced-all-finite-individual-domains`: Necessity of Arithmetic holds. -/
-def Models.coalesced_all_finite_individual_domains.necessity_of_arithmetic : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfArithmetic)
-
-/-- `coalesced-all-finite-individual-domains`: □Relational Choice holds. -/
-def Models.coalesced_all_finite_individual_domains.necessary_relational_choice_r : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
-
-/-- `coalesced-all-finite-individual-domains`: Necessity of Second-Order Analysis holds. -/
-def Models.coalesced_all_finite_individual_domains.necessity_of_second_order_analysis : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
-
-/-- `coalesced-all-finite-individual-domains`: Transversal Choice holds. -/
-def Models.coalesced_all_finite_individual_domains.transversal_choice_r : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.TransversalChoice.schemaIn
-
-/-- `coalesced-all-finite-individual-domains`: ND (type t) fails. -/
-def Models.coalesced_all_finite_individual_domains.distinctness_necessary_t : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.NecessityOfDistinctnessT.schemaIn
-
-/-- `coalesced-all-finite-individual-domains`: Independence (signature Σ) fails. -/
-def Models.coalesced_all_finite_individual_domains.independence_signature_r : Prop :=
-  (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)) (Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel))).Admitted ∧ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)) (Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel))).IsModel ∧ ¬ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)) (Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel))).HoldsAx (Classicism.Meta.AxiomSet.independence _)
-
-/-- `coalesced-all-maps-and-countable-s5-root`: Relational Choice holds. -/
-def Models.coalesced_all_maps_and_countable_s5_root.relational_choice_r : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.R5AllMapsS5.data)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.R5AllMapsS5.data)).HoldsAx Classicism.P.RelationalChoice.schemaIn
-
-/-- `coalesced-all-maps-and-countable-s5-root`: Actuality holds. -/
-def Models.coalesced_all_maps_and_countable_s5_root.actuality : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.R5AllMapsS5.data)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.R5AllMapsS5.data)).HoldsAx Classicism.P.Actuality.schemaIn
-
-/-- `coalesced-all-maps-and-countable-s5-root`: Truths are ND-necessary holds. -/
-def Models.coalesced_all_maps_and_countable_s5_root.truths_are_nd_necessary : Prop :=
-  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.R5AllMapsS5.data)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.R5AllMapsS5.data)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
-
-/-- `coalesced-all-maps-and-countable-s5-root`: Independence (signature Σ) fails. -/
-def Models.coalesced_all_maps_and_countable_s5_root.independence_signature_r : Prop :=
-  (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.R5AllMapsS5.data)) (Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.R5AllMapsS5.data))).Admitted ∧ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.R5AllMapsS5.data)) (Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.R5AllMapsS5.data))).IsModel ∧ ¬ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.R5AllMapsS5.data)) (Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.R5AllMapsS5.data))).HoldsAx (Classicism.Meta.AxiomSet.independence _)
-
-/-- `coalesced-pinned-interpretations-root`: Relational Choice holds. -/
-def Models.coalesced_pinned_interpretations_root.relational_choice_r : Prop :=
-  (Classicism.Meta.Coalesced.pinnedInterpRoot).IsModel ∧ (Classicism.Meta.Coalesced.pinnedInterpRoot).HoldsAx Classicism.P.RelationalChoice.schemaIn
-
-/-- `coalesced-pinned-interpretations-root`: Actuality holds. -/
-def Models.coalesced_pinned_interpretations_root.actuality : Prop :=
-  (Classicism.Meta.Coalesced.pinnedInterpRoot).IsModel ∧ (Classicism.Meta.Coalesced.pinnedInterpRoot).HoldsAx Classicism.P.Actuality.schemaIn
-
-/-- `coalesced-pinned-interpretations-root`: □Vicinity fails. -/
-def Models.coalesced_pinned_interpretations_root.necessary_vicinity : Prop :=
-  (Classicism.Meta.Coalesced.pinnedInterpRoot).IsModel ∧ ¬ (Classicism.Meta.Coalesced.pinnedInterpRoot).HoldsAx Classicism.P.NecVicinity.schemaIn
-
-/-- `coalesced-pinned-interpretations-root`: □Weakly Inextensible Comprehension fails. -/
-def Models.coalesced_pinned_interpretations_root.necessary_weakly_inextensible_comprehension_r : Prop :=
-  (Classicism.Meta.Coalesced.pinnedInterpRoot).IsModel ∧ ¬ (Classicism.Meta.Coalesced.pinnedInterpRoot).HoldsAx Classicism.P.NecWeaklyInextensibleComprehension.schemaIn
-
-/-- `coalesced-pinned-interpretations-root`: □Transversal fails. -/
-def Models.coalesced_pinned_interpretations_root.necessary_transversal_r : Prop :=
-  (Classicism.Meta.Coalesced.pinnedInterpRoot).IsModel ∧ ¬ (Classicism.Meta.Coalesced.pinnedInterpRoot).HoldsAx Classicism.P.NecTransversal.schemaIn
-
-/-- `coalesced-pinned-interpretations-root`: Arithmetic Necessitism holds. -/
-def Models.coalesced_pinned_interpretations_root.arithmetic_necessitism : Prop :=
-  (Classicism.Meta.Coalesced.pinnedInterpRoot).IsModel ∧ (Classicism.Meta.Coalesced.pinnedInterpRoot).HoldsAx Classicism.P.ArithmeticNecessitism.schemaIn
-
-/-- `coalesced-pinned-interpretations-root`: □Axiom of Infinity (type e) fails. -/
-def Models.coalesced_pinned_interpretations_root.necessary_axiom_of_infinity_e : Prop :=
-  (Classicism.Meta.Coalesced.pinnedInterpRoot).IsModel ∧ ¬ (Classicism.Meta.Coalesced.pinnedInterpRoot).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
-
-/-- `coalesced-pinned-interpretations-root`: □Axiom of Infinity (type t) fails. -/
-def Models.coalesced_pinned_interpretations_root.necessary_axiom_of_infinity_t : Prop :=
-  (Classicism.Meta.Coalesced.pinnedInterpRoot).IsModel ∧ ¬ (Classicism.Meta.Coalesced.pinnedInterpRoot).HoldsAx Classicism.P.NecAxiomOfInfinityT.schemaIn
-
-/-- `coalesced-pinned-interpretations-root`: Truths are ND-necessary holds. -/
-def Models.coalesced_pinned_interpretations_root.truths_are_nd_necessary : Prop :=
-  (Classicism.Meta.Coalesced.pinnedInterpRoot).IsModel ∧ (Classicism.Meta.Coalesced.pinnedInterpRoot).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
-
-/-- `coalesced-pinned-substitutions-root`: □Vicinity fails. -/
-def Models.coalesced_pinned_substitutions_root.necessary_vicinity : Prop :=
-  (Classicism.Meta.Coalesced.pinnedSubstRoot).IsModel ∧ ¬ (Classicism.Meta.Coalesced.pinnedSubstRoot).HoldsAx Classicism.P.NecVicinity.schemaIn
-
-/-- `coalesced-pinned-substitutions-root`: □Weakly Inextensible Comprehension fails. -/
-def Models.coalesced_pinned_substitutions_root.necessary_weakly_inextensible_comprehension_r : Prop :=
-  (Classicism.Meta.Coalesced.pinnedSubstRoot).IsModel ∧ ¬ (Classicism.Meta.Coalesced.pinnedSubstRoot).HoldsAx Classicism.P.NecWeaklyInextensibleComprehension.schemaIn
-
-/-- `coalesced-pinned-substitutions-root`: □Transversal fails. -/
-def Models.coalesced_pinned_substitutions_root.necessary_transversal_r : Prop :=
-  (Classicism.Meta.Coalesced.pinnedSubstRoot).IsModel ∧ ¬ (Classicism.Meta.Coalesced.pinnedSubstRoot).HoldsAx Classicism.P.NecTransversal.schemaIn
-
-/-- `coalesced-pinned-substitutions-root`: Arithmetic Necessitism holds. -/
-def Models.coalesced_pinned_substitutions_root.arithmetic_necessitism : Prop :=
-  (Classicism.Meta.Coalesced.pinnedSubstRoot).IsModel ∧ (Classicism.Meta.Coalesced.pinnedSubstRoot).HoldsAx Classicism.P.ArithmeticNecessitism.schemaIn
-
-/-- `coalesced-pinned-substitutions-root`: □Axiom of Infinity (type e) fails. -/
-def Models.coalesced_pinned_substitutions_root.necessary_axiom_of_infinity_e : Prop :=
-  (Classicism.Meta.Coalesced.pinnedSubstRoot).IsModel ∧ ¬ (Classicism.Meta.Coalesced.pinnedSubstRoot).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
-
-/-- `coalesced-pinned-substitutions-root`: □Axiom of Infinity (type t) fails. -/
-def Models.coalesced_pinned_substitutions_root.necessary_axiom_of_infinity_t : Prop :=
-  (Classicism.Meta.Coalesced.pinnedSubstRoot).IsModel ∧ ¬ (Classicism.Meta.Coalesced.pinnedSubstRoot).HoldsAx Classicism.P.NecAxiomOfInfinityT.schemaIn
-
-/-- `coalesced-substitutions-fullest-root`: Relational Choice holds. -/
-def Models.coalesced_substitutions_fullest_root.relational_choice_r : Prop :=
-  (Classicism.Meta.Coalesced.substitutionsFullestRoot).IsModel ∧ (Classicism.Meta.Coalesced.substitutionsFullestRoot).HoldsAx Classicism.P.RelationalChoice.schemaIn
-
-/-- `coalesced-substitutions-fullest-root`: □Vicinity fails. -/
-def Models.coalesced_substitutions_fullest_root.necessary_vicinity : Prop :=
-  (Classicism.Meta.Coalesced.substitutionsFullestRoot).IsModel ∧ ¬ (Classicism.Meta.Coalesced.substitutionsFullestRoot).HoldsAx Classicism.P.NecVicinity.schemaIn
-
-/-- `coalesced-substitutions-fullest-root`: □Weakly Inextensible Comprehension fails. -/
-def Models.coalesced_substitutions_fullest_root.necessary_weakly_inextensible_comprehension_r : Prop :=
-  (Classicism.Meta.Coalesced.substitutionsFullestRoot).IsModel ∧ ¬ (Classicism.Meta.Coalesced.substitutionsFullestRoot).HoldsAx Classicism.P.NecWeaklyInextensibleComprehension.schemaIn
-
-/-- `coalesced-substitutions-fullest-root`: □Transversal fails. -/
-def Models.coalesced_substitutions_fullest_root.necessary_transversal_r : Prop :=
-  (Classicism.Meta.Coalesced.substitutionsFullestRoot).IsModel ∧ ¬ (Classicism.Meta.Coalesced.substitutionsFullestRoot).HoldsAx Classicism.P.NecTransversal.schemaIn
-
-/-- `coalesced-substitutions-fullest-root`: Arithmetic Necessitism holds. -/
-def Models.coalesced_substitutions_fullest_root.arithmetic_necessitism : Prop :=
-  (Classicism.Meta.Coalesced.substitutionsFullestRoot).IsModel ∧ (Classicism.Meta.Coalesced.substitutionsFullestRoot).HoldsAx Classicism.P.ArithmeticNecessitism.schemaIn
-
-/-- `coalesced-substitutions-fullest-root`: □Axiom of Infinity (type e) fails. -/
-def Models.coalesced_substitutions_fullest_root.necessary_axiom_of_infinity_e : Prop :=
-  (Classicism.Meta.Coalesced.substitutionsFullestRoot).IsModel ∧ ¬ (Classicism.Meta.Coalesced.substitutionsFullestRoot).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
-
-/-- `coalesced-substitutions-fullest-root`: □Axiom of Infinity (type t) fails. -/
-def Models.coalesced_substitutions_fullest_root.necessary_axiom_of_infinity_t : Prop :=
-  (Classicism.Meta.Coalesced.substitutionsFullestRoot).IsModel ∧ ¬ (Classicism.Meta.Coalesced.substitutionsFullestRoot).HoldsAx Classicism.P.NecAxiomOfInfinityT.schemaIn
-
-/-- `coalesced-definable-root`: Truths are ND-necessary holds. -/
-def Models.coalesced_definable_root.truths_are_nd_necessary : Prop :=
-  (Classicism.Meta.Coalesced.definableRoot).IsModel ∧ (Classicism.Meta.Coalesced.definableRoot).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
-
-/-- `coalesced-definable-root`: Independence (signature Σ) fails. -/
-def Models.coalesced_definable_root.independence_signature_r : Prop :=
-  (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Coalesced.definableRoot) (Classicism.Meta.Coalesced.definableRoot_isModel)).Admitted ∧ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Coalesced.definableRoot) (Classicism.Meta.Coalesced.definableRoot_isModel)).IsModel ∧ ¬ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Coalesced.definableRoot) (Classicism.Meta.Coalesced.definableRoot_isModel)).HoldsAx (Classicism.Meta.AxiomSet.independence _)
 
 /-- `symmetry-constrained-full-collapse`: Analytic Necessitism holds. -/
 def Models.symmetry_constrained_full_collapse.analytic_necessitism : Prop :=
@@ -15368,6 +14884,770 @@ def Models.uncountable_words_supported_pair_flips.mckinsey : Prop :=
 /-- `uncountable-words-supported-pair-flips`: □McKinsey fails. -/
 def Models.uncountable_words_supported_pair_flips.necessary_mckinsey : Prop :=
   (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).HoldsAx Classicism.P.NecMcKinsey.schemaIn
+
+/-- `coalesced-maximalist-root`: Intensional Choice fails. -/
+def Models.coalesced_maximalist_root.intensional_choice_r : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).HoldsAx Classicism.P.IntensionalChoice.schemaIn
+
+/-- `coalesced-maximalist-root`: Relational Choice holds. -/
+def Models.coalesced_maximalist_root.relational_choice_r : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).HoldsAx Classicism.P.RelationalChoice.schemaIn
+
+/-- `coalesced-maximalist-root`: Actuality holds. -/
+def Models.coalesced_maximalist_root.actuality : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).HoldsAx Classicism.P.Actuality.schemaIn
+
+/-- `coalesced-maximalist-root`: BF (type t) fails. -/
+def Models.coalesced_maximalist_root.barcan_t : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).HoldsAx Classicism.P.BarcanT.schemaIn
+
+/-- `coalesced-maximalist-root`: Atomicity (type t) fails. -/
+def Models.coalesced_maximalist_root.atomicity_t : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).HoldsAx Classicism.P.AtomicityT.schemaIn
+
+/-- `coalesced-maximalist-root`: Boolean Completeness (type t) fails. -/
+def Models.coalesced_maximalist_root.boolean_completeness_t : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).HoldsAx Classicism.P.BooleanCompletenessT.schemaIn
+
+/-- `coalesced-maximalist-root`: Arithmetic Necessitism holds. -/
+def Models.coalesced_maximalist_root.arithmetic_necessitism : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).HoldsAx Classicism.P.ArithmeticNecessitism.schemaIn
+
+/-- `coalesced-maximalist-root`: □Axiom of Infinity (type e) fails. -/
+def Models.coalesced_maximalist_root.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `coalesced-maximalist-root`: □Axiom of Infinity (type t) fails. -/
+def Models.coalesced_maximalist_root.necessary_axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).HoldsAx Classicism.P.NecAxiomOfInfinityT.schemaIn
+
+/-- `coalesced-maximalist-root`: Self-Atomicity (type t) fails. -/
+def Models.coalesced_maximalist_root.self_atomicity_t : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).HoldsAx Classicism.P.SelfAtomicityT.schemaIn
+
+/-- `coalesced-maximalist-root`: Atoms are self-atoms (type t) fails. -/
+def Models.coalesced_maximalist_root.atoms_are_self_atoms_t : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).HoldsAx Classicism.P.AtomsAreSelfAtomsT.schemaIn
+
+/-- `coalesced-maximalist-root`: Truths are ND-necessary holds. -/
+def Models.coalesced_maximalist_root.truths_are_nd_necessary : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.maximalistRoot)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `coalesced-single-individual-root`: Intensional Choice fails. -/
+def Models.coalesced_single_individual_root.intensional_choice_r : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).HoldsAx Classicism.P.IntensionalChoice.schemaIn
+
+/-- `coalesced-single-individual-root`: Relational Choice holds. -/
+def Models.coalesced_single_individual_root.relational_choice_r : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).HoldsAx Classicism.P.RelationalChoice.schemaIn
+
+/-- `coalesced-single-individual-root`: Actuality holds. -/
+def Models.coalesced_single_individual_root.actuality : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).HoldsAx Classicism.P.Actuality.schemaIn
+
+/-- `coalesced-single-individual-root`: BF (type t) fails. -/
+def Models.coalesced_single_individual_root.barcan_t : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).HoldsAx Classicism.P.BarcanT.schemaIn
+
+/-- `coalesced-single-individual-root`: Atomicity (type t) fails. -/
+def Models.coalesced_single_individual_root.atomicity_t : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).HoldsAx Classicism.P.AtomicityT.schemaIn
+
+/-- `coalesced-single-individual-root`: Boolean Completeness (type t) fails. -/
+def Models.coalesced_single_individual_root.boolean_completeness_t : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).HoldsAx Classicism.P.BooleanCompletenessT.schemaIn
+
+/-- `coalesced-single-individual-root`: Arithmetic Necessitism holds. -/
+def Models.coalesced_single_individual_root.arithmetic_necessitism : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).HoldsAx Classicism.P.ArithmeticNecessitism.schemaIn
+
+/-- `coalesced-single-individual-root`: □Axiom of Infinity (type e) fails. -/
+def Models.coalesced_single_individual_root.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `coalesced-single-individual-root`: □Axiom of Infinity (type t) fails. -/
+def Models.coalesced_single_individual_root.necessary_axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).HoldsAx Classicism.P.NecAxiomOfInfinityT.schemaIn
+
+/-- `coalesced-single-individual-root`: Self-Atomicity (type t) fails. -/
+def Models.coalesced_single_individual_root.self_atomicity_t : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).HoldsAx Classicism.P.SelfAtomicityT.schemaIn
+
+/-- `coalesced-single-individual-root`: Atoms are self-atoms (type t) fails. -/
+def Models.coalesced_single_individual_root.atoms_are_self_atoms_t : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).HoldsAx Classicism.P.AtomsAreSelfAtomsT.schemaIn
+
+/-- `coalesced-single-individual-root`: Truths are ND-necessary holds. -/
+def Models.coalesced_single_individual_root.truths_are_nd_necessary : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.singleIndividualData)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `coalesced-constant-indexed-root`: Intensional Choice fails. -/
+def Models.coalesced_constant_indexed_root.intensional_choice_r : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).HoldsAx Classicism.P.IntensionalChoice.schemaIn
+
+/-- `coalesced-constant-indexed-root`: Relational Choice holds. -/
+def Models.coalesced_constant_indexed_root.relational_choice_r : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).HoldsAx Classicism.P.RelationalChoice.schemaIn
+
+/-- `coalesced-constant-indexed-root`: Actuality holds. -/
+def Models.coalesced_constant_indexed_root.actuality : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).HoldsAx Classicism.P.Actuality.schemaIn
+
+/-- `coalesced-constant-indexed-root`: BF (type t) fails. -/
+def Models.coalesced_constant_indexed_root.barcan_t : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).HoldsAx Classicism.P.BarcanT.schemaIn
+
+/-- `coalesced-constant-indexed-root`: Atomicity (type t) fails. -/
+def Models.coalesced_constant_indexed_root.atomicity_t : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).HoldsAx Classicism.P.AtomicityT.schemaIn
+
+/-- `coalesced-constant-indexed-root`: Boolean Completeness (type t) fails. -/
+def Models.coalesced_constant_indexed_root.boolean_completeness_t : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).HoldsAx Classicism.P.BooleanCompletenessT.schemaIn
+
+/-- `coalesced-constant-indexed-root`: Arithmetic Necessitism holds. -/
+def Models.coalesced_constant_indexed_root.arithmetic_necessitism : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).HoldsAx Classicism.P.ArithmeticNecessitism.schemaIn
+
+/-- `coalesced-constant-indexed-root`: □Axiom of Infinity (type e) fails. -/
+def Models.coalesced_constant_indexed_root.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `coalesced-constant-indexed-root`: □Axiom of Infinity (type t) fails. -/
+def Models.coalesced_constant_indexed_root.necessary_axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).HoldsAx Classicism.P.NecAxiomOfInfinityT.schemaIn
+
+/-- `coalesced-constant-indexed-root`: Self-Atomicity (type t) fails. -/
+def Models.coalesced_constant_indexed_root.self_atomicity_t : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).HoldsAx Classicism.P.SelfAtomicityT.schemaIn
+
+/-- `coalesced-constant-indexed-root`: Atoms are self-atoms (type t) fails. -/
+def Models.coalesced_constant_indexed_root.atoms_are_self_atoms_t : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).HoldsAx Classicism.P.AtomsAreSelfAtomsT.schemaIn
+
+/-- `coalesced-constant-indexed-root`: Truths are ND-necessary holds. -/
+def Models.coalesced_constant_indexed_root.truths_are_nd_necessary : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.constantIndexedData)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `coalesced-all-finite-individual-domains`: Relational Choice holds. -/
+def Models.coalesced_all_finite_individual_domains.relational_choice_r : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.RelationalChoice.schemaIn
+
+/-- `coalesced-all-finite-individual-domains`: Actuality holds. -/
+def Models.coalesced_all_finite_individual_domains.actuality : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.Actuality.schemaIn
+
+/-- `coalesced-all-finite-individual-domains`: Arithmetic Necessitism holds. -/
+def Models.coalesced_all_finite_individual_domains.arithmetic_necessitism : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.ArithmeticNecessitism.schemaIn
+
+/-- `coalesced-all-finite-individual-domains`: McKinsey holds. -/
+def Models.coalesced_all_finite_individual_domains.mckinsey : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `coalesced-all-finite-individual-domains`: □McKinsey holds. -/
+def Models.coalesced_all_finite_individual_domains.necessary_mckinsey : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.NecMcKinsey.schemaIn
+
+/-- `coalesced-all-finite-individual-domains`: B for pure sentences fails. -/
+def Models.coalesced_all_finite_individual_domains.pure_b_r : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.signatureB)
+
+/-- `coalesced-all-finite-individual-domains`: □Atomicity holds. -/
+def Models.coalesced_all_finite_individual_domains.necessary_atomicity_r : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.NecAtomicity.schemaIn
+
+/-- `coalesced-all-finite-individual-domains`: □BF holds. -/
+def Models.coalesced_all_finite_individual_domains.necessary_barcan_r : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.NecBarcan.schemaIn
+
+/-- `coalesced-all-finite-individual-domains`: □Rigid Comprehension holds. -/
+def Models.coalesced_all_finite_individual_domains.necessary_rigid_comprehension_r : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
+
+/-- `coalesced-all-finite-individual-domains`: Axiom of Infinity (type e) holds. -/
+def Models.coalesced_all_finite_individual_domains.axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
+
+/-- `coalesced-all-finite-individual-domains`: Infinity Schema (type e) holds. -/
+def Models.coalesced_all_finite_individual_domains.infinity_e : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
+
+/-- `coalesced-all-finite-individual-domains`: Axiom of Infinity (type t) holds. -/
+def Models.coalesced_all_finite_individual_domains.axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
+
+/-- `coalesced-all-finite-individual-domains`: Infinity Schema (type t) holds. -/
+def Models.coalesced_all_finite_individual_domains.infinity_t : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
+
+/-- `coalesced-all-finite-individual-domains`: Grz holds. -/
+def Models.coalesced_all_finite_individual_domains.grz : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.Grz.schemaIn
+
+/-- `coalesced-all-finite-individual-domains`: □Grz holds. -/
+def Models.coalesced_all_finite_individual_domains.necessary_grz : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.NecGrz.schemaIn
+
+/-- `coalesced-all-finite-individual-domains`: Truths are ND-necessary holds. -/
+def Models.coalesced_all_finite_individual_domains.truths_are_nd_necessary : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `coalesced-all-finite-individual-domains`: Necessity of Arithmetic holds. -/
+def Models.coalesced_all_finite_individual_domains.necessity_of_arithmetic : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfArithmetic)
+
+/-- `coalesced-all-finite-individual-domains`: □Relational Choice holds. -/
+def Models.coalesced_all_finite_individual_domains.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `coalesced-all-finite-individual-domains`: Necessity of Second-Order Analysis holds. -/
+def Models.coalesced_all_finite_individual_domains.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
+/-- `coalesced-all-finite-individual-domains`: Transversal Choice holds. -/
+def Models.coalesced_all_finite_individual_domains.transversal_choice_r : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `coalesced-all-finite-individual-domains`: ND (type t) fails. -/
+def Models.coalesced_all_finite_individual_domains.distinctness_necessary_t : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.NecessityOfDistinctnessT.schemaIn
+
+/-- `coalesced-all-finite-individual-domains`: Independence (signature Σ) fails. -/
+def Models.coalesced_all_finite_individual_domains.independence_signature_r : Prop :=
+  (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)) (Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel))).Admitted ∧ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)) (Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel))).IsModel ∧ ¬ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)) (Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel))).HoldsAx (Classicism.Meta.AxiomSet.independence _)
+
+/-- `coalesced-all-maps-and-countable-s5-root`: Relational Choice holds. -/
+def Models.coalesced_all_maps_and_countable_s5_root.relational_choice_r : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.R5AllMapsS5.data)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.R5AllMapsS5.data)).HoldsAx Classicism.P.RelationalChoice.schemaIn
+
+/-- `coalesced-all-maps-and-countable-s5-root`: Actuality holds. -/
+def Models.coalesced_all_maps_and_countable_s5_root.actuality : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.R5AllMapsS5.data)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.R5AllMapsS5.data)).HoldsAx Classicism.P.Actuality.schemaIn
+
+/-- `coalesced-all-maps-and-countable-s5-root`: Truths are ND-necessary holds. -/
+def Models.coalesced_all_maps_and_countable_s5_root.truths_are_nd_necessary : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.R5AllMapsS5.data)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.R5AllMapsS5.data)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `coalesced-all-maps-and-countable-s5-root`: Independence (signature Σ) fails. -/
+def Models.coalesced_all_maps_and_countable_s5_root.independence_signature_r : Prop :=
+  (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.R5AllMapsS5.data)) (Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.R5AllMapsS5.data))).Admitted ∧ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.R5AllMapsS5.data)) (Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.R5AllMapsS5.data))).IsModel ∧ ¬ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.R5AllMapsS5.data)) (Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.R5AllMapsS5.data))).HoldsAx (Classicism.Meta.AxiomSet.independence _)
+
+/-- `coalesced-pinned-interpretations-root`: Relational Choice holds. -/
+def Models.coalesced_pinned_interpretations_root.relational_choice_r : Prop :=
+  (Classicism.Meta.Coalesced.pinnedInterpRoot).IsModel ∧ (Classicism.Meta.Coalesced.pinnedInterpRoot).HoldsAx Classicism.P.RelationalChoice.schemaIn
+
+/-- `coalesced-pinned-interpretations-root`: Actuality holds. -/
+def Models.coalesced_pinned_interpretations_root.actuality : Prop :=
+  (Classicism.Meta.Coalesced.pinnedInterpRoot).IsModel ∧ (Classicism.Meta.Coalesced.pinnedInterpRoot).HoldsAx Classicism.P.Actuality.schemaIn
+
+/-- `coalesced-pinned-interpretations-root`: □Vicinity fails. -/
+def Models.coalesced_pinned_interpretations_root.necessary_vicinity : Prop :=
+  (Classicism.Meta.Coalesced.pinnedInterpRoot).IsModel ∧ ¬ (Classicism.Meta.Coalesced.pinnedInterpRoot).HoldsAx Classicism.P.NecVicinity.schemaIn
+
+/-- `coalesced-pinned-interpretations-root`: □Weakly Inextensible Comprehension fails. -/
+def Models.coalesced_pinned_interpretations_root.necessary_weakly_inextensible_comprehension_r : Prop :=
+  (Classicism.Meta.Coalesced.pinnedInterpRoot).IsModel ∧ ¬ (Classicism.Meta.Coalesced.pinnedInterpRoot).HoldsAx Classicism.P.NecWeaklyInextensibleComprehension.schemaIn
+
+/-- `coalesced-pinned-interpretations-root`: □Transversal fails. -/
+def Models.coalesced_pinned_interpretations_root.necessary_transversal_r : Prop :=
+  (Classicism.Meta.Coalesced.pinnedInterpRoot).IsModel ∧ ¬ (Classicism.Meta.Coalesced.pinnedInterpRoot).HoldsAx Classicism.P.NecTransversal.schemaIn
+
+/-- `coalesced-pinned-interpretations-root`: Arithmetic Necessitism holds. -/
+def Models.coalesced_pinned_interpretations_root.arithmetic_necessitism : Prop :=
+  (Classicism.Meta.Coalesced.pinnedInterpRoot).IsModel ∧ (Classicism.Meta.Coalesced.pinnedInterpRoot).HoldsAx Classicism.P.ArithmeticNecessitism.schemaIn
+
+/-- `coalesced-pinned-interpretations-root`: □Axiom of Infinity (type e) fails. -/
+def Models.coalesced_pinned_interpretations_root.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Coalesced.pinnedInterpRoot).IsModel ∧ ¬ (Classicism.Meta.Coalesced.pinnedInterpRoot).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `coalesced-pinned-interpretations-root`: □Axiom of Infinity (type t) fails. -/
+def Models.coalesced_pinned_interpretations_root.necessary_axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Coalesced.pinnedInterpRoot).IsModel ∧ ¬ (Classicism.Meta.Coalesced.pinnedInterpRoot).HoldsAx Classicism.P.NecAxiomOfInfinityT.schemaIn
+
+/-- `coalesced-pinned-interpretations-root`: Truths are ND-necessary holds. -/
+def Models.coalesced_pinned_interpretations_root.truths_are_nd_necessary : Prop :=
+  (Classicism.Meta.Coalesced.pinnedInterpRoot).IsModel ∧ (Classicism.Meta.Coalesced.pinnedInterpRoot).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `coalesced-pinned-substitutions-root`: □Vicinity fails. -/
+def Models.coalesced_pinned_substitutions_root.necessary_vicinity : Prop :=
+  (Classicism.Meta.Coalesced.pinnedSubstRoot).IsModel ∧ ¬ (Classicism.Meta.Coalesced.pinnedSubstRoot).HoldsAx Classicism.P.NecVicinity.schemaIn
+
+/-- `coalesced-pinned-substitutions-root`: □Weakly Inextensible Comprehension fails. -/
+def Models.coalesced_pinned_substitutions_root.necessary_weakly_inextensible_comprehension_r : Prop :=
+  (Classicism.Meta.Coalesced.pinnedSubstRoot).IsModel ∧ ¬ (Classicism.Meta.Coalesced.pinnedSubstRoot).HoldsAx Classicism.P.NecWeaklyInextensibleComprehension.schemaIn
+
+/-- `coalesced-pinned-substitutions-root`: □Transversal fails. -/
+def Models.coalesced_pinned_substitutions_root.necessary_transversal_r : Prop :=
+  (Classicism.Meta.Coalesced.pinnedSubstRoot).IsModel ∧ ¬ (Classicism.Meta.Coalesced.pinnedSubstRoot).HoldsAx Classicism.P.NecTransversal.schemaIn
+
+/-- `coalesced-pinned-substitutions-root`: Arithmetic Necessitism holds. -/
+def Models.coalesced_pinned_substitutions_root.arithmetic_necessitism : Prop :=
+  (Classicism.Meta.Coalesced.pinnedSubstRoot).IsModel ∧ (Classicism.Meta.Coalesced.pinnedSubstRoot).HoldsAx Classicism.P.ArithmeticNecessitism.schemaIn
+
+/-- `coalesced-pinned-substitutions-root`: □Axiom of Infinity (type e) fails. -/
+def Models.coalesced_pinned_substitutions_root.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Coalesced.pinnedSubstRoot).IsModel ∧ ¬ (Classicism.Meta.Coalesced.pinnedSubstRoot).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `coalesced-pinned-substitutions-root`: □Axiom of Infinity (type t) fails. -/
+def Models.coalesced_pinned_substitutions_root.necessary_axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Coalesced.pinnedSubstRoot).IsModel ∧ ¬ (Classicism.Meta.Coalesced.pinnedSubstRoot).HoldsAx Classicism.P.NecAxiomOfInfinityT.schemaIn
+
+/-- `coalesced-substitutions-fullest-root`: Relational Choice holds. -/
+def Models.coalesced_substitutions_fullest_root.relational_choice_r : Prop :=
+  (Classicism.Meta.Coalesced.substitutionsFullestRoot).IsModel ∧ (Classicism.Meta.Coalesced.substitutionsFullestRoot).HoldsAx Classicism.P.RelationalChoice.schemaIn
+
+/-- `coalesced-substitutions-fullest-root`: □Vicinity fails. -/
+def Models.coalesced_substitutions_fullest_root.necessary_vicinity : Prop :=
+  (Classicism.Meta.Coalesced.substitutionsFullestRoot).IsModel ∧ ¬ (Classicism.Meta.Coalesced.substitutionsFullestRoot).HoldsAx Classicism.P.NecVicinity.schemaIn
+
+/-- `coalesced-substitutions-fullest-root`: □Weakly Inextensible Comprehension fails. -/
+def Models.coalesced_substitutions_fullest_root.necessary_weakly_inextensible_comprehension_r : Prop :=
+  (Classicism.Meta.Coalesced.substitutionsFullestRoot).IsModel ∧ ¬ (Classicism.Meta.Coalesced.substitutionsFullestRoot).HoldsAx Classicism.P.NecWeaklyInextensibleComprehension.schemaIn
+
+/-- `coalesced-substitutions-fullest-root`: □Transversal fails. -/
+def Models.coalesced_substitutions_fullest_root.necessary_transversal_r : Prop :=
+  (Classicism.Meta.Coalesced.substitutionsFullestRoot).IsModel ∧ ¬ (Classicism.Meta.Coalesced.substitutionsFullestRoot).HoldsAx Classicism.P.NecTransversal.schemaIn
+
+/-- `coalesced-substitutions-fullest-root`: Arithmetic Necessitism holds. -/
+def Models.coalesced_substitutions_fullest_root.arithmetic_necessitism : Prop :=
+  (Classicism.Meta.Coalesced.substitutionsFullestRoot).IsModel ∧ (Classicism.Meta.Coalesced.substitutionsFullestRoot).HoldsAx Classicism.P.ArithmeticNecessitism.schemaIn
+
+/-- `coalesced-substitutions-fullest-root`: □Axiom of Infinity (type e) fails. -/
+def Models.coalesced_substitutions_fullest_root.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Coalesced.substitutionsFullestRoot).IsModel ∧ ¬ (Classicism.Meta.Coalesced.substitutionsFullestRoot).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `coalesced-substitutions-fullest-root`: □Axiom of Infinity (type t) fails. -/
+def Models.coalesced_substitutions_fullest_root.necessary_axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Coalesced.substitutionsFullestRoot).IsModel ∧ ¬ (Classicism.Meta.Coalesced.substitutionsFullestRoot).HoldsAx Classicism.P.NecAxiomOfInfinityT.schemaIn
+
+/-- `coalesced-definable-root`: Truths are ND-necessary holds. -/
+def Models.coalesced_definable_root.truths_are_nd_necessary : Prop :=
+  (Classicism.Meta.Coalesced.definableRoot).IsModel ∧ (Classicism.Meta.Coalesced.definableRoot).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `coalesced-definable-root`: Independence (signature Σ) fails. -/
+def Models.coalesced_definable_root.independence_signature_r : Prop :=
+  (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Coalesced.definableRoot) (Classicism.Meta.Coalesced.definableRoot_isModel)).Admitted ∧ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Coalesced.definableRoot) (Classicism.Meta.Coalesced.definableRoot_isModel)).IsModel ∧ ¬ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Coalesced.definableRoot) (Classicism.Meta.Coalesced.definableRoot_isModel)).HoldsAx (Classicism.Meta.AxiomSet.independence _)
+
+/-- `full-free-monoid-glued-constants`: Arithmetic Necessitism holds. -/
+def Models.full_free_monoid_glued_constants.arithmetic_necessitism : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.ArithmeticNecessitism.schemaIn
+
+/-- `full-free-monoid-glued-constants`: □Atomicity holds. -/
+def Models.full_free_monoid_glued_constants.necessary_atomicity_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.NecAtomicity.schemaIn
+
+/-- `full-free-monoid-glued-constants`: □Rigid Comprehension holds. -/
+def Models.full_free_monoid_glued_constants.necessary_rigid_comprehension_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
+
+/-- `full-free-monoid-glued-constants`: .3 fails. -/
+def Models.full_free_monoid_glued_constants.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `full-free-monoid-glued-constants`: □.3 fails. -/
+def Models.full_free_monoid_glued_constants.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `full-free-monoid-glued-constants`: Axiom of Infinity (type t) holds. -/
+def Models.full_free_monoid_glued_constants.axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
+
+/-- `full-free-monoid-glued-constants`: Infinity Schema (type t) holds. -/
+def Models.full_free_monoid_glued_constants.infinity_t : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
+
+/-- `full-free-monoid-glued-constants`: □Intensional Choice holds. -/
+def Models.full_free_monoid_glued_constants.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
+/-- `full-free-monoid-glued-constants`: Truths are ND-necessary holds. -/
+def Models.full_free_monoid_glued_constants.truths_are_nd_necessary : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `full-free-monoid-glued-constants`: □Axiom of Infinity (type e) holds. -/
+def Models.full_free_monoid_glued_constants.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `full-free-monoid-glued-constants`: □Axiom of Infinity (type t) holds. -/
+def Models.full_free_monoid_glued_constants.necessary_axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.NecAxiomOfInfinityT.schemaIn
+
+/-- `full-free-monoid-glued-constants`: □Relational Choice holds. -/
+def Models.full_free_monoid_glued_constants.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `full-free-monoid-glued-constants`: □Transversal Choice holds. -/
+def Models.full_free_monoid_glued_constants.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
+
+/-- `full-free-monoid-glued-constants`: Necessity of Arithmetic holds. -/
+def Models.full_free_monoid_glued_constants.necessity_of_arithmetic : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfArithmetic)
+
+/-- `full-free-monoid-glued-constants`: No Pure Contingency holds. -/
+def Models.full_free_monoid_glued_constants.no_pure_contingency_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `full-free-monoid-glued-constants`: Grz fails. -/
+def Models.full_free_monoid_glued_constants.grz : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.Grz.schemaIn
+
+/-- `full-free-monoid-glued-constants`: Relational Choice holds. -/
+def Models.full_free_monoid_glued_constants.relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.RelationalChoice.schemaIn
+
+/-- `full-free-monoid-glued-constants`: Necessity of Second-Order Analysis holds. -/
+def Models.full_free_monoid_glued_constants.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
+/-- `full-free-monoid-glued-constants`: McKinsey fails. -/
+def Models.full_free_monoid_glued_constants.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `full-free-monoid-glued-constants`: □McKinsey fails. -/
+def Models.full_free_monoid_glued_constants.necessary_mckinsey : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.NecMcKinsey.schemaIn
+
+/-- `full-free-monoid-glued-constants`: Transversal Choice holds. -/
+def Models.full_free_monoid_glued_constants.transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `full-free-monoid-glued-constants`: .2 fails. -/
+def Models.full_free_monoid_glued_constants.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- `full-free-monoid-glued-constants`: □.2 fails. -/
+def Models.full_free_monoid_glued_constants.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.NecDotTwo.schemaIn
+
+/-- `full-free-monoid-glued-constants`: ND (type t) fails. -/
+def Models.full_free_monoid_glued_constants.distinctness_necessary_t : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.NecessityOfDistinctnessT.schemaIn
+
+/-- `full-free-monoid-glued-constants-singleton`: Arithmetic Necessitism holds. -/
+def Models.full_free_monoid_glued_constants_singleton.arithmetic_necessitism : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.ArithmeticNecessitism.schemaIn
+
+/-- `full-free-monoid-glued-constants-singleton`: □Atomicity holds. -/
+def Models.full_free_monoid_glued_constants_singleton.necessary_atomicity_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.NecAtomicity.schemaIn
+
+/-- `full-free-monoid-glued-constants-singleton`: □Rigid Comprehension holds. -/
+def Models.full_free_monoid_glued_constants_singleton.necessary_rigid_comprehension_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
+
+/-- `full-free-monoid-glued-constants-singleton`: .3 fails. -/
+def Models.full_free_monoid_glued_constants_singleton.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `full-free-monoid-glued-constants-singleton`: □.3 fails. -/
+def Models.full_free_monoid_glued_constants_singleton.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `full-free-monoid-glued-constants-singleton`: Axiom of Infinity (type t) holds. -/
+def Models.full_free_monoid_glued_constants_singleton.axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
+
+/-- `full-free-monoid-glued-constants-singleton`: Infinity Schema (type t) holds. -/
+def Models.full_free_monoid_glued_constants_singleton.infinity_t : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
+
+/-- `full-free-monoid-glued-constants-singleton`: □Intensional Choice holds. -/
+def Models.full_free_monoid_glued_constants_singleton.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
+/-- `full-free-monoid-glued-constants-singleton`: Truths are ND-necessary holds. -/
+def Models.full_free_monoid_glued_constants_singleton.truths_are_nd_necessary : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `full-free-monoid-glued-constants-singleton`: □Axiom of Infinity (type t) holds. -/
+def Models.full_free_monoid_glued_constants_singleton.necessary_axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.NecAxiomOfInfinityT.schemaIn
+
+/-- `full-free-monoid-glued-constants-singleton`: □Relational Choice holds. -/
+def Models.full_free_monoid_glued_constants_singleton.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `full-free-monoid-glued-constants-singleton`: □Transversal Choice holds. -/
+def Models.full_free_monoid_glued_constants_singleton.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
+
+/-- `full-free-monoid-glued-constants-singleton`: Necessity of Arithmetic holds. -/
+def Models.full_free_monoid_glued_constants_singleton.necessity_of_arithmetic : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfArithmetic)
+
+/-- `full-free-monoid-glued-constants-singleton`: No Pure Contingency holds. -/
+def Models.full_free_monoid_glued_constants_singleton.no_pure_contingency_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `full-free-monoid-glued-constants-singleton`: Infinity Schema (type e) fails. -/
+def Models.full_free_monoid_glued_constants_singleton.infinity_e : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
+
+/-- `full-free-monoid-glued-constants-singleton`: Axiom of Infinity (type e) fails. -/
+def Models.full_free_monoid_glued_constants_singleton.axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
+
+/-- `full-free-monoid-glued-constants-singleton`: Possible Infinity (type e) fails. -/
+def Models.full_free_monoid_glued_constants_singleton.possible_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
+
+/-- `full-free-monoid-glued-constants-singleton`: Potential Infinity (type e) fails. -/
+def Models.full_free_monoid_glued_constants_singleton.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
+
+/-- `full-free-monoid-glued-constants-singleton`: Grz fails. -/
+def Models.full_free_monoid_glued_constants_singleton.grz : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.Grz.schemaIn
+
+/-- `full-free-monoid-glued-constants-singleton`: Relational Choice holds. -/
+def Models.full_free_monoid_glued_constants_singleton.relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.RelationalChoice.schemaIn
+
+/-- `full-free-monoid-glued-constants-singleton`: Necessity of Second-Order Analysis holds. -/
+def Models.full_free_monoid_glued_constants_singleton.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
+/-- `full-free-monoid-glued-constants-singleton`: McKinsey fails. -/
+def Models.full_free_monoid_glued_constants_singleton.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `full-free-monoid-glued-constants-singleton`: □McKinsey fails. -/
+def Models.full_free_monoid_glued_constants_singleton.necessary_mckinsey : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.NecMcKinsey.schemaIn
+
+/-- `full-free-monoid-glued-constants-singleton`: Transversal Choice holds. -/
+def Models.full_free_monoid_glued_constants_singleton.transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `full-free-monoid-glued-constants-singleton`: .2 fails. -/
+def Models.full_free_monoid_glued_constants_singleton.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- `full-free-monoid-glued-constants-singleton`: □.2 fails. -/
+def Models.full_free_monoid_glued_constants_singleton.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.NecDotTwo.schemaIn
+
+/-- `full-free-monoid-glued-constants-singleton`: ND (type t) fails. -/
+def Models.full_free_monoid_glued_constants_singleton.distinctness_necessary_t : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.NecessityOfDistinctnessT.schemaIn
+
+/-- `full-double-retraction-glued-constants`: Arithmetic Necessitism holds. -/
+def Models.full_double_retraction_glued_constants.arithmetic_necessitism : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.ArithmeticNecessitism.schemaIn
+
+/-- `full-double-retraction-glued-constants`: □Atomicity holds. -/
+def Models.full_double_retraction_glued_constants.necessary_atomicity_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.NecAtomicity.schemaIn
+
+/-- `full-double-retraction-glued-constants`: □Rigid Comprehension holds. -/
+def Models.full_double_retraction_glued_constants.necessary_rigid_comprehension_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
+
+/-- `full-double-retraction-glued-constants`: .3 fails. -/
+def Models.full_double_retraction_glued_constants.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `full-double-retraction-glued-constants`: □.3 fails. -/
+def Models.full_double_retraction_glued_constants.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `full-double-retraction-glued-constants`: Axiom of Infinity (type t) holds. -/
+def Models.full_double_retraction_glued_constants.axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
+
+/-- `full-double-retraction-glued-constants`: Infinity Schema (type t) holds. -/
+def Models.full_double_retraction_glued_constants.infinity_t : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
+
+/-- `full-double-retraction-glued-constants`: □Intensional Choice holds. -/
+def Models.full_double_retraction_glued_constants.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
+/-- `full-double-retraction-glued-constants`: Truths are ND-necessary fails. -/
+def Models.full_double_retraction_glued_constants.truths_are_nd_necessary : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `full-double-retraction-glued-constants`: □Relational Choice holds. -/
+def Models.full_double_retraction_glued_constants.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `full-double-retraction-glued-constants`: □Transversal Choice holds. -/
+def Models.full_double_retraction_glued_constants.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
+
+/-- `full-double-retraction-glued-constants`: Necessity of Arithmetic holds. -/
+def Models.full_double_retraction_glued_constants.necessity_of_arithmetic : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfArithmetic)
+
+/-- `full-double-retraction-glued-constants`: Strong Atomicity (type t) fails. -/
+def Models.full_double_retraction_glued_constants.strong_atomicity_t : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.StrongAtomicityT.schemaIn
+
+/-- `full-double-retraction-glued-constants`: Fregean Axiom fails. -/
+def Models.full_double_retraction_glued_constants.fregean_axiom : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.FregeanAxiom.schemaIn
+
+/-- `full-double-retraction-glued-constants`: Infinity Schema (type e) fails. -/
+def Models.full_double_retraction_glued_constants.infinity_e : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
+
+/-- `full-double-retraction-glued-constants`: Axiom of Infinity (type e) fails. -/
+def Models.full_double_retraction_glued_constants.axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
+
+/-- `full-double-retraction-glued-constants`: Possible Infinity (type e) fails. -/
+def Models.full_double_retraction_glued_constants.possible_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
+
+/-- `full-double-retraction-glued-constants`: Potential Infinity (type e) fails. -/
+def Models.full_double_retraction_glued_constants.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
+
+/-- `full-double-retraction-glued-constants`: Relational Choice holds. -/
+def Models.full_double_retraction_glued_constants.relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.RelationalChoice.schemaIn
+
+/-- `full-double-retraction-glued-constants`: Rigid Power holds. -/
+def Models.full_double_retraction_glued_constants.rigid_power_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.RigidPower.schemaIn
+
+/-- `full-double-retraction-glued-constants`: □Rigid Power holds. -/
+def Models.full_double_retraction_glued_constants.necessary_rigid_power_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `full-double-retraction-glued-constants`: Necessity of Second-Order Analysis holds. -/
+def Models.full_double_retraction_glued_constants.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
+/-- `full-double-retraction-glued-constants`: Strong Actuality fails. -/
+def Models.full_double_retraction_glued_constants.strong_actuality : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.StrongActuality.schemaIn
+
+/-- `full-double-retraction-glued-constants`: McKinsey fails. -/
+def Models.full_double_retraction_glued_constants.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `full-double-retraction-glued-constants`: □McKinsey fails. -/
+def Models.full_double_retraction_glued_constants.necessary_mckinsey : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.NecMcKinsey.schemaIn
+
+/-- `full-double-retraction-glued-constants`: Transversal Choice holds. -/
+def Models.full_double_retraction_glued_constants.transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `full-double-retraction-glued-constants`: .2 fails. -/
+def Models.full_double_retraction_glued_constants.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- `full-double-retraction-glued-constants`: □.2 fails. -/
+def Models.full_double_retraction_glued_constants.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.NecDotTwo.schemaIn
+
+/-- `full-double-retraction-glued-constants`: ND (type t) fails. -/
+def Models.full_double_retraction_glued_constants.distinctness_necessary_t : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.NecessityOfDistinctnessT.schemaIn
+
+/-- `full-free-product-glued-constants`: Arithmetic Necessitism holds. -/
+def Models.full_free_product_glued_constants.arithmetic_necessitism : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.ArithmeticNecessitism.schemaIn
+
+/-- `full-free-product-glued-constants`: □Atomicity holds. -/
+def Models.full_free_product_glued_constants.necessary_atomicity_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.NecAtomicity.schemaIn
+
+/-- `full-free-product-glued-constants`: Self-Atomicity (type t) fails. -/
+def Models.full_free_product_glued_constants.self_atomicity_t : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.SelfAtomicityT.schemaIn
+
+/-- `full-free-product-glued-constants`: Atoms are self-atoms (type t) fails. -/
+def Models.full_free_product_glued_constants.atoms_are_self_atoms_t : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.AtomsAreSelfAtomsT.schemaIn
+
+/-- `full-free-product-glued-constants`: □Rigid Comprehension holds. -/
+def Models.full_free_product_glued_constants.necessary_rigid_comprehension_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
+
+/-- `full-free-product-glued-constants`: Axiom of Infinity (type t) holds. -/
+def Models.full_free_product_glued_constants.axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
+
+/-- `full-free-product-glued-constants`: Infinity Schema (type t) holds. -/
+def Models.full_free_product_glued_constants.infinity_t : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
+
+/-- `full-free-product-glued-constants`: □Intensional Choice holds. -/
+def Models.full_free_product_glued_constants.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
+/-- `full-free-product-glued-constants`: Truths are ND-necessary fails. -/
+def Models.full_free_product_glued_constants.truths_are_nd_necessary : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `full-free-product-glued-constants`: □Relational Choice holds. -/
+def Models.full_free_product_glued_constants.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `full-free-product-glued-constants`: □Transversal Choice holds. -/
+def Models.full_free_product_glued_constants.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
+
+/-- `full-free-product-glued-constants`: Necessity of Arithmetic holds. -/
+def Models.full_free_product_glued_constants.necessity_of_arithmetic : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfArithmetic)
+
+/-- `full-free-product-glued-constants`: No Pure Contingency holds. -/
+def Models.full_free_product_glued_constants.no_pure_contingency_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `full-free-product-glued-constants`: Strong Atomicity (type t) fails. -/
+def Models.full_free_product_glued_constants.strong_atomicity_t : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.StrongAtomicityT.schemaIn
+
+/-- `full-free-product-glued-constants`: Fregean Axiom fails. -/
+def Models.full_free_product_glued_constants.fregean_axiom : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.FregeanAxiom.schemaIn
+
+/-- `full-free-product-glued-constants`: Infinity Schema (type e) fails. -/
+def Models.full_free_product_glued_constants.infinity_e : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
+
+/-- `full-free-product-glued-constants`: Axiom of Infinity (type e) fails. -/
+def Models.full_free_product_glued_constants.axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
+
+/-- `full-free-product-glued-constants`: Possible Infinity (type e) fails. -/
+def Models.full_free_product_glued_constants.possible_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
+
+/-- `full-free-product-glued-constants`: Potential Infinity (type e) fails. -/
+def Models.full_free_product_glued_constants.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
+
+/-- `full-free-product-glued-constants`: Relational Choice holds. -/
+def Models.full_free_product_glued_constants.relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.RelationalChoice.schemaIn
+
+/-- `full-free-product-glued-constants`: Rigid Power holds. -/
+def Models.full_free_product_glued_constants.rigid_power_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.RigidPower.schemaIn
+
+/-- `full-free-product-glued-constants`: □Rigid Power holds. -/
+def Models.full_free_product_glued_constants.necessary_rigid_power_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `full-free-product-glued-constants`: Necessity of Second-Order Analysis holds. -/
+def Models.full_free_product_glued_constants.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
+/-- `full-free-product-glued-constants`: Transversal Choice holds. -/
+def Models.full_free_product_glued_constants.transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `full-free-product-glued-constants`: ND (type t) fails. -/
+def Models.full_free_product_glued_constants.distinctness_necessary_t : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.NecessityOfDistinctnessT.schemaIn
 
 /-- `stone-terminal-root`: Arithmetic Necessitism holds. -/
 def Models.stone_terminal_root.arithmetic_necessitism : Prop :=

@@ -1,0 +1,13 @@
+id: word-actions-with-terminal-fans
+name: Word actions with terminal fans
+about: The terminal rows at the fan settle eventually, but earlier entrances impose an additional restriction
+  on the family of rows.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+order:
+- free-loops-with-labelled-entrances
+- symmetric-exit-indices
+- a-free-word-entrance-with-finite-resolution-exits
+arguments: []

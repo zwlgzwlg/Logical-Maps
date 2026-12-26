@@ -186,6 +186,18 @@ arguments:
     object with two coloured points $c_1\ne c_2$, the arrows not collapsing them form a truth that is
     impossible at every arrow into $W_1$, so $\neg p$ is ND-necessary there and $\Diamond_{\ne}p$ fails
     outside $p$.
+- id: pin-bound-after-a-return
+  by: OpenAI API researchers, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  fails: [necessary-inextensible-comprehension-r]
+  writeup: symmetric-recurrent-colours
+  text: >-
+    At $W_\infty$ collect the propositions testing injectivity on finite sets of coloured points.
+    A proposed inextensible spelling has a finite pin. A trip through $W_m$ restoring that pin
+    forces all the original propositions to have pins of size at most $m$, by applying
+    inextensibility first at $W_\infty$ and then at $W_m$. Testing injectivity on $m+1$ coloured
+    points contradicts this.
 notes: >-
   Separates □BF, □Rigid Power, □Boolean Completeness and Tame Rigidity from Weakly Rigid Power and □Tame
   Rigidity, strengthening symmetric-finite-compression-entrance: there a one-way collapse of labels ends the

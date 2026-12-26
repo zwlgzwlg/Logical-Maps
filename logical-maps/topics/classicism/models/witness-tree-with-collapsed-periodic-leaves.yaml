@@ -1,0 +1,68 @@
+id: witness-tree-with-collapsed-periodic-leaves
+name: Periodic sites with collapsed entrances
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Weakly inextensible comprehension at periodic sites,
+  24 December 2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: A common period for the rows of a proposed copy of the truths defeats Weakly Inextensible Comprehension
+  at a periodic site. Separate children in the tree realize witnesses, while repetition along the alternating
+  chain gives the signature B schema.
+group: entrances-into-periodic-actions
+settings:
+  diagram: tree
+meets:
+  ordinary-base: The initial site has no nontrivial loop and strict paths do not return.
+sigma_scope: any Σ
+arguments:
+- id: common
+  choice: uses
+  writeup: witness-tree-with-collapsed-periodic-leaves
+  text: At the ordinary root every outgoing arrow has a separate bit. The identity bit witnesses Vanishing
+    Actuality, and invertible local loops give Vicinity throughout.
+  holds:
+  - atomicity-t
+  - necessary-vicinity
+  - vanishing-actuality
+- id: tree
+  choice: uses
+  holds:
+  - boolean-completeness-t
+  - witnessed-possibility-r
+  - grz
+  writeup: witness-tree-with-collapsed-periodic-leaves
+  text: At finite heights a last occurrence gives Grz. Repeated truth vectors on smaller subtrees allow
+    all the required witnesses to be copied at once. A periodic terminal separates truth and 5-necessity.
+  when:
+    diagram: tree
+  fails:
+  - necessary-truth-implies-five-necessity
+- id: analysis-on-labels
+  when: {diagram: tree}
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  holds: [second-order-analytic-necessitism]
+  writeup: witness-tree-with-collapsed-periodic-leaves
+  text: In each finite tree the low types are too small for a real structure. At the other
+    types constant tables at the periodic leaves give continuum many labels that
+    stay distinct at every vertex. Their direct images represent every power.
+- id: chain
+  choice: uses
+  holds:
+  - signature-b-r
+  writeup: witness-tree-with-collapsed-periodic-leaves
+  text: Every even site repeats the pointed signature structure, and every site can reach an even one.
+  when:
+    diagram: chain

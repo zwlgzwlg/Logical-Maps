@@ -1,0 +1,177 @@
+id: cohen-classes-on-priority-profiles
+name: Cohen classes on profiles with returns
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review of the priority version without exits, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Cohen classes on priority profiles, 24 December 2026.
+- The map constructions [[priority-profiles]] and [[symmetric-cohen-classes-with-new-numbers]].
+- OpenAI Codex, prompted by Daniel Kodsi, Two exits with no possible real structure, 24 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Cofinite entrances, canonical arithmetic and absent continua, 25 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Cohen classes, choice and arithmetic rigidity, 25 December 2026.
+source_names:
+- Codex via Kodsi, 24 Dec
+- Priority profiles and Cohen classes
+- OpenAI via Kodsi, 24 Dec
+- Astra via Kodsi, 25 Dec
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+group: symmetric-cohen-diagrams
+settings:
+  construction: priority
+meets:
+  partition-words: All four word systems use the same countable-support partition forcing.
+definition: >-
+  In the generic labelled partition take conditions with countably many
+  labels and finitely many assigned bits. Use countably supported profiles
+  of Boolean tables, requiring agreement of whole tables on one ground
+  tree retaining every return and all but finitely many entrances at
+  each priority.
+purpose: >-
+  A fresh labelled class excludes real structures. Varying the return
+  rules separates omission of numerals from stronger finiteness constraints,
+  and independent exits test the rigidity of powers.
+sigma_scope: Every set-sized signature Σ, all finite relational arities. The arithmetic counterinstances are at t.
+arguments:
+- id: fresh-class
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  holds: [second-order-analytic-necessitism, analytic-necessitism]
+  writeup: cohen-classes-on-priority-profiles
+  text: >-
+    The common support of a supposed real structure would support
+    all its real codes. A fresh class supplies a number property whose
+    trace is outside the restricted extension. The proof works also
+    in the satellite and both additional exits.
+- id: canonical-numbers
+  when: {construction: [priority, satellite, free]}
+  by: OpenAI Codex, prompted by Daniel Kodsi, adapting the arithmetic omission of GPT-6.3 Astra
+  date: '2026-12-25'
+  choice: uses
+  fails: [arithmetic-necessitism]
+  writeup: cohen-classes-on-priority-profiles
+  text: >-
+    The ordinary numerals at $t$ form the entire number field, but
+    a tester can omit a different numeral at each first entrance.
+    Any fixed numeral survives this test necessarily.
+- id: full-omission
+  when: {construction: [priority, frames]}
+  choice: uses
+  holds: [finite-weak-inextensibility-r]
+  writeup: cohen-classes-on-priority-profiles
+  text: >-
+    A fresh priority fixes the given infinite relation. The whole
+    ground sequence of omissions has countable support. Each fixed
+    tuple passes on its own tree by the return test.
+- id: no-auxiliary-data
+  when: {construction: priority}
+  choice: uses
+  holds: [necessary-finite-weak-inextensibility-r, necessary-axiom-of-infinity-t, no-contingency-signature-r]
+  writeup: cohen-classes-on-priority-profiles
+  text: >-
+    With the sole individual and top relation names a closed sentence
+    is constant in the words and has invariant Boolean value, hence
+    zero or one. Thus the local bounds and scalar infinity hold necessarily.
+- id: restricted-exit-pair
+  when: {construction: frames}
+  choice: uses
+  fails: [necessary-tame-rigidity-r, necessary-rigid-power-r]
+  writeup: cohen-priority-two-ordinary-frames
+  text: >-
+    Stabilization at a hidden limit defeats tame rigidity. At the other
+    exit a collapse takes any rigid property to a full or finite extension,
+    so it misses a required rigid subproperty.
+- id: return-remembers
+  when: {construction: satellite}
+  choice: uses
+  holds: [distinctness-necessary-r]
+  writeup: cohen-classes-on-priority-profiles
+  text: Distinct objects stay distinct at every entrance since the return restores them.
+- id: diagram-letters
+  when: {construction: free}
+  choice: uses
+  holds: [modal-freedom-signature-r, necessary-vicinity]
+  writeup: cohen-classes-on-priority-profiles
+  text: >-
+    Words reducing to the empty word restore every parameter.
+    Free letters supply separate sectors for all finite witness diagrams.
+- id: ground-diagonal
+  when: {construction: priority}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  fails: [countable-boolean-completeness-t]
+  writeup: cohen-classes-on-priority-profiles
+  text: >-
+    Partition the first entrances of priority zero into infinite blocks.
+    An upper bound of the block tests has Boolean value one at cofinitely
+    many entrances in each block. Removing the first such entrance per
+    block gives a strictly smaller ground upper bound, since each test
+    needs only its own broad tree.
+- id: splitting-by-two-returns
+  when: {construction: priority}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  fails: [atomicity-t]
+  text: >-
+    Given a nonbottom profile $Q$, choose $j<k$ above its initial cutoff.
+    Start a live empty stack with cutoff $k$, using the top priority as
+    cutoff whenever nonempty. Ignore letters above the cutoff. Effective
+    entrances push their priority and matching returns pop. An unmatched
+    effective return enters an absorbing state, true exactly for $R_j$
+    on the empty stack. All live states output zero. This crisp profile $S$
+    has empty support. A matching return restores the previous state, and
+    higher priorities stutter after each entrance. Now $Q\wedge S$ has
+    residual $Q$ after $R_j$ and zero after $R_k$, whereas $Q$ is unchanged
+    by both. Every broad tree retains both returns and their broad continuations.
+    Thus $Q\wedge S$ is nonzero and strictly below $Q$. Even top has no atom below it.
+- id: choosing-a-label-within-a-generic-class
+  when: {construction: priority}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  fails: [relational-choice-r]
+  text: >-
+    Let $p_a$ be the constant-in-word proposition with Boolean value that
+    bit zero of the class of label $a$ is one. For distinct labels these
+    propositions are distinct, since a condition can put the labels in
+    different blocks with opposite bits. Let $X_{ab}$ be the constant
+    crisp property of the pair $\{p_a,p_b\}$ for $a\ne b$. Ask for a
+    member at each $X_{ab}$ and for $\top$ at every other input of type
+    $tt$. This serial relation is a constant crisp ground table with empty
+    support. A selecting graph would have a countable ground support $F$.
+    Densely, two fresh labels $a,b$ outside $F$ occur together in a block,
+    since any condition can be extended by adding such a block. For such
+    a pair in the generic partition their transposition preserves the
+    labelled partition with all its bits and hence preserves $H$. It fixes
+    the graph and $X_{ab}$ while interchanging the two distinct outputs.
+    Equivariance of application contradicts uniqueness.
+- id: testing-boolean-one
+  when: {construction: priority}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  fails: [necessary-truth-implies-five-necessity]
+  text: >-
+    Let $E(p)$ be the empty-word Boolean value. The crisp table $X$
+    accepting $p$ exactly when $E(p)=1$ is equivariant and well defined
+    on classes. Use its constant-in-word profile. At each residual,
+    necessity entails acceptance and Boolean modus ponens preserves
+    value one, giving N and K. Also $E(\neg X\neg p)$ and
+    $E(X\neg X\neg p)$ are both the crisp indicator of $E(p)\ne0$.
+    This proves B with value one. These checks cover every fresh argument
+    at every word, so all three laws hold necessarily. Now take a label's
+    zeroth bit value $b$, with $0<b<1$ by the opposite bit conditions.
+    The constant propositions with values $b$ and $\neg b$ both fail
+    $X$, so both have 5-necessity of value zero. The universal implication
+    from truth to 5-necessity therefore has value at most
+    $\neg b\wedge b=0$ at the mandatory root. It cannot be necessary.

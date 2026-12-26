@@ -1,0 +1,191 @@
+id: forests-returning-to-a-root
+name: Forests returning to a root
+about: At each root record, sufficiently high primary letters fix the whole residual. Exact trees of
+  future observations at the root are compared with forecasts at positive heights, which retain their
+  predecessors.
+definition: '{{domains}}'
+parameters:
+  domains:
+    text: The admissible tables, order of letters and any independent exits.
+    generate: true
+    values:
+      full:
+        label: full
+        text: At the root keep exact trees of observations over finite words of countable ordinals. At
+          each word all but countably many letters fix the whole residual. Higher layers have a predecessor
+          and forecasts compared on trees with cofinitely many children at each retained node. Evaluate
+          at the root with one individual. Take ordinal letters below $\omega_1$ and unrestricted extensions.
+          Use top relation names.
+      symmetric:
+        label: symmetric
+        text: At the root keep exact trees of observations over finite words. At each word all but countably
+          many letters fix the whole residual. Higher layers have a predecessor and forecasts compared
+          on trees with cofinitely many children at each retained node. Evaluate at the root with one
+          individual. Use letters from doublets on $\omega_1\times\mathbb Q$. Impose countable support
+          and the local restrictions on color flips. Use top relation names.
+      saturated-order:
+        label: countably complete protection intervals
+        text: Use the symmetric return forest on doublets over a nonprincipal ultrapower of the rationals.
+          Require stabilization above a bound at each word. Use countable supports, one individual and
+          top relation names at the root.
+      paired:
+        label: paired roots
+        text: Use a full forest over each of the two ordinary sites of [[marked-paired-priority|the marked paired construction]].
+          Add countably many surjective approximations to each ordinary arrow. Evaluate at the root with
+          no singleton block. Use one individual and top relational names.
+      unpaired:
+        label: paired and unpaired individuals
+        text: Use the return forest with the individual maps of [[priority-rows-on-mate-reflecting-maps|the mate-reflecting construction]] at
+          positive heights. Each primary entrance has a tree of approximating entrances whose individual
+          maps are surjective. Use the root with top relational names and one distinguished unpaired
+          point for the individual names.
+      new-parts:
+        label: new rigid parts
+        text: Take the pure theory specified in the write-up from [[new-rigid-parts]]. Attach a Henkin
+          action tree for it to the full forest, with countably many converging copies for every old
+          edge. Evaluate at the root, interpreting individual names by a fixed vector and relation names
+          by top.
+      arithmetic:
+        label: arithmetic and finite exits
+        text: Start with the full forest. Carry an independent whole value in a model with opposite arithmetic
+          and continuum verdicts, and an independent finite component with one entrance fixed by an involution.
+          Allow countably many direct projections converging to this entrance in whole value. Evaluate
+          at the root with one individual and all relation names top.
+order:
+- return-forest
+arguments:
+- id: shared-construction
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: return-forest
+  holds:
+  - barcan-r
+  - necessary-finite-inextensibility-r
+  - necessary-axiom-of-infinity-t
+  - necessity-of-second-order-analysis
+  - atomlessness
+  - signature-b-r
+  - truth-implies-two-hat-necessity
+  fails:
+  - possible-infinity-e
+  - finite-weak-rigidity-r
+  - analytic-necessitism
+  - boolean-completeness-t
+  - necessary-barcan-t
+  - mckinsey
+  - modal-dot-two
+  - weakly-inextensible-comprehension-r
+  - irrecoverability
+  - two-hat-implies-nd-necessity
+  - self-atoms-are-atoms-t
+  - functional-choice-r
+  text: The exact data at the root realize the full suffix of any prescribed positive-height observation.
+    For each tuple a first-layer observation can be chosen whose return fixes that tuple. These two features
+    yield Barcan at the root and exclude infinite inextensible relations at every height.
+  when:
+    domains:
+    - full
+    - symmetric
+- id: case-full
+  when:
+    domains:
+    - full
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: return-forest
+  holds:
+  - modal-well-ordering-r
+  - countable-boolean-completeness-r
+- id: case-symmetric
+  when:
+    domains:
+    - symmetric
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: return-forest
+  fails:
+  - transversal-r
+  - relational-choice-r
+  - intensional-choice-r
+  - countable-boolean-completeness-t
+- id: countable-joins
+  when:
+    domains: saturated-order
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  holds:
+  - countable-boolean-completeness-r
+  - necessary-finite-inextensibility-r
+  fails:
+  - transversal-r
+  writeup: return-forest-with-countable-joins
+  text: Countable intersections of protection intervals still contain a protection interval. The open
+    rays are homogeneous, so choosing one name for each extension is still impossible.
+- id: exit-paired
+  choice: uses
+  holds:
+  - barcan-r
+  - necessary-finite-inextensibility-r
+  fails:
+  - five-implies-two-hat-necessity
+  writeup: return-forest-with-paired-roots
+  text: The approximating arrows give Barcan and the return test forces Finite Inextensibility. A two-hat
+    witness for each fixed proposition can stop when approximation fails on that proposition. The ordinary
+    inclusion still prevents a single witness for the universal.
+  when:
+    domains: paired
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+- id: exit-unpaired
+  choice: uses
+  holds:
+  - barcan-r
+  - necessary-finite-rigidity-r
+  fails:
+  - finite-inextensibility-r
+  writeup: return-forest-with-mates
+  text: Approximating entrances supply Barcan despite the missing mates. At positive heights the members
+    of a rigid relation have one common finite pin, so the omission test bounds that relation. One fresh
+    unpaired point can reach every unpaired point without affecting a given tester, giving an infinite
+    inextensible property.
+  when:
+    domains: unpaired
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+- id: exit-new-parts
+  choice: uses
+  holds:
+  - barcan-r
+  - finite-inextensibility-r
+  fails:
+  - necessary-rigid-power-r
+  writeup: return-forest-with-henkin-exits
+  text: The converging copies force local Barcan by catching any failure of a universal at an old successor.
+    Rigid Power fails to have top value at the first old node. Local Finite Inextensibility at the forest
+    root uses only forest tests.
+  when:
+    domains: new-parts
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+- id: exit-arithmetic
+  choice: uses
+  holds:
+  - barcan-r
+  - necessary-finite-inextensibility-r
+  fails:
+  - necessity-of-arithmetic
+  - necessity-of-analysis
+  - non-contingency-of-ch
+  - necessary-atoms-are-self-atoms-t
+  writeup: return-forest-with-exits
+  text: The arithmetic component has Barcan locally. Any argument missing at the finite entrance can
+    be lifted at a sufficiently late direct projection. The original return and varying omission tests
+    still force every inextensible field to be finite, including at the positive levels.
+  when:
+    domains: arithmetic
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'

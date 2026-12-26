@@ -1,0 +1,56 @@
+id: positive-length-loops-at-a-full-site
+name: Graded loops at the full site
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Strong atoms beyond atomless entrances, 24 December
+  2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Fine translations split every root proposition while a singleton at the full site can split
+  after transport. Positive length preserves selfhood of propositional atoms, and collapsing a bit at
+  positive levels makes continuation cones comparable.
+group: graded-loops
+settings:
+  grading: length
+sigma_scope: any Σ
+arguments:
+- id: common
+  choice: uses
+  writeup: positive-length-loops-at-a-full-site
+  text: Free translation at the root splits any occupied row using a finer open subgroup. At the full
+    target, a singleton scalar row can acquire two distinct occurrences under transport.
+  holds:
+  - atomlessness
+  fails:
+  - necessary-atoms-are-strong-atoms-t
+- id: length
+  choice: uses
+  holds:
+  - necessary-atoms-are-self-atoms-t
+  - self-atoms-are-strong-atoms-r
+  writeup: positive-length-loops-at-a-full-site
+  text: Positive length excludes a nonidentity left stabilizer of a target row. Every occupied root
+    row splits, and the trivial left action on entrances prevents a root self-atom from first appearing
+    at the target.
+  when:
+    grading: length
+- id: collapse
+  choice: uses
+  holds:
+  - necessary-modal-dot-three
+  - second-order-analytic-necessitism
+  writeup: positive-length-loops-at-a-full-site
+  text: The target arrows have comparable continuation cones. Continuum many indices support the full
+    real structure and its power fields by exact images.
+  when:
+    grading: collapse

@@ -1,0 +1,43 @@
+id: countably-supported-atomic-entrance
+name: Atomic entrance with countable supports
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Atomic entrance with scalar completeness and countable joins,
+  24 December 2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Countable supports give a common cutoff for countably many tables, and symmetry supplies all
+  propositional joins. A higher-type family would require a different tuple at each late row, precluding
+  a join.
+group: shifts-over-limits
+settings:
+  construction: Use the two orders of shifts in the countably supported version of the tail construction.
+sigma_scope: any Σ
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - necessary-boolean-completeness-t
+  - necessary-countable-boolean-completeness-r
+  - necessary-modal-dot-three
+  - strong-atomicity-r
+  - necessary-vanishing-actuality
+  - necessary-axiom-of-infinity-e
+  - necessary-axiom-of-infinity-t
+  fails:
+  - necessary-atoms-are-self-atoms-t
+  - necessary-atomicity-t
+  - boolean-completeness-r
+  writeup: countably-supported-atomic-entrance
+  text: Unions on the core are eventually constant by transitivity beyond the supporting bound. Use
+    that eventual value at the added coordinate.

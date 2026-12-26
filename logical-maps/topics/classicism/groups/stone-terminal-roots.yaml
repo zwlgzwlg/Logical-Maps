@@ -531,3 +531,16 @@ arguments:
     Each root has full actual extensions, so its real structures also have the
     ambient CH sign. An isolated terminal's new nonstandard Frege number can
     be omitted alone by the tester from the mixed case.
+- id: loop-test-for-nd
+  when: {loops: involution, components: paired, terminals: singleton, catalogue: representatives}
+  by: OpenAI API researchers, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  holds: [two-hat-implies-nd-necessity]
+  text: >-
+    Suppose $q$ is true and witnesses two-hat necessity of $p$. At either root loop
+    $\Diamond_{\ne}q$ holds. Indeed, for every locally true $r$ the inverse loop restores $q$
+    while keeping $r$ possible, by invertibility. So $p$ holds at both loops. Take $d$ true just
+    at the identity loop, with bottom old components and constantly bottom terminal section. This
+    is admitted and $\Diamond d$ holds just at the two loops, since every entrance kills $d$.
+    Thus $d$ witnesses $\Box_{\ne}p$.

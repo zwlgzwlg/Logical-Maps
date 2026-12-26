@@ -1,0 +1,12 @@
+id: absorbing-maps-and-changes-of-orbit
+name: Absorbing maps and changes of orbit
+about: A stage carries a permutation action. A map to a different stage can forget some or all of an
+  orbit.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+order:
+- a-zero-object-entrance-to-paired-sites
+- an-absorbing-entrance-to-symmetric-integer-stages
+arguments: []

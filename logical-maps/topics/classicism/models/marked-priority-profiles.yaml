@@ -1,0 +1,136 @@
+id: marked-priority-profiles
+name: Marked priority profiles
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  - A separate OpenAI Codex agent prompted by Daniel Kodsi checked uniform avoidance on the marker rows and the translation argument against Transversal, 24 December 2026.
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, marked priority profiles, 24 December 2026.
+- GPT-6.3 Astra (OpenAI Codex), prompted by Daniel Kodsi, priority profiles, 13 December 2026.
+source_names:
+- Codex via Kodsi, 24 Dec
+- Astra via Kodsi, 13 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+group: ordered-priorities-with-extra-data
+settings:
+  construction:
+    text: >-
+      Add marker rows to [[priority-profiles]]. One marker is a sequence of points in an
+      uncountable family of integer blocks. Each raw profile depends on a fixed finite set of
+      markers, uniformly in the priority word. Finite rows are invariant under the pointwise
+      stabilizer of the markers present. Equivalence requires a single broad tree of agreement
+      on every marker row. Truth is read at the empty word with all markers present. The
+      write-up gives the direct interpretation in ZFC.
+purpose: >-
+  Even necessary Finite Weak Inextensibility implies neither Relational Choice nor Transversal.
+sigma_scope: "any Σ"
+arguments:
+- id: signature
+  choice: free
+  holds: [no-contingency-signature-r]
+  fails: [independence-signature-r]
+  writeup: marked-priority-profiles
+  text: >-
+    Every closed sentence has constant profile. All relational names denote top, including a
+    relational name supplied by the signature convention, so one agrees necessarily with a closed pure term.
+- id: tester
+  choice: uses
+  holds: [necessary-finite-weak-inextensibility-r, necessary-axiom-of-infinity-t]
+  fails: [potential-infinity-e, infinity-e]
+  writeup: marked-priority-profiles
+  text: >-
+    A fixed tuple has only finitely many raw restrictions to marker rows. A fresh entrance
+    index therefore permits the omission tester of the priority construction to pass that tuple
+    on all rows of one broad tree. One marker supports the entire countable omission list.
+    There are infinitely many distinct marker propositions and just one individual.
+- id: translations
+  choice: uses
+  fails: [transversal-r]
+  writeup: marked-priority-profiles
+  text: >-
+    The set of constant-marker propositions of a fresh block is invariant under its translation.
+    A name fixed by this translation would also be supported off the block by intersecting two
+    finite cores, so exchanging this block with a fresh one would preserve its extension.
+- id: swaps
+  choice: uses
+  fails: [relational-choice-r]
+  writeup: marked-priority-profiles
+  text: >-
+    The current membership request with a default on empty predicates is necessarily serial.
+    A swap of two fresh blocks fixes the literal predicate of a pair of propositions and
+    exchanges the two answers. This prevents even a current choice graph.
+- id: fresh-marker
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  holds: [atomlessness]
+  writeup: marked-priority-profiles
+  text: >-
+    Split a nonbottom proposition by a marker outside its finite core. On every broad
+    tree a true observation persists at the same word on two finite rows differing
+    on that marker. Both parts are nonbottom, and no self-atom can exist.
+- id: empty-marker-row
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  fails: [intensional-choice-r]
+  writeup: marked-priority-profiles
+  text: >-
+    The constant table of all constant-marker propositions is necessarily inhabited.
+    A necessarily unique selection would give a singleton invariant under the whole
+    group on the empty marker row, although each candidate moves.
+- id: marked-hats
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  holds: [truth-implies-two-hat-necessity]
+  fails: [two-hat-implies-nd-necessity, mckinsey]
+  writeup: marked-priority-profiles
+  text: >-
+    A two-hat witness tests return to the live base with every core marker still
+    present. Parity ignores markers and changes on each return of index zero.
+    After each first entrance of that index the matching return at the full row
+    restores any initial truth, excluding ND-necessity of even parity.
+- id: marker-independent-blocks
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  fails: [necessary-boolean-completeness-t]
+  text: >-
+    For $C\subseteq\mathbb N$ start a live empty stack, ignore positive
+    priorities, push $n$ at $H_{0,n}$ and pop at $R_0$, dying permanently
+    on an empty pop. Let $P_C$ be true exactly on a live singleton
+    stack labelled in $C$, independently of the marker. These profiles
+    have cutoff zero and matching pairs restore the state. Put
+    $B_k=\{2^k(2m+1)-1:m\in\mathbb N\}$. The constant table of the
+    family $\{\neg P_{B_k}:k\in\mathbb N\}$ is invariant. For any lower
+    bound $p$, on the full marker row $p$ is false at cofinitely many
+    first entrances $H_{0,n}$ in each $B_k$. Take the least such $n_k$
+    in each and put $D=\{n_k:k\in\mathbb N\}$. The bound $p\vee P_D$
+    is strictly greater since every broad tree retains some $H_{0,n_k}$.
+    For each $k$ prune the comparison tree by deleting $H_{0,n_k}$
+    at every node. This is still broad and no singleton stack can
+    display the sole label in $D\cap B_k$, on any marker row. Hence
+    $p\vee P_D$ remains a lower bound. The greatest lower bound clause
+    fails already at the designated point.
+- id: counting-marker-independent-blocks
+  by: OpenAI API researchers and OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  fails: [countable-boolean-completeness-t]
+  text: >-
+    The lower bound argument for the complements of $P_{B_k}$ shows that the $P_{B_k}$ themselves
+    have no least upper bound. They are distinct, since the full marker row at the first
+    entrances distinguishes any two on every broad tree. Map $P_{B_k}$ to the local Frege numeral
+    $\bar k$ at type $(tt)t$. The family and this graph are available as constant tables with
+    empty marker core, since the lifted propositions and closed numerals are invariant. By
+    induction the numerals belong to every inductive field and count exactly the current
+    extensions of the corresponding finite sizes. Finite sets of the lifts witness these sizes,
+    so the numerals are distinct. This gives the required injection for $\sigma=t$.

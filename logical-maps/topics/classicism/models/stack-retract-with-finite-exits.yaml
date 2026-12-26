@@ -1,0 +1,37 @@
+id: stack-retract-with-finite-exits
+name: A stack retract with finite exits
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, A stack retract with finite exits, 24 December 2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: At the retract an infinite weakly rigid extension survives, whereas stack tests force every
+  inextensible extension to be finite throughout. The finite exits prevent a necessary arithmetic structure.
+group: forecasts-and-stacks-with-returns
+meets:
+  retract: The constant map h has extraction r. At B edit the A-component at the empty reduced word alone, keeping all terminal tags full. Entrance rows use the broad tree test.
+settings:
+  construction: At A use an independent current row, an entrance into a word stack and a sequence of finite
+    extensional exits. The stack returns to A and shares its exit values.
+sigma_scope: any Σ
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - arithmetic-necessitism
+  - necessary-finite-inextensibility-r
+  fails:
+  - finite-weak-rigidity-r
+  writeup: stack-retract-with-finite-exits
+  text: The construction verifies Arithmetic Necessitism, □Finite Inextensibility. It refutes Finite
+    Weak Rigidity.

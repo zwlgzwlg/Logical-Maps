@@ -1,0 +1,93 @@
+id: ordinal-join-fixed-ch
+name: Ultrafilter priorities with a second mathematical universe
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex and OpenAI API researchers, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex and OpenAI API researchers, prompted by Daniel Kodsi, Ordinal priorities with a second
+  mathematical universe, 24 December 2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Ultrafilter columns give atoms at each priority, while two sufficiently high priorities bound
+  weakly inextensible extensions. Varying the second universe allows agreement on CH despite arithmetic
+  disagreement, disagreement on both, or a change in CH preserving arithmetic or even analysis.
+group: joining-an-ordinal-action-to-an-internal-model
+settings:
+  construction: fixed-ch
+sigma_scope: any Σ
+arguments:
+- id: common
+  choice: uses
+  writeup: return-series-priorities
+  text: The ultrafilter reduces each scalar row to one bit. The first occupied row gives the Grz test
+    and individual rows support atoms. Initial segments give .3. An omission above all the chosen cutoffs
+    proves the finite bound. Full current graphs inside each universe supply the well-orders. Finite
+    avoidance interprets the signature.
+  holds:
+  - necessary-finite-weak-inextensibility-r
+  - necessary-grz
+  - necessary-axiom-of-infinity-e
+  - independence-signature-r
+  - modal-well-ordering-r
+  - necessary-modal-dot-three
+  - necessary-atomicity-r
+- id: fixed-ch
+  choice: uses
+  holds:
+  - non-contingency-of-ch
+  fails:
+  - necessity-of-arithmetic
+  writeup: return-series-priorities
+  text: All real structures compute the common CH verdict, whereas Con(T) separates both arithmetic
+    and analysis. The priority and omission arguments apply at both points, with independent well-orders
+    and finite assignment for Independence.
+  when:
+    construction: fixed-ch
+- id: different-ch
+  choice: uses
+  fails:
+  - necessity-of-arithmetic
+  - non-contingency-of-ch
+  writeup: return-series-priorities
+  text: Single occupied rows yield atoms and initial segments give .3. A least occupied row gives Grz.
+    A second high priority certifies the omission test. Full current graphs compute the mathematics
+    of the respective grounds. Apply finite assignment for Independence.
+  when:
+    construction: different-ch
+- id: fixed-arithmetic
+  choice: uses
+  holds:
+  - necessity-of-arithmetic
+  fails:
+  - necessity-of-analysis
+  - non-contingency-of-ch
+  writeup: return-series-priorities
+  text: A Cohen extension witnesses consistency of the inner theory. Full current structures give agreement
+    in arithmetic and disagreement in analysis and CH. Row order, singleton selections, omission and
+    finite assignment give the modal, finite and signature conclusions.
+  when:
+    construction: fixed-arithmetic
+- id: fixed-reals
+  choice: uses
+  holds:
+  - necessity-of-analysis
+  - necessary-countable-boolean-completeness-t
+  fails:
+  - non-contingency-of-ch
+  writeup: return-series-priorities
+  text: The collapse changes CH and preserves reals and countable projected families. Reduced scalar
+    bits have countable joins. The two grounds agree on arithmetic and analysis. The same priority,
+    omission, full current graph and finite assignment arguments apply.
+  when:
+    construction: fixed-reals
+meets:
+  fixed-ch: The source carries a whole priority model as its second coordinate. Vary its mathematical
+    theory and the comparison of its reals with the outer reals.

@@ -1,0 +1,50 @@
+id: singleton-entrance-to-infinite-individuals
+name: A singleton entrance to infinitely many individuals
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Finite entrances and individual infinity, 24 December
+  2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: An independent terminal coordinate lifts every relational value to the singleton root. Relational
+  Barcan and necessary Strong Atomicity thus allow possible individual infinity while even the Infinity
+  Schema fails at the root.
+group: full-action-models
+settings:
+  construction: Take the two-object chain of [[full-two-object-chain-new-individual]], evaluated at the
+    first object.
+  individuals:
+    text: There is one individual at the source and countably infinitely many at the terminal object.
+      Send the first to a fixed terminal individual.
+  sigma:
+    text: Take one propositional name with arbitrary interpretation.
+sigma_scope: Free signature with a single propositional name
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - necessary-strong-atomicity-r
+  - barcan-relational
+  - necessary-grz
+  - necessary-modal-dot-three
+  - possible-infinity-e
+  fails:
+  - infinity-e
+  writeup: singleton-entrance-to-infinite-individuals
+  text: The construction verifies □Strong Atomicity, BF (relational types), □Grz, □.3, Possible Infinity
+    (type e). It refutes Infinity Schema (type e).
+meets:
+  relationally-epic-arrows: There is only one arrow between comparable objects.
+  directed-arrows-everywhere: Every path continues to the unique terminal object, and the category is
+    a preorder.
+  finitely-many-arrows-everywhere: The two objects have two and one outgoing arrows respectively.

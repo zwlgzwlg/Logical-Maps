@@ -1,0 +1,109 @@
+id: paired-observations-at-a-limit
+name: Paired observations at a limit
+about: >-
+  Equality of two rows at the level above forces equality of two projections
+  on a whole family of tuples at once. This makes limits stable under taking
+  subfamilies. The repeated child can also prevent lifting a proposition.
+definition: >-
+  At level zero fix an observation site. Each next level has a free current
+  row and two projections to the preceding level, with all continuations.
+  Give a source a family of exits at each level. A point of the indexing
+  space prescribes two child indices one level down. Choose exit rows
+  continuously with the discrete topology on the set of possible rows.
+  Include isolated observations testing a pair of child indices and others
+  testing a repeated index. {{construction}}
+conditions:
+- id: ordinary
+  text: The binary trees have no shared return and use arbitrary sets.
+- id: common-return
+  text: The trees carry internal rows and share an ultrafilter return.
+parameters:
+  construction:
+    text: Exit spaces, observations and designated point.
+    generate: true
+    values:
+      sequence:
+        label: convergent sequences
+        requires: [ordinary]
+        text: >-
+          With one individual and a classical terminal, use the convergent
+          sequence with limit $\infty$ at every level. Index $2n$ tests
+          $(n,\infty)$ and the other indices test $(\infty,\infty)$. Evaluate at S.
+      predecessor:
+        label: preceding site
+        requires: [ordinary]
+        text: >-
+          Use the same sequences at S with a classical terminal and one
+          individual. Evaluate at R, adding for each exit from S a sequence
+          of independent full trees converging in whole value to that exit.
+      cantor:
+        label: Cantor base
+        requires: [ordinary]
+        text: >-
+          Use one individual and full natural-number shifts at level zero.
+          At S start with Cantor space and an isolated point, restricting
+          level zero to shift-fixed sequences. At each next level add
+          comparisons between representatives of nested clopen cells.
+          Evaluate at R, adding isolated copies dense around the exits of S
+          and comparisons of each added point with its projection.
+      internal:
+        label: internal rows
+        requires: [common-return]
+        text: >-
+          Use the same sequence indices and child pairs as in the ordinary
+          tower. Use natural individuals, take ultrapowers of the trees
+          with a common return, and prescribe the level-zero limit by the
+          forecast of that return. Add a joint observation over each pair
+          of vertices, iterating through all finite stages. Evaluate at R.
+order:
+- tower-of-paired-observations
+- paired-ultra
+arguments:
+- id: comparisons
+  when: {construction: [sequence, cantor, internal]}
+  choice: uses
+  holds: [necessary-weakly-rigid-power-r]
+  by: GPT-6.3 Astra (OpenAI) and OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  writeup: tower-of-paired-observations
+  text: >-
+    Single omissions make isolated comparison rows of a weakly rigid
+    relation exact images. Where the comparison and diagonal rows agree,
+    every original tuple has identical projections at the compared
+    indices. Continuity makes this uniform away from finitely many tests
+    per level. Pull back the requested subextension inside the original
+    field. Its images inherit the same uniformity. For internal rows
+    joint observations ensure their internality.
+- id: ordinary-lifts
+  when: {construction: [sequence, predecessor, cantor]}
+  choice: uses
+  holds: [necessary-inextensible-comprehension-r, necessary-vanishing-actuality, modal-well-ordering-r]
+  by: GPT-6.3 Astra (OpenAI) and OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  writeup: tower-of-paired-observations
+  text: >-
+    Current-only extensions give inextensible copies and the current-only
+    truth vanishes on every proper move. Repeating a fixed well-order at every
+    occurrence of each target respects all child and limit constraints.
+- id: isolated-atoms
+  choice: uses
+  holds: [strong-atomicity-r]
+  by: GPT-6.3 Astra (OpenAI) and OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  writeup: tower-of-paired-observations
+  text: >-
+    Isolated rows are dense. A singleton remains single or becomes empty,
+    since at most one child at each fork leads to an independently added point.
+    In a joint diagram a shared row is counted once and a current-only
+    atom at the return stays strong on the diagonal.
+- id: repeated-child
+  when: {construction: [sequence, cantor]}
+  choice: uses
+  fails: [barcan-t]
+  by: GPT-6.3 Astra (OpenAI) and OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  writeup: tower-of-paired-observations
+  text: >-
+    At an isolated point with repeated children no source proposition
+    projects to a scalar with different child bits. A tester deleting only
+    that scalar necessarily accepts each original argument.

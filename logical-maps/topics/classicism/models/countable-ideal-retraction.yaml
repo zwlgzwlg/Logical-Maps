@@ -173,3 +173,19 @@ arguments:
     these predicates. Its size is at most the chosen null bound. No new
     subsets of these label tuples appear under any generic embedding, so
     every relation at every continuation agrees there with a representative.
+- id: comparison-at-roots-and-sites
+  by: OpenAI API researchers, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  holds: [necessary-modal-dot-three]
+  text: >-
+    At any root no nontop proposition $x$ ever becomes top. An entrance retains $j(x)$ as the
+    return coordinate of the whole site proposition, and elementarity keeps this coordinate
+    distinct from top. Returning gives $j(x)$ itself. Induct on the length of a history. Thus at
+    the root, if $p$ is nontop then $\Box(\Box p\to q)$ holds, and if it is top then $\Box(\Box
+    q\to p)$ holds.
+    At a site a nontop return coordinate of either proposition likewise keeps it nontop
+    everywhere, since all proper continuations begin with the return. If both return coordinates
+    are top, both propositions hold at every proper continuation. At the site itself either $p$
+    is top, giving the second box, or $\Box p$ is false, giving the first box. This proves .3 at
+    every stage for each of the three bounds.

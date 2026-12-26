@@ -1,0 +1,39 @@
+id: dense-pivot-cuts-with-class-labels
+name: Dense pivot cuts with class labels
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Transversal under ordered erasure and invariant
+  entrances, 24 December 2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Cuts isolate atoms and permit countable joins. Moving the support of a class below a pivot
+  and cutting it away lets a symmetry change the class while fixing its proposed representative, defeating
+  Transversal.
+group: cuts-and-initial-segments
+settings:
+  construction: Use one object with cuts at doubled positions in a dense order. Each labelled point has
+    an upper pivot whose classes are dense below it.
+sigma_scope: any Σ
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - necessary-atomicity-r
+  - necessary-boolean-completeness-t
+  - necessary-countable-boolean-completeness-r
+  - necessary-modal-dot-three
+  fails:
+  - transversal-r
+  writeup: dense-pivot-cuts-with-class-labels
+  text: The construction verifies □Atomicity, □Boolean Completeness (type t), □Countable Boolean Completeness,
+    □.3. It refutes Transversal.

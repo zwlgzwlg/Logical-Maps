@@ -52,3 +52,20 @@ arguments:
     in the benchmark, and the regular-open algebra of Cantor space has
     a small complete presentation. Strong Atomicity ensures that every
     nonzero scalar interval contains an atom.
+- id: deterministic-parity-extension
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  fails: [necessary-irrecoverability]
+  text: >-
+    Take $p$ given by even address length, true at the trivial tree.
+    At a refinement $T$ where $p$ is true, the even-length leaves are
+    $U_T$-large. Take the local $q$ given at every leaf by the profile
+    true just at the empty address. Substitute one deterministic edge
+    at every leaf, then do so again. By principality and substitution
+    these refinements keep the same leaf ultrafilter under the obvious
+    identifications, so $p$ becomes false and then true. The true $q$
+    becomes bottom after the first edge and stays bottom. This refutes
+    $\Box(\neg p\to\Box(p\to\Diamond q))$ at $T$. Thus no refinement
+    satisfies $p\wedge\forall q\,(q\to\Box(\neg p\to\Box(p\to\Diamond q)))$.
+    The local universal fails at the trivial tree and hence so does its box.

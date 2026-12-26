@@ -1,0 +1,12 @@
+id: partitions-in-return-systems
+name: Partitions in return systems
+about: A row at an earlier level records information about the later partition. The return rules specify
+  how the partition data must agree across levels.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The particular action and its interpretation.
+order:
+- iterated-returns-with-finite-partitions
+- the-partition-valued-stationary-floor
+arguments: []

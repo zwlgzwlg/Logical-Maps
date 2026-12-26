@@ -1,0 +1,18 @@
+id: transversal-diagonal-tails
+requires: [diagonal-tail-point]
+fails: [transversal-r]
+choice: free
+writeup: supported-diagonal-tail-permutations
+by: GPT-6 Astra (OpenAI), prompted by Cian Dorr, checked and recorded by Claude Opus 5.5 (Anthropic),
+  prompted by Cian Dorr
+date: '2026-10-30'
+text: >-
+  Apply the diagonal tail argument at type $t$. Beyond the support of a proposed selector
+  flip a bit of $w$ to obtain $v$. The selected representative of evaluation at $v$ is fixed
+  by uniqueness under the joint stabilizer of $w,v$ in that support group. Conjugating
+  one such permutation by a deeper flip fixing the representative fixes $w$ and the
+  representative but moves $v$, contrary to separation by the traces.
+revisions:
+- date: '2026-12-25'
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  note: Stated the argument for equivariant traces, allowing additional coordinates and larger domains.

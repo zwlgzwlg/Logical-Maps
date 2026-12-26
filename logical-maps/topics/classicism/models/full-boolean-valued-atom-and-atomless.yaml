@@ -56,36 +56,14 @@ purpose: >-
   chosen by cases on CH so that ZFC suffices: CH is contingent alongside Functional Choice, necessary
   Intensional and Transversal Choice and necessary BF, while Atomicity fails at type $t$.
 meets:
-  sigma-top: This is the interpretation the definition fixes.
-  one-individual: >-
-    $D_e=\{*\}$.
-  adds-a-real: Either way forcing with $A$ adds a Cohen real.
-  new-in-zfc: No other record of the group chooses its algebra by cases on CH.
-  new-in-l: Built in $L$, $A$ is $\operatorname{RO}(\operatorname{Add}(\omega,\omega_2))$, which no other
-    record of the group uses.
+  new-in-zfc: This is the singleton version of the algebra chosen by cases on CH.
+  new-in-l: Built in $L$, $A$ is $\operatorname{RO}(\operatorname{Add}(\omega,\omega_2))$, with a singleton
+    individual domain. The other members using this forcing in a CH ground have infinitely many individuals.
 group: full-boolean-valued
 settings:
-  construction: >-
-    A singleton-base specialization of Bacon’s full Boolean-valued construction in §B.2. Work in
-    ZFC, let $A$ be a nontrivial complete atomless Boolean algebra, and set $B=\mathbf{2}\times A$,
-    $D_e=\{*\}$, $D_t=B$, and $D_{\sigma\to\tau}=D_\tau^{D_\sigma}$ for every admitted function
-    type. Use ordinary application and abstraction, Boolean connectives, quantifiers given by meets
-    and joins, and crisp equality. Evaluation point: the atom $a=(1,0_A)$; a proposition is true iff
-    its first coordinate is $1$.
-
-
-    $A$ is fixed by cases on the continuum hypothesis in the ambient set theory. If CH holds, $A$ is
-    $\operatorname{RO}(\operatorname{Add}(\omega,\omega_2))$, the algebra adding $\aleph_2$ Cohen reals,
-    as in Bacon's §B.2; if CH fails, $A$ is
-    $\operatorname{RO}(\operatorname{Col}(\omega_1,2^{\aleph_0})\times\operatorname{Add}(\omega,1))$, which
-    collapses the continuum to $\aleph_1$ and adds one Cohen real. Either way forcing with $A$ adds a
-    Cohen real, $A$ has at least continuum many elements, and CH takes the opposite value in $V^A$ to
-    its value in $V$.
-
-
-    Interpretation of Σ, fixed for this record: every constant of Σ is relational, and each denotes
-    the top element of its type.
-
+  algebra: reverse-with-cohen
+  individuals: singleton
+  signature: relational
 sigma_scope: "any Σ all of whose constants are relational"
 arguments:
 
@@ -94,46 +72,7 @@ arguments:
 # holds, fails, by and date; a text cut from a longer sentence begins with a capital and ends with a
 # full stop.
 
-- holds: [barcan-r]
-  text: >-
-    The full function domains and complete truth projection validate C, boxed BF, and boxed ND.
-
-- holds: [functional-choice-r]
-  text: >-
-    Extensional fullness and metatheoretic choice give Relational Choice; full function domains
-    give Plenitude, hence Functional Choice.
-
-- fails: [atomicity-t]
-  text: >-
-    The sole atom $a$ witnesses Actuality and refutes Atomlessness, while $(0,1_A)$ is nonzero
-    with no atom below it, refuting Atomicity at type $t$ and the full schema.
-
-- holds: [necessary-intensional-choice-r]
-  by: Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, at Cian Dorr's suggestion
-  date: '2026-10-03'
-  text: >-
-    Here $\Box p$ is $p=\top$, so $\Box\exists x\, .\,Fx$ says $\bigvee_{x\in D_\sigma}F(x)=1_B$. Well-order
-    $D_\sigma$ and put $G(x):=F(x)\land\neg\bigvee_{y<x}F(y)$. Then $G\le F$ pointwise, the $G(x)$ are
-    pairwise disjoint, and $\bigvee_xG(x)=\bigvee_xF(x)=1_B$. With crisp equality
-    $\exists x\, .\,(Gx\land\forall y\, .\,(Gy\to y=x))$ has value
-    $\bigvee_x(G(x)\land\bigwedge_{y\ne x}\neg G(y))=\bigvee_xG(x)=1_B$, and so does its box. The function
-    domains are full, so $G$ is in the domain. Every closed instance has value $1_B$, so Intensional
-    Choice holds necessarily.
-
 # --- 3 October 2026: Claude Fable 5.1, settling the verdicts the map had left open ---
-
-- holds: [necessary-transversal-choice-r]
-  by: Claude Fable 5.1 (Anthropic), at Cian Dorr's request
-  date: '2026-10-03'
-  text: >-
-    Write $\pi$ and $\rho$ for the two coordinate projections of $B=\mathbf 2\times A$, both complete
-    homomorphisms; $\Box p$ is $p=\top$, so a closed sentence is necessary when it is true and its
-    $\rho$-coordinate is $1_A$. Under $\rho$ a sentence without $\Box$ takes its value in the
-    Boolean-valued universe $V^A$, each $D_\sigma$ read as a ground set with crisp identity and the
-    $\rho$-parts of relations on it ranging over all names for subsets of it. So a theorem of ZFC
-    about relations on well-orderable sets has $\rho$-value $1_A$. Transversal Choice is of this kind:
-    the least element of each class, $F(y):=\bigwedge_{y^{\prime}<y}\neg R(y^{\prime},y)$, is a
-    transversal. Its truth is already derived, so it is necessary.
 
 - holds: [necessary-countable-boolean-completeness-r]
   by: Claude Fable 5.1 (Anthropic), at Cian Dorr's request
@@ -194,51 +133,6 @@ arguments:
     instance of Countable Boolean Completeness at $X$ in its greatest-lower-bound form then has the
     value of $\exists y\, .\,\operatorname{GLB}_t(y,X)$, whose $A$-coordinate is $0_A$, so the closed
     instance is not necessary.
-- fails: [forcing-possibilism]
-  by: Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell
-  date: '2026-10-23'
-  text: >-
-    The four-element Boolean algebra is finite, hence small, and present internally on any four
-    propositions with the right order, the model being full. Forcing Possibilism would give a
-    proposition $p\ne\top$ with exactly four propositions entailing it. In $B=\mathbf 2\times A$ the
-    propositions below $(0,a)$ are the $(0,b)$ with $b\le a$, one of them if $a=0_A$ and infinitely many
-    otherwise, $A$ being atomless; and those below $(1,a)$ are the $(\varepsilon,b)$ with $b\le a$, two
-    of them if $a=0_A$ and infinitely many otherwise. No proposition has exactly four, so Forcing
-    Possibilism fails.
-
-- fails: [analytic-necessitism]
-  by: Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell
-  date: '2026-10-23'
-  choice: free
-  text: >-
-    At type $t$, for the algebra fixed in the definition. Here $\Box p$ is $p=\top$, so a property $X$
-    of type $t\to t$ satisfies $\Box\forall x\,.\,(Xx\to\Box Xx)\land(\neg Xx\to\Box\neg Xx)$ with first
-    coordinate $1$ only if $X$ is crisp, taking the values $\top$ and $\bot$ alone, and likewise for
-    relations; so a rigid real number structure $\mathfrak R$ is crisp, the check of a structure
-    $(N,0,S,X,E)$ of the ground model, and $\Box\operatorname{Real}_t(\mathfrak R)$ asks that
-    $\operatorname{Real}_t(\mathfrak R)$ have value $\top$, in particular $\rho$-coordinate $1_A$. That
-    fails: forcing with $A$ adds a real $r$, a set of the numbers of $N$; the $A$-valued property naming
-    $r$ is in the full domain, but no real in $X$ has just the numbers in $r$ for its members with
-    positive value, since $[\![r=\check s]\!]=0$ for every ground set $s$ of numbers. So the consequent
-    of Analytic Necessitism is false at the evaluation point. Its antecedent is true: $B$ has at least
-    continuum many elements, the crisp characteristic functions of sets $N,X\subseteq B$ in bijection
-    with the natural numbers and with the sets of natural numbers, and of the corresponding successor
-    and membership, are in the full domains, and $\operatorname{Real}_t$ of this structure has
-    $\pi$-coordinate $1$, every crisp set of its numbers being the set of members of one of its reals;
-    so $\exists\mathfrak R\,.\,\operatorname{Real}_t(\mathfrak R)$ is not $\bot$ and its possibility is
-    $\top$.
-  revisions:
-  - date: '2026-10-24'
-    by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
-    note: The argument used only that forcing with $A$ adds a real and that $B$ has at least continuum many
-      elements, true of the algebras now fixed by cases on CH; the text says so instead of naming the
-      regular open algebra of the real line.
-  - date: '2026-11-26'
-    by: Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell
-    note: >-
-      Reworded for real number structures as numbers and reals with a membership relation (Background,
-      Analysis), in place of complete ordered fields. The verdict is unchanged. The new real is a set of
-      the structure's numbers with no real for it, where it was a cut with no least upper bound.
 - id: ch-contingent
   fails: [non-contingency-of-ch]
   by: Cian Dorr (the choice of algebra by cases on CH, after Bacon's §B.2), with Claude Opus 5.5 (Anthropic)
@@ -248,22 +142,11 @@ arguments:
     paper: bacon-mathematical-contingency
     locator: Online appendix §B.2, Lemmas B.1–B.4, pp. 7–9
   text: >-
-    At type $t$. Write $\pi,\rho$ for the coordinate projections of $B=\mathbf 2\times A$. By extensional
-    fullness, for a box-free formula whose relation variables are only applied to elements of a fixed
-    carrier, with identity only between those elements, the $\pi$-coordinate is its truth in the full
-    standard model over the same domains, and the $\rho$-coordinate its value in $V^A$, relations on a
-    ground set ranging over all names for subsets of it. (Not every box-free sentence transfers: identity
-    between relations is crisp, so box-free Extensionality has value $\bot$.) The sentences below are in
-    this fragment. Both $V$ and $V^A$ have a real number structure on a subset of
-    $D_t=B$: $|B|\ge2^{\aleph_0}$, and $|B|\ge(2^{\aleph_0})^{V^A}$, which is $\aleph_2$ in the first
-    case (where $|B|=\aleph_2^{\aleph_0}=\aleph_2$, by CH) and $\aleph_1$ in the second. Real number structures are unique up to
-    isomorphism, so $\exists\mathfrak R\, .\,\operatorname{Real}_t(\mathfrak R)\land\operatorname{CH}(\mathfrak R)$
-    has $\pi$-coordinate $1$ iff CH holds in $V$ and $\rho$-coordinate $1_A$ iff CH holds in $V^A$, and
-    likewise for $\neg\operatorname{CH}$, the value otherwise being $0$. CH takes opposite values in $V$
-    and $V^A$, so each of $\forall\mathfrak R\, .\,\operatorname{Real}_t(\mathfrak R)\to\operatorname{CH}(\mathfrak R)$
-    and $\forall\mathfrak R\, .\,\operatorname{Real}_t(\mathfrak R)\to\neg\operatorname{CH}(\mathfrak R)$ is
-    $(1,0_A)$ or $(0,1_A)$, not $\top$. As $\Box p$ is $p=\top$, both disjuncts of Non-contingency of CH
-    are $\bot$.
+    At type $t$, the same ground carrier $B$ suffices for real number structures on both
+    sides. In the Cohen case the coordinate tests give $\aleph_2$ labels, and in the
+    collapse case a ground copy of $\omega_1$ suffices in the extension. Apply the
+    group's ch-reversal argument to relations on this carrier, with equality only
+    between its elements.
   revisions:
   - date: '2026-10-29'
     by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, from a correction by OpenAI Codex (GPT-6),
@@ -274,6 +157,12 @@ arguments:
       $(0,1_A)$ and identity $\bot$, so box-free Extensionality has value $\bot$. The transfer is now stated for
       formulas whose relation variables are only applied to carrier elements, with identity only on those;
       the real number structure and CH sentences are in that fragment, and the verdict is unchanged.
+  - date: '2026-12-25'
+    by: OpenAI Codex, prompted by Daniel Kodsi
+    note: >-
+      The transfer argument with the corrected restriction is now shared with the
+      two infinite-base cases in the group's ch-reversal argument. This member
+      retains the original carrier and the same verdict.
 - holds: [arithmetic-necessitism]
   by: Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell
   date: '2026-10-23'

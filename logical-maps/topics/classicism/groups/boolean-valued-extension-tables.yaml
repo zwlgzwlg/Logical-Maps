@@ -1,0 +1,61 @@
+id: boolean-valued-extension-tables
+name: Boolean-valued extension tables
+about: >-
+  Restricting a Boolean hierarchy to a countable elementary substructure allows
+  ultrafilters that realize all quantified joins. In the two-coordinate example
+  a Cohen factor can be paired with another atomless forcing or with a countable
+  family of isolated points.
+  In [[boolean-chains-with-rigid-lifting]] a root sees a forcing chain. It can
+  also see a second, ordinary chain, or every realization of the forcing chain
+  can lead to one common endpoint. Compare the [[full-boolean-valued-atom-and-atomless|full
+  Boolean-valued models with a designated atom]], where projection onto the two-element
+  factor already preserves arbitrary joins.
+definition: '{{construction}}'
+parameters:
+  construction:
+    text: The Boolean components, the domains and the evaluation point.
+    generate: true
+    values:
+      changing:
+        label: two atomless coordinates with changing analysis
+        requires: [full-product]
+        text: >-
+          Work in $L$ with $\omega_2$ individuals. Pair the Cohen forcing
+          adding $\aleph_2$ reals with the countably closed forcing of
+          countable partial binary functions on $\omega_1$. Use the full
+          hierarchy over the product of the two Boolean completions and
+          its countable elementary restriction at quantifier-realizing
+          ultrafilters.
+      isolated:
+        label: isolated points and a Cohen extension
+        requires: [full-product]
+        sigma_scope: >-
+          All admitted types and standing signatures, with constants assigned
+          retained values. Analysis and CH disagree at $t$.
+        text: >-
+          Work in $L$ with one individual. Pair the completion of the
+          Cohen forcing adding $\aleph_2$ reals with $\mathcal P(\omega)$.
+          Use the full Boolean hierarchy and its countable elementary
+          restriction, designating a retained principal atom in the latter
+          factor.
+      common-endpoint:
+        label: common finite endpoint
+        requires: [chain-tables]
+        text: >-
+          Use one chain over the Boolean completion of forcing one Cohen real. Its levels
+          have unrestricted current rows and one common terminal site with singleton
+          individuals and full extensional domains. The isolated root carries arbitrary
+          current extensions and names for the chain tables whose terminal coordinate
+          is forced constant. Use singleton individuals and top relational constants.
+conditions:
+- id: full-product
+  text: Use the full ground function spaces, with crisp identity, over a product of two complete Boolean algebras.
+- id: chain-tables
+  text: >-
+    Root relations have an unrestricted current extension and a name for a sequence
+    of extension tables on a forcing chain indexed by the natural numbers.
+order:
+- homogeneous-cohen-model-with-witnessed-evaluation
+- boolean-chains-with-rigid-lifting
+- two-atomless-forcings-with-the-same-analysis-and-different-ch
+arguments: []

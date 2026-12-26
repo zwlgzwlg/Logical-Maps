@@ -1,0 +1,24 @@
+id: necessary-barcan-relational-and-necessary-self-atomicity-t-imply-necessary-self-atomicity-r
+premises:
+- necessary-barcan-relational
+- necessary-self-atomicity-t
+conclusion: necessary-self-atomicity-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Relational Barcan transfers each form of Atomicity at t to
+  all relational types, 24 December 2026.
+- Cian Dorr, observation of 23 September 2026 on Atomicity and full Barcan. The present singleton argument
+  restricts Barcan and treats self-atoms.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+- Dorr 23 Sep
+references: []
+proof: For each conclusion instance, discharge the finitely many premises of the [[barcan-relational-and-self-atomicity-t-imply-self-atomicity-r|local
+  implication]]. Necessitate that theorem and use K with the boxed premises.

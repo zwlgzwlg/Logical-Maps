@@ -1,0 +1,70 @@
+id: a-stationary-floor-under-reduced-power-layers
+name: A stationary floor under reduced-power layers
+about: A stationary floor sees every depth, and the positive layers admit predecessor returns with cofinite
+  comparison of their forecasts.
+definition: Use depth zero with one extension for each future depth. At a positive depth store the predecessor
+  and admit arbitrary forecasts modulo agreement on trees with cofinitely many children at each retained
+  node. Use the same uncountable individual domain throughout and evaluate at depth zero. {{extensions}}
+parameters:
+  extensions:
+    text: The choice of extensions.
+    generate: true
+    values:
+      supported:
+        label: supported
+        text: Use countable supports under the full permutation group on individuals. Use one fixed individual
+          and top relations as names.
+      full:
+        label: full
+        text: Use unrestricted extensions. Use one fixed individual and top relations as names.
+order:
+- stationary-floor-stack
+arguments:
+- id: shared-construction
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: stationary-floor-stack
+  holds:
+  - necessary-finite-inextensibility-r
+  - necessary-axiom-of-infinity-t
+  - necessary-axiom-of-infinity-e
+  - weak-rigid-comprehension-r
+  - atomicity-r
+  - necessity-of-second-order-analysis
+  - necessity-of-arithmetic
+  - necessary-modal-dot-three
+  - modal-five
+  - necessary-strong-actuality
+  - necessary-intensional-choice-r
+  - necessary-truth-implies-two-hat-necessity
+  fails:
+  - necessary-countable-boolean-completeness-t
+  - finite-weak-rigidity-r
+  - mckinsey
+  - necessary-irrecoverability
+  - analytic-necessitism
+  - two-hat-implies-nd-necessity
+  text: Entrances out of the floor give uniform lifts. Positive layers can test different omitted instances
+    at different numerical entrances, and exact returns identify the originals. This permits a weakly
+    rigid spelling at the floor while bounding inextensible extensions throughout.
+- id: case-full
+  when:
+    extensions:
+    - full
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: stationary-floor-stack
+  holds:
+  - modal-well-ordering-r
+- id: case-supported
+  when:
+    extensions:
+    - supported
+  by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  date: '2026-12-24'
+  choice: uses
+  writeup: stationary-floor-stack
+  fails:
+  - relational-choice-r

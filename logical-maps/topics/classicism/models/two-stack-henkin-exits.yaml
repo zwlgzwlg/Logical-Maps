@@ -1,0 +1,71 @@
+id: two-stack-henkin-exits
+name: Two stacks with additional projections
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-25'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Two stacks with a Henkin projection, 25 December 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, Mathematical Possibilism at a singleton individual domain,
+  26 December 2026.
+source_names:
+- Codex via Kodsi, 25 Dec
+- Codex via Kodsi, 26 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: Definition 3.1
+- paper: fitelson-rc-without-tc
+  role: proof
+  locator: Theorem 1
+sigma_scope: Any set-sized signature Σ.
+purpose: The projection supplies signature witnesses or a family of atoms without changing the canonical
+  comparison. Finite terminal values allow the choice graph to work necessarily.
+group: extensions-of-the-two-stack-construction
+settings:
+  construction: henkin
+arguments:
+- id: comparison
+  choice: uses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  text: A single auxiliary box still compares the names. This gives local choice and preserves the injection
+    witnessing both transversal failures at propositional argument type.
+  writeup: two-stack-henkin-exits
+  holds:
+  - relational-choice-r
+  fails:
+  - transversal-choice-r
+  - transversal-r
+- id: henkin
+  choice: uses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  text: The guard of a consistent request forces the projected negation to differ from top at the chosen
+    atom.
+  writeup: two-stack-henkin-exits
+  holds:
+  - possibility-plus-signature-r
+  when:
+    construction: henkin
+- id: finite
+  choice: uses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  text: Choose the local graph by the two-stack selector and its projections by finite orders. Singleton
+    projections supply an internal sequence of atoms, but at every terminal coordinate the scalar type
+    is finite.
+  writeup: two-stack-henkin-exits
+  holds:
+  - modalized-relational-choice-r
+  - necessary-relational-choice-r
+  - forcing-possibilism
+  fails:
+  - necessary-axiom-of-infinity-t
+  when:
+    construction: finite
+meets:
+  projection: Each type has an extra projection compared at the same auxiliary parameter as the individual
+    values.

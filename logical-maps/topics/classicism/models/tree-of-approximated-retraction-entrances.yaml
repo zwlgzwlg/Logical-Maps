@@ -1,0 +1,40 @@
+id: tree-of-approximated-retraction-entrances
+name: Tree of approximated retraction entrances
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two finite-observation countermodels for necessary
+  inextensible comprehension, 25 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Independent subtrees supply witnesses, and entire families of distinct labels survive transport
+  with all their represented powers. The retraction still provides an accessible failure of Inextensible
+  Comprehension.
+group: sections-controlled-by-pins
+settings:
+  construction: A countably branching tree of identical observation sites, each with a finite-support retraction
+    cone and countably many independently adjustable approximations to each entrance into that cone.
+sigma_scope: Any countable signature of relational names, including the single-propositional-name signature.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - second-order-analytic-necessitism
+  - vanishing-actuality
+  - self-atomicity-t
+  - witnessed-possibility-r
+  fails:
+  - necessary-inextensible-comprehension-r
+  writeup: tree-of-approximated-retraction-entrances
+  text: Independent subtrees realize witnessed possibilities, isolated observations supply self-atoms
+    and vanishing actuality, and uniformly transported continuum-sized families give represented powers,
+    while a retraction point lacks inextensible comprehension.

@@ -1,0 +1,64 @@
+id: periodic-entrances-and-individual-growth
+name: Growth at a periodic exit
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-25'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Growth at a periodic exit, 25 December 2026.
+source_names:
+- Codex via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: Appendix D, action models
+sigma_scope: Any set-sized signature Σ.
+purpose: One individual at the base becomes one among infinitely many at an atomless site. Retaining
+  the translates gives relational Barcan. Identifying them allows joins and inextensible copies at the
+  base.
+group: entrances-into-periodic-actions
+settings:
+  diagram: free
+arguments:
+- id: split
+  choice: uses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  text: Split a row by the equality of two unused images or by doubling the period. The integer site
+    supplies every finite size of individual field.
+  writeup: periodic-entrances-and-individual-growth
+  holds:
+  - necessary-atomlessness
+  - possible-infinity-e
+  fails:
+  - infinity-e
+- id: free
+  choice: uses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  text: On a finite pin any map can be replaced by a surjection with a section. The periodic projection
+    is unrestricted.
+  writeup: periodic-entrances-and-individual-growth
+  holds:
+  - necessary-barcan-relational
+  when:
+    diagram: free
+- id: collapsed
+  choice: uses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  text: Amalgamate finite pins to form joins. To copy a current extension, include its images under maps
+    injective on a pin of the argument and use empty entrance rows.
+  writeup: periodic-entrances-and-individual-growth
+  holds:
+  - boolean-completeness-r
+  - inextensible-comprehension-r
+  when:
+    diagram: collapsed
+definition: Use all maps of a countably infinite auxiliary set at the root, with finite pins and equivariance
+  under target permutations. Take one entrance per map to a periodic terminal site. Loops fix individuals.
+  Send the sole initial individual to zero among the natural numbers. Use top for relational names.
+meets:
+  growing: The root has the full transformation monoid and the exit has natural-number individuals.

@@ -1,0 +1,23 @@
+id: necessary-finite-rigidity-and-necessary-five-implies-nd-necessity-imply-necessary-finite-weak-rigidity
+premises:
+- necessary-finite-rigidity-r
+- necessary-five-implies-nd-necessity
+conclusion: necessary-finite-weak-rigidity-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, the necessary form of the finitude implication for weakly rigid relations, 24 December 2026.
+source_names:
+- Codex via Kodsi, 24 Dec
+references: []
+proof: >-
+  Necessitate the conditional theorem of [[finite-rigidity-and-five-implies-nd-necessity-imply-finite-weak-rigidity]] for each fixed tuple.
+  Apply K using the boxed implication from 5-necessity to ND-necessity and
+  necessary Finite Rigidity at the type of the property of labels.
+notes: ''

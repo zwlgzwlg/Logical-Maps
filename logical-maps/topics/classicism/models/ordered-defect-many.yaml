@@ -1,0 +1,46 @@
+id: ordered-defect-many
+name: Ordered cuts with finite exceptions and countably many exits
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Ordered cuts with finite exceptions and countably many exits,
+  24 December 2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Finite exceptions leave only finitely many placement patterns when a cut keeps its column.
+  The resulting model retains propositional completeness and separates 5-necessity from two-hat necessity
+  even though two-hat necessity implies ND-necessity.
+group: maps-allowing-finite-exceptions
+settings:
+  construction:
+    text: At W use the two-object ordered level construction with a free ultrafilter on columns. Each
+      cut preserves an initial segment by isomorphism and keeps a finite partial injection beyond the boundary.
+      Add countably many independent finite terminals.
+sigma_scope: any Σ
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - necessary-boolean-completeness-t
+  - necessary-finite-weak-inextensibility-r
+  - necessity-of-second-order-analysis
+  - arithmetic-necessitism
+  - necessary-mckinsey
+  - forcing-possibilism
+  - two-hat-implies-nd-necessity
+  fails:
+  - five-implies-two-hat-necessity
+  - relational-choice-r
+  - infinity-e
+  writeup: ordered-defect-many
+  text: Bounded pins control the initial segments. Finite exceptional images leave only finitely many
+    placement patterns to check in the ultrafilter calculation.

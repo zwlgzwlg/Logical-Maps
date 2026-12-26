@@ -1,0 +1,217 @@
+id: homogeneous-priority-tables
+name: Least-priority tables with optional constant entrances
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 24 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review of the finite binary string variant, 25 December 2026
+  - OpenAI Codex, prompted by Daniel Kodsi, mathematical check of the leftmost-minimum proof, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, homogeneous priorities with finite binary strings, 25 December 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, Least-priority tables with homogeneous tails, 24 December 2026.
+- The construction uses the omission method of [[priority-profiles]].
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, failure of Relational Choice on the ordered singleton propositions, 24 December 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, further choice, signature, modal and analysis arguments, 24 December 2026.
+- OpenAI Codex, prompted by Daniel Kodsi, an exit seen only through constant tables, 25 December 2026.
+source_names:
+- Codex via Kodsi, 25 Dec
+- Codex via Kodsi, 24 Dec
+- Priority profiles
+- GPT-6.3 Astra via Kodsi, 24 Dec
+- Codex via Kodsi, 24 Dec
+- Codex via Kodsi, 25 Dec (constant entrances)
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+group: ordered-priorities-with-extra-data
+settings:
+  construction:
+    text: >-
+      Take priorities in the lexicographic order on $\omega_1\times\mathbb Q$. Use
+      bounded supports for the order action on all argument domains. Individual names
+      denote the sole individual.
+purpose: >-
+  Finite bit support can destroy relational atoms without changing the scalar algebra.
+  With one individual, constant entrances preserve atomicity and the local finiteness bound
+  while changing which bound holds necessarily. The protected shift also gives Grz at the root.
+definition: >-
+  Compare columns at each priority by the same free ultrafilter on $\omega$ and repeat
+  the current extension beyond a bound. Products keep the first letter of least priority.
+  Evaluate at the empty word and use top for relation names.
+  With exits take one individual throughout. Give every relation a free extension at
+  the extra site and a constant table at the specified one-site exit. Preserve both under
+  priority shifts. The sites are separate unless the first has an entrance to the second.
+sigma_scope: "any Σ"
+meets:
+  one-individual:
+    when: {construction: [own, mate-label-exit, bare-priority-exit, protected-shift-exit, linked-exits]}
+    text: The individual domain is a singleton throughout and every shift fixes its member.
+  homogeneous-tails:
+    when: {construction: [own, strings, mate-label-exit, bare-priority-exit]}
+    text: The automorphisms fixing a bounded initial segment act transitively on its open tail.
+  constant-exits:
+    when: {construction: [mate-label-exit, bare-priority-exit, protected-shift-exit, linked-exits]}
+    text: >-
+      Both extra coordinates are fixed by the shifts. Every indicated one-site construction
+      admits a constant table for each extension, and all shifts fix such tables.
+arguments:
+- id: full-scalar-joins
+  when: {construction: own}
+  choice: uses
+  holds: [necessary-boolean-completeness-t, necessary-atomicity-r, necessary-finite-weak-inextensibility-r, necessary-axiom-of-infinity-t]
+  writeup: homogeneous-priority-tables
+  text: >-
+    A supported family of propositions has a union of its priority bits
+    constant on a tail, hence has a join. A single row of singleton
+    extensions supplies a relational atom. To exclude an infinite
+    extension, omit distinct members along a fresh row. A lower fresh
+    priority distinguishes these members but forgets the entrance index,
+    so a fixed tuple can encounter at most one omission index.
+- id: later-priority
+  when: {construction: own}
+  choice: free
+  fails: [relational-choice-r]
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  writeup: homogeneous-priority-tables
+  text: >-
+    A serial relation on propositions requires a strictly later singleton priority
+    for each singleton priority and bottom otherwise. Beyond a proposed selector's
+    support, a symmetry fixing the input moves its chosen output.
+- id: constant-profiles
+  when: {construction: own}
+  choice: free
+  holds: [transversal-r, no-contingency-signature-r]
+  fails: [independence-signature-r]
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  writeup: homogeneous-priority-tables
+  text: >-
+    The classes represented by constant profiles form an invariant transversal
+    for current coextension. All names have constant profiles, so each closed
+    sentence has a constant profile. A relational name denotes its pure top.
+- id: unique-instances
+  when: {construction: own}
+  choice: uses
+  holds: [intensional-choice-r]
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  writeup: homogeneous-priority-tables
+  text: >-
+    For a necessarily inhabited property choose a singleton in each occupied
+    entry through its cutoff, then repeat the current singleton. The resulting
+    subproperty has exactly one instance currently and almost everywhere on
+    each row.
+- id: scalar-initial-segments
+  when: {construction: own}
+  choice: free
+  holds: [modal-dot-three, truths-are-nd-necessary]
+  fails: [mckinsey]
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  writeup: homogeneous-priority-tables
+  text: >-
+    At priority $i$ a box on a scalar tests the initial segment through $i$.
+    These segments are nested. Every truth holds on a final segment whose
+    indicator is impossible below it. A scalar alternating at the negative
+    integers of the first rational block can never be settled.
+
+- id: finite-bit-support
+  when: {construction: strings}
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  holds: [necessary-boolean-completeness-t, necessary-atomicity-t, necessary-finite-weak-inextensibility-r,
+    necessary-axiom-of-infinity-t, necessary-axiom-of-infinity-e]
+  fails: [atomicity-r, intensional-choice-r, relational-choice-r]
+  writeup: homogeneous-priorities-with-finite-binary-strings
+  text: >-
+    The omission tester excludes a finite orbit at each column. Scalar rows
+    are unchanged. At one priority use the property of all strings of length
+    $n$ in column $n$. Every proposed atom splits at a bit outside its finite
+    support. The same flip prevents a necessarily unique instance.
+- id: constant-tables-with-bit-support
+  when: {construction: strings}
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  holds: [transversal-r, no-contingency-signature-r, modal-dot-three, truths-are-nd-necessary,
+    necessity-of-second-order-analysis]
+  fails: [independence-signature-r, mckinsey, analytic-necessitism]
+  writeup: homogeneous-priorities-with-finite-binary-strings
+  text: >-
+    Constant representatives form an invariant field. The scalar calculation
+    is the same as for one individual. Each number and each real is fixed by
+    the stabilizer of the structure, so all relations on them are available.
+
+- id: constant-entrances
+  when: {construction: [mate-label-exit, bare-priority-exit, protected-shift-exit, linked-exits]}
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  holds: [finite-weak-inextensibility-r, atomicity-r, forcing-possibilism]
+  writeup: constant-entrances-to-priority-models
+  text: >-
+    Use the fresh-row omission test with both exit coordinates full. Each extra coordinate
+    contributes a powerset factor to the root order. Uniform truth tables on the singleton individual bound the
+    ordinal benchmark, and the priority atoms realize every finite Boolean algebra.
+- id: finite-site
+  when: {construction: [mate-label-exit, bare-priority-exit, protected-shift-exit]}
+  choice: uses
+  holds: [arithmetic-necessitism]
+  writeup: constant-entrances-to-priority-models
+  text: At the separate extensional site every type is finite, defeating the boxed Peano antecedent.
+- id: finite-layer
+  when: {construction: linked-exits}
+  choice: uses
+  holds: [necessary-potential-infinity-t]
+  fails: [necessary-axiom-of-infinity-t]
+  writeup: constant-entrances-to-priority-models
+  text: The intermediate site has four propositions but every numeral can be realized at the integer action.
+- id: homogeneous-entrances
+  when: {construction: [mate-label-exit, bare-priority-exit]}
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  holds: [boolean-completeness-t]
+  fails: [necessary-atomicity-t, necessary-boolean-completeness-t, necessary-countable-boolean-completeness-t]
+  writeup: constant-entrances-to-priority-models
+  text: >-
+    At the root supported scalar unions stabilize on the homogeneous tail. Inside the
+    priority exit every nonzero scalar splits and a countable family of stack tests
+    lacks a join.
+- id: mate-labels
+  when: {construction: mate-label-exit}
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  holds: [necessary-finite-weak-rigidity-r]
+  fails: [necessary-finite-inextensibility-r]
+  writeup: constant-entrances-to-priority-models
+  text: >-
+    At the exit the mate test puts all members of a weakly rigid relation under one
+    finite pin, so the priority omission forces finiteness. The propositions tracking
+    unpaired labels nevertheless form an infinite inextensible property.
+- id: bare-priorities
+  when: {construction: bare-priority-exit}
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  holds: [necessary-finite-weak-inextensibility-r]
+  writeup: constant-entrances-to-priority-models
+  text: Without the label action the exit itself satisfies Finite Weak Inextensibility.
+- id: protected-shift
+  when: {construction: protected-shift-exit}
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  choice: uses
+  holds: [grz, modal-well-ordering-r, necessary-finite-inextensibility-r, necessary-atomicity-r]
+  fails: [necessary-finite-weak-rigidity-r, necessary-tame-rigidity-r, necessary-weakly-rigid-power-r]
+  writeup: constant-entrances-to-priority-models
+  text: >-
+    The least true priority or a constant true exit bit witnesses Grz. Fixed well-orders
+    give modal well-orders. The protected shift is atomic and bounds inextensible
+    relations, yet it has an infinite weakly rigid property.

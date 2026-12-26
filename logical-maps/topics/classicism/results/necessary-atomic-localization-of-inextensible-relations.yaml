@@ -1,0 +1,27 @@
+id: necessary-atomic-localization-of-inextensible-relations
+premises:
+- necessary-atomicity-t
+- necessary-finite-rigidity-r
+conclusion: necessary-finite-inextensibility-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-25'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, necessitation of the local argument in [[atomic-localization-of-inextensible-relations]], 25 December 2026.
+source_names:
+- Codex via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.5, pp. 16–17
+  note: Necessitation of theorems and K.
+proof: >-
+  For $\tau=\bar\sigma t$, [[atomic-localization-of-inextensible-relations]] uses
+  Atomicity at $t$ and Finite Rigidity at $\tau t$ for the property of slices. All finite
+  induction and persistence arguments take place in C. Necessitate this closed conditional
+  and apply K to the two boxed premises. The atom is chosen inside the proof at each
+  evaluation point, so no preservation of its atomicity is required.

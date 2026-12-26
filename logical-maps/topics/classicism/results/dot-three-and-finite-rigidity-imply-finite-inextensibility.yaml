@@ -1,0 +1,26 @@
+id: dot-three-and-finite-rigidity-imply-finite-inextensibility
+premises:
+- modal-dot-three
+- finite-rigidity-r
+conclusion: finite-inextensibility-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 25 December 2026
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi, 25 December 2026
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, finite fields of possible distinctions under .3, 25 December 2026.
+source_names:
+- Codex via Kodsi, 25 Dec
+references: []
+proof: >-
+  For an inextensible relation, attach to each pair of members the proposition that they
+  could be distinct members together. By .3 the field of these propositions together
+  with bottom is rigid. Its finiteness gives a single true condition deciding equality
+  for every current pair. The label construction of
+  [[vicinity-and-finite-rigidity-imply-finite-inextensibility]] then applies.
+  See the write-up for the two uses of Finite Rigidity.
+notes: ''

@@ -1,0 +1,60 @@
+id: switched-pairs-on-a-reverse-sequence
+name: Switched pairs on a reverse sequence
+about: A switch exchanges numbered pairs of individuals, with the admissibility of whole relations depending
+  on how many such exchanges are visible.
+definition: '{{end}}'
+parameters:
+  end:
+    text: The final part of the sequence.
+    generate: true
+    values:
+      line:
+        label: line
+        text: Evaluate at U on the line U, R and the reverse of the natural numbers. Switches at R exchange
+          marked pairs of individuals at the later sites. Projections from U require finite supports
+          avoiding all sufficiently late marked pairs.
+      cluster:
+        label: cluster
+        text: Use the reverse sequence of switched pairs with U designated, adjoining a countably infinite
+          final cluster. Its full tables are independent of the switch restrictions.
+order:
+- switched-line
+arguments:
+- id: shared-construction
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: switched-chain
+  holds:
+  - intensional-choice-r
+  - transversal-choice-r
+  - necessary-modal-dot-three
+  - necessary-strong-atomicity-r
+  - necessary-barcan-t
+  - necessary-axiom-of-infinity-e
+  fails:
+  - necessary-intensional-choice-r
+  text: Compare the selector at the predecessor with a proposed necessary selector at the switches. The
+    latter would have to distinguish both sides of arbitrarily many fresh pairs.
+- id: case-line
+  when:
+    end:
+    - line
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: switched-chain
+  holds:
+  - axiom-of-infinity-t
+  - necessary-grz
+- id: case-cluster
+  when:
+    end:
+    - cluster
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: uses
+  writeup: switched-chain
+  holds:
+  - second-order-analytic-necessitism
+  - necessary-axiom-of-infinity-t

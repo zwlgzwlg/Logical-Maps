@@ -6,7 +6,8 @@ certificate:
     collapsing only within a class and symmetries preserving the classes), with Claude Opus 5.5
     (Anthropic), who fixed the arrows and wrote the verification
   recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 16 October 2026
-  checked_by: []
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, separate check of the parity counterexample and the finite-pin lifting step for the independent-pair signature, 24 December 2026
   date: '2026-10-16'
   lean: stated
 sources:
@@ -14,9 +15,11 @@ sources:
   write-up.
 - Cian Dorr, Boolean Completeness does not imply Rigid Comprehension, draft of 30 July 2026, §3 (symmetric
   ideally-full models), Definitions 15–18, p. 8, and Proposition 20.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, parity obstruction to Weakly Rigid Weak Rigidity with the base individuals, 24 December 2026.
 source_names:
 - Dorr 16 Oct
 - BC does not imply RC
+- GPT-6.3 Astra via Kodsi, 24 Dec
 references:
 - paper: dorr-bc-not-rc
   role: background
@@ -229,6 +232,54 @@ arguments:
     agreeing there with one common extension that splits each source
     class into only finitely many target classes. Their rowwise union
     is therefore an admitted supremum.
+- id: parity-under-splitting
+  when: {individuals: base}
+  fails: [weakly-rigid-weak-rigidity-r]
+  choice: free
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  writeup: symmetric-class-reflecting-surjections
+  text: >-
+    Label two individuals by propositions. In two marked classes $i,j$
+    the label bits satisfy $r+s=ij$ modulo two. Splitting a class can
+    erase a bit, so the relation has exact direct images. But it cannot
+    be the transport of a weakly rigid relation along an arrow that
+    separates the two marks. Further arrows isolate either bit and
+    force all four parity equations on just four bits, a contradiction.
+    A tester pinned by the two source points thus refutes weak
+    inextensibility of the weak-rigidity predicate.
+- id: greatest-lower-bound-on-the-family-pin
+  when: {individuals: base, sigma: top}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-24'
+  choice: free
+  holds: [boolean-completeness-t]
+  text: >-
+    Let $X:tt$ have finite pin $N$, and let $A=X_1$. By symmetry and
+    pinning the pointwise stabilizer of $N$ preserves $A$. Form the
+    intersection $I$ of the members of $A$ as sets of arrows. Let $P$
+    consist of arrows $h$ such that every $k$ agreeing with $h$ on $N$
+    belongs to $I$. This is pinned by $N$ and left-invariant, since left
+    multiplication by a symmetry carries each agreement class bijectively
+    to another and preserves $I$.
+    Suppose $h\in q\subseteq I$ for an admitted proposition $q$, and
+    $k$ agrees with $h$ on $N$. For $r\in A$ take finite pins $S,T$
+    of $q,r$ containing $N$. Choose a symmetry $a$ fixing $N$ with
+    $a(T\setminus N)$ disjoint from $S$. Choose a symmetry $b$ fixing
+    $kN$ that sends every class meeting $kT$ but missing $kN$ to a class
+    disjoint from $hS$. Infinitely many infinite classes suffice.
+    Prescribe $u=h$ on $S$ and $ua=bk$ on $T$. These prescriptions
+    agree on the overlap and reflect $E$ jointly. Indeed if
+    $h(s)\mathrel E b(k(t))$ then $k(t)\mathrel E k(n)$ for some
+    $n\in N$, whence $s\mathrel E n\mathrel E a(t)$ by reflection.
+    Extend to a reflecting surjection by assigning each mentioned target
+    class to its forced source class and distributing the remaining
+    classes so that each source class gets at least one. Each source
+    class can cover its assigned union while respecting the finite data.
+    Now $u\in q\subseteq I$, and $a r\in A$, so $ua\in r$.
+    Thus $bk\in r$ by pinning and $k\in r$ by symmetry. This holds
+    for every $r$, giving $h\in P$. Hence $P$ is the greatest admitted
+    lower bound, including when $A$ is empty.
 notes: 'Found on 16 October 2026 to show that the closed pure sentence "each individual is contingently
   distinct from some other, but no functional relation takes each individual to an individual
   contingently distinct from it" is consistent with C, a premise of
@@ -238,7 +289,8 @@ notes: 'Found on 16 October 2026 to show that the closed pure sentence "each ind
   symmetric-all-surjections (Base 1), differs from it on Transversal. Boolean Completeness, Inextensible
   and Weakly Inextensible Comprehension fail (added later on 16 October), the arguments for them in
   symmetric-all-surjections needing arrows that cannot split a class. A subsequent argument establishes necessary Countable Boolean Completeness and necessary Tame
-  Rigidity at all types. Rigid Power, Rigid Rigidity and their weak forms remain open here. No Lean verification is claimed.'
+  Rigidity at all types. With the base individuals, the parity argument now refutes Weakly Rigid Weak
+  Rigidity for both signatures. No Lean verification is claimed.'
 lean:
   param: Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.classReflect
   meets:

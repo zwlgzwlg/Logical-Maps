@@ -1,0 +1,45 @@
+id: free-generators-with-a-finite-return-site
+name: Free generators with a finite return site
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Finite proposition domains accessible from infinite
+  ones, 24 December 2026.
+source_names:
+- Astra via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+purpose: Free loops supply independent witnesses at the infinite propositional site. Only four propositions
+  occur at the return site, so Pure B and necessary Boolean Completeness allow the Axiom of Infinity
+  at propositional type to be contingent.
+group: full-action-models
+settings:
+  construction: Use objects $A,B$, arrows $u:A\to B$, $v:B\to A$, and a free loop $g$ at $A$ for each
+    witnessing request, subject only to $uv=1_B$, $gv=v$. Include infinitely many spare loops. Evaluate
+    at $A$.
+  individuals: singleton
+  sigma:
+    text: Assign witnesses on disjoint cones of free loops, transporting to the second object when required.
+sigma_scope: any Σ
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - axiom-of-infinity-t
+  - pure-b-r
+  - possibly-witnessed-possibility-r
+  - necessary-boolean-completeness-r
+  fails:
+  - necessary-axiom-of-infinity-t
+  writeup: symmetric-maps-to-a-doubleton
+  text: The two objects see each other. Only two arrows start at the second. At the first, separate free
+    generators carry the required witnesses.
+meets:
+  infinitely-many-propositions: Take the singletons of the free generators.

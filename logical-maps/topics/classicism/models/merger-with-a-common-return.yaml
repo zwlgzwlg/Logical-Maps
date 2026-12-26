@@ -1,0 +1,40 @@
+id: merger-with-a-common-return
+name: A merger with a common return
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 25 December 2026
+  date: '2026-12-25'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Self-atoms without strength under maximalism and
+  persistent comprehension, 25 December 2026.
+source_names:
+- Astra via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+sigma_scope: any Σ
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - gallin-extensional-comprehension-r
+  - necessary-atoms-are-self-atoms-r
+  fails:
+  - necessary-atoms-are-strong-atoms-t
+  writeup: mergers-and-cantor-entrances
+  text: Testing tuples by their returns gives persistent coextensions with persistent complements. Atoms
+    remain atoms whenever instantiated, but a scalar atom at the accessible diagram entrance splits
+    after transport.
+purpose: A common return lets both membership and nonmembership in a root extension persist. At the
+  merger a single propositional atom splits on transport, separating the necessary self-atom and strong-atom
+  principles under Gallin Extensional Comprehension.
+group: finite-diagrams-with-cantor-entrances
+settings:
+  construction:
+    text: Use a root R with Cantor-indexed entrances to a finite merging diagram. Each diagram entity
+      has a root entity as a return coordinate preserved by both merging paths. Evaluate at R.

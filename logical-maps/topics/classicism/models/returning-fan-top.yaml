@@ -1,0 +1,25 @@
+id: returning-fan-top
+name: Returning fans over Cantor space
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by:
+  - OpenAI Codex, prompted by Daniel Kodsi, independent mathematical review, 24 December 2026
+  date: '2026-12-24'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, A fan of exits with return paths, 24 December 2026.
+source_names:
+- OpenAI via Kodsi, 24 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+sigma_scope: any Σ
+purpose: Approximating limit paths by isolated paths gives strong atomicity at the root, while a Cantor
+  component lacks propositional atoms below it at the other site. Fixed names give B for the signature,
+  and separate loops in the other version realize possible witnesses.
+group: returning-fans-over-cantor-space
+settings:
+  names: top
+arguments: []

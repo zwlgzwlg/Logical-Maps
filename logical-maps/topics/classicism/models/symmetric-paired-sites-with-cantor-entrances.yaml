@@ -1,0 +1,42 @@
+id: symmetric-paired-sites-with-cantor-entrances
+name: Symmetric paired sites with Cantor entrances
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex, prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-25'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, Symmetric paired sites with Cantor entrances, 25 December 2026.
+source_names:
+- Codex via Kodsi, 25 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: Appendix D, action models
+- paper: bounds-of-possibility
+  role: background
+  locator: Appendix D, Barcan for 5-necessity
+sigma_scope: Any set-sized signature Σ.
+purpose: Changing to one symmetric coordinate keeps Barcan and all the signature witnesses. Every truth
+  becomes 5-necessary while the two-hat test still fails.
+group: paired-sites-with-absorbing-exits
+settings:
+  core: symmetric
+  old: interpretations
+  stone: none
+  extra: none
+arguments:
+- id: symmetric
+  choice: uses
+  by: OpenAI Codex, prompted by Daniel Kodsi
+  date: '2026-12-25'
+  text: A surviving pin extends to a permutation. Unused doublets give the two-hat counterexample and
+    prevent an invariant choice from all pairs.
+  writeup: paired-sites-with-barcan
+  holds:
+  - truth-implies-five-necessity
+  fails:
+  - five-implies-two-hat-necessity
+  - truth-implies-two-hat-necessity
+  - relational-choice-r

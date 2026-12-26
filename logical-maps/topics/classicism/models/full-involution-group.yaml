@@ -29,6 +29,7 @@ purpose: >-
   object whose two arrows form a group, so that two worlds see each other and are swapped by a
   symmetry.
 meets:
+  two-arrow-monoid: The identity and the one other arrow act identically on the fixed domain.
   retractions: >-
     $k$ is its own retraction.
   two-element-arrow-group: The only arrows are the identity and the involution.
