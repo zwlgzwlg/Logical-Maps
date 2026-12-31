@@ -50,6 +50,10 @@ arguments:
     give the rigid continuum and its powers as before. Finite tag bounds
     still preclude the join of the countable family of exact even tags.
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  no-actuality-anywhere: >-
+    There is one object, so Actuality, a closed pure sentence, is false at every world if it is
+    false at the identity, where it is.
   some-truth-lost-within-every-truth: >-
     Pins are countable, and there are uncountably many index points. For any countable $N$ the
     partial identity on $N$, with the top tag and the empty word, agrees with the identity on

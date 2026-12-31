@@ -58,6 +58,12 @@ sigma_scope: Any signature Σ, every type and finite represented-power bound.
 definition: >-
   {{construction}} This is a [[large-set-model|large-set model]], not literally an [[action-model|action model]].
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  no-actuality-anywhere:
+    when: {construction: words}
+    text: >-
+      Every closed pure sentence that is true here is necessary, and Actuality is a closed pure
+      sentence and false here, so it is false at every world.
   one-individual: There is one individual at each world, and identity is literal, with values zero and one.
   pure-named-constant:
     when:

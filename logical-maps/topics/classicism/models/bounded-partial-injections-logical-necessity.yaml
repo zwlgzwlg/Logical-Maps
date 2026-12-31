@@ -43,6 +43,10 @@ arguments:
     witness in the one-object model. Compactness gives all instances
     together with every pure sentence used here.
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  no-actuality-anywhere: >-
+    There is one object, so Actuality, a closed pure sentence, is false at every world if it is
+    false at the identity, where it is.
   exchangeable-classes: >-
     $E$ consists of the propositions that $a$ survives, for $a$ in a class $K$ disjoint from
     $P$. $g$ moves the members of $S$ outside $P$ out of $S$ within their classes; $f$ is the

@@ -70,6 +70,12 @@ sigma_scope: any Σ
 definition: >-
   {{construction}}
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  no-actuality-anywhere:
+    when: {construction: partial}
+    text: >-
+      Every closed pure sentence that is true here is necessary, and Actuality is a closed pure
+      sentence and false here, so it is false at every world.
   undivided-actual-world-everywhere:
     when:
       construction: involution

@@ -44,6 +44,9 @@ arguments:
 # argument finite-rigidity-invariant-proposition-classes; true at every observation value.
 meets:
   # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  no-actuality-anywhere: >-
+    There is one object, so Actuality, a closed pure sentence, is false at every world if it is
+    false at the identity, where it is.
   finite-extension-properties-everywhere:
     when: {observations: cutoff-moving}
     text: >-
