@@ -14,6 +14,20 @@
 - **Truths are ND-necessary.** Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.
 - **Vanishing Actuality.** There is an actual-world proposition that is, necessarily, impossible if false: a true proposition that entails every true proposition and that is true at every world from which it is possible.
 - **□Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
+- **Boolean Completeness.** Every property of entities of a relational type has a greatest lower bound in that type.
+- **Boolean Completeness (type t).** Every property of propositions has a greatest lower bound.
+- **Countable Boolean Completeness.** Every countable property of entities of a relational type has a least upper bound in that type, where a property is countable relative to a type $\sigma$ when it injects into the finite cardinalities of properties of type $\sigma$; one instance for each $\sigma$.
+- **Countable Boolean Completeness (type t).** Every countable property of propositions has a least upper bound, where a property is countable relative to a type $\sigma$ when it injects into the finite cardinalities of properties of type $\sigma$; one instance for each $\sigma$.
+- **□Rigid Power.** Necessarily, if a relation is rigid, so is the property of being a rigid relation that entails it.
+- **□Rigid Rigidity.** Necessarily, being rigid is a rigid property of relations, including propositions.
+- **Necessity of Analysis.** Every first-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type $\sigma$ and each first-order analytical sentence.
+- **Necessity of Second-Order Analysis.** Every second-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type $\sigma$ and each second-order analytical sentence.
+- **Non-contingency of the Continuum Hypothesis.** Either necessarily every real number structure satisfies the continuum hypothesis, or necessarily every real number structure falsifies it: that every subproperty of the continuum either injects into the natural numbers or is in bijection with the continuum. One sentence for each type $\sigma$.
+- **Rigid Comprehension.** Every relation, including a proposition, is coextensive with a rigid one.
+- **Rigid Power.** If a relation is rigid, so is the property of being a rigid relation that entails it.
+- **Rigid Rigidity.** Being rigid is a rigid property of relations, including propositions.
+- **Tame Rigidity.** Every weakly rigid relation, including a proposition, is rigid.
+- **Weak Rigid Comprehension.** Every relation, including a proposition, is coextensive with a weakly rigid one, that is, with one that is weakly persistent and weakly inextensible.
 - **¬ B for pure sentences.** The B instance for every closed sentence in the pure language.
 - **¬ □Vicinity.** Necessarily, there is a true proposition that entails the possibility of each true proposition.
 - **¬ Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
@@ -147,6 +161,12 @@ Let $c\in\Sigma$ have relational type $\tau$, so $c=\top_\tau$ necessarily. Witn
 *General argument `arguments/sigma-top`. It requires that Every constant of Σ is relational, and each denotes the top element of its type. Here: This is the interpretation. By Claude Fable 5.1 (Anthropic), at Cian Dorr’s request, 2026-09-22.*
 
 *Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* Moved from the group finite-support-one-object to the topic; it uses nothing about the model.
+
+### Holds Boolean Completeness, Boolean Completeness (type t), Countable Boolean Completeness, Countable Boolean Completeness (type t), □Rigid Power, □Rigid Rigidity, Necessity of Analysis, Necessity of Second-Order Analysis, Non-contingency of the Continuum Hypothesis, Rigid Comprehension, Rigid Power, Rigid Rigidity, Tame Rigidity, Weak Rigid Comprehension.
+
+This model and [[symmetric-boolean-prefix-recurrent-colours]] differ only in their individuals, and one of the two has a single individual. By [[single-individual-variants]], they agree on the principles about types built from $t$ alone, and a schema that holds in the other holds in the one with a single individual. These hold there, and so here: [[boolean-completeness-r]], [[boolean-completeness-t]], [[countable-boolean-completeness-r]], [[countable-boolean-completeness-t]], [[necessary-rigid-power-r]], [[necessary-rigid-rigidity-r]], [[necessity-of-analysis]], [[necessity-of-second-order-analysis]], [[non-contingency-of-ch]], [[rigid-comprehension-r]], [[rigid-power-r]], [[rigid-rigidity-r]], [[tame-rigidity-r]], [[weak-rigid-comprehension-r]].
+
+*Address: `symmetric-boolean-prefix-recurrent-colours-individuals-singleton#single-individual-symmetric-boolean-prefix-recurrent-colours`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
 
 
 ## Notes

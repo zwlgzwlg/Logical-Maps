@@ -25,6 +25,11 @@
 - **□Relational Choice.** Necessarily, every serial binary relation has a functional subrelation.
 - **No Contingency (signature Σ).** Each closed sentence of the language of the fixed signature Sigma, if true, is necessary. A sentence schema, standing to No Pure Contingency as Possibility Maximalism (signature Σ) stands to Possibility Maximalism (pure).
 - **B for sentences of Σ.** The B instance for every closed sentence of the language of the fixed signature Sigma.
+- **Intensional Choice.** If a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.
+- **Modal Well-Ordering.** Every type, including e, has a relation that is necessarily a well-order of it.
+- **Modalized Relational Choice.** Every necessarily serial relation is entailed by a necessarily functional relation.
+- **□Intensional Choice.** Necessarily, if a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.
+- **□Modalized Relational Choice.** Necessarily, every necessarily serial relation is entailed by a necessarily functional relation.
 - **¬ Actuality.** There is a true proposition that entails every true proposition.
 - **¬ Atoms are self-atoms (type t).** Every atom is a self-atom: necessarily, if it is true, it is an atom.
 - **¬ Boolean Completeness (type t).** Every property of propositions has a greatest lower bound.
@@ -220,6 +225,12 @@ Each constant of Σ denotes what the closed pure term $\top_\tau$ of its type de
 *General argument `arguments/sigma-top-npc`. It requires that Every constant of Σ is relational, and each denotes the top element of its type. Here: The sole constant is propositional and denotes top. By Cian Dorr (observation); recorded by Claude Opus 5.5 (Anthropic), 2026-10-02.*
 
 *Revised 2026-10-03 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* The argument sigma-single-top, for Σ a single constant of type $t$ denoting $\top$, stated for every interpretation of Σ by top elements, now that such interpretations have no individual constants. It replaces that argument and nc-sigma-homogeneous, which reached the same verdicts through an individual constant when the model's automorphisms carry every individual to every other. With an individual constant and no such automorphisms the verdicts were unknown in 19 models, and nowhere did the individual constants settle a verdict differently.
+
+### Holds Intensional Choice, Modal Well-Ordering, Modalized Relational Choice, □Intensional Choice, □Modalized Relational Choice.
+
+This model and [[truncation-words]] differ only in how Σ is interpreted, so every closed pure term denotes the same in both. These hold there, and so here: [[intensional-choice-r]], [[modal-well-ordering-r]], [[modalized-relational-choice-r]], [[necessary-intensional-choice-r]], [[necessary-modalized-relational-choice-r]].
+
+*Address: `truncation-words-sigma-top#same-pure-theory-as-truncation-words`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
 
 
 ## Sources

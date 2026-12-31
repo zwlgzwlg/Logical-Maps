@@ -10,8 +10,20 @@
 - **No Contingency (signature Σ).** Each closed sentence of the language of the fixed signature Sigma, if true, is necessary. A sentence schema, standing to No Pure Contingency as Possibility Maximalism (signature Σ) stands to Possibility Maximalism (pure).
 - **□ND.** Necessarily, distinct things of any type are necessarily distinct.
 - **□Strong Actuality.** Necessarily, there is a true strong atom: a true proposition that necessarily entails every proposition or its negation.
+- **Axiom of Infinity (type t).** There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
+- **Infinity Schema (type t).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
+- **□Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
+- **□Potential Infinity (type t).** Necessarily, for every natural number there could be at least that many propositions.
+- **Possible Infinity (type t).** Possibly there are not finitely many propositions: the Axiom of Infinity at this type, under a diamond.
+- **Potential Infinity (type t).** For every natural number, there could be at least that many propositions: each number counted at type $t$ possibly holds of some property of propositions.
 - **¬ Witnessed Possibility.** For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.
 - **¬ Intensional Choice.** If a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.
+- **¬ Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
+- **¬ Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
+- **¬ □Axiom of Infinity (type e).** Necessarily, there are not finitely many individuals.
+- **¬ □Potential Infinity (type e).** Necessarily, for every natural number there could be at least that many individuals.
+- **¬ Possible Infinity (type e).** Possibly there are not finitely many individuals: the Axiom of Infinity at this type, under a diamond.
+- **¬ Potential Infinity (type e).** For every natural number, there could be at least that many individuals: each number counted at type $e$ possibly holds of some property of individuals.
 
 ## Definition
 
@@ -50,6 +62,12 @@ Every finite approximation interprets the new constant by a closed pure numeral 
 The designated point of [[full-infinite-s5]] in its ZF + socks setting has these pure verdicts. The construction preserves its complete pure theory.
 
 *Write-up: [independent-numeral-predicates](independent-numeral-predicates.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#reduct-full-infinite-s5-metatheory-socks`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
+
+### Holds Axiom of Infinity (type t), Infinity Schema (type t), □Axiom of Infinity (type t), □Potential Infinity (type t), Possible Infinity (type t), Potential Infinity (type t). Fails Axiom of Infinity (type e), Infinity Schema (type e), □Axiom of Infinity (type e), □Potential Infinity (type e), Possible Infinity (type e), Potential Infinity (type e).
+
+The same closed pure sentences are true here as at [[full-infinite-s5-metatheory-socks]]: The expansion is a model of the complete pure theory of the source's evaluation point. These hold there, and so here: [[axiom-of-infinity-t]], [[infinity-t]], [[necessary-axiom-of-infinity-t]], [[necessary-potential-infinity-t]], [[possible-infinity-t]], [[potential-infinity-t]]. These fail there, and so here: [[axiom-of-infinity-e]], [[infinity-e]], [[necessary-axiom-of-infinity-e]], [[necessary-potential-infinity-e]], [[possible-infinity-e]], [[potential-infinity-e]].
+
+*Address: `independent-numeral-predicates-source-full-infinite-s5-metatheory-socks#same-pure-theory-as-full-infinite-s5-metatheory-socks`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
 
 
 ## Sources

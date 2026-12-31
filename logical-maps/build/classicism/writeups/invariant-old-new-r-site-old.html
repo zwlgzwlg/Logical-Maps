@@ -353,6 +353,13 @@ necessarily possible.</li>
 is not a successor and successor is injective on numbers, the numbers at
 <span class="math inline">\sigma</span> form a rigid property. One
 sentence for each type <span class="math inline">\sigma</span>.</li>
+<li><strong>Axiom of Infinity (type e).</strong> There are not finitely
+many individuals. No finite cardinality holds of the universal property,
+so the domain of the type cannot be exhausted by finitely many steps
+from the empty property.</li>
+<li><strong>Infinity Schema (type e).</strong> There are arbitrarily
+many pairwise distinct entities of this fixed type; one sentence for
+each positive integer n.</li>
 <li><strong>□.3.</strong> Necessarily, of any two propositions,
 necessarily the first is false unless settled true, or necessarily the
 second is.</li>
@@ -361,6 +368,9 @@ necessarily possible is possibly necessary.</li>
 <li><strong>□Intensional Choice.</strong> Necessarily, if a property is
 necessarily instantiated, then some property entailing it is necessarily
 uniquely instantiated.</li>
+<li><strong>Possible Infinity (type e).</strong> Possibly there are not
+finitely many individuals: the Axiom of Infinity at this type, under a
+diamond.</li>
 <li><strong>Irrecoverability.</strong> Every truth could be true in such
 a way that, once it has been given up, it can be regained only at worlds
 from which everything now true is still possible.</li>
@@ -751,6 +761,55 @@ finite set of points; arrows agreeing on such a set transport the entity
 alike, since they still agree on it after any further arrow. By Claude
 Fable 5.1 (Anthropic), prompted by Zachary Goodsell,
 2026-10-23.</em></p>
+<h3 id="holds-axiom-of-infinity-type-e-infinity-schema-type-e.">Holds
+Axiom of Infinity (type e), Infinity Schema (type e).</h3>
+<p>The Infinity schema at type <span class="math inline">e</span> holds,
+since for each <span class="math inline">n</span> there are <span
+class="math inline">n</span> different individuals at the evaluation
+object and identity is literal there. For the Axiom, let <span
+class="math inline">\Phi</span> be the entity of type <span
+class="math inline">(et)t</span> whose actual extension is the set of
+properties with finite actual extension. The domains contain what closed
+terms with parameters define, so there is an entity <span
+class="math inline">W:=\lambda Y\, .\,\forall X\, .\,YX\to\Phi X</span>,
+true of exactly the properties of properties that hold only of
+properties with finite actual extension. <span
+class="math inline">W</span> holds of <span class="math inline">\mathbf
+0_e</span>. If <span class="math inline">W</span> holds of <span
+class="math inline">Y</span> and <span
+class="math inline">\operatorname{Suc}_eY</span> holds of <span
+class="math inline">X</span>, then for some <span
+class="math inline">y</span> that has <span class="math inline">X</span>
+the property <span class="math inline">\lambda u\, .\,Xu\land u\ne
+y</span> has <span class="math inline">Y</span>, so its actual extension
+is finite; identity being literal, that of <span
+class="math inline">X</span> has just one member more; so <span
+class="math inline">W</span> holds of <span
+class="math inline">\operatorname{Suc}_eY</span>. Hence <span
+class="math inline">W</span> holds of every finite cardinality, and none
+holds of <span class="math inline">\lambda u\, .\,\top</span>, whose
+actual extension is infinite. Only the evaluation object is considered,
+so it does not matter how necessity is evaluated.</p>
+<p><em>General argument
+<code>arguments/axiom-of-infinity-infinitely-many-actual-individuals</code>.
+It requires that For <span class="math inline">\sigma=e</span> and <span
+class="math inline">\sigma=t</span>, identity at type <span
+class="math inline">\sigma</span> is literal at the evaluation object,
+and some entity of type <span class="math inline">(\sigma t)t</span>
+there has as its actual extension exactly the entities of type <span
+class="math inline">\sigma t</span> there whose actual extensions are
+finite: as when every set of tuples is an actual extension at the
+evaluation object, or every set of tuples with a support of the kind the
+model requires, finiteness being preserved by every symmetry. This is
+finite-extension-properties-everywhere at the evaluation object alone,
+and it does not matter whether the model is literally an action model.
+Here: The construction gives this at every object
+(<a class="xref" data-xref="symmetric-ideally-full" data-default="1" href="../index.html#group/symmetric-ideally-full">Symmetric
+ideally-full models</a>): the domains hold every symmetric intension
+pinned down by a finite set. It requires that There are infinitely many
+individuals at the evaluation world. Here: By definition of <span
+class="math inline">E</span>. By Claude Opus 5.6 (Anthropic), prompted
+by Cian Dorr, 2026-12-26.</em></p>
 <h3 id="fails-potential-infinity-type-e.">Fails □Potential Infinity
 (type e).</h3>
 <p>Let <span class="math inline">v</span> and <span
@@ -1269,6 +1328,43 @@ exchanged for the unmarked members of <span class="math inline">Q</span>
 outside <span class="math inline">f(N)</span>. The marked individual and
 <span class="math inline">d</span> are fixed by all symmetries. By
 Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.</em></p>
+<h3 id="holds-possible-infinity-type-e.">Holds Possible Infinity (type
+e).</h3>
+<p>Let <span class="math inline">v</span> be the reachable object with
+infinitely many individuals, and <span class="math inline">\Phi</span>
+the entity of type <span class="math inline">(et)t</span> there whose
+actual extension is the set of properties with finite actual extension.
+As a term with the parameter <span class="math inline">\Phi</span>
+defines it, there is at <span class="math inline">v</span> an entity
+<span class="math inline">W:=\lambda Y\, .\,\forall X\, .\,YX\to\Phi
+X</span>. It holds of <span class="math inline">\mathbf 0_e</span>, and
+identity being literal at <span class="math inline">v</span> it holds of
+<span class="math inline">\operatorname{Suc}_eY</span> whenever it holds
+of <span class="math inline">Y</span>, since removing one instance from
+a property with infinite actual extension leaves an infinite one. So at
+<span class="math inline">v</span> every finite cardinality holds only
+of properties with finite actual extension, and none holds of the
+universal property: the Axiom of Infinity at type <span
+class="math inline">e</span> is true at <span
+class="math inline">v</span>, and is therefore possible at the
+evaluation point.</p>
+<p><em>General argument
+<code>arguments/possible-infinity-infinitely-many-individuals-somewhere</code>.
+It requires that At some object <span class="math inline">v</span>
+reachable from the evaluation point there are infinitely many
+individuals, identity at type <span class="math inline">e</span> is
+literal, and some entity of type <span class="math inline">(et)t</span>
+has as its actual extension exactly the properties whose actual
+extensions are finite (as when every set of tuples, or every suitably
+supported one, is an actual extension at <span
+class="math inline">v</span>). What is true at <span
+class="math inline">v</span> is possible at the evaluation point. Here:
+At <span class="math inline">E</span> the individuals are <span
+class="math inline">d</span> and the natural numbers, and the domains
+hold the intension, symmetric and pinned down by <span
+class="math inline">\emptyset</span>, that holds of the properties with
+finite extension. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr,
+2026-12-26.</em></p>
 <h3
 id="fails-independence-signature-σ-witnessed-possibility-separated-structure-maximalism-signature-σ.">Fails
 Independence (signature Σ), Witnessed Possibility, Separated Structure,

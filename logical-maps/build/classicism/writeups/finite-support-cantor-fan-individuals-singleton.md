@@ -17,6 +17,23 @@
 - **Necessity of Arithmetic.** Every arithmetical sentence is either necessarily true or necessarily false, given that possibly zero is not a successor and successor is injective on numbers, where the numbers are the finite cardinalities of properties of a type $\sigma$. One sentence for each type $\sigma$ and each arithmetical sentence at $\sigma$.
 - **Necessity of Second-Order Analysis.** Every second-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type $\sigma$ and each second-order analytical sentence.
 - **Transversal Choice.** Every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.
+- **Atoms are self-atoms.** At each relational type, every atom is a self-atom: necessarily, if it is instantiated, it is an atom.
+- **Atoms are self-atoms (type t).** Every atom is a self-atom: necessarily, if it is true, it is an atom.
+- **Atoms are strong atoms.** At each relational type, every atom is a strong atom: it necessarily entails every entity of the type or its negation.
+- **Atoms are strong atoms (type t).** Every atom is a strong atom.
+- **Axiom of Infinity (type t).** There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
+- **BF (type t).** If every proposition necessarily has a property, then necessarily every proposition has it.
+- **Infinity Schema (type t).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
+- **□Atoms are self-atoms.** Necessarily, at each relational type, every atom is a self-atom: necessarily, if it is instantiated, it is an atom.
+- **□Atoms are self-atoms (type t).** Necessarily, every atom is a self-atom: necessarily, if it is true, it is an atom.
+- **□Atoms are strong atoms.** Necessarily, at each relational type, every atom is a strong atom: it necessarily entails every entity of the type or its negation.
+- **□Atoms are strong atoms (type t).** Necessarily, every atom is a strong atom.
+- **□Self-Atomicity.** Necessarily, at each relational type, every possible entity (one distinct from bottom) is entailed by a self-atom: a possible entity that necessarily, if instantiated, is an atom.
+- **□Self-Atomicity (type t).** Necessarily, every possible proposition is entailed by a self-atom: a possible proposition that necessarily, if true, is an atom, that is, one that entails that it is the actual world.
+- **Possible Infinity (type t).** Possibly there are not finitely many propositions: the Axiom of Infinity at this type, under a diamond.
+- **Potential Infinity (type t).** For every natural number, there could be at least that many propositions: each number counted at type $t$ possibly holds of some property of propositions.
+- **Self-Atomicity.** At each relational type, every possible entity (one distinct from bottom) is entailed by a self-atom: a possible entity that necessarily, if instantiated, is an atom.
+- **Self-Atomicity (type t).** Every possible proposition is entailed by a self-atom: a possible proposition that necessarily, if true, is an atom, that is, one that entails that it is the actual world.
 - **¬ Countable Boolean Completeness (type t).** Every countable property of propositions has a least upper bound, where a property is countable relative to a type $\sigma$ when it injects into the finite cardinalities of properties of type $\sigma$; one instance for each $\sigma$.
 - **¬ Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 - **¬ Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
@@ -27,6 +44,16 @@
 - **¬ Separated Structure.** For each typed nonlogical constant c and closed same-typed terms F,G not containing c, equality after application to c implies equality of F and G.
 - **¬ Independence (signature Σ).** No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.
 - **¬ Maximalism (signature Σ).** The Maximalism schema for the fixed nonlogical signature Σ: every closed identity of its language not provable in C(Σ) is false.
+- **¬ Atomicity (type t).** Every non-bottom proposition has an atom below it.
+- **¬ □Atomicity (type t).** Necessarily, every non-bottom proposition has an atom below it.
+- **¬ □Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
+- **¬ □Potential Infinity (type t).** Necessarily, for every natural number there could be at least that many propositions.
+- **¬ □Self-atoms are atoms (type t).** Necessarily, every self-atom is an atom.
+- **¬ □Self-atoms are strong atoms (type t).** Necessarily, every self-atom is a strong atom.
+- **¬ □Strong Atomicity (type t).** Necessarily, every possible proposition is entailed by a strong atom, one that is possible and necessarily entails every proposition or its negation.
+- **¬ Self-atoms are atoms (type t).** Every self-atom is an atom.
+- **¬ Self-atoms are strong atoms (type t).** Every self-atom is a strong atom.
+- **¬ Strong Atomicity (type t).** Every possible proposition is entailed by a strong atom, one that is possible and necessarily entails every proposition or its negation.
 
 ## Definition
 
@@ -159,6 +186,12 @@ Take any object reachable from the evaluation point. For an equivalence relation
 *Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* Moved from the group finite-support-one-object to the topic. Its first sentence, deriving extensional fullness from ideal fullness, is now the group's reason for meeting extensionally-full.
 
 *Revised 2026-12-26 by Claude Opus 5.6 (Anthropic), prompted by Cian Dorr:* The necessary forms added: the condition is about every object, and so is the argument.
+
+### Holds Atoms are self-atoms, Atoms are self-atoms (type t), Atoms are strong atoms, Atoms are strong atoms (type t), Axiom of Infinity (type t), BF (type t), Infinity Schema (type t), □Atoms are self-atoms, □Atoms are self-atoms (type t), □Atoms are strong atoms, □Atoms are strong atoms (type t), □Self-Atomicity, □Self-Atomicity (type t), Possible Infinity (type t), Potential Infinity (type t), Self-Atomicity, Self-Atomicity (type t). Fails Atomicity (type t), □Atomicity (type t), □Axiom of Infinity (type t), □Potential Infinity (type t), □Self-atoms are atoms (type t), □Self-atoms are strong atoms (type t), □Strong Atomicity (type t), Self-atoms are atoms (type t), Self-atoms are strong atoms (type t), Strong Atomicity (type t).
+
+This model and [[finite-support-cantor-fan]] differ only in their individuals, and one of the two has a single individual. By [[single-individual-variants]], they agree on the principles about types built from $t$ alone, and a schema that holds in the other holds in the one with a single individual. These hold there, and so here: [[atoms-are-self-atoms-r]], [[atoms-are-self-atoms-t]], [[atoms-are-strong-atoms-r]], [[atoms-are-strong-atoms-t]], [[axiom-of-infinity-t]], [[barcan-t]], [[infinity-t]], [[necessary-atoms-are-self-atoms-r]], [[necessary-atoms-are-self-atoms-t]], [[necessary-atoms-are-strong-atoms-r]], [[necessary-atoms-are-strong-atoms-t]], [[necessary-self-atomicity-r]], [[necessary-self-atomicity-t]], [[possible-infinity-t]], [[potential-infinity-t]], [[self-atomicity-r]], [[self-atomicity-t]]. These fail there, and so here: [[atomicity-t]], [[necessary-atomicity-t]], [[necessary-axiom-of-infinity-t]], [[necessary-potential-infinity-t]], [[necessary-self-atoms-are-atoms-t]], [[necessary-self-atoms-are-strong-atoms-t]], [[necessary-strong-atomicity-t]], [[self-atoms-are-atoms-t]], [[self-atoms-are-strong-atoms-t]], [[strong-atomicity-t]].
+
+*Address: `finite-support-cantor-fan-individuals-singleton#single-individual-finite-support-cantor-fan`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
 
 
 ## Notes

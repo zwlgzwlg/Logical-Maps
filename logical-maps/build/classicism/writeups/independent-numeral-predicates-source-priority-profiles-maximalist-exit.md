@@ -7,7 +7,18 @@
 - **Independence (signature Σ).** No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.
 - **Finite Weak Inextensibility.** Every weakly inextensible relation, including a proposition, is finite.
 - **Possibility+ (pure).** The strengthened Possibility Maximalism schema for pure C-consistent formulas whose only free variables are the displayed individual variables; include the empty tuple.
+- **Relational Choice.** Every serial binary relation has a functional subrelation.
+- **Transversal Choice.** Every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.
+- **Transversal.** There is a property of properties that picks out exactly one property from each coextension class, that is, exactly one property coextensive with any given property.
+- **Truths are 5-necessary.** Every truth is 5-necessary: necessary under every S5 operator.
+- **Well-Ordering.** Every type, including e, is well-ordered by some relation.
+- **Zorn's Lemma.** If a preorder is such that every chain, that is, every property it totally orders, has an upper bound, then something is maximal: everything above it is also below it.
 - **¬ Witnessed Possibility.** For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.
+- **¬ 5-necessities are ND-necessary.** Whatever is 5-necessary is ND-necessary.
+- **¬ 5-necessities are two-hat necessary.** Whatever is 5-necessary is two-hat necessary.
+- **¬ Truths are two-hat necessary.** Every truth is two-hat necessary.
+- **¬ Truths are ND-necessary.** Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.
+- **¬ Two-hat necessities are ND-necessary.** Whatever is two-hat necessary is ND-necessary: the distinctness-preserving modality agrees with its hat.
 
 ## Definition
 
@@ -28,6 +39,12 @@ In the numerical variants every finite list of closed pure terms excludes at mos
 The expansion preserves the pure theory of the designated point.
 
 *Write-up: [expansions-with-independent-numerals](expansions-with-independent-numerals.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#reduct-priority-profiles-maximalist-exit`. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2026-12-24.*
+
+### Holds Relational Choice, Transversal Choice, Transversal, Truths are 5-necessary, Well-Ordering, Zorn's Lemma. Fails 5-necessities are ND-necessary, 5-necessities are two-hat necessary, Truths are two-hat necessary, Truths are ND-necessary, Two-hat necessities are ND-necessary.
+
+The same closed pure sentences are true here as at [[priority-profiles-maximalist-exit]]: The expansion is a model of the complete pure theory of the source's evaluation point. These hold there, and so here: [[relational-choice-r]], [[transversal-choice-r]], [[transversal-r]], [[truth-implies-five-necessity]], [[well-ordering-r]], [[zorn-r]]. These fail there, and so here: [[five-implies-nd-necessity]], [[five-implies-two-hat-necessity]], [[truth-implies-two-hat-necessity]], [[truths-are-nd-necessary]], [[two-hat-implies-nd-necessity]].
+
+*Address: `independent-numeral-predicates-source-priority-profiles-maximalist-exit#same-pure-theory-as-priority-profiles-maximalist-exit`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
 
 
 ## Sources

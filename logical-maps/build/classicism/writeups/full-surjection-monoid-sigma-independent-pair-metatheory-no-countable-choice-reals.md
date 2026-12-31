@@ -31,7 +31,9 @@
 - **¬ Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 - **¬ Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
 - **¬ Possible Infinity (type e).** Possibly there are not finitely many individuals: the Axiom of Infinity at this type, under a diamond.
+- **¬ B for sentences of Σ.** The B instance for every closed sentence of the language of the fixed signature Sigma.
 - **¬ Potential Infinity (type e).** For every natural number, there could be at least that many individuals: each number counted at type $e$ possibly holds of some property of individuals.
+- **¬ Irrecoverability.** Every truth could be true in such a way that, once it has been given up, it can be regained only at worlds from which everything now true is still possible.
 - **¬ .2.** The Geach axiom, or .2: whatever is possibly necessary is necessarily possible.
 - **¬ ND (type t).** Distinct propositions are necessarily distinct.
 
@@ -185,11 +187,23 @@ No two individuals are distinct, and the numeral $\operatorname{Suc}_e\mathbf{0}
 
 *Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* Moved from the group finite-support-one-object to the topic.
 
+### Fails B for sentences of Σ.
+
+The combination $r$ is denoted by a closed sentence $R$ of the language of Σ. $\Diamond R$ is true at the evaluation point. It is false at $h$ and at every later world, so $\Box\Diamond\Diamond R$ is false at the evaluation point. So B fails for $\Diamond R$.
+
+*General argument `arguments/pair-combination-lost`. It requires that Σ consists of exactly two propositional constants $c,d$ (type $t$), denoting propositions $p,q$ that meet the conditions of independent-pair. Here: This is the interpretation. It requires that Σ consists of two propositional constants denoting propositions $p$ and $q$ at the evaluation object. For some Boolean combination $r$ of $p$ and $q$, $r$ is true at some arrow out of the evaluation object, and for some arrow $h$ out of it, $r$ is false at $m\circ h$ for every arrow $m$. Here: After a surjection $h$ with $h0=h1$, $p$ is false. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
+
 ### Fails Potential Infinity (type e).
 
 The numeral $\operatorname{Suc}_e\operatorname{Suc}_e\mathbf{0}_e$, a finite cardinality, holds of no property at any world: a property it holds of has two distinct instances, and no two individuals are distinct. So Potential Infinity (type $e$) fails, at that number. This is the strongest of the failures of infinity at type $e$ in such a model, the Axiom of Infinity and Possible Infinity each implying Potential Infinity.
 
 *General argument `arguments/potential-infinity-one-individual`. It requires that There is exactly one individual, at every world. Here: There is a single individual at every object. By Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell, 2026-11-24.*
+
+### Fails Irrecoverability.
+
+Irrecoverability says that if $p$ is true, then it is possible that $p$ is true and that every truth $q$ is such that, necessarily, if $p$ has become false then necessarily, if $p$ is true again, $q$ is still possible. Let $w$ be the evaluation point or any world seen from it at which $p$ is true, and let $v$ be as in the condition, and $q$ the proposition true at $w$ and impossible at $v$. From $v$ one sees a world at which $p$ is false, and from this a world at which $p$ is true. At the latter $q$ is not possible, since it is impossible at $v$. So at $w$ the truth $q$ is a counterexample to the generalization. As $w$ was any such world, Irrecoverability fails for $p$.
+
+*General argument `arguments/regained-truth-irrecoverability`. It requires that Some proposition $p$ of the evaluation object is true there, and the following holds of the evaluation point and of every world $w$ seen from it at which $p$ is true. From $w$ one sees a world $v$ such that (i) some proposition true at $w$, which may be any proposition of the object at which $w$ is, is impossible at $v$, and (ii) from $v$ one sees a world at which $p$ is false and from which one sees a world at which $p$ is true. (The model need not be an action model.) Where entities are compared up to a filter or on trees, worlds are counted as they count for necessity: a set of arrows that necessity disregards is left out. In a Boolean-valued model a world includes a generic filter. Here: Fix a point $a$, and let $p$ be true at the surjections that fix $a$. From a surjection $w$ in $p$ go on by a surjection $v$ that is not injective: the proposition true at $w$ alone is impossible from then on, since no $m\circ v$ is the identity. A permutation then takes $v(w(a))$ to a point other than $a$, making $p$ false, and another takes it to $a$. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 
 ### Holds Rigid Power, □Rigid Power.
 

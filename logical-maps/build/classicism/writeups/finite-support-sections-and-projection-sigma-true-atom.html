@@ -381,6 +381,10 @@ class="math inline">n\ge1</span>.</li>
 is not a successor and successor is injective on numbers, the numbers at
 <span class="math inline">\sigma</span> form a rigid property. One
 sentence for each type <span class="math inline">\sigma</span>.</li>
+<li><strong>B for sentences of Σ.</strong> The B instance for every
+closed sentence of the language of the fixed signature Sigma.</li>
+<li><strong>B for pure sentences.</strong> The B instance for every
+closed sentence in the pure language.</li>
 <li><strong>.3.</strong> The axiom .3: of any two propositions,
 necessarily the first is false unless settled true, or necessarily the
 second is.</li>
@@ -417,8 +421,6 @@ binary relation has a functional subrelation.</li>
 <li><strong>□Transversal Choice.</strong> Necessarily, every equivalence
 relation, at any type including e, has a transversal, that is, a
 property with exactly one instance in each of its cells.</li>
-<li><strong>B for pure sentences.</strong> The B instance for every
-closed sentence in the pure language.</li>
 <li><strong>ND.</strong> Distinct things of any type are necessarily
 distinct.</li>
 <li><strong>Necessity of Second-Order Analysis.</strong> Every
@@ -1250,6 +1252,35 @@ Here: Ideally full with the ideal of finite sets at both objects: every
 intension pinned down by a finite set is in the domain, and every entity
 in a domain is one. By Claude Fable 5.1 (Anthropic), prompted by Zachary
 Goodsell, 2026-10-23.</em></p>
+<h3 id="holds-b-for-sentences-of-σ-b-for-pure-sentences.">Holds B for
+sentences of Σ, B for pure sentences.</h3>
+<p>The truth value of a closed sentence at an arrow <span
+class="math inline">m</span> is its truth value at the identity of the
+target of <span class="math inline">m</span> when each constant <span
+class="math inline">c</span> denotes the transport of its denotation
+along <span class="math inline">m</span>. Let <span
+class="math inline">P</span> be a closed sentence of the language of Σ
+that is true at the evaluation point, let <span
+class="math inline">h</span> be any arrow out of the evaluation object,
+and take <span class="math inline">k</span> as in the condition. The
+target of <span class="math inline">k\circ h</span> is the evaluation
+object and every constant denotes there what it denotes at the
+evaluation point, so <span class="math inline">P</span> is true at <span
+class="math inline">k\circ h</span>. Hence <span
+class="math inline">\Diamond P</span> is true at <span
+class="math inline">h</span>. As <span class="math inline">h</span> was
+arbitrary, <span class="math inline">\Box\Diamond P</span>. Pure
+sentences are a special case.</p>
+<p><em>General argument <code>arguments/arrows-back-fixing-names</code>.
+It requires that The model is an action model, its domains perhaps
+restricted. After every arrow <span class="math inline">h</span> out of
+the evaluation object, whatever its target, there is an arrow <span
+class="math inline">k</span> back to the evaluation object such that
+<span class="math inline">k\circ h</span> leaves the denotation of every
+constant of Σ unchanged. Here: Every arrow out of <span
+class="math inline">W_0</span> has a retraction, and the composite of
+the two, the identity, fixes every entity. By Claude Opus 5.6
+(Anthropic), prompted by Cian Dorr, 2026-12-26.</em></p>
 <h3 id="holds-.3.">Holds .3.</h3>
 <p>Suppose <span class="math inline">\Box p\land\neg q</span> holds at
 an arrow <span class="math inline">h</span> and <span
@@ -1289,6 +1320,56 @@ the <span class="math inline">e_T=f_T\circ\pi</span>, with <span
 class="math inline">\pi=\pi\circ e_T</span> and <span
 class="math inline">e_U=e_U\circ e_T</span>. By Claude Opus 5.5
 (Anthropic), prompted by Cian Dorr, 2026-12-11.</em></p>
+<h3 id="fails-countable-boolean-completeness-type-t.-1">Fails Countable
+Boolean Completeness (type t).</h3>
+<p>Let <span class="math inline">F</span> be the property whose actual
+extension is <span class="math inline">\{p_0,p_1,\dots\}</span>. The
+relation given with it maps its instances one to one into the numerals,
+so <span class="math inline">F</span> is countable. Let <span
+class="math inline">z</span> be any upper bound of <span
+class="math inline">F</span>, that is, a proposition entailed by every
+<span class="math inline">p_n</span>, and let <span
+class="math inline">r</span> be a proposition compatible with <span
+class="math inline">z</span> and incompatible with every <span
+class="math inline">p_n</span>. Then every <span
+class="math inline">p_n</span> entails <span
+class="math inline">z\wedge\neg r</span>, which is therefore an upper
+bound; and <span class="math inline">z</span> does not entail it, since
+<span class="math inline">z</span> is compatible with <span
+class="math inline">r</span>. So no upper bound is least.</p>
+<p><em>General argument
+<code>arguments/countable-family-without-join</code>. It requires that
+At the evaluation object there are pairwise distinct propositions <span
+class="math inline">p_0,p_1,\dots</span> such that every proposition
+there entailed by all of them is compatible with some proposition <span
+class="math inline">r</span> that is incompatible with each of them.
+Some property in the domain has <span
+class="math inline">\{p_0,p_1,\dots\}</span> as its actual extension,
+and some relation in the domain has as its actual extension a pairing of
+these propositions with numerals of some type, different propositions
+being paired with different numerals. (Where a model is obtained by
+compactness, this is asked of the models it is obtained from: no
+constant of Σ occurs in the principle.) Here: Let <span
+class="math inline">p_n</span> be true at the sections <span
+class="math inline">f_T</span> whose sequence <span
+class="math inline">T</span> begins with exactly <span
+class="math inline">2n</span> zeros. A proposition <span
+class="math inline">z</span> entailed by every <span
+class="math inline">p_n</span> is pinned down by the numbers below some
+<span class="math inline">m</span>, so it is true at every <span
+class="math inline">f_T</span> for which <span
+class="math inline">T</span> begins with <span
+class="math inline">m</span> zeros. Let <span
+class="math inline">r</span> be true at the <span
+class="math inline">f_T</span> for which <span
+class="math inline">T</span> begins with exactly <span
+class="math inline">2m+1</span> zeros. The domains hold every intension
+that depends only on the target of an arrow, so any set of propositions,
+and any pairing of them with the numerals of type <span
+class="math inline">t</span>, which are pairwise distinct, is an actual
+extension. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi; this
+formulation, Claude Opus 5.6 (Anthropic), prompted by Cian Dorr,
+2026-12-26.</em></p>
 <h3 id="holds-.2.">Holds .2.</h3>
 <p>Suppose <span class="math inline">\Box p</span> holds at an arrow
 <span class="math inline">h</span>, so <span

@@ -44,6 +44,7 @@
 - **¬ No Contingency (signature Σ).** Each closed sentence of the language of the fixed signature Sigma, if true, is necessary. A sentence schema, standing to No Pure Contingency as Possibility Maximalism (signature Σ) stands to Possibility Maximalism (pure).
 - **¬ Strong Atomicity (type t).** Every possible proposition is entailed by a strong atom, one that is possible and necessarily entails every proposition or its negation.
 - **¬ Fregean Axiom.** Materially equivalent propositions are identical.
+- **¬ B for sentences of Σ.** The B instance for every closed sentence of the language of the fixed signature Sigma.
 - **¬ .2.** The Geach axiom, or .2: whatever is possibly necessary is necessarily possible.
 - **¬ ND (type t).** Distinct propositions are necessarily distinct.
 
@@ -274,6 +275,12 @@ Let $k$ out of the evaluation object have distinct $j\ne j^{\prime}$ after it wi
 The propositions $\top$ and $\{1\}$ are in the domain, the model being full; they are both true at the evaluation point and differ at the other arrow, so the Fregean Axiom fails.
 
 *Source: Classicism, p. 61. General argument `arguments/nonidentity-arrow`. It requires that The model is full: at each object, the domain of each relational type contains every intension of that type. Here: Every intension of every relational type is present at every object (Classicism, §3.5, p. 59). It requires that Some arrow out of the evaluation object is not its identity. Here: $c$. By Claude Opus 5.5 (Anthropic), at Cian Dorr's direction, 2026-10-06.*
+
+### Fails B for sentences of Σ.
+
+The combination $r$ is denoted by a closed sentence $R$ of the language of Σ. $\Diamond R$ is true at the evaluation point. It is false at $h$ and at every later world, so $\Box\Diamond\Diamond R$ is false at the evaluation point. So B fails for $\Diamond R$.
+
+*General argument `arguments/pair-combination-lost`. It requires that Σ consists of exactly two propositional constants $c,d$ (type $t$), denoting propositions $p,q$ that meet the conditions of independent-pair. Here: This is the interpretation. It requires that Σ consists of two propositional constants denoting propositions $p$ and $q$ at the evaluation object. For some Boolean combination $r$ of $p$ and $q$, $r$ is true at some arrow out of the evaluation object, and for some arrow $h$ out of it, $r$ is false at $m\circ h$ for every arrow $m$. Here: After $a$ the word always ends in $a$, and $p$ is false. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
 
 ### Holds □Relational Choice.
 

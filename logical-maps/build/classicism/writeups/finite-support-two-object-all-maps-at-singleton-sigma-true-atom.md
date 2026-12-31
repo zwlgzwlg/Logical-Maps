@@ -39,9 +39,9 @@
 - **¬ □Weakly Inextensible Comprehension.** Necessarily, every relation, including a proposition, is coextensive with a weakly inextensible one.
 - **¬ □Weakly Rigid Power.** Necessarily, if a relation is weakly rigid, so is the property of being a weakly rigid relation that entails it.
 - **¬ Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
+- **¬ □Countable Boolean Completeness (type t).** Necessarily, every countable property of propositions has a least upper bound, with countability relative to a type $\sigma$ as in Countable Boolean Completeness (type t); one instance for each $\sigma$.
 - **¬ □.3.** Necessarily, of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
 - **¬ McKinsey.** The McKinsey axiom: whatever is necessarily possible is possibly necessary.
-- **¬ □Countable Boolean Completeness (type t).** Necessarily, every countable property of propositions has a least upper bound, with countability relative to a type $\sigma$ as in Countable Boolean Completeness (type t); one instance for each $\sigma$.
 
 ## Definition
 
@@ -139,6 +139,12 @@ The numbers at a type $\sigma$ are the instances of $\mathbb N_\sigma$, the leas
 
 *General argument `arguments/arithmetic-necessitism-extensionally-full`. It requires that The model is an action model, its domains perhaps restricted, that is extensionally full at every object: every set of tuples from the domains at an object is the extension, at the identity arrow, of an element of the domain of the matching relational type there. (A model whose tables are compared only up to a filter is not an action model: what is necessary need not hold at any one arrow, and the arguments that use this condition can fail.) Here: Every intension at $W_1$ is in the domain (see the argument for Atomicity), so any set of tuples is the extension at the identity of one of them. At $W_0$ an intension that depends only on the arrow's codomain is pinned down by the empty set. By Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell, 2026-10-23.*
 
+### Fails □Countable Boolean Completeness (type t).
+
+At the object given by the condition, Countable Boolean Completeness fails at type $t$, so it is not necessary there or at the evaluation point. Let $F$ be the property whose actual extension is $\{p_0,p_1,\dots\}$. The relation given with it maps its instances one to one into the numerals, so $F$ is countable. Let $z$ be any upper bound of $F$, that is, a proposition entailed by every $p_n$, and let $r$ be a proposition compatible with $z$ and incompatible with every $p_n$. Then every $p_n$ entails $z\wedge\neg r$, which is therefore an upper bound; and $z$ does not entail it, since $z$ is compatible with $r$. So no upper bound is least.
+
+*General argument `arguments/countable-family-without-join-somewhere`. It requires that At some object reachable from the evaluation point there are pairwise distinct propositions $p_0,p_1,\dots$ such that every proposition there entailed by all of them is compatible with some proposition $r$ that is incompatible with each of them. Some property in the domain has $\{p_0,p_1,\dots\}$ as its actual extension, and some relation in the domain has as its actual extension a pairing of these propositions with numerals of some type, different propositions being paired with different numerals. In a model that compares tables along a filter or trees, a reachable object is the target of some entrance in every set of entrances belonging to the filter. Here: At $W_0$ let $p_n$ be true at the maps from $\mathbb N$ to itself that are constant on $\{0,\dots,2n-1\}$ and first change value at $2n$, for $n\ge1$. A proposition $z$ entailed by every $p_n$ is pinned down by the numbers below some $m$, so it is true at every map constant on them. Let $r$ be true at the maps that first change value at $2m+1$. The domains hold every intension that depends only on the target of an arrow, so any set of propositions, and any pairing of them with the numerals of type $t$, which are pairwise distinct, is an actual extension. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi; this formulation, Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
+
 ### Fails □.3.
 
 The argument crossing-persistent-dot-three at the identity of that object refutes .3 there; an arrow into it is a world at which .3 fails.
@@ -208,12 +214,6 @@ Take any object reachable from the evaluation point. For an equivalence relation
 *Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* Moved from the group finite-support-one-object to the topic. Its first sentence, deriving extensional fullness from ideal fullness, is now the group's reason for meeting extensionally-full.
 
 *Revised 2026-12-26 by Claude Opus 5.6 (Anthropic), prompted by Cian Dorr:* The necessary forms added: the condition is about every object, and so is the argument.
-
-### Fails □Countable Boolean Completeness (type t).
-
-[[finite-support-two-object-all-maps]] is seen from this model: The two records evaluate the same model at different objects, and there are arrows from this one to the other. So every pure sentence necessary here is true there. Not necessary here, since they or their necessitations fail there: [[countable-boolean-completeness-t]].
-
-*Address: `finite-support-two-object-all-maps-at-singleton-sigma-true-atom#sees-finite-support-two-object-all-maps`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 
 
 ## Notes

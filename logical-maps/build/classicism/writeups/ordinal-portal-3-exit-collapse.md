@@ -16,6 +16,9 @@
 - **□Atoms are strong atoms.** Necessarily, at each relational type, every atom is a strong atom: it necessarily entails every entity of the type or its negation.
 - **□Self-atoms are atoms.** Necessarily, at each relational type, every self-atom is an atom.
 - **□Self-atoms are strong atoms.** Necessarily, at each relational type, every self-atom is a strong atom: it necessarily entails every entity of the type or its negation.
+- **□5-necessities are ND-necessary.** Necessarily, whatever is 5-necessary is ND-necessary. In C this is the identity $\Box_5=\Box_{\ne}$.
+- **□5-necessities are two-hat necessary.** Necessarily, whatever is 5-necessary is two-hat necessary. In C this is the identity $\Box_5=\hat{\hat\Box}$.
+- **□Two-hat necessities are ND-necessary.** Necessarily, whatever is two-hat necessary is ND-necessary: the distinctness-preserving modality agrees with its hat. In C this is the identity $\hat{\hat\Box}=\Box_{\ne}$.
 - **¬ McKinsey.** The McKinsey axiom: whatever is necessarily possible is possibly necessary.
 - **¬ Grz.** The Grzegorczyk axiom: every truth could be true and necessarily impossible if false.
 - **¬ □Rigid Power.** Necessarily, if a relation is rigid, so is the property of being a rigid relation that entails it.
@@ -24,6 +27,7 @@
 - **¬ □Truths are 5-necessary.** Necessarily, every truth is 5-necessary: necessary under every S5 operator. In C this is the identity $\Box_5=\lambda p\, .\,p$.
 - **¬ □Truths are two-hat necessary.** Necessarily, every truth is two-hat necessary. In C this is the identity $\hat{\hat\Box}=\lambda p\, .\,p$.
 - **¬ □Truths are ND-necessary.** Necessarily, every truth is ND-necessary. In C this is the identity $\Box_{\ne}=\lambda p\, .\,p$.
+- **¬ B for pure sentences.** The B instance for every closed sentence in the pure language.
 
 ## Definition
 
@@ -99,9 +103,9 @@ An atom of a relational type at a reachable object would give, by existential pr
 
 *Revised 2026-10-29 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr:* Now also gives □Atomlessness, which the condition states: a reachable object with no atom of type $t$ satisfies Atomlessness. The bridge verdicts and the failure of Self-Atomicity are now also consequences of □Atomlessness by recorded results.
 
-### Fails □Truths are 5-necessary, □Truths are two-hat necessary, □Truths are ND-necessary.
+### Holds □5-necessities are ND-necessary, □5-necessities are two-hat necessary, □Two-hat necessities are ND-necessary. Fails □Truths are 5-necessary, □Truths are two-hat necessary, □Truths are ND-necessary, B for pure sentences.
 
-[[finite-support-pair-injections-or-collapses]] is seen from this model: What is necessary is necessary at the exit from the empty word, since every tree used in comparing entities contains that word. The exit leads to [[finite-support-pair-injections-or-collapses]]. So every pure sentence necessary here is true there. Not necessary here, since they or their necessitations fail there: [[truth-implies-five-necessity]], [[truth-implies-two-hat-necessity]], [[truths-are-nd-necessary]].
+[[finite-support-pair-injections-or-collapses]] is seen from this model: What is necessary is necessary at the exit from the empty word, since every tree used in comparing entities contains that word. The exit leads to [[finite-support-pair-injections-or-collapses]]. So every pure sentence necessary here is true there. Not necessary here, since they or their necessitations fail there: [[truth-implies-five-necessity]], [[truth-implies-two-hat-necessity]], [[truths-are-nd-necessary]]. Every pure truth is necessary there, and the two models differ on a pure principle ([[analytic-necessitism]]), so some pure truth here is false there for good. Necessary here, since they are true here and necessary at the evaluation point of each model this one is recorded as seeing, and every other object here belongs to one of those: [[necessary-five-implies-nd-necessity]], [[necessary-five-implies-two-hat-necessity]], [[necessary-two-hat-implies-nd-necessity]].
 
 *Address: `ordinal-portal-3-exit-collapse#sees-finite-support-pair-injections-or-collapses`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 

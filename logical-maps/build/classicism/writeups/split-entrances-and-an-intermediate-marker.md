@@ -22,6 +22,7 @@
 - **Tame Rigidity.** Every weakly rigid relation, including a proposition, is rigid.
 - **□Atomicity.** Necessarily, every non-bottom entity of each relational type has an atom below it.
 - **□Potential Infinity (type e).** Necessarily, for every natural number there could be at least that many individuals.
+- **Possible Infinity (type e).** Possibly there are not finitely many individuals: the Axiom of Infinity at this type, under a diamond.
 - **□Actuality.** Necessarily, there is a true proposition that entails every true proposition.
 - **Necessity of Second-Order Analysis.** Every second-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type $\sigma$ and each second-order analytical sentence.
 - **Boolean Completeness.** Every property of entities of a relational type has a greatest lower bound in that type.
@@ -180,6 +181,12 @@ Suppose $S$ is a functional subrelation of $U$ at the world in question. Take th
 At any object that can be reached: suppose .3 fails for $p$ and $q$: some world seen has $\Box p\land\neg q$ and some world seen has $\Box q\land\neg p$. Then $p$ is necessary at the first and $q$ at the second, but $p$ is false at the second and $q$ at the first, against the condition. So .3 is true at every world, and hence necessary.
 
 *General argument `arguments/nested-futures-necessary-dot-three`. It requires that What nested-futures says of the evaluation object holds at every object that can be reached from it, itself included. Here: In the version `split`: All arrows between two given objects that are not through $R$ agree on any finite set of individuals up to a symmetry of the target. So from $A$ one sees $A$, then $B$, then $C$, and from $B$ and $C$ the corresponding part of this list; then, by returning, $R$ and what lies beyond it, where any two worlds see each other's futures by returning. In the version `forward`: All arrows between two given objects agree on any finite set of individuals up to a symmetry of the target. So a proposition has one truth value at each object, and the objects seen form the line $R,A,B,C$ or a final part of it. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
+
+### Holds Possible Infinity (type e).
+
+The evaluation object has an arrow to an object $u$ with infinitely many individuals. By the argument necessary-axiom-of-infinity-individuals, applied at $u$ alone, the Axiom of Infinity at type $e$ holds at the identity arrow of $u$, and with it the Infinity schema. So it is possible at the evaluation point that they hold.
+
+*General argument `arguments/possible-infinity-individuals-eventually-everywhere`. It requires that At every object $v$ reachable from the evaluation point, and for $\sigma=e$ and $\sigma=t$: identity at type $\sigma$ is literal at the identity arrow of $v$, and some entity of type $(\sigma t)t$ in the domain at $v$ holds, at the identity arrow of $v$, of exactly those entities of type $\sigma t$ in the domain there whose extension at that arrow is finite. Extensional fullness at every object gives this, and so does codomain-intensions, the intension with value $S_U$ at every arrow into $U$ being in the domain for any sets $S_U$. Here: Every object's domains hold the symmetric intensions pinned down by a finite set. The intension holding at each arrow, into $U$, of exactly the entities of type $\sigma t$ at $U$ with finite extension at $1_U$ depends only on the codomain and is preserved by the symmetries, which preserve finiteness, so it is symmetric and pinned down by $\emptyset$; the haecceity of an entity is symmetric and pinned down by the set pinning the entity, so identity is literal. It requires that Every object reachable from the evaluation point has an arrow to an object with infinitely many individuals. Here: Every object sees $C$, which has infinitely many individuals. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
 
 ### Fails Independence (signature Σ), Witnessed Possibility, Separated Structure, Maximalism (signature Σ).
 

@@ -41,13 +41,13 @@
 - **¬ □Weakly Inextensible Comprehension.** Necessarily, every relation, including a proposition, is coextensive with a weakly inextensible one.
 - **¬ □Weakly Rigid Power.** Necessarily, if a relation is weakly rigid, so is the property of being a weakly rigid relation that entails it.
 - **¬ Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
+- **¬ □Countable Boolean Completeness (type t).** Necessarily, every countable property of propositions has a least upper bound, with countability relative to a type $\sigma$ as in Countable Boolean Completeness (type t); one instance for each $\sigma$.
 - **¬ □.3.** Necessarily, of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
 - **¬ Witnessed Possibility.** For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.
 - **¬ Separated Structure.** For each typed nonlogical constant c and closed same-typed terms F,G not containing c, equality after application to c implies equality of F and G.
 - **¬ Independence (signature Σ).** No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.
 - **¬ Maximalism (signature Σ).** The Maximalism schema for the fixed nonlogical signature Σ: every closed identity of its language not provable in C(Σ) is false.
 - **¬ McKinsey.** The McKinsey axiom: whatever is necessarily possible is possibly necessary.
-- **¬ □Countable Boolean Completeness (type t).** Necessarily, every countable property of propositions has a least upper bound, with countability relative to a type $\sigma$ as in Countable Boolean Completeness (type t); one instance for each $\sigma$.
 
 ## Definition
 
@@ -151,6 +151,12 @@ The truth value of a closed sentence at an arrow $m$ is its truth value at the i
 
 *General argument `arguments/arrows-back-fixing-names`. It requires that The model is an action model, its domains perhaps restricted. After every arrow $h$ out of the evaluation object, whatever its target, there is an arrow $k$ back to the evaluation object such that $k\circ h$ leaves the denotation of every constant of Σ unchanged. Here: All functions between the two objects are arrows, so some arrow leads back from each; every constant is relational and denotes top, and top is carried to top by every arrow. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 
+### Fails □Countable Boolean Completeness (type t).
+
+At the object given by the condition, Countable Boolean Completeness fails at type $t$, so it is not necessary there or at the evaluation point. Let $F$ be the property whose actual extension is $\{p_0,p_1,\dots\}$. The relation given with it maps its instances one to one into the numerals, so $F$ is countable. Let $z$ be any upper bound of $F$, that is, a proposition entailed by every $p_n$, and let $r$ be a proposition compatible with $z$ and incompatible with every $p_n$. Then every $p_n$ entails $z\wedge\neg r$, which is therefore an upper bound; and $z$ does not entail it, since $z$ is compatible with $r$. So no upper bound is least.
+
+*General argument `arguments/countable-family-without-join-somewhere`. It requires that At some object reachable from the evaluation point there are pairwise distinct propositions $p_0,p_1,\dots$ such that every proposition there entailed by all of them is compatible with some proposition $r$ that is incompatible with each of them. Some property in the domain has $\{p_0,p_1,\dots\}$ as its actual extension, and some relation in the domain has as its actual extension a pairing of these propositions with numerals of some type, different propositions being paired with different numerals. In a model that compares tables along a filter or trees, a reachable object is the target of some entrance in every set of entrances belonging to the filter. Here: At $W_0$ let $p_n$ be true at the maps from $\mathbb N$ to itself that are constant on $\{0,\dots,2n-1\}$ and first change value at $2n$, for $n\ge1$. A proposition $z$ entailed by every $p_n$ is pinned down by the numbers below some $m$, so it is true at every map constant on them. Let $r$ be true at the maps that first change value at $2m+1$. The domains hold every intension that depends only on the target of an arrow, so any set of propositions, and any pairing of them with the numerals of type $t$, which are pairwise distinct, is an actual extension. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi; this formulation, Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
+
 ### Fails □.3.
 
 The argument crossing-persistent-dot-three at the identity of that object refutes .3 there; an arrow into it is a world at which .3 fails.
@@ -234,12 +240,6 @@ Take any object reachable from the evaluation point. For an equivalence relation
 In a closed sentence of the signature replace every constant of type $\tau$ by the closed pure term $\top_\tau$. Its denotation at every arrow is the denotation of the resulting pure sentence. The pure B instance for the replacement gives the signature B instance for the original sentence.
 
 *General argument `arguments/sigma-top-pure-b`. It requires that Every constant of Σ is relational, and each denotes the top element of its type. Here: This is the interpretation. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
-
-### Fails □Countable Boolean Completeness (type t).
-
-[[finite-support-two-object-all-maps]] is seen from this model: The two records evaluate the same model at different objects, and there are arrows from this one to the other. So every pure sentence necessary here is true there. Not necessary here, since they or their necessitations fail there: [[countable-boolean-completeness-t]].
-
-*Address: `finite-support-two-object-all-maps-at-singleton#sees-finite-support-two-object-all-maps`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 
 
 ## Notes

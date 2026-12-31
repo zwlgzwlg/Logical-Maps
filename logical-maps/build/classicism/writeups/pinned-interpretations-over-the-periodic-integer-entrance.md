@@ -13,8 +13,20 @@
 - **Necessity of Second-Order Analysis.** Every second-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type $\sigma$ and each second-order analytical sentence.
 - **Truths are ND-necessary.** Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.
 - **Vanishing Actuality.** There is an actual-world proposition that is, necessarily, impossible if false: a true proposition that entails every true proposition and that is true at every world from which it is possible.
+- **McKinsey.** The McKinsey axiom: whatever is necessarily possible is possibly necessary.
+- **Possible Infinity (type e).** Possibly there are not finitely many individuals: the Axiom of Infinity at this type, under a diamond.
+- **Potential Infinity (type e).** For every natural number, there could be at least that many individuals: each number counted at type $e$ possibly holds of some property of individuals.
+- **□Atoms are self-atoms.** Necessarily, at each relational type, every atom is a self-atom: necessarily, if it is instantiated, it is an atom.
+- **□Atoms are strong atoms.** Necessarily, at each relational type, every atom is a strong atom: it necessarily entails every entity of the type or its negation.
+- **□McKinsey.** Necessarily, whatever is necessarily possible is possibly necessary.
+- **□Potential Infinity (type e).** Necessarily, for every natural number there could be at least that many individuals.
+- **□Truths are 5-necessary.** Necessarily, every truth is 5-necessary: necessary under every S5 operator. In C this is the identity $\Box_5=\lambda p\, .\,p$.
+- **□Truths are two-hat necessary.** Necessarily, every truth is two-hat necessary. In C this is the identity $\hat{\hat\Box}=\lambda p\, .\,p$.
+- **□Truths are ND-necessary.** Necessarily, every truth is ND-necessary. In C this is the identity $\Box_{\ne}=\lambda p\, .\,p$.
+- **□Vanishing Actuality.** Necessarily, there is an actual-world proposition that is, necessarily, impossible if false.
 - **¬ □BF (relational types).** Necessarily, BF holds at every relational type.
 - **¬ □Atomicity.** Necessarily, every non-bottom entity of each relational type has an atom below it.
+- **¬ □Axiom of Infinity (type e).** Necessarily, there are not finitely many individuals.
 - **¬ □Intensional Choice.** Necessarily, if a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.
 - **¬ □Modalized Relational Choice.** Necessarily, every necessarily serial relation is entailed by a necessarily functional relation.
 - **¬ □Relational Choice.** Necessarily, every serial binary relation has a functional subrelation.
@@ -24,6 +36,7 @@
 - **¬ □Transversal Choice.** Necessarily, every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.
 - **¬ □Well-Ordering.** Necessarily, every type, including e, is well-ordered by some relation.
 - **¬ Modal Well-Ordering.** Every type, including e, has a relation that is necessarily a well-order of it.
+- **¬ B for pure sentences.** The B instance for every closed sentence in the pure language.
 - **¬ Analytic Necessitism.** If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type $\sigma$.
 - **¬ Second-Order Analytic Necessitism.** If there could be a real number structure, there is a rigid one, necessarily a real number structure, together with represented powers of every arity up to $n$: rigid properties of rigid relations among the structure's numbers and reals that necessarily represent every relation on them. One sentence for each type $\sigma$ and each $n\ge1$.
 
@@ -85,9 +98,9 @@ Let $a$ be the proposition of the condition. It is true and entails every truth.
 
 *Revised 2026-12-26 by Claude Opus 5.6 (Anthropic), prompted by Cian Dorr:* Clause for Vanishing Actuality added, and the proof stated so as to give both. The Lean proof covers only the first clause.
 
-### Fails □Atomicity, □Intensional Choice, □Modalized Relational Choice, □Relational Choice, □Rigid Power, □Self-Atomicity, □Strong Atomicity, □Transversal Choice, □Well-Ordering, Modal Well-Ordering, Analytic Necessitism, Second-Order Analytic Necessitism.
+### Holds McKinsey, Possible Infinity (type e), Potential Infinity (type e), □Atoms are self-atoms, □Atoms are strong atoms, □McKinsey, □Potential Infinity (type e), □Truths are 5-necessary, □Truths are two-hat necessary, □Truths are ND-necessary, □Vanishing Actuality. Fails □Atomicity, □Axiom of Infinity (type e), □Intensional Choice, □Modalized Relational Choice, □Relational Choice, □Rigid Power, □Self-Atomicity, □Strong Atomicity, □Transversal Choice, □Well-Ordering, Modal Well-Ordering, B for pure sentences, Analytic Necessitism, Second-Order Analytic Necessitism.
 
-[[periodic-integer-entrance]] is seen from this model: The root has arrows to every object of its one component, and so to the evaluation point of [[periodic-integer-entrance]]. So every pure sentence necessary here is true there. Not necessary here, since they or their necessitations fail there: [[atomicity-r]], [[intensional-choice-r]], [[modalized-relational-choice-r]], [[relational-choice-r]], [[rigid-power-r]], [[self-atomicity-r]], [[strong-atomicity-r]], [[transversal-choice-r]], [[well-ordering-r]]. These fail there, and so fail here: [[modal-well-ordering-r]], [[analytic-necessitism]], [[second-order-analytic-necessitism]].
+[[periodic-integer-entrance]] is seen from this model: The root has arrows to every object of its one component, and so to the evaluation point of [[periodic-integer-entrance]]. So every pure sentence necessary here is true there. Not necessary here, since they or their necessitations fail there: [[atomicity-r]], [[axiom-of-infinity-e]], [[intensional-choice-r]], [[modalized-relational-choice-r]], [[relational-choice-r]], [[rigid-power-r]], [[self-atomicity-r]], [[strong-atomicity-r]], [[transversal-choice-r]], [[well-ordering-r]]. These hold there, and pass from the one model to the other: [[mckinsey]], [[possible-infinity-e]], [[potential-infinity-e]]. These fail there, and so fail here: [[modal-well-ordering-r]], [[pure-b-r]], [[analytic-necessitism]], [[second-order-analytic-necessitism]]. Necessary here, since they are true here and necessary at the evaluation point of each model this one is recorded as seeing, and every other object here belongs to one of those: [[necessary-atoms-are-self-atoms-r]], [[necessary-atoms-are-strong-atoms-r]], [[necessary-mckinsey]], [[necessary-potential-infinity-e]], [[necessary-truth-implies-five-necessity]], [[necessary-truth-implies-two-hat-necessity]], [[necessary-truths-are-nd-necessary]], [[necessary-vanishing-actuality]].
 
 *Address: `pinned-interpretations-over-the-periodic-integer-entrance#sees-periodic-integer-entrance`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 

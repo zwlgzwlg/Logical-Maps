@@ -16,6 +16,8 @@
 - **□Weakly Rigid Power.** Necessarily, if a relation is weakly rigid, so is the property of being a weakly rigid relation that entails it.
 - **Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
 - **Independence (signature Σ).** No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.
+- **□Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
+- **□Potential Infinity (type t).** Necessarily, for every natural number there could be at least that many propositions.
 - **¬ McKinsey.** The McKinsey axiom: whatever is necessarily possible is possibly necessary.
 - **¬ .2.** The Geach axiom, or .2: whatever is possibly necessary is necessarily possible.
 - **¬ □Actuality.** Necessarily, there is a true proposition that entails every true proposition.
@@ -28,7 +30,9 @@
 - **¬ Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 - **¬ Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
 - **¬ Possible Infinity (type e).** Possibly there are not finitely many individuals: the Axiom of Infinity at this type, under a diamond.
+- **¬ B for sentences of Σ.** The B instance for every closed sentence of the language of the fixed signature Sigma.
 - **¬ Potential Infinity (type e).** For every natural number, there could be at least that many individuals: each number counted at type $e$ possibly holds of some property of individuals.
+- **¬ B for pure sentences.** The B instance for every closed sentence in the pure language.
 
 ## Definition
 
@@ -88,11 +92,23 @@ No two individuals are distinct, and the numeral $\operatorname{Suc}_e\mathbf{0}
 
 *Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* Moved from the group finite-support-one-object to the topic.
 
+### Fails B for sentences of Σ.
+
+The combination $r$ is denoted by a closed sentence $R$ of the language of Σ. $\Diamond R$ is true at the evaluation point. It is false at $h$ and at every later world, so $\Box\Diamond\Diamond R$ is false at the evaluation point. So B fails for $\Diamond R$.
+
+*General argument `arguments/pair-combination-lost`. It requires that Σ consists of exactly two propositional constants $c,d$ (type $t$), denoting propositions $p,q$ that meet the conditions of independent-pair. Here: This is the interpretation. It requires that Σ consists of two propositional constants denoting propositions $p$ and $q$ at the evaluation object. For some Boolean combination $r$ of $p$ and $q$, $r$ is true at some arrow out of the evaluation object, and for some arrow $h$ out of it, $r$ is false at $m\circ h$ for every arrow $m$. Here: After an arrow whose word is $y$, the word always ends in $y$, and $p$ is false. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
+
 ### Fails Potential Infinity (type e).
 
 The numeral $\operatorname{Suc}_e\operatorname{Suc}_e\mathbf{0}_e$, a finite cardinality, holds of no property at any world: a property it holds of has two distinct instances, and no two individuals are distinct. So Potential Infinity (type $e$) fails, at that number. This is the strongest of the failures of infinity at type $e$ in such a model, the Axiom of Infinity and Possible Infinity each implying Potential Infinity.
 
 *General argument `arguments/potential-infinity-one-individual`. It requires that There is exactly one individual, at every world. Here: There is a single individual at every object. By Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell, 2026-11-24.*
+
+### Holds □Axiom of Infinity (type t), □Potential Infinity (type t). Fails B for pure sentences.
+
+[[symmetric-surjections-free-words-glued]] is seen from this model: The entrance $e$ leads to $O$, which is the object of [[symmetric-surjections-free-words-glued]] apart from the interpretation of Σ. Only entities invariant under the permutations are transported from the root, but the quantifiers at $O$ range over all its entities. So every pure sentence necessary here is true there. Every pure truth is necessary there, and the two models differ on a pure principle ([[actuality]]), so some pure truth here is false there for good. Necessary here, since they are true here and necessary at the evaluation point of each model this one is recorded as seeing, and every other object here belongs to one of those: [[necessary-axiom-of-infinity-t]], [[necessary-potential-infinity-t]].
+
+*Address: `fixed-traces-before-symmetric-surjections-sigma-independent-pair#sees-symmetric-surjections-free-words-glued`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 
 
 ## Sources

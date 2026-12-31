@@ -29,6 +29,7 @@
 - **□Axiom of Infinity (type e).** Necessarily, there are not finitely many individuals.
 - **□Strong Actuality.** Necessarily, there is a true strong atom: a true proposition that necessarily entails every proposition or its negation.
 - **□Irrecoverability.** Necessarily, every truth could be true in such a way that, once it has been given up, it can be regained only at worlds from which everything then true is still possible.
+- **□Tame Rigidity.** Necessarily, every weakly rigid relation, including a proposition, is rigid.
 - **¬ □Countable Boolean Completeness.** Necessarily, every countable property of entities of a relational type has a least upper bound in that type, with countability relative to a type $\sigma$ as in Countable Boolean Completeness; one instance for each $\sigma$.
 - **¬ Infinity Schema (type t).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
 - **¬ □Potential Infinity (type t).** Necessarily, for every natural number there could be at least that many propositions.
@@ -188,9 +189,9 @@ Let $p$ be true at a world $u$ that can be reached. Among the ranks of $u$ and o
 
 *General argument `arguments/well-founded-layers-irrecoverability`. It requires that The evaluation point and the worlds that can be reached from it have ordinals as ranks. A world never sees one of higher rank. And if a world $w$ sees a world $v$ of the same rank, then every proposition true at $w$ is possible at $v$, as it is if the arrow from $w$ to $v$ has a left inverse. The usual case: finitely many objects, or clusters of objects, passed in one order, with invertible loops. (The model need not be an action model. If it is an ultraproduct, this is required of each factor.) Where entities are compared up to a filter or on trees, worlds are counted as they count for necessity: a set of arrows that necessity disregards is left out. In a Boolean-valued model a world includes a generic filter. Here: Give $Q$, $R$ and $H$ the ranks 2, 1 and 0. Each has only its identity as a loop. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 
-### Fails □Relational Choice, □Transversal Choice, □Well-Ordering.
+### Holds □Tame Rigidity. Fails □Relational Choice, □Transversal Choice, □Well-Ordering.
 
-[[coalesced-swappable-pairs-root]] is seen from this model: The arrow from $Q$ leads to $R$, the root of [[coalesced-swappable-pairs-root]]. Only entities that no swap changes come from $Q$, but the quantifiers at $R$ and $H$ range over all the entities there. So every pure sentence necessary here is true there. Not necessary here, since they or their necessitations fail there: [[relational-choice-r]], [[transversal-choice-r]], [[well-ordering-r]].
+[[coalesced-swappable-pairs-root]] is seen from this model: The arrow from $Q$ leads to $R$, the root of [[coalesced-swappable-pairs-root]]. Only entities that no swap changes come from $Q$, but the quantifiers at $R$ and $H$ range over all the entities there. So every pure sentence necessary here is true there. Not necessary here, since they or their necessitations fail there: [[relational-choice-r]], [[transversal-choice-r]], [[well-ordering-r]]. Necessary here, since they are true here and necessary at the evaluation point of each model this one is recorded as seeing, and every other object here belongs to one of those: [[necessary-tame-rigidity-r]].
 
 *Address: `fixed-predecessor-of-swappable-pairs#sees-coalesced-swappable-pairs-root`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-27.*
 

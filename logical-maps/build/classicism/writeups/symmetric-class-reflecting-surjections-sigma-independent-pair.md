@@ -23,6 +23,8 @@
 - **No Pure Contingency.** Each closed sentence of the pure language, if true, is necessary. This is a sentence schema, not a quantifier over propositions.
 - **Necessity of Second-Order Analysis.** Every second-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type $\sigma$ and each second-order analytical sentence.
 - **McKinsey.** The McKinsey axiom: whatever is necessarily possible is possibly necessary.
+- **Boolean Completeness (type t).** Every property of propositions has a greatest lower bound.
+- **□Boolean Completeness (type t).** Necessarily, every property of propositions has a greatest lower bound.
 - **¬ .2.** The Geach axiom, or .2: whatever is possibly necessary is necessarily possible.
 - **¬ Transversal.** There is a property of properties that picks out exactly one property from each coextension class, that is, exactly one property coextensive with any given property.
 - **¬ Intensional Choice.** If a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.
@@ -236,6 +238,12 @@ With the structure of analytic-necessitism-full-continuum: the intension whose v
 Let $p$ be pinned down by $N$ and $h$ settled on $N$. A later world $m\circ h$ agrees on $N$ with some $g\circ h$, so it is in $p$ just when $g\circ h$ is, and by symmetry just when $h$ is. So at $h$ either $\Box p$ or $\Box\neg p$ holds, and McKinsey holds. This generalizes the dead ends, plain and up to symmetry: only the finitely many points that $p$ looks at need to be settled.
 
 *General argument `arguments/settling-arrows-mckinsey`. It requires that Every proposition at the evaluation object is symmetric and pinned down by a finite set of points, and for every finite set $N$ of points some arrow $h$ out of the evaluation object is settled on $N$: every later arrow $m\circ h$ agrees on $N$ with $g\circ h$ for some symmetry $g$ (in a model without symmetries, with $h$ itself). Here: After any arrow, merge the values on $N$ lying in a common class and then move distinct values into distinct classes: the result is settled, since a class-reflecting surjection never merges points of different classes and never brings them into one class, and the automorphisms of $E$ are transitive on tuples of points in pairwise distinct classes. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
+
+### Holds Boolean Completeness (type t), □Boolean Completeness (type t).
+
+This model and [[symmetric-class-reflecting-surjections]] differ only in how Σ is interpreted, so every closed pure term denotes the same in both. These hold there, and so here: [[boolean-completeness-t]], [[necessary-boolean-completeness-t]].
+
+*Address: `symmetric-class-reflecting-surjections-sigma-independent-pair#same-pure-theory-as-symmetric-class-reflecting-surjections`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
 
 
 ## Notes

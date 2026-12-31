@@ -20,6 +20,8 @@
 - **□Self-atoms are strong atoms.** Necessarily, at each relational type, every self-atom is a strong atom: it necessarily entails every entity of the type or its negation.
 - **No Pure Contingency.** Each closed sentence of the pure language, if true, is necessary. This is a sentence schema, not a quantifier over propositions.
 - **McKinsey.** The McKinsey axiom: whatever is necessarily possible is possibly necessary.
+- **Boolean Completeness (type t).** Every property of propositions has a greatest lower bound.
+- **□Boolean Completeness (type t).** Necessarily, every property of propositions has a greatest lower bound.
 - **¬ .2.** The Geach axiom, or .2: whatever is possibly necessary is necessarily possible.
 - **¬ Modal Freedom (signature Σ).** For pure formulas P and Q with free variables among the disjoint tuples x and y, and distinct constants c and d of matching types, if P is possible at c and Q is possible at d then P and Q are jointly possible there.
 - **¬ No Contingency (signature Σ).** Each closed sentence of the language of the fixed signature Sigma, if true, is necessary. A sentence schema, standing to No Pure Contingency as Possibility Maximalism (signature Σ) stands to Possibility Maximalism (pure).
@@ -156,6 +158,12 @@ The numeral $\operatorname{Suc}_e\operatorname{Suc}_e\mathbf{0}_e$, a finite car
 Let $p$ be pinned down by $N$ and $h$ settled on $N$. A later world $m\circ h$ agrees on $N$ with some $g\circ h$, so it is in $p$ just when $g\circ h$ is, and by symmetry just when $h$ is. So at $h$ either $\Box p$ or $\Box\neg p$ holds, and McKinsey holds. This generalizes the dead ends, plain and up to symmetry: only the finitely many points that $p$ looks at need to be settled.
 
 *General argument `arguments/settling-arrows-mckinsey`. It requires that Every proposition at the evaluation object is symmetric and pinned down by a finite set of points, and for every finite set $N$ of points some arrow $h$ out of the evaluation object is settled on $N$: every later arrow $m\circ h$ agrees on $N$ with $g\circ h$ for some symmetry $g$ (in a model without symmetries, with $h$ itself). Here: After any arrow, merge the values on $N$ lying in a common class and then move distinct values into distinct classes: the result is settled, since a class-reflecting surjection never merges points of different classes and never brings them into one class, and the automorphisms of $E$ are transitive on tuples of points in pairwise distinct classes. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
+
+### Holds Boolean Completeness (type t), □Boolean Completeness (type t).
+
+This model and [[symmetric-class-reflecting-surjections-sigma-independent-pair]] differ only in their individuals, and one of the two has a single individual. By [[single-individual-variants]], they agree on the principles about types built from $t$ alone, and a schema that holds in the other holds in the one with a single individual. These hold there, and so here: [[boolean-completeness-t]], [[necessary-boolean-completeness-t]].
+
+*Address: `symmetric-class-reflecting-surjections-individuals-singleton-sigma-independent-pair#single-individual-symmetric-class-reflecting-surjections-sigma-independent-pair`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
 
 
 ## Notes

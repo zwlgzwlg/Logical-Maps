@@ -388,20 +388,23 @@ binary relation has a functional subrelation.</li>
 properties that picks out exactly one property from each coextension
 class, that is, exactly one property coextensive with any given
 property.</li>
+<li><strong>¬ Infinity Schema (type e).</strong> There are arbitrarily
+many pairwise distinct entities of this fixed type; one sentence for
+each positive integer n.</li>
+<li><strong>¬ Axiom of Infinity (type e).</strong> There are not
+finitely many individuals. No finite cardinality holds of the universal
+property, so the domain of the type cannot be exhausted by finitely many
+steps from the empty property.</li>
 <li><strong>¬ ND (type t).</strong> Distinct propositions are
 necessarily distinct.</li>
 <li><strong>¬ Plenitude.</strong> Every total single-valued binary
 relation is represented by an operation. Its output type is relational,
 as required by the type system.</li>
-<li><strong>¬ □Axiom of Infinity (type e).</strong> Necessarily, there
-are not finitely many individuals.</li>
 <li><strong>¬ □Axiom of Infinity (type t).</strong> Necessarily, there
 are not finitely many propositions.</li>
 <li><strong>¬ □Intensional Choice.</strong> Necessarily, if a property
 is necessarily instantiated, then some property entailing it is
 necessarily uniquely instantiated.</li>
-<li><strong>¬ □Potential Infinity (type e).</strong> Necessarily, for
-every natural number there could be at least that many individuals.</li>
 <li><strong>¬ □Potential Infinity (type t).</strong> Necessarily, for
 every natural number there could be at least that many
 propositions.</li>
@@ -514,6 +517,26 @@ extensionally-full, the model need not be an action model.) Here: The
 actual extension of an entity at the root is an arbitrary set of tuples,
 whatever its transport along the entrance. By Claude Opus 5.6
 (Anthropic), prompted by Cian Dorr, 2026-12-26.</em></p>
+<h3 id="fails-infinity-schema-type-e-axiom-of-infinity-type-e.">Fails
+Infinity Schema (type e), Axiom of Infinity (type e).</h3>
+<p>Let there be <span class="math inline">n</span> individuals at the
+evaluation object. The instance of the Infinity schema at type <span
+class="math inline">e</span> that asks for <span
+class="math inline">n+1</span> individuals, any two of them distinct, is
+false there: an individual is identical to itself, so individuals that
+are distinct in the sense of the object language are different members
+of the domain. The Axiom of Infinity at type <span
+class="math inline">e</span> implies every instance of the schema in C
+(<a class="xref" data-xref="axiom-of-infinity-e-implies-infinity-e" data-default="1" href="../index.html#result/axiom-of-infinity-e-implies-infinity-e">Axiom
+of Infinity (type e) ⇒ Infinity Schema (type e)</a>), so it is false
+too. Nothing is assumed about the relational domains or about later
+objects, where there may be infinitely many individuals.</p>
+<p><em>General argument
+<code>arguments/infinity-fails-with-finitely-many-actual-individuals</code>.
+It requires that There are finitely many individuals at the evaluation
+object. (Later objects may have more.) Here: The individuals at the root
+are those of the component, which has one. By Claude Opus 5.6
+(Anthropic), prompted by Cian Dorr, 2026-12-26.</em></p>
 <h3 id="fails-nd-type-t-plenitude.">Fails ND (type t), Plenitude.</h3>
 <p>Let <span class="math inline">h</span> be an arrow other than the
 identity, and <span class="math inline">p</span> the proposition true at
@@ -611,10 +634,9 @@ entity at the root is an arbitrary function of the arguments, and its
 transport along the entrance may be the bottom element. By Claude Opus
 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.</em></p>
 <h3
-id="fails-axiom-of-infinity-type-e-axiom-of-infinity-type-t-intensional-choice-potential-infinity-type-e-potential-infinity-type-t-b-for-pure-sentences.">Fails
-□Axiom of Infinity (type e), □Axiom of Infinity (type t), □Intensional
-Choice, □Potential Infinity (type e), □Potential Infinity (type t), B
-for pure sentences.</h3>
+id="fails-axiom-of-infinity-type-t-intensional-choice-potential-infinity-type-t-b-for-pure-sentences.">Fails
+□Axiom of Infinity (type t), □Intensional Choice, □Potential Infinity
+(type t), B for pure sentences.</h3>
 <p><a class="xref" data-xref="partial-class-isomorphisms-with-terminals" data-default="1" href="partial-class-isomorphisms-with-terminals.html">Surjective
 partial class isomorphisms with terminal entrances</a> is seen from this
 model: The single entrance leads to the designated point of the
@@ -623,14 +645,10 @@ component, which is
 partial class isomorphisms with terminal entrances</a>. So every pure
 sentence necessary here is true there. Not necessary here, since they or
 their necessitations fail there:
-<a class="xref" data-xref="axiom-of-infinity-e" data-default="1" href="../index.html#principle/axiom-of-infinity-e">Axiom
-of Infinity (type e)</a>,
 <a class="xref" data-xref="axiom-of-infinity-t" data-default="1" href="../index.html#principle/axiom-of-infinity-t">Axiom
 of Infinity (type t)</a>,
 <a class="xref" data-xref="intensional-choice-r" data-default="1" href="../index.html#principle/intensional-choice-r">Intensional
 Choice</a>,
-<a class="xref" data-xref="potential-infinity-e" data-default="1" href="../index.html#principle/potential-infinity-e">Potential
-Infinity (type e)</a>,
 <a class="xref" data-xref="potential-infinity-t" data-default="1" href="../index.html#principle/potential-infinity-t">Potential
 Infinity (type t)</a>. These fail there, and so fail here:
 <a class="xref" data-xref="pure-b-r" data-default="1" href="../index.html#principle/pure-b-r">B

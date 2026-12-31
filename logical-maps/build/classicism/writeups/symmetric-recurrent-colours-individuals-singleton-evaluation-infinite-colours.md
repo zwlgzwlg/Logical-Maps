@@ -17,6 +17,13 @@
 - **□Atoms are strong atoms.** Necessarily, at each relational type, every atom is a strong atom: it necessarily entails every entity of the type or its negation.
 - **□Self-atoms are atoms.** Necessarily, at each relational type, every self-atom is an atom.
 - **□Self-atoms are strong atoms.** Necessarily, at each relational type, every self-atom is a strong atom: it necessarily entails every entity of the type or its negation.
+- **□Rigid Power.** Necessarily, if a relation is rigid, so is the property of being a rigid relation that entails it.
+- **□Rigid Rigidity.** Necessarily, being rigid is a rigid property of relations, including propositions.
+- **Necessity of Analysis.** Every first-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type $\sigma$ and each first-order analytical sentence.
+- **Necessity of Second-Order Analysis.** Every second-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type $\sigma$ and each second-order analytical sentence.
+- **Non-contingency of the Continuum Hypothesis.** Either necessarily every real number structure satisfies the continuum hypothesis, or necessarily every real number structure falsifies it: that every subproperty of the continuum either injects into the natural numbers or is in bijection with the continuum. One sentence for each type $\sigma$.
+- **Rigid Power.** If a relation is rigid, so is the property of being a rigid relation that entails it.
+- **Rigid Rigidity.** Being rigid is a rigid property of relations, including propositions.
 - **¬ Inextensible Comprehension.** Every relation, including a proposition, is coextensive with a inextensible one.
 - **¬ Intensional Choice.** If a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.
 - **¬ Self-Atomicity (type t).** Every possible proposition is entailed by a self-atom: a possible proposition that necessarily, if true, is an atom, that is, one that entails that it is the actual world.
@@ -28,6 +35,9 @@
 - **¬ Separated Structure.** For each typed nonlogical constant c and closed same-typed terms F,G not containing c, equality after application to c implies equality of F and G.
 - **¬ Independence (signature Σ).** No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.
 - **¬ Maximalism (signature Σ).** The Maximalism schema for the fixed nonlogical signature Σ: every closed identity of its language not provable in C(Σ) is false.
+- **¬ McKinsey.** The McKinsey axiom: whatever is necessarily possible is possibly necessary.
+- **¬ □McKinsey.** Necessarily, whatever is necessarily possible is possibly necessary.
+- **¬ No Pure Contingency.** Each closed sentence of the pure language, if true, is necessary. This is a sentence schema, not a quantifier over propositions.
 
 ## Definition
 
@@ -154,6 +164,18 @@ Let $c\in\Sigma$ have relational type $\tau$, so $c=\top_\tau$ necessarily. Witn
 *General argument `arguments/sigma-top`. It requires that Every constant of Σ is relational, and each denotes the top element of its type. Here: This is the interpretation. By Claude Fable 5.1 (Anthropic), at Cian Dorr’s request, 2026-09-22.*
 
 *Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* Moved from the group finite-support-one-object to the topic; it uses nothing about the model.
+
+### Holds □Rigid Power, □Rigid Rigidity, Necessity of Analysis, Necessity of Second-Order Analysis, Non-contingency of the Continuum Hypothesis, Rigid Power, Rigid Rigidity. Fails McKinsey, □McKinsey.
+
+This model and [[symmetric-recurrent-colours-evaluation-infinite-colours]] differ only in their individuals, and one of the two has a single individual. By [[single-individual-variants]], they agree on the principles about types built from $t$ alone, and a schema that holds in the other holds in the one with a single individual. These hold there, and so here: [[necessary-rigid-power-r]], [[necessary-rigid-rigidity-r]], [[necessity-of-analysis]], [[necessity-of-second-order-analysis]], [[non-contingency-of-ch]], [[rigid-power-r]], [[rigid-rigidity-r]]. These fail there, and so here: [[mckinsey]], [[necessary-mckinsey]].
+
+*Address: `symmetric-recurrent-colours-individuals-singleton-evaluation-infinite-colours#single-individual-symmetric-recurrent-colours-evaluation-infinite-colours`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
+
+### Fails No Pure Contingency.
+
+[[symmetric-recurrent-colours-individuals-singleton]] is seen from this model: Arrows lead from $W_\infty$ to $W_1$, in the same model. So every pure sentence necessary here is true there. These fail there, and so fail here: [[no-pure-contingency-r]].
+
+*Address: `symmetric-recurrent-colours-individuals-singleton-evaluation-infinite-colours#sees-symmetric-recurrent-colours-individuals-singleton`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-27.*
 
 
 ## Notes

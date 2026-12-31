@@ -18,6 +18,15 @@
 - **□Atoms are strong atoms.** Necessarily, at each relational type, every atom is a strong atom: it necessarily entails every entity of the type or its negation.
 - **□Self-atoms are atoms.** Necessarily, at each relational type, every self-atom is an atom.
 - **□Self-atoms are strong atoms.** Necessarily, at each relational type, every self-atom is a strong atom: it necessarily entails every entity of the type or its negation.
+- **Inextensible Comprehension.** Every relation, including a proposition, is coextensive with a inextensible one.
+- **□Rigid Power.** Necessarily, if a relation is rigid, so is the property of being a rigid relation that entails it.
+- **□Rigid Rigidity.** Necessarily, being rigid is a rigid property of relations, including propositions.
+- **Necessity of Analysis.** Every first-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type $\sigma$ and each first-order analytical sentence.
+- **Necessity of Second-Order Analysis.** Every second-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type $\sigma$ and each second-order analytical sentence.
+- **Non-contingency of the Continuum Hypothesis.** Either necessarily every real number structure satisfies the continuum hypothesis, or necessarily every real number structure falsifies it: that every subproperty of the continuum either injects into the natural numbers or is in bijection with the continuum. One sentence for each type $\sigma$.
+- **Rigid Power.** If a relation is rigid, so is the property of being a rigid relation that entails it.
+- **Rigid Rigidity.** Being rigid is a rigid property of relations, including propositions.
+- **Tame Rigidity.** Every weakly rigid relation, including a proposition, is rigid.
 - **¬ Two-hat necessities are ND-necessary.** Whatever is two-hat necessary is ND-necessary: the distinctness-preserving modality agrees with its hat.
 - **¬ □Inextensible Comprehension.** Necessarily, every relation, including a proposition, is coextensive with an inextensible one.
 - **¬ Modal Freedom (signature Σ).** For pure formulas P and Q with free variables among the disjoint tuples x and y, and distinct constants c and d of matching types, if P is possible at c and Q is possible at d then P and Q are jointly possible there.
@@ -27,7 +36,10 @@
 - **¬ Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 - **¬ Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
 - **¬ Possible Infinity (type e).** Possibly there are not finitely many individuals: the Axiom of Infinity at this type, under a diamond.
+- **¬ B for sentences of Σ.** The B instance for every closed sentence of the language of the fixed signature Sigma.
 - **¬ Potential Infinity (type e).** For every natural number, there could be at least that many individuals: each number counted at type $e$ possibly holds of some property of individuals.
+- **¬ McKinsey.** The McKinsey axiom: whatever is necessarily possible is possibly necessary.
+- **¬ □McKinsey.** Necessarily, whatever is necessarily possible is possibly necessary.
 
 ## Definition
 
@@ -145,6 +157,12 @@ No two individuals are distinct, and the numeral $\operatorname{Suc}_e\mathbf{0}
 
 *Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* Moved from the group finite-support-one-object to the topic.
 
+### Fails B for sentences of Σ.
+
+The combination $r$ is denoted by a closed sentence $R$ of the language of Σ. $\Diamond R$ is true at the evaluation point. It is false at $h$ and at every later world, so $\Box\Diamond\Diamond R$ is false at the evaluation point. So B fails for $\Diamond R$.
+
+*General argument `arguments/pair-combination-lost`. It requires that Σ consists of exactly two propositional constants $c,d$ (type $t$), denoting propositions $p,q$ that meet the conditions of independent-pair. Here: This is the interpretation. It requires that Σ consists of two propositional constants denoting propositions $p$ and $q$ at the evaluation object. For some Boolean combination $r$ of $p$ and $q$, $r$ is true at some arrow out of the evaluation object, and for some arrow $h$ out of it, $r$ is false at $m\circ h$ for every arrow $m$. Here: After $h\in p$, which identifies $a$ and $b$, every arrow identifies them, and $q$ is false. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
+
 ### Fails Potential Infinity (type e).
 
 The numeral $\operatorname{Suc}_e\operatorname{Suc}_e\mathbf{0}_e$, a finite cardinality, holds of no property at any world: a property it holds of has two distinct instances, and no two individuals are distinct. So Potential Infinity (type $e$) fails, at that number. This is the strongest of the failures of infinity at type $e$ in such a model, the Axiom of Infinity and Possible Infinity each implying Potential Infinity.
@@ -156,6 +174,12 @@ The numeral $\operatorname{Suc}_e\operatorname{Suc}_e\mathbf{0}_e$, a finite car
 Let $\varphi$ be a closed pure sentence true at the evaluation point. Every world seen sees a world at which $\varphi$ is true, so $\Diamond\varphi$ is true at every world seen; that is, $\Box\Diamond\varphi$.
 
 *General argument `arguments/pure-truths-recur-pure-b`. It requires that Every world seen from the evaluation point sees a world at which the same closed pure sentences are true as at the evaluation point: for instance one of the same object, or, where the later domains are ultrapowers, one of an ultrapower of that object. This is so in an action model if from the target of every arrow out of the evaluation object there is an arrow back to the evaluation object. (The model need not be an action model.) Here: There are arrows between every two objects. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
+
+### Holds Inextensible Comprehension, □Rigid Power, □Rigid Rigidity, Necessity of Analysis, Necessity of Second-Order Analysis, Non-contingency of the Continuum Hypothesis, Rigid Power, Rigid Rigidity, Tame Rigidity. Fails McKinsey, □McKinsey.
+
+This model and [[symmetric-recurrent-colours-sigma-independent-pair]] differ only in their individuals, and one of the two has a single individual. By [[single-individual-variants]], they agree on the principles about types built from $t$ alone, and a schema that holds in the other holds in the one with a single individual. These hold there, and so here: [[inextensible-comprehension-r]], [[necessary-rigid-power-r]], [[necessary-rigid-rigidity-r]], [[necessity-of-analysis]], [[necessity-of-second-order-analysis]], [[non-contingency-of-ch]], [[rigid-power-r]], [[rigid-rigidity-r]], [[tame-rigidity-r]]. These fail there, and so here: [[mckinsey]], [[necessary-mckinsey]].
+
+*Address: `symmetric-recurrent-colours-individuals-singleton-sigma-independent-pair#single-individual-symmetric-recurrent-colours-sigma-independent-pair`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
 
 
 ## Notes

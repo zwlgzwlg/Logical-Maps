@@ -8,9 +8,67 @@
 - **□Rigid Comprehension.** Necessarily, every relation, including a proposition, is coextensive with a rigid one.
 - **□Rigid Power.** Necessarily, if a relation is rigid, so is the property of being a rigid relation that entails it.
 - **□Strong Atomicity (type t).** Necessarily, every possible proposition is entailed by a strong atom, one that is possible and necessarily entails every proposition or its negation.
+- **Analytic Necessitism.** If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type $\sigma$.
+- **Everything Entails Its ND-Necessity.** Every proposition entails that it is ND-necessary.
+- **Finite Inextensibility.** Every inextensible relation, including a proposition, is finite.
+- **Finite Rigidity.** Every rigid relation, including a proposition, is finite.
+- **Finite Weak Inextensibility.** Every weakly inextensible relation, including a proposition, is finite.
+- **Finite Weak Rigidity.** Every weakly rigid relation, including a proposition, is finite.
+- **Finitude.** Every type is finite: for every tuple of types, including a single type, the universal relation is finite.
+- **Grz.** The Grzegorczyk axiom: every truth could be true and necessarily impossible if false.
+- **Irrecoverability.** Every truth could be true in such a way that, once it has been given up, it can be regained only at worlds from which everything now true is still possible.
+- **McKinsey.** The McKinsey axiom: whatever is necessarily possible is possibly necessary.
+- **.3.** The axiom .3: of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
+- **.2.** The Geach axiom, or .2: whatever is possibly necessary is necessarily possible.
+- **□Finite Inextensibility.** Necessarily, every inextensible relation, including a proposition, is finite.
+- **□Finite Rigidity.** Necessarily, every rigid relation, including a proposition, is finite.
+- **□Finite Weak Inextensibility.** Necessarily, every weakly inextensible relation, including a proposition, is finite.
+- **□Finite Weak Rigidity.** Necessarily, every weakly rigid relation, including a proposition, is finite.
+- **□Grz.** Necessarily, every truth could be true and necessarily impossible if false.
+- **□Irrecoverability.** Necessarily, every truth could be true in such a way that, once it has been given up, it can be regained only at worlds from which everything then true is still possible.
+- **□McKinsey.** Necessarily, whatever is necessarily possible is possibly necessary.
+- **□.3.** Necessarily, of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
+- **□.2.** Necessarily, whatever is possibly necessary is necessarily possible.
+- **□Relational Choice.** Necessarily, every serial binary relation has a functional subrelation.
+- **□Self-atoms are atoms.** Necessarily, at each relational type, every self-atom is an atom.
+- **□Self-atoms are atoms (type t).** Necessarily, every self-atom is an atom.
+- **□Self-atoms are strong atoms.** Necessarily, at each relational type, every self-atom is a strong atom: it necessarily entails every entity of the type or its negation.
+- **□Self-atoms are strong atoms (type t).** Necessarily, every self-atom is a strong atom.
+- **□Transversal Choice.** Necessarily, every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.
+- **□Truths are 5-necessary.** Necessarily, every truth is 5-necessary: necessary under every S5 operator. In C this is the identity $\Box_5=\lambda p\, .\,p$.
+- **□Truths are two-hat necessary.** Necessarily, every truth is two-hat necessary. In C this is the identity $\hat{\hat\Box}=\lambda p\, .\,p$.
+- **□Truths are ND-necessary.** Necessarily, every truth is ND-necessary. In C this is the identity $\Box_{\ne}=\lambda p\, .\,p$.
+- **□Vanishing Actuality.** Necessarily, there is an actual-world proposition that is, necessarily, impossible if false.
+- **□Well-Ordering.** Necessarily, every type, including e, is well-ordered by some relation.
+- **Relational Choice.** Every serial binary relation has a functional subrelation.
+- **Second-Order Analytic Necessitism.** If there could be a real number structure, there is a rigid one, necessarily a real number structure, together with represented powers of every arity up to $n$: rigid properties of rigid relations among the structure's numbers and reals that necessarily represent every relation on them. One sentence for each type $\sigma$ and each $n\ge1$.
+- **Self-atoms are atoms.** At each relational type, every self-atom is an atom.
+- **Self-atoms are atoms (type t).** Every self-atom is an atom.
+- **Self-atoms are strong atoms.** At each relational type, every self-atom is a strong atom: it necessarily entails every entity of the type or its negation.
+- **Self-atoms are strong atoms (type t).** Every self-atom is a strong atom.
+- **Transversal Choice.** Every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.
+- **Truths are 5-necessary.** Every truth is 5-necessary: necessary under every S5 operator.
+- **Truths are two-hat necessary.** Every truth is two-hat necessary.
+- **Truths are ND-necessary.** Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.
+- **Vanishing Actuality.** There is an actual-world proposition that is, necessarily, impossible if false: a true proposition that entails every true proposition and that is true at every world from which it is possible.
+- **Well-Ordering.** Every type, including e, is well-ordered by some relation.
+- **Zorn's Lemma.** If a preorder is such that every chain, that is, every property it totally orders, has an upper bound, then something is maximal: everything above it is also below it.
 - **¬ Witnessed Possibility.** For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.
 - **¬ Atoms are self-atoms.** At each relational type, every atom is a self-atom: necessarily, if it is instantiated, it is an atom.
 - **¬ B for pure sentences.** The B instance for every closed sentence in the pure language.
+- **¬ Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
+- **¬ Axiom of Infinity (type t).** There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
+- **¬ Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
+- **¬ Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
+- **¬ Infinity Schema (type t).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
+- **¬ □Axiom of Infinity (type e).** Necessarily, there are not finitely many individuals.
+- **¬ □Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
+- **¬ □Potential Infinity (type e).** Necessarily, for every natural number there could be at least that many individuals.
+- **¬ □Potential Infinity (type t).** Necessarily, for every natural number there could be at least that many propositions.
+- **¬ Possible Infinity (type e).** Possibly there are not finitely many individuals: the Axiom of Infinity at this type, under a diamond.
+- **¬ Possible Infinity (type t).** Possibly there are not finitely many propositions: the Axiom of Infinity at this type, under a diamond.
+- **¬ Potential Infinity (type e).** For every natural number, there could be at least that many individuals: each number counted at type $e$ possibly holds of some property of individuals.
+- **¬ Potential Infinity (type t).** For every natural number, there could be at least that many propositions: each number counted at type $t$ possibly holds of some property of propositions.
 
 ## Definition
 
@@ -31,6 +89,12 @@ In the numerical variants every finite list of closed pure terms excludes at mos
 The designated point of [[symmetry-constrained-full-point-and-three-forward]] has these pure verdicts. The construction preserves its complete pure theory.
 
 *Write-up: [independent-numeral-predicates](independent-numeral-predicates.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#reduct-symmetry-constrained-full-point-and-three-forward`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
+
+### Holds Analytic Necessitism, Everything Entails Its ND-Necessity, Finite Inextensibility, Finite Rigidity, Finite Weak Inextensibility, Finite Weak Rigidity, Finitude, Grz, Irrecoverability, McKinsey, .3, .2, □Finite Inextensibility, □Finite Rigidity, □Finite Weak Inextensibility, □Finite Weak Rigidity, □Grz, □Irrecoverability, □McKinsey, □.3, □.2, □Relational Choice, □Self-atoms are atoms, □Self-atoms are atoms (type t), □Self-atoms are strong atoms, □Self-atoms are strong atoms (type t), □Transversal Choice, □Truths are 5-necessary, □Truths are two-hat necessary, □Truths are ND-necessary, □Vanishing Actuality, □Well-Ordering, Relational Choice, Second-Order Analytic Necessitism, Self-atoms are atoms, Self-atoms are atoms (type t), Self-atoms are strong atoms, Self-atoms are strong atoms (type t), Transversal Choice, Truths are 5-necessary, Truths are two-hat necessary, Truths are ND-necessary, Vanishing Actuality, Well-Ordering, Zorn's Lemma. Fails Axiom of Infinity (type e), Axiom of Infinity (type t), Mathematical Possibilism, Infinity Schema (type e), Infinity Schema (type t), □Axiom of Infinity (type e), □Axiom of Infinity (type t), □Potential Infinity (type e), □Potential Infinity (type t), Possible Infinity (type e), Possible Infinity (type t), Potential Infinity (type e), Potential Infinity (type t).
+
+The same closed pure sentences are true here as at [[symmetry-constrained-full-point-and-three-forward]]: The expansion has the source's domains and transports, with a copy of an object for each arrow that leads to it, so every closed pure term denotes what it did. These hold there, and so here: [[analytic-necessitism]], [[everything-entails-its-nd-necessity]], [[finite-inextensibility-r]], [[finite-rigidity-r]], [[finite-weak-inextensibility-r]], [[finite-weak-rigidity-r]], [[finitude-r]], [[grz]], [[irrecoverability]], [[mckinsey]], [[modal-dot-three]], [[modal-dot-two]], [[necessary-finite-inextensibility-r]], [[necessary-finite-rigidity-r]], [[necessary-finite-weak-inextensibility-r]], [[necessary-finite-weak-rigidity-r]], [[necessary-grz]], [[necessary-irrecoverability]], [[necessary-mckinsey]], [[necessary-modal-dot-three]], [[necessary-modal-dot-two]], [[necessary-relational-choice-r]], [[necessary-self-atoms-are-atoms-r]], [[necessary-self-atoms-are-atoms-t]], [[necessary-self-atoms-are-strong-atoms-r]], [[necessary-self-atoms-are-strong-atoms-t]], [[necessary-transversal-choice-r]], [[necessary-truth-implies-five-necessity]], [[necessary-truth-implies-two-hat-necessity]], [[necessary-truths-are-nd-necessary]], [[necessary-vanishing-actuality]], [[necessary-well-ordering-r]], [[relational-choice-r]], [[second-order-analytic-necessitism]], [[self-atoms-are-atoms-r]], [[self-atoms-are-atoms-t]], [[self-atoms-are-strong-atoms-r]], [[self-atoms-are-strong-atoms-t]], [[transversal-choice-r]], [[truth-implies-five-necessity]], [[truth-implies-two-hat-necessity]], [[truths-are-nd-necessary]], [[vanishing-actuality]], [[well-ordering-r]], [[zorn-r]]. These fail there, and so here: [[axiom-of-infinity-e]], [[axiom-of-infinity-t]], [[forcing-possibilism]], [[infinity-e]], [[infinity-t]], [[necessary-axiom-of-infinity-e]], [[necessary-axiom-of-infinity-t]], [[necessary-potential-infinity-e]], [[necessary-potential-infinity-t]], [[possible-infinity-e]], [[possible-infinity-t]], [[potential-infinity-e]], [[potential-infinity-t]].
+
+*Address: `independent-numeral-predicates-source-symmetry-constrained-full-point-and-three-forward#same-pure-theory-as-symmetry-constrained-full-point-and-three-forward`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
 
 
 ## Sources

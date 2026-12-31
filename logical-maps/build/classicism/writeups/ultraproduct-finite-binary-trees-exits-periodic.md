@@ -11,6 +11,8 @@
 - **Necessity of Arithmetic.** Every arithmetical sentence is either necessarily true or necessarily false, given that possibly zero is not a successor and successor is injective on numbers, where the numbers are the finite cardinalities of properties of a type $\sigma$. One sentence for each type $\sigma$ and each arithmetical sentence at $\sigma$.
 - **Necessity of Second-Order Analysis.** Every second-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type $\sigma$ and each second-order analytical sentence.
 - **¬ Axiom of Infinity (type t).** There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
+- **¬ Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
+- **¬ Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 
 ## Definition
 
@@ -33,6 +35,12 @@ A common period allows each prescribed tuple to enter the periodic site. For the
 Each periodic terminal contributes only finitely many bits at an ordinary ancestor. The terminal itself has infinitely many periodic propositions and realizes every ordinary numeral. All sites have unrestricted current extensions.
 
 *Write-up: [witness-trees-with-group-exits](witness-trees-with-group-exits.html). Address: `ultraproduct-finite-binary-trees-exits-periodic#periodic-counts`. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2026-12-25.*
+
+### Fails Infinity Schema (type e), Axiom of Infinity (type e).
+
+Let there be $n$ individuals at the evaluation object. The instance of the Infinity schema at type $e$ that asks for $n+1$ individuals, any two of them distinct, is false there: an individual is identical to itself, so individuals that are distinct in the sense of the object language are different members of the domain. The Axiom of Infinity at type $e$ implies every instance of the schema in C ([[axiom-of-infinity-e-implies-infinity-e]]), so it is false too. Nothing is assumed about the relational domains or about later objects, where there may be infinitely many individuals.
+
+*General argument `arguments/infinity-fails-with-finitely-many-actual-individuals`. It requires that There are finitely many individuals at the evaluation object. (Later objects may have more.) Here: The root of the tree has one individual in every factor. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 
 ### Holds Necessity of Arithmetic, Necessity of Second-Order Analysis.
 

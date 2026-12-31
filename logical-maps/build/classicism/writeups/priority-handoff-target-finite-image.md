@@ -13,6 +13,10 @@
 - **Truths are ND-necessary.** Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.
 - **Necessity of Arithmetic.** Every arithmetical sentence is either necessarily true or necessarily false, given that possibly zero is not a successor and successor is injective on numbers, where the numbers are the finite cardinalities of properties of a type $\sigma$. One sentence for each type $\sigma$ and each arithmetical sentence at $\sigma$.
 - **Necessity of Second-Order Analysis.** Every second-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type $\sigma$ and each second-order analytical sentence.
+- **□Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
+- **□Potential Infinity (type t).** Necessarily, for every natural number there could be at least that many propositions.
+- **□Rigid Power.** Necessarily, if a relation is rigid, so is the property of being a rigid relation that entails it.
+- **□Transversal.** Necessarily, there is a property of properties that picks out exactly one property from each coextension class, that is, exactly one property coextensive with any given property.
 - **¬ Analytic Necessitism.** If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type $\sigma$.
 - **¬ Self-Atomicity (type t).** Every possible proposition is entailed by a self-atom: a possible proposition that necessarily, if true, is an atom, that is, one that entails that it is the actual world.
 - **¬ Functional Choice.** Every serial binary relation admits a selecting operation. Its output type is relational, as required by the type system.
@@ -31,6 +35,12 @@
 - **¬ Witnessed Possibility.** For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.
 - **¬ Separated Structure.** For each typed nonlogical constant c and closed same-typed terms F,G not containing c, equality after application to c implies equality of F and G.
 - **¬ Maximalism (signature Σ).** The Maximalism schema for the fixed nonlogical signature Σ: every closed identity of its language not provable in C(Σ) is false.
+- **¬ □Atomicity.** Necessarily, every non-bottom entity of each relational type has an atom below it.
+- **¬ □Atomicity (type t).** Necessarily, every non-bottom proposition has an atom below it.
+- **¬ □Atoms are self-atoms.** Necessarily, at each relational type, every atom is a self-atom: necessarily, if it is instantiated, it is an atom.
+- **¬ □Atoms are self-atoms (type t).** Necessarily, every atom is a self-atom: necessarily, if it is true, it is an atom.
+- **¬ □Atoms are strong atoms.** Necessarily, at each relational type, every atom is a strong atom: it necessarily entails every entity of the type or its negation.
+- **¬ □Atoms are strong atoms (type t).** Necessarily, every atom is a strong atom.
 - **¬ □Intensional Choice.** Necessarily, if a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.
 - **¬ □.3.** Necessarily, of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
 - **¬ □Modalized Relational Choice.** Necessarily, every necessarily serial relation is entailed by a necessarily functional relation.
@@ -139,9 +149,9 @@ Let $v$ be reachable from the evaluation point. If every type is finite at $v$ t
 
 *Revised 2026-11-26 by Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell:* Reworded for real number structures as numbers and reals with a membership relation (Background, Analysis), in place of complete ordered fields. The verdict is unchanged.
 
-### Fails □Intensional Choice, □.3, □Modalized Relational Choice, □Relational Choice, □Transversal Choice, □Well-Ordering, Modal Well-Ordering.
+### Holds □Axiom of Infinity (type t), □Potential Infinity (type t), □Rigid Power, □Transversal. Fails □Atomicity, □Atomicity (type t), □Atoms are self-atoms, □Atoms are self-atoms (type t), □Atoms are strong atoms, □Atoms are strong atoms (type t), □Intensional Choice, □.3, □Modalized Relational Choice, □Relational Choice, □Transversal Choice, □Well-Ordering, Modal Well-Ordering.
 
-[[symmetric-finite-image-target-individuals-singleton]] is seen from this model: Every entity has a component at the exit, compared exactly and unchanged by the letters, so whatever is necessary is true at the exit. The exit leads to the evaluation point of [[symmetric-finite-image-target]] with one individual. So every pure sentence necessary here is true there. Not necessary here, since they or their necessitations fail there: [[intensional-choice-r]], [[modal-dot-three]], [[modalized-relational-choice-r]], [[relational-choice-r]], [[transversal-choice-r]], [[well-ordering-r]]. These fail there, and so fail here: [[modal-well-ordering-r]].
+[[symmetric-finite-image-target-individuals-singleton]] is seen from this model: Every entity has a component at the exit, compared exactly and unchanged by the letters, so whatever is necessary is true at the exit. The exit leads to the evaluation point of [[symmetric-finite-image-target]] with one individual. So every pure sentence necessary here is true there. Not necessary here, since they or their necessitations fail there: [[atomicity-r]], [[atomicity-t]], [[atoms-are-self-atoms-r]], [[atoms-are-self-atoms-t]], [[atoms-are-strong-atoms-r]], [[atoms-are-strong-atoms-t]], [[intensional-choice-r]], [[modal-dot-three]], [[modalized-relational-choice-r]], [[relational-choice-r]], [[transversal-choice-r]], [[well-ordering-r]]. These fail there, and so fail here: [[modal-well-ordering-r]]. Necessary here, since they are true here and necessary at the evaluation point of each model this one is recorded as seeing, and every other object here belongs to one of those: [[necessary-axiom-of-infinity-t]], [[necessary-potential-infinity-t]], [[necessary-rigid-power-r]], [[necessary-transversal-r]].
 
 *Address: `priority-handoff-target-finite-image#sees-symmetric-finite-image-target-individuals-singleton`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 

@@ -26,6 +26,7 @@
 - **Inextensible Comprehension.** Every relation, including a proposition, is coextensive with a inextensible one.
 - **Persistent Comprehension.** Every relation, including a proposition, is coextensive with a persistent one.
 - **Transversal.** There is a property of properties that picks out exactly one property from each coextension class, that is, exactly one property coextensive with any given property.
+- **Possible Infinity (type e).** Possibly there are not finitely many individuals: the Axiom of Infinity at this type, under a diamond.
 - **Necessity of Second-Order Analysis.** Every second-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type $\sigma$ and each second-order analytical sentence.
 - **Boolean Completeness.** Every property of entities of a relational type has a greatest lower bound in that type.
 - **Atomicity.** Every non-bottom entity of each relational type has an atom below it.
@@ -37,6 +38,8 @@
 - **¬ B for pure sentences.** The B instance for every closed sentence in the pure language.
 - **¬ □Axiom of Infinity (type e).** Necessarily, there are not finitely many individuals.
 - **¬ Possible Infinity (type t).** Possibly there are not finitely many propositions: the Axiom of Infinity at this type, under a diamond.
+- **¬ Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
+- **¬ Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 - **¬ Intensional Choice.** If a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.
 - **¬ ND (type t).** Distinct propositions are necessarily distinct.
 - **¬ Plenitude.** Every total single-valued binary relation is represented by an operation. Its output type is relational, as required by the type system.
@@ -177,6 +180,12 @@ Write $X_E$ for the intension $h\mapsto h\cdot E$.
 
 *General argument `arguments/haecceity-disjunctions-here`. It requires that The model is an action model, its domains perhaps restricted. For every relational type and every set $E$ of tuples from the domains at the evaluation object, the domain there contains the intension $h\mapsto h\cdot E$, the disjunction of the haecceities of the members of $E$. Here: Each object is entered by one arrow from $R$, which its symmetries leave unchanged, so $h\cdot E$ is unchanged by them. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 
+### Fails Infinity Schema (type e), Axiom of Infinity (type e).
+
+Let there be $n$ individuals at the evaluation object. The instance of the Infinity schema at type $e$ that asks for $n+1$ individuals, any two of them distinct, is false there: an individual is identical to itself, so individuals that are distinct in the sense of the object language are different members of the domain. The Axiom of Infinity at type $e$ implies every instance of the schema in C ([[axiom-of-infinity-e-implies-infinity-e]]), so it is false too. Nothing is assumed about the relational domains or about later objects, where there may be infinitely many individuals.
+
+*General argument `arguments/infinity-fails-with-finitely-many-actual-individuals`. It requires that There are finitely many individuals at the evaluation object. (Later objects may have more.) Here: $R$ has the single point $d$. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
+
 ### Fails Intensional Choice.
 
 At the type of the condition's $F$. Suppose $G$ entails $F$ and is necessarily uniquely instantiated. Let $h$ be the world that the condition gives for $G$, and let $\{y\}$ be the extension of $G$ at $h$. Then $y$ is in the extension of $F$ at $h$, since $G$ entails $F$. By the condition a permutation moves $y$ and preserves the extension of $G$ at $h$; so that extension also contains something other than $y$, a contradiction. $F$ is necessarily instantiated, so Intensional Choice fails for it. In the usual case let the set $N$ pin $G$ down and take $h$ and $g$ as described there. Since $g\circ h$ agrees with $h$ on $N$, the extension of $G$ at $g\circ h$ is the same as at $h$; by symmetry it is also the image of that extension under $g$. So $g$ preserves the extension of $G$ at $h$. The condition collapse-onto-point describes the case in which $h(N)$ is a single point outside the extension of $F$ at $h$.
@@ -226,6 +235,12 @@ Let $a$ be the proposition of the condition. It is true and entails every truth.
 At any object that can be reached: suppose .3 fails for $p$ and $q$: some world seen has $\Box p\land\neg q$ and some world seen has $\Box q\land\neg p$. Then $p$ is necessary at the first and $q$ at the second, but $p$ is false at the second and $q$ at the first, against the condition. So .3 is true at every world, and hence necessary.
 
 *General argument `arguments/nested-futures-necessary-dot-three`. It requires that What nested-futures says of the evaluation object holds at every object that can be reached from it, itself included. Here: All arrows from $R$, $E$ or $O$ to $E$ agree on any finite set of individuals up to a symmetry of $E$, and so do all arrows into $O$ that do not have $*$ as a value. So from $R$ one sees $R$, then $E$ and $O$, which see each other, then $T$; from $O$ one sees first the arrows that fix $*$. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
+
+### Holds Possible Infinity (type e).
+
+Let $v$ be the reachable object with infinitely many individuals, and $\Phi$ the entity of type $(et)t$ there whose actual extension is the set of properties with finite actual extension. As a term with the parameter $\Phi$ defines it, there is at $v$ an entity $W:=\lambda Y\, .\,\forall X\, .\,YX\to\Phi X$. It holds of $\mathbf 0_e$, and identity being literal at $v$ it holds of $\operatorname{Suc}_eY$ whenever it holds of $Y$, since removing one instance from a property with infinite actual extension leaves an infinite one. So at $v$ every finite cardinality holds only of properties with finite actual extension, and none holds of the universal property: the Axiom of Infinity at type $e$ is true at $v$, and is therefore possible at the evaluation point.
+
+*General argument `arguments/possible-infinity-infinitely-many-individuals-somewhere`. It requires that At some object $v$ reachable from the evaluation point there are infinitely many individuals, identity at type $e$ is literal, and some entity of type $(et)t$ has as its actual extension exactly the properties whose actual extensions are finite (as when every set of tuples, or every suitably supported one, is an actual extension at $v$). What is true at $v$ is possible at the evaluation point. Here: At $E$ the individuals are $d$ and the natural numbers, and the domains hold the intension, symmetric and pinned down by $\emptyset$, that holds of the properties with finite extension. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 
 ### Fails Independence (signature Σ), Witnessed Possibility, Separated Structure, Maximalism (signature Σ).
 

@@ -24,6 +24,24 @@
 - **□Actuality.** Necessarily, there is a true proposition that entails every true proposition.
 - **□Truths are two-hat necessary.** Necessarily, every truth is two-hat necessary. In C this is the identity $\hat{\hat\Box}=\lambda p\, .\,p$.
 - **□Strong Actuality.** Necessarily, there is a true strong atom: a true proposition that necessarily entails every proposition or its negation.
+- **Atomicity.** Every non-bottom entity of each relational type has an atom below it.
+- **Atomicity (type t).** Every non-bottom proposition has an atom below it.
+- **Atoms are self-atoms.** At each relational type, every atom is a self-atom: necessarily, if it is instantiated, it is an atom.
+- **Atoms are self-atoms (type t).** Every atom is a self-atom: necessarily, if it is true, it is an atom.
+- **Atoms are strong atoms.** At each relational type, every atom is a strong atom: it necessarily entails every entity of the type or its negation.
+- **Atoms are strong atoms (type t).** Every atom is a strong atom.
+- **BF.** The Barcan Formula at every type. The predicate formulation closes the formula schema using lambda abstraction.
+- **BF (relational types).** The Barcan Formula at every relational type, that is, at every type other than e.
+- **BF (type t).** If every proposition necessarily has a property, then necessarily every proposition has it.
+- **Functionality.** Operations with the same value on every argument are identical. The output type is relational.
+- **□Atomicity.** Necessarily, every non-bottom entity of each relational type has an atom below it.
+- **□Atomicity (type t).** Necessarily, every non-bottom proposition has an atom below it.
+- **Self-Atomicity.** At each relational type, every possible entity (one distinct from bottom) is entailed by a self-atom: a possible entity that necessarily, if instantiated, is an atom.
+- **Self-Atomicity (type t).** Every possible proposition is entailed by a self-atom: a possible proposition that necessarily, if true, is an atom, that is, one that entails that it is the actual world.
+- **Strong Atomicity.** At each relational type, every possible entity (one distinct from bottom) is entailed by a strong atom: a possible entity that necessarily entails every entity of the type or its negation. The right-to-left direction is a theorem of C; the principle records the substantive direction.
+- **Strong Atomicity (type t).** Every possible proposition is entailed by a strong atom, one that is possible and necessarily entails every proposition or its negation.
+- **Tractarianism.** A proposition entailing every instance of a property entails its universal generalization.
+- **¬ Countable Boolean Completeness (type t).** Every countable property of propositions has a least upper bound, where a property is countable relative to a type $\sigma$ when it injects into the finite cardinalities of properties of type $\sigma$; one instance for each $\sigma$.
 - **¬ .3.** The axiom .3: of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
 - **¬ □.3.** Necessarily, of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
 - **¬ Finite Rigidity.** Every rigid relation, including a proposition, is finite.
@@ -35,6 +53,27 @@
 - **¬ Potential Infinity (type e).** For every natural number, there could be at least that many individuals: each number counted at type $e$ possibly holds of some property of individuals.
 - **¬ □Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
 - **¬ No Pure Contingency.** Each closed sentence of the pure language, if true, is necessary. This is a sentence schema, not a quantifier over propositions.
+- **¬ Everything Entails Its ND-Necessity.** Every proposition entails that it is ND-necessary.
+- **¬ Grz.** The Grzegorczyk axiom: every truth could be true and necessarily impossible if false.
+- **¬ Irrecoverability.** Every truth could be true in such a way that, once it has been given up, it can be regained only at worlds from which everything now true is still possible.
+- **¬ McKinsey.** The McKinsey axiom: whatever is necessarily possible is possibly necessary.
+- **¬ □Atoms are self-atoms (type t).** Necessarily, every atom is a self-atom: necessarily, if it is true, it is an atom.
+- **¬ □Atoms are strong atoms (type t).** Necessarily, every atom is a strong atom.
+- **¬ □BF (type t).** Necessarily, if every proposition necessarily has a property, then necessarily every proposition has it.
+- **¬ □5-necessities are ND-necessary.** Necessarily, whatever is 5-necessary is ND-necessary. In C this is the identity $\Box_5=\Box_{\ne}$.
+- **¬ □Grz.** Necessarily, every truth could be true and necessarily impossible if false.
+- **¬ □Irrecoverability.** Necessarily, every truth could be true in such a way that, once it has been given up, it can be regained only at worlds from which everything then true is still possible.
+- **¬ □McKinsey.** Necessarily, whatever is necessarily possible is possibly necessary.
+- **¬ □Potential Infinity (type t).** Necessarily, for every natural number there could be at least that many propositions.
+- **¬ □Self-Atomicity (type t).** Necessarily, every possible proposition is entailed by a self-atom: a possible proposition that necessarily, if true, is an atom, that is, one that entails that it is the actual world.
+- **¬ □Self-atoms are atoms (type t).** Necessarily, every self-atom is an atom.
+- **¬ □Self-atoms are strong atoms (type t).** Necessarily, every self-atom is a strong atom.
+- **¬ □Strong Atomicity (type t).** Necessarily, every possible proposition is entailed by a strong atom, one that is possible and necessarily entails every proposition or its negation.
+- **¬ □Truths are ND-necessary.** Necessarily, every truth is ND-necessary. In C this is the identity $\Box_{\ne}=\lambda p\, .\,p$.
+- **¬ □Two-hat necessities are ND-necessary.** Necessarily, whatever is two-hat necessary is ND-necessary: the distinctness-preserving modality agrees with its hat. In C this is the identity $\hat{\hat\Box}=\Box_{\ne}$.
+- **¬ □Vanishing Actuality.** Necessarily, there is an actual-world proposition that is, necessarily, impossible if false.
+- **¬ Self-atoms are atoms (type t).** Every self-atom is an atom.
+- **¬ Self-atoms are strong atoms (type t).** Every self-atom is a strong atom.
 
 ## Definition
 
@@ -67,6 +106,12 @@ The Infinity schema at type $t$ holds, since for each $n$ there are $n$ differen
 Let $M$ be the universe of the condition; it satisfies Choice, and the domains at the evaluation object are sets in it. Transversal Choice: the extension of an equivalence relation on a type is a set in $M$, so $M$ has a set with exactly one member in each class. That set is the extension of some property, and this property is a transversal. Relational Choice: the extension of a serial relation is a set in $M$ in which every input has an output, so $M$ has a subset of it that is a function defined on every input, and this is the extension of some relation. Well-Ordering: $M$ has a well-order of the domain of the type, and this is the extension of some relation $R$; the extension of any property is a set in $M$, so it has an $R$-least member if it is not empty. None of the three principles contains a modal operator, so extensions at the evaluation object are all that matters. The identity in the definition of a functional relation is genuine identity there: singletons are extensions, so distinct entities at the evaluation object differ in some property. In a Boolean-valued universe these are theorems of set theory about the sets of that universe, so they have value one. In an ultraproduct the principles hold because they hold in each factor.
 
 *General argument `arguments/choice-full-actual-extensions`. It requires that At the evaluation object every set of tuples from the domains there is the extension of some entity there. More generally, the sets may be taken in a universe $M$ that satisfies Zermelo set theory with Choice (the universe of sets, a set model of the theory, or a forcing extension read through names or Boolean values): the domains are then sets of $M$, and the extensions of the relational entities are exactly the sets of tuples in $M$. If the model is an ultraproduct or is obtained by compactness, this is required of each factor. (Unlike extensionally-full, the model need not be an action model.) Here: The actual extension at $R$ is unrestricted. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
+
+### Fails Countable Boolean Completeness (type t).
+
+Let $F$ be the property whose actual extension is $\{p_0,p_1,\dots\}$. The relation given with it maps its instances one to one into the numerals, so $F$ is countable. Let $z$ be any upper bound of $F$, that is, a proposition entailed by every $p_n$, and let $r$ be a proposition compatible with $z$ and incompatible with every $p_n$. Then every $p_n$ entails $z\wedge\neg r$, which is therefore an upper bound; and $z$ does not entail it, since $z$ is compatible with $r$. So no upper bound is least.
+
+*General argument `arguments/countable-family-without-join`. It requires that At the evaluation object there are pairwise distinct propositions $p_0,p_1,\dots$ such that every proposition there entailed by all of them is compatible with some proposition $r$ that is incompatible with each of them. Some property in the domain has $\{p_0,p_1,\dots\}$ as its actual extension, and some relation in the domain has as its actual extension a pairing of these propositions with numerals of some type, different propositions being paired with different numerals. (Where a model is obtained by compactness, this is asked of the models it is obtained from: no constant of Σ occurs in the principle.) Here: Let $x_0,x_1,\dots$ be different points of $R$, and $p_n$ the proposition that $x_{2n}$ is sent to $*$. A proposition $z$ entailed by every $p_n$ is pinned down by a finite set $N$, so it is true at some arrow that sends $x_{2m+1}$ to $*$, for any $x_{2m+1}$ outside $N$: such an arrow can agree on $N$ with one that sends $x_{2n}$ to $*$, for some $x_{2n}$ outside $N$. Let $r$ be the proposition that $x_{2m+1}$ is sent to $*$. Actual extensions at $R$ are unrestricted. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi; this formulation, Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 
 ### Fails .3.
 
@@ -175,6 +220,12 @@ At any object in question let $a$ be the proposition of the condition, let $h$ b
 [[one-new-individual-upper-point-individuals-singleton]] is seen from this model: There are arrows from $R$ to $E$, and $E$ and $O$ with all the arrows between them are [[one-new-individual-upper-point]], evaluated at $E$. Both records take a single individual. So every pure sentence necessary here is true there. Not necessary here, since they or their necessitations fail there: [[axiom-of-infinity-t]]. The two models differ on a pure principle ([[axiom-of-infinity-t]]), so not every pure truth here is necessary.
 
 *Address: `injective-entrances-to-old-and-new-individuals-individuals-singleton#sees-one-new-individual-upper-point-individuals-singleton`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
+
+### Holds Atomicity, Atomicity (type t), Atoms are self-atoms, Atoms are self-atoms (type t), Atoms are strong atoms, Atoms are strong atoms (type t), BF, BF (relational types), BF (type t), Functionality, □Atomicity, □Atomicity (type t), Self-Atomicity, Self-Atomicity (type t), Strong Atomicity, Strong Atomicity (type t), Tractarianism. Fails Everything Entails Its ND-Necessity, Grz, Irrecoverability, McKinsey, □Atoms are self-atoms (type t), □Atoms are strong atoms (type t), □BF (type t), □5-necessities are ND-necessary, □Grz, □Irrecoverability, □McKinsey, □Potential Infinity (type t), □Self-Atomicity (type t), □Self-atoms are atoms (type t), □Self-atoms are strong atoms (type t), □Strong Atomicity (type t), □Truths are ND-necessary, □Two-hat necessities are ND-necessary, □Vanishing Actuality, Self-atoms are atoms (type t), Self-atoms are strong atoms (type t).
+
+This model and [[injective-entrances-to-old-and-new-individuals]] differ only in their individuals, and one of the two has a single individual. By [[single-individual-variants]], they agree on the principles about types built from $t$ alone, and a schema that holds in the other holds in the one with a single individual. These hold there, and so here: [[atomicity-r]], [[atomicity-t]], [[atoms-are-self-atoms-r]], [[atoms-are-self-atoms-t]], [[atoms-are-strong-atoms-r]], [[atoms-are-strong-atoms-t]], [[barcan-r]], [[barcan-relational]], [[barcan-t]], [[functionality-r]], [[necessary-atomicity-r]], [[necessary-atomicity-t]], [[self-atomicity-r]], [[self-atomicity-t]], [[strong-atomicity-r]], [[strong-atomicity-t]], [[tractarianism-r]]. These fail there, and so here: [[everything-entails-its-nd-necessity]], [[grz]], [[irrecoverability]], [[mckinsey]], [[necessary-atoms-are-self-atoms-t]], [[necessary-atoms-are-strong-atoms-t]], [[necessary-barcan-t]], [[necessary-five-implies-nd-necessity]], [[necessary-grz]], [[necessary-irrecoverability]], [[necessary-mckinsey]], [[necessary-potential-infinity-t]], [[necessary-self-atomicity-t]], [[necessary-self-atoms-are-atoms-t]], [[necessary-self-atoms-are-strong-atoms-t]], [[necessary-strong-atomicity-t]], [[necessary-truths-are-nd-necessary]], [[necessary-two-hat-implies-nd-necessity]], [[necessary-vanishing-actuality]], [[self-atoms-are-atoms-t]], [[self-atoms-are-strong-atoms-t]].
+
+*Address: `injective-entrances-to-old-and-new-individuals-individuals-singleton#single-individual-injective-entrances-to-old-and-new-individuals`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
 
 
 ## Sources

@@ -6,6 +6,10 @@
 
 - **BF.** The Barcan Formula at every type. The predicate formulation closes the formula schema using lambda abstraction.
 - **□Boolean Completeness (type t).** Necessarily, every property of propositions has a greatest lower bound.
+- **Truths are ND-necessary.** Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.
+- **□Truths are two-hat necessary.** Necessarily, every truth is two-hat necessary. In C this is the identity $\hat{\hat\Box}=\lambda p\, .\,p$.
+- **□Self-atoms are atoms.** Necessarily, at each relational type, every self-atom is an atom.
+- **□Self-atoms are strong atoms.** Necessarily, at each relational type, every self-atom is a strong atom: it necessarily entails every entity of the type or its negation.
 - **Axiom of Infinity (type t).** There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 - **Boolean Completeness.** Every property of entities of a relational type has a greatest lower bound in that type.
 - **Analytic Necessitism.** If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type $\sigma$.
@@ -14,11 +18,15 @@
 - **.2.** The Geach axiom, or .2: whatever is possibly necessary is necessarily possible.
 - **□.2.** Necessarily, whatever is possibly necessary is necessarily possible.
 - **□Potential Infinity (type t).** Necessarily, for every natural number there could be at least that many propositions.
+- **B for pure sentences.** The B instance for every closed sentence in the pure language.
+- **B for sentences of Σ.** The B instance for every closed sentence of the language of the fixed signature Sigma.
 - **¬ McKinsey.** The McKinsey axiom: whatever is necessarily possible is possibly necessary.
 - **¬ □BF (type t).** Necessarily, if every proposition necessarily has a property, then necessarily every proposition has it.
 - **¬ Atomicity (type t).** Every non-bottom proposition has an atom below it.
 - **¬ Actuality.** There is a true proposition that entails every true proposition.
 - **¬ Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
+- **¬ □Two-hat necessities are ND-necessary.** Necessarily, whatever is two-hat necessary is ND-necessary: the distinctness-preserving modality agrees with its hat. In C this is the identity $\hat{\hat\Box}=\Box_{\ne}$.
+- **¬ Atomlessness.** Atomlessness in the displayed closed propositional formulation.
 - **¬ .3.** The axiom .3: of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
 - **¬ □.3.** Necessarily, of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
 - **¬ □Axiom of Infinity (type e).** Necessarily, there are not finitely many individuals.
@@ -28,6 +36,7 @@
 - **¬ Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
 - **¬ Possible Infinity (type e).** Possibly there are not finitely many individuals: the Axiom of Infinity at this type, under a diamond.
 - **¬ Potential Infinity (type e).** For every natural number, there could be at least that many individuals: each number counted at type $e$ possibly holds of some property of individuals.
+- **¬ Irrecoverability.** Every truth could be true in such a way that, once it has been given up, it can be regained only at worlds from which everything now true is still possible.
 - **¬ Witnessed Possibility.** For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.
 - **¬ Separated Structure.** For each typed nonlogical constant c and closed same-typed terms F,G not containing c, equality after application to c implies equality of F and G.
 - **¬ Independence (signature Σ).** No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.
@@ -76,6 +85,24 @@ A proposition at $W_0$ pinned down by $S$ is, by symmetry, a set of patterns of 
 The singleton exit is the sole atom. The cylinder of any endomap with a fixed finite restriction splits on a fresh equality of images. Mathematical Possibilism would require arbitrarily many propositional atoms by representing the finite power algebras.
 
 *Write-up: [finite-scalar-atoms-exclude-mathematical-possibilism](finite-scalar-atoms-exclude-mathematical-possibilism.html). Address: `symmetric-two-object-all-maps-individuals-singleton#finite-scalar-atom-obstruction`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
+
+### Holds Truths are ND-necessary, □Truths are two-hat necessary. Fails □Two-hat necessities are ND-necessary.
+
+Let $p$ be true at $1_{W_0}$ and pinned down by the finite set $N$, which we may take to have at least two members. Let $q$ be true at the maps into $W_0$ that are one-to-one on $N$. If $q$ is possible at $h$, then $h$ is a map into $W_0$ that is one-to-one on $N$, so it agrees on $N$ with a permutation, and $p$ is true at $h$. So every truth at $W_0$ is ND-necessary. At $W_1$ the proposition $a:=\{1_{W_1}\}$ is true and entails every truth. It is possible at every world, since $!\circ c_n=1_{W_1}$, so only what is necessary is ND-necessary there, and $a$ is not. At $c_n$, $a$ becomes $\{!\}$, which is false at $1_{W_0}$, so that its negation is ND-necessary there, by what has been shown. So $a$ is ND-possible only at $1_{W_1}$, and it witnesses that every truth at $W_1$ is two-hat necessary.
+
+*Address: `symmetric-two-object-all-maps-individuals-singleton#truths-nd-necessary`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
+
+### Fails Atomlessness.
+
+$\{!\}$ is a proposition at $W_0$, being pinned down by $\emptyset$, and an atom.
+
+*Address: `symmetric-two-object-all-maps-individuals-singleton#atom-into-the-point`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
+
+### Holds □Self-atoms are atoms, □Self-atoms are strong atoms.
+
+No atom at $W_0$ is true at $1_{W_0}$: if $p$ is true there and pinned down by the finite set $N$, it is true at maps that are one-to-one on $N$ and give two points outside $N$ the same image, and at $1_{W_0}$. So a self-atom $X$ of a relational type, at either object, has no instances at an arrow into $W_0$. There is just one arrow into $W_1$, at which $X$ becomes an atom, so $X$ has a single instance there. So it is an atom. After any arrow into $W_0$ it again has a single instance, at $!$, and after any arrow into $W_1$ a single one, at $1_{W_1}$. So it is a strong atom.
+
+*Address: `symmetric-two-object-all-maps-individuals-singleton#self-atoms-at-the-point`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
 
 ### Holds Axiom of Infinity (type t).
 
@@ -171,6 +198,18 @@ The numeral $\operatorname{Suc}_e\operatorname{Suc}_e\mathbf{0}_e$, a finite car
 
 *General argument `arguments/potential-infinity-one-individual`. It requires that There is exactly one individual, at every world. Here: There is a single individual at every object. By Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell, 2026-11-24.*
 
+### Holds B for pure sentences.
+
+Let $\varphi$ be a closed pure sentence true at the evaluation point. Every world seen sees a world at which $\varphi$ is true, so $\Diamond\varphi$ is true at every world seen; that is, $\Box\Diamond\varphi$.
+
+*General argument `arguments/pure-truths-recur-pure-b`. It requires that Every world seen from the evaluation point sees a world at which the same closed pure sentences are true as at the evaluation point: for instance one of the same object, or, where the later domains are ultrapowers, one of an ultrapower of that object. This is so in an action model if from the target of every arrow out of the evaluation object there is an arrow back to the evaluation object. (The model need not be an action model.) Here: There are arrows from each of the two objects to the other. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
+
+### Fails Irrecoverability.
+
+Irrecoverability says that if $p$ is true, then it is possible that $p$ is true and that every truth $q$ is such that, necessarily, if $p$ has become false then necessarily, if $p$ is true again, $q$ is still possible. Let $w$ be the evaluation point or any world seen from it at which $p$ is true, and let $v$ be as in the condition, and $q$ the proposition true at $w$ and impossible at $v$. From $v$ one sees a world at which $p$ is false, and from this a world at which $p$ is true. At the latter $q$ is not possible, since it is impossible at $v$. So at $w$ the truth $q$ is a counterexample to the generalization. As $w$ was any such world, Irrecoverability fails for $p$.
+
+*General argument `arguments/regained-truth-irrecoverability`. It requires that Some proposition $p$ of the evaluation object is true there, and the following holds of the evaluation point and of every world $w$ seen from it at which $p$ is true. From $w$ one sees a world $v$ such that (i) some proposition true at $w$, which may be any proposition of the object at which $w$ is, is impossible at $v$, and (ii) from $v$ one sees a world at which $p$ is false and from which one sees a world at which $p$ is true. (The model need not be an action model.) Where entities are compared up to a filter or on trees, worlds are counted as they count for necessity: a set of arrows that necessity disregards is left out. In a Boolean-valued model a world includes a generic filter. Here: Let $p$ be true at the arrows into $W_0$. From any of these go on to a constant map. There the proposition that two chosen points have different images, which is true at the identity of $W_0$, is impossible; and from there $!$ leads to $W_1$, where $p$ is false, and then any $c_n$ leads back to $W_0$. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
+
 ### Fails Witnessed Possibility, Separated Structure, Independence (signature Σ), Maximalism (signature Σ).
 
 Let $c\in\Sigma$ have relational type $\tau$, so $c=\top_\tau$ necessarily. Witnessed Possibility fails for the pure formula $x\ne\top_\tau$, witnessed by $\bot_\tau$ but impossible of $c$; Separated Structure fails since $\lambda x\, .\,x$ and $\lambda x\, .\,\top_\tau$ agree on $c$ and differ; Independence (signature Σ) fails since $c$ denotes what the closed pure term $\top_\tau$ denotes; Distinctness Maximalism (signature Σ) fails since $c=\top_\tau$ is a true identity that C(Σ) does not prove.
@@ -178,6 +217,12 @@ Let $c\in\Sigma$ have relational type $\tau$, so $c=\top_\tau$ necessarily. Witn
 *General argument `arguments/sigma-top`. It requires that Every constant of Σ is relational, and each denotes the top element of its type. Here: This is the interpretation. By Claude Fable 5.1 (Anthropic), at Cian Dorr’s request, 2026-09-22.*
 
 *Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* Moved from the group finite-support-one-object to the topic; it uses nothing about the model.
+
+### Holds B for sentences of Σ.
+
+In a closed sentence of the signature replace every constant of type $\tau$ by the closed pure term $\top_\tau$. Its denotation at every arrow is the denotation of the resulting pure sentence. The pure B instance for the replacement gives the signature B instance for the original sentence.
+
+*General argument `arguments/sigma-top-pure-b`. It requires that Every constant of Σ is relational, and each denotes the top element of its type. Here: This is the interpretation. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
 
 
 ## Notes

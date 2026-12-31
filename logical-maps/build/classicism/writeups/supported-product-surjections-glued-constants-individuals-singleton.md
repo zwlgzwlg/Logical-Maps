@@ -20,6 +20,12 @@
 - **Necessity of Second-Order Analysis.** Every second-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type $\sigma$ and each second-order analytical sentence.
 - **Transversal Choice.** Every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.
 - **□Relational Choice.** Necessarily, every serial binary relation has a functional subrelation.
+- **5-necessities are ND-necessary.** Whatever is 5-necessary is ND-necessary.
+- **5-necessities are two-hat necessary.** Whatever is 5-necessary is two-hat necessary.
+- **□5-necessities are ND-necessary.** Necessarily, whatever is 5-necessary is ND-necessary. In C this is the identity $\Box_5=\Box_{\ne}$.
+- **□5-necessities are two-hat necessary.** Necessarily, whatever is 5-necessary is two-hat necessary. In C this is the identity $\Box_5=\hat{\hat\Box}$.
+- **□Two-hat necessities are ND-necessary.** Necessarily, whatever is two-hat necessary is ND-necessary: the distinctness-preserving modality agrees with its hat. In C this is the identity $\hat{\hat\Box}=\Box_{\ne}$.
+- **Two-hat necessities are ND-necessary.** Whatever is two-hat necessary is ND-necessary: the distinctness-preserving modality agrees with its hat.
 - **¬ Vicinity.** There is a true proposition that entails the possibility of each true proposition.
 - **¬ Weakly Inextensible Comprehension.** Every relation, including a proposition, is coextensive with a weakly inextensible one.
 - **¬ Rigid Power.** If a relation is rigid, so is the property of being a rigid relation that entails it.
@@ -30,6 +36,17 @@
 - **¬ Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
 - **¬ Possible Infinity (type e).** Possibly there are not finitely many individuals: the Axiom of Infinity at this type, under a diamond.
 - **¬ Potential Infinity (type e).** For every natural number, there could be at least that many individuals: each number counted at type $e$ possibly holds of some property of individuals.
+- **¬ Everything Entails Its ND-Necessity.** Every proposition entails that it is ND-necessary.
+- **¬ Grz.** The Grzegorczyk axiom: every truth could be true and necessarily impossible if false.
+- **¬ .2.** The Geach axiom, or .2: whatever is possibly necessary is necessarily possible.
+- **¬ □Grz.** Necessarily, every truth could be true and necessarily impossible if false.
+- **¬ □.2.** Necessarily, whatever is possibly necessary is necessarily possible.
+- **¬ □Truths are 5-necessary.** Necessarily, every truth is 5-necessary: necessary under every S5 operator. In C this is the identity $\Box_5=\lambda p\, .\,p$.
+- **¬ □Truths are two-hat necessary.** Necessarily, every truth is two-hat necessary. In C this is the identity $\hat{\hat\Box}=\lambda p\, .\,p$.
+- **¬ □Truths are ND-necessary.** Necessarily, every truth is ND-necessary. In C this is the identity $\Box_{\ne}=\lambda p\, .\,p$.
+- **¬ Truths are 5-necessary.** Every truth is 5-necessary: necessary under every S5 operator.
+- **¬ Truths are two-hat necessary.** Every truth is two-hat necessary.
+- **¬ Truths are ND-necessary.** Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.
 
 ## Definition
 
@@ -180,6 +197,12 @@ Take any object reachable from the evaluation point. For an equivalence relation
 *Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* Moved from the group finite-support-one-object to the topic. Its first sentence, deriving extensional fullness from ideal fullness, is now the group's reason for meeting extensionally-full.
 
 *Revised 2026-12-26 by Claude Opus 5.6 (Anthropic), prompted by Cian Dorr:* The necessary forms added: the condition is about every object, and so is the argument.
+
+### Holds 5-necessities are ND-necessary, 5-necessities are two-hat necessary, □5-necessities are ND-necessary, □5-necessities are two-hat necessary, □Two-hat necessities are ND-necessary, Two-hat necessities are ND-necessary. Fails Everything Entails Its ND-Necessity, Grz, .2, □Grz, □.2, □Truths are 5-necessary, □Truths are two-hat necessary, □Truths are ND-necessary, Truths are 5-necessary, Truths are two-hat necessary, Truths are ND-necessary.
+
+This model and [[supported-product-surjections-glued-constants]] differ only in their individuals, and one of the two has a single individual. By [[single-individual-variants]], they agree on the principles about types built from $t$ alone, and a schema that holds in the other holds in the one with a single individual. These hold there, and so here: [[five-implies-nd-necessity]], [[five-implies-two-hat-necessity]], [[necessary-five-implies-nd-necessity]], [[necessary-five-implies-two-hat-necessity]], [[necessary-two-hat-implies-nd-necessity]], [[two-hat-implies-nd-necessity]]. These fail there, and so here: [[everything-entails-its-nd-necessity]], [[grz]], [[modal-dot-two]], [[necessary-grz]], [[necessary-modal-dot-two]], [[necessary-truth-implies-five-necessity]], [[necessary-truth-implies-two-hat-necessity]], [[necessary-truths-are-nd-necessary]], [[truth-implies-five-necessity]], [[truth-implies-two-hat-necessity]], [[truths-are-nd-necessary]].
+
+*Address: `supported-product-surjections-glued-constants-individuals-singleton#single-individual-supported-product-surjections-glued-constants`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
 
 
 ## Notes

@@ -21,12 +21,12 @@
 - **¬ Possibly Witnessed Possibility.** For pure formulas P with free variables among a finite tuple x and distinct matching constants c, a possible witness to P entails that P at those constants is possible. Equivalently, P necessary at the constants is necessary universally.
 - **¬ □Relational Choice.** Necessarily, every serial binary relation has a functional subrelation.
 - **¬ □Transversal.** Necessarily, there is a property of properties that picks out exactly one property from each coextension class, that is, exactly one property coextensive with any given property.
+- **¬ Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
+- **¬ Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 - **¬ ND (type t).** Distinct propositions are necessarily distinct.
 - **¬ Plenitude.** Every total single-valued binary relation is represented by an operation. Its output type is relational, as required by the type system.
-- **¬ □Axiom of Infinity (type e).** Necessarily, there are not finitely many individuals.
 - **¬ □Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
 - **¬ □Intensional Choice.** Necessarily, if a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.
-- **¬ □Potential Infinity (type e).** Necessarily, for every natural number there could be at least that many individuals.
 - **¬ □Potential Infinity (type t).** Necessarily, for every natural number there could be at least that many propositions.
 - **¬ B for pure sentences.** The B instance for every closed sentence in the pure language.
 
@@ -70,6 +70,12 @@ Let $M$ be the universe of the condition; it satisfies Choice, and the domains a
 
 *General argument `arguments/choice-full-actual-extensions`. It requires that At the evaluation object every set of tuples from the domains there is the extension of some entity there. More generally, the sets may be taken in a universe $M$ that satisfies Zermelo set theory with Choice (the universe of sets, a set model of the theory, or a forcing extension read through names or Boolean values): the domains are then sets of $M$, and the extensions of the relational entities are exactly the sets of tuples in $M$. If the model is an ultraproduct or is obtained by compactness, this is required of each factor. (Unlike extensionally-full, the model need not be an action model.) Here: The actual extension of an entity at the root is an arbitrary set of tuples, whatever its transport along the entrance. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 
+### Fails Infinity Schema (type e), Axiom of Infinity (type e).
+
+Let there be $n$ individuals at the evaluation object. The instance of the Infinity schema at type $e$ that asks for $n+1$ individuals, any two of them distinct, is false there: an individual is identical to itself, so individuals that are distinct in the sense of the object language are different members of the domain. The Axiom of Infinity at type $e$ implies every instance of the schema in C ([[axiom-of-infinity-e-implies-infinity-e]]), so it is false too. Nothing is assumed about the relational domains or about later objects, where there may be infinitely many individuals.
+
+*General argument `arguments/infinity-fails-with-finitely-many-actual-individuals`. It requires that There are finitely many individuals at the evaluation object. (Later objects may have more.) Here: The individuals at the root are those of the component, which has one. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
+
 ### Fails ND (type t), Plenitude.
 
 Let $h$ be an arrow other than the identity, and $p$ the proposition true at the identity only. Then $p\ne\bot$, but $h$ carries both to $\bot$. So Distinctness is Necessary (type t) fails. Plenitude fails for the relation $U$, of type $ttt$, whose actual extension relates $p$ to $\top$ and every other proposition to $\bot$; the condition provides it, and it is functional. An operation $X$ of type $tt$ with $Xp=\top$ and $X\bot=\bot$ would give, applying its transport along $h$ to $\bot$, both $\top$ and $\bot$, which are distinct at the target of $h$.
@@ -90,9 +96,9 @@ By the first part of the condition, the transport of $E^\circ$ along any arrow $
 
 *General argument `arguments/isolated-free-root`. It requires that The model is an action model, its domains perhaps restricted. No arrow out of the evaluation object, other than its identity, can be followed by an arrow that makes the composite the identity. For every relational type and every set $E$ of tuples from the domains there, the domain contains the entity $E^\circ$ whose actual extension is $E$ and whose extension at every other arrow is empty. Here: No arrow leads back to the root, whose only loop is its identity. The actual extension of an entity at the root is an arbitrary function of the arguments, and its transport along the entrance may be the bottom element. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 
-### Fails □Axiom of Infinity (type e), □Axiom of Infinity (type t), □Intensional Choice, □Potential Infinity (type e), □Potential Infinity (type t), B for pure sentences.
+### Fails □Axiom of Infinity (type t), □Intensional Choice, □Potential Infinity (type t), B for pure sentences.
 
-[[partial-class-isomorphisms-with-terminals]] is seen from this model: The single entrance leads to the designated point of the component, which is [[partial-class-isomorphisms-with-terminals]]. So every pure sentence necessary here is true there. Not necessary here, since they or their necessitations fail there: [[axiom-of-infinity-e]], [[axiom-of-infinity-t]], [[intensional-choice-r]], [[potential-infinity-e]], [[potential-infinity-t]]. These fail there, and so fail here: [[pure-b-r]].
+[[partial-class-isomorphisms-with-terminals]] is seen from this model: The single entrance leads to the designated point of the component, which is [[partial-class-isomorphisms-with-terminals]]. So every pure sentence necessary here is true there. Not necessary here, since they or their necessitations fail there: [[axiom-of-infinity-t]], [[intensional-choice-r]], [[potential-infinity-t]]. These fail there, and so fail here: [[pure-b-r]].
 
 *Address: `isolated-entrance-to-truncated-pairs-component-partial-class-isomorphisms#sees-partial-class-isomorphisms-with-terminals`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 

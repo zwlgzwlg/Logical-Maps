@@ -15,6 +15,8 @@
 - **□Rigid Power.** Necessarily, if a relation is rigid, so is the property of being a rigid relation that entails it.
 - **□Weakly Rigid Power.** Necessarily, if a relation is weakly rigid, so is the property of being a weakly rigid relation that entails it.
 - **Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
+- **□Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
+- **□Potential Infinity (type t).** Necessarily, for every natural number there could be at least that many propositions.
 - **¬ McKinsey.** The McKinsey axiom: whatever is necessarily possible is possibly necessary.
 - **¬ .2.** The Geach axiom, or .2: whatever is possibly necessary is necessarily possible.
 - **¬ □Actuality.** Necessarily, there is a true proposition that entails every true proposition.
@@ -32,6 +34,7 @@
 - **¬ Separated Structure.** For each typed nonlogical constant c and closed same-typed terms F,G not containing c, equality after application to c implies equality of F and G.
 - **¬ Independence (signature Σ).** No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.
 - **¬ Maximalism (signature Σ).** The Maximalism schema for the fixed nonlogical signature Σ: every closed identity of its language not provable in C(Σ) is false.
+- **¬ B for pure sentences.** The B instance for every closed sentence in the pure language.
 
 ## Definition
 
@@ -106,6 +109,12 @@ No Contingency (signature Σ) fails, since the Σ-sentence $\forall\bar x\, .\,c
 *Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* The verbatim copies in ten records (finite-support, symmetric and full action models) stated once for the topic. Its B clause is now sigma-true-atom-b, which needs an arrow from which the actual world is out of reach. "$a$ is fixed by no arrow but the identity" became "some arrow does not fix $a$": in a symmetric model the actual-world proposition is the symmetry group, which its members fix, and the conclusion needs only the weaker claim.
 
 *Revised 2026-12-12 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr:* Dropped the closing remark that no closed pure term denotes $\lambda\bar x\, .\,a$. It is false in some models meeting the conditions: in the full two-object chain $W_0\to W_1$ the closed pure sentence $\exists p\,(\Diamond p\wedge\Diamond\neg p)$ denotes the actual-world proposition. No verdict depended on it (found by the Lean work of 12 December 2026).
+
+### Holds □Axiom of Infinity (type t), □Potential Infinity (type t). Fails B for pure sentences.
+
+[[symmetric-surjections-free-words-glued]] is seen from this model: The entrance $e$ leads to $O$, which is the object of [[symmetric-surjections-free-words-glued]] apart from the interpretation of Σ. Only entities invariant under the permutations are transported from the root, but the quantifiers at $O$ range over all its entities. So every pure sentence necessary here is true there. Every pure truth is necessary there, and the two models differ on a pure principle ([[actuality]]), so some pure truth here is false there for good. Necessary here, since they are true here and necessary at the evaluation point of each model this one is recorded as seeing, and every other object here belongs to one of those: [[necessary-axiom-of-infinity-t]], [[necessary-potential-infinity-t]].
+
+*Address: `fixed-traces-before-symmetric-surjections-sigma-true-atom#sees-symmetric-surjections-free-words-glued`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 
 
 ## Sources

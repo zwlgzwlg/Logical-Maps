@@ -17,6 +17,8 @@
 - **Analytic Necessitism.** If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type $\sigma$.
 - **Second-Order Analytic Necessitism.** If there could be a real number structure, there is a rigid one, necessarily a real number structure, together with represented powers of every arity up to $n$: rigid properties of rigid relations among the structure's numbers and reals that necessarily represent every relation on them. One sentence for each type $\sigma$ and each $n\ge1$.
 - **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
+- **B for sentences of Σ.** The B instance for every closed sentence of the language of the fixed signature Sigma.
+- **B for pure sentences.** The B instance for every closed sentence in the pure language.
 - **.3.** The axiom .3: of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
 - **□.3.** Necessarily, of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
 - **.2.** The Geach axiom, or .2: whatever is possibly necessary is necessarily possible.
@@ -31,7 +33,6 @@
 - **□Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
 - **□Relational Choice.** Necessarily, every serial binary relation has a functional subrelation.
 - **□Transversal Choice.** Necessarily, every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.
-- **B for pure sentences.** The B instance for every closed sentence in the pure language.
 - **ND.** Distinct things of any type are necessarily distinct.
 - **Necessity of Second-Order Analysis.** Every second-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type $\sigma$ and each second-order analytical sentence.
 - **Strong Actuality.** There is a true strong atom: a true proposition that necessarily entails every proposition or its negation.
@@ -188,6 +189,12 @@ As the argument arithmetic-necessitism-extensionally-full, with the property of 
 
 *General argument `arguments/arithmetic-necessitism-finitely-pinned`. It requires that Write an entity of relational type at the evaluation object as its intension $k\mapsto Y_k$ over the arrows $k$ out of it, so that $Y\bar a$ holds at $k$ iff $k\cdot\bar a\in Y_k$; $Y$ is pinned down by a finite set $N$ of the points the arrows act on when $Y_k=Y_{k^{\prime}}$ for any arrows $k,k^{\prime}$ agreeing on $N$. Every entity in a domain is pinned down by a finite set, in the sense that $k\cdot x=k^{\prime}\cdot x$ for arrows agreeing on it, and the domain of each relational type at the evaluation object holds every intension pinned down by a finite set (in a symmetric model, every symmetric one). Here: Ideally full with the ideal of finite sets at both objects: every intension pinned down by a finite set is in the domain, and every entity in a domain is one. By Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell, 2026-10-23.*
 
+### Holds B for sentences of Σ, B for pure sentences.
+
+The truth value of a closed sentence at an arrow $m$ is its truth value at the identity of the target of $m$ when each constant $c$ denotes the transport of its denotation along $m$. Let $P$ be a closed sentence of the language of Σ that is true at the evaluation point, let $h$ be any arrow out of the evaluation object, and take $k$ as in the condition. The target of $k\circ h$ is the evaluation object and every constant denotes there what it denotes at the evaluation point, so $P$ is true at $k\circ h$. Hence $\Diamond P$ is true at $h$. As $h$ was arbitrary, $\Box\Diamond P$. Pure sentences are a special case.
+
+*General argument `arguments/arrows-back-fixing-names`. It requires that The model is an action model, its domains perhaps restricted. After every arrow $h$ out of the evaluation object, whatever its target, there is an arrow $k$ back to the evaluation object such that $k\circ h$ leaves the denotation of every constant of Σ unchanged. Here: Every arrow out of $W_0$ has a retraction, and the composite of the two, the identity, fixes every entity. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
+
 ### Holds .3.
 
 Suppose $\Box p\land\neg q$ holds at an arrow $h$ and $\Box q\land\neg p$ at $h^{\prime}$. They are comparable; if $h^{\prime}=m\circ h$, then $\Box p$ at $h$ gives $p$ at $h^{\prime}$, and if $h=m\circ h^{\prime}$, then $\Box q$ at $h^{\prime}$ gives $q$ at $h$. Either way a contradiction, so the no-branching form of .3 holds. No fullness is needed.
@@ -199,6 +206,12 @@ Suppose $\Box p\land\neg q$ holds at an arrow $h$ and $\Box q\land\neg p$ at $h^
 The argument comparable-dot-three at the identity of every reachable object gives .3 there, so .3 is necessary.
 
 *General argument `arguments/comparable-necessary-dot-three`. It requires that At every object reachable from the evaluation point, any two arrows out of it are comparable, one a left multiple of the other. Here: Out of $W_0$ as in comparable-arrows; out of $W_1$ the arrows are $1$, $\pi$ and the $e_T=f_T\circ\pi$, with $\pi=\pi\circ e_T$ and $e_U=e_U\circ e_T$. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.*
+
+### Fails Countable Boolean Completeness (type t).
+
+Let $F$ be the property whose actual extension is $\{p_0,p_1,\dots\}$. The relation given with it maps its instances one to one into the numerals, so $F$ is countable. Let $z$ be any upper bound of $F$, that is, a proposition entailed by every $p_n$, and let $r$ be a proposition compatible with $z$ and incompatible with every $p_n$. Then every $p_n$ entails $z\wedge\neg r$, which is therefore an upper bound; and $z$ does not entail it, since $z$ is compatible with $r$. So no upper bound is least.
+
+*General argument `arguments/countable-family-without-join`. It requires that At the evaluation object there are pairwise distinct propositions $p_0,p_1,\dots$ such that every proposition there entailed by all of them is compatible with some proposition $r$ that is incompatible with each of them. Some property in the domain has $\{p_0,p_1,\dots\}$ as its actual extension, and some relation in the domain has as its actual extension a pairing of these propositions with numerals of some type, different propositions being paired with different numerals. (Where a model is obtained by compactness, this is asked of the models it is obtained from: no constant of Σ occurs in the principle.) Here: Let $p_n$ be true at the sections $f_T$ whose sequence $T$ begins with exactly $2n$ zeros. A proposition $z$ entailed by every $p_n$ is pinned down by the numbers below some $m$, so it is true at every $f_T$ for which $T$ begins with $m$ zeros. Let $r$ be true at the $f_T$ for which $T$ begins with exactly $2m+1$ zeros. The domains hold every intension that depends only on the target of an arrow, so any set of propositions, and any pairing of them with the numerals of type $t$, which are pairwise distinct, is an actual extension. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi; this formulation, Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 
 ### Holds .2.
 

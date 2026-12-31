@@ -22,6 +22,12 @@
 - **□Relational Choice.** Necessarily, every serial binary relation has a functional subrelation.
 - **No Contingency (signature Σ).** Each closed sentence of the language of the fixed signature Sigma, if true, is necessary. A sentence schema, standing to No Pure Contingency as Possibility Maximalism (signature Σ) stands to Possibility Maximalism (pure).
 - **B for sentences of Σ.** The B instance for every closed sentence of the language of the fixed signature Sigma.
+- **5-necessities are ND-necessary.** Whatever is 5-necessary is ND-necessary.
+- **5-necessities are two-hat necessary.** Whatever is 5-necessary is two-hat necessary.
+- **□5-necessities are ND-necessary.** Necessarily, whatever is 5-necessary is ND-necessary. In C this is the identity $\Box_5=\Box_{\ne}$.
+- **□5-necessities are two-hat necessary.** Necessarily, whatever is 5-necessary is two-hat necessary. In C this is the identity $\Box_5=\hat{\hat\Box}$.
+- **□Two-hat necessities are ND-necessary.** Necessarily, whatever is two-hat necessary is ND-necessary: the distinctness-preserving modality agrees with its hat. In C this is the identity $\hat{\hat\Box}=\Box_{\ne}$.
+- **Two-hat necessities are ND-necessary.** Whatever is two-hat necessary is ND-necessary: the distinctness-preserving modality agrees with its hat.
 - **¬ Vicinity.** There is a true proposition that entails the possibility of each true proposition.
 - **¬ Weakly Inextensible Comprehension.** Every relation, including a proposition, is coextensive with a weakly inextensible one.
 - **¬ Rigid Power.** If a relation is rigid, so is the property of being a rigid relation that entails it.
@@ -36,6 +42,17 @@
 - **¬ Separated Structure.** For each typed nonlogical constant c and closed same-typed terms F,G not containing c, equality after application to c implies equality of F and G.
 - **¬ Independence (signature Σ).** No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.
 - **¬ Maximalism (signature Σ).** The Maximalism schema for the fixed nonlogical signature Σ: every closed identity of its language not provable in C(Σ) is false.
+- **¬ Everything Entails Its ND-Necessity.** Every proposition entails that it is ND-necessary.
+- **¬ Grz.** The Grzegorczyk axiom: every truth could be true and necessarily impossible if false.
+- **¬ .2.** The Geach axiom, or .2: whatever is possibly necessary is necessarily possible.
+- **¬ □Grz.** Necessarily, every truth could be true and necessarily impossible if false.
+- **¬ □.2.** Necessarily, whatever is possibly necessary is necessarily possible.
+- **¬ □Truths are 5-necessary.** Necessarily, every truth is 5-necessary: necessary under every S5 operator. In C this is the identity $\Box_5=\lambda p\, .\,p$.
+- **¬ □Truths are two-hat necessary.** Necessarily, every truth is two-hat necessary. In C this is the identity $\hat{\hat\Box}=\lambda p\, .\,p$.
+- **¬ □Truths are ND-necessary.** Necessarily, every truth is ND-necessary. In C this is the identity $\Box_{\ne}=\lambda p\, .\,p$.
+- **¬ Truths are 5-necessary.** Every truth is 5-necessary: necessary under every S5 operator.
+- **¬ Truths are two-hat necessary.** Every truth is two-hat necessary.
+- **¬ Truths are ND-necessary.** Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.
 
 ## Definition
 
@@ -202,6 +219,12 @@ Each constant of Σ denotes what the closed pure term $\top_\tau$ of its type de
 *General argument `arguments/sigma-top-npc`. It requires that Every constant of Σ is relational, and each denotes the top element of its type. Here: This is the interpretation. By Cian Dorr (observation); recorded by Claude Opus 5.5 (Anthropic), 2026-10-02.*
 
 *Revised 2026-10-03 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* The argument sigma-single-top, for Σ a single constant of type $t$ denoting $\top$, stated for every interpretation of Σ by top elements, now that such interpretations have no individual constants. It replaces that argument and nc-sigma-homogeneous, which reached the same verdicts through an individual constant when the model's automorphisms carry every individual to every other. With an individual constant and no such automorphisms the verdicts were unknown in 19 models, and nowhere did the individual constants settle a verdict differently.
+
+### Holds 5-necessities are ND-necessary, 5-necessities are two-hat necessary, □5-necessities are ND-necessary, □5-necessities are two-hat necessary, □Two-hat necessities are ND-necessary, Two-hat necessities are ND-necessary. Fails Everything Entails Its ND-Necessity, Grz, .2, □Grz, □.2, □Truths are 5-necessary, □Truths are two-hat necessary, □Truths are ND-necessary, Truths are 5-necessary, Truths are two-hat necessary, Truths are ND-necessary.
+
+This model and [[supported-product-surjections-glued-constants-sigma-top]] differ only in their individuals, and one of the two has a single individual. By [[single-individual-variants]], they agree on the principles about types built from $t$ alone, and a schema that holds in the other holds in the one with a single individual. These hold there, and so here: [[five-implies-nd-necessity]], [[five-implies-two-hat-necessity]], [[necessary-five-implies-nd-necessity]], [[necessary-five-implies-two-hat-necessity]], [[necessary-two-hat-implies-nd-necessity]], [[two-hat-implies-nd-necessity]]. These fail there, and so here: [[everything-entails-its-nd-necessity]], [[grz]], [[modal-dot-two]], [[necessary-grz]], [[necessary-modal-dot-two]], [[necessary-truth-implies-five-necessity]], [[necessary-truth-implies-two-hat-necessity]], [[necessary-truths-are-nd-necessary]], [[truth-implies-five-necessity]], [[truth-implies-two-hat-necessity]], [[truths-are-nd-necessary]].
+
+*Address: `supported-product-surjections-glued-constants-individuals-singleton-sigma-top#single-individual-supported-product-surjections-glued-constants-sigma-top`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
 
 
 ## Notes

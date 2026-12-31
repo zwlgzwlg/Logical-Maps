@@ -7,6 +7,7 @@
 - **Modal Well-Ordering.** Every type, including e, has a relation that is necessarily a well-order of it.
 - **ND.** Distinct things of any type are necessarily distinct.
 - **□Atomlessness.** Necessarily, every possible proposition has a possible proposition strictly below it.
+- **□Axiom of Infinity (type e).** Necessarily, there are not finitely many individuals.
 - **¬ Rigid Power.** If a relation is rigid, so is the property of being a rigid relation that entails it.
 - **¬ Weakly Rigid Power.** If a relation is weakly rigid, so is the property of being a weakly rigid relation that entails it.
 - **¬ Tame Rigidity.** Every weakly rigid relation, including a proposition, is rigid.
@@ -32,6 +33,12 @@ Entrances are injective and completed excursions from a root preserve distinctio
 Split on a fresh bit. Even a nonzero return germ can be split using a single bit, since one finite set supports the entire sequence of tables.
 
 *Write-up: [principal-entrances-over-cardinal-ideals](principal-entrances-over-cardinal-ideals.html). From the group *Principal entrances with reduced returns*, shared argument `principal-entrances#rotating-scalars`. By GPT-6.3 Astra (OpenAI) in New R-to-T, prompted by Daniel Kodsi, 2026-12-25.*
+
+### Holds □Axiom of Infinity (type e).
+
+At a reachable object let $R$ be the relation given by the condition, a one-to-one function from a set of individuals into that set less its member $a$. The properties $F:=\lambda x\, .\,\exists y\, .\,Rxy$ and $F':=\lambda y\, .\,\exists x\, .\,Rxy$ are in the domain, $F'$ is a subproperty of $F$ that $a$ lacks, and $R$ is a bijection between them. No finite property is in bijection with a subproperty that omits one of its instances, and every subproperty of a finite property is finite, both by theorems of C ([[finite-subrelations-and-minimal-instances]], parts 2 and 1). So $F$ is not finite in the sense of the object language, and therefore neither is the property of being an individual: the Axiom of Infinity at type $e$ is true at this object. As this holds at every reachable object, the Axiom is necessary. The argument uses only what the model itself says about finiteness, so it covers models whose numbers are nonstandard, where a property with infinitely many instances may be finite in the model's sense.
+
+*General argument `arguments/necessary-axiom-of-infinity-dedekind-infinite-individuals`. It requires that At every object reachable from the evaluation point identity at type $e$ is literal, and some binary relation between individuals in the domain has as its actual extension a one-to-one function from a set of individuals into that set less one of its members. (The set need not contain every individual, and it may be infinite only from inside the model, as when the individuals are the natural numbers of a nonstandard universe and the function is successor.) A closed sentence that is true at every reachable object is necessary at the evaluation point; in a model that is not literally an action model the reachable objects are to be so understood. Here: The individuals at every stage are the first uncountable ordinal, or its image in a generic ultrapower. The relation of $n$ to $n+1$, for natural numbers $n$, is an entity at each stage: its tables do not depend on the bits, and at a site its return coordinate is the constant sequence. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 
 
 ## Sources

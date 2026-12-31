@@ -340,6 +340,19 @@ type, every complete Boolean algebra whose carrier contains no
 power-closed subcollection strictly larger than the inexact ordinal
 benchmark over individuals is relationally order-isomorphic to the
 propositions entailing some proposition.</li>
+<li><strong>Analytic Necessitism.</strong> If there could be a real
+number structure, there is a rigid one that is necessarily a real number
+structure: rigid numbers and reals, necessarily distinct, with rigid
+successor and membership. One sentence for each type <span
+class="math inline">\sigma</span>.</li>
+<li><strong>Second-Order Analytic Necessitism.</strong> If there could
+be a real number structure, there is a rigid one, necessarily a real
+number structure, together with represented powers of every arity up to
+<span class="math inline">n</span>: rigid properties of rigid relations
+among the structure’s numbers and reals that necessarily represent every
+relation on them. One sentence for each type <span
+class="math inline">\sigma</span> and each <span
+class="math inline">n\ge1</span>.</li>
 <li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero
 is not a successor and successor is injective on numbers, the numbers at
 <span class="math inline">\sigma</span> form a rigid property. One
@@ -426,6 +439,13 @@ some property of individuals.</li>
 a proposition, is finite.</li>
 <li><strong>¬ BF (type t).</strong> If every proposition necessarily has
 a property, then necessarily every proposition has it.</li>
+<li><strong>¬ Infinity Schema (type e).</strong> There are arbitrarily
+many pairwise distinct entities of this fixed type; one sentence for
+each positive integer n.</li>
+<li><strong>¬ Axiom of Infinity (type e).</strong> There are not
+finitely many individuals. No finite cardinality holds of the universal
+property, so the domain of the type cannot be exhausted by finitely many
+steps from the empty property.</li>
 <li><strong>¬ Truths are ND-necessary.</strong> Every truth is
 ND-necessary, that is, necessary under the distinctness-preserving
 modality.</li>
@@ -581,6 +601,71 @@ are infinitely many propositions at the evaluation world. Here: Distinct
 subsets of the countably many arrows give distinct propositions. By
 Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell,
 2026-10-23.</em></p>
+<h3
+id="holds-analytic-necessitism-second-order-analytic-necessitism.">Holds
+Analytic Necessitism, Second-Order Analytic Necessitism.</h3>
+<p>Suppose it is possible that there is a real number structure at <span
+class="math inline">\sigma</span>. Then some <span
+class="math inline">\mathfrak R=(N,0,S,X,E)</span> is one at the
+evaluation object <span class="math inline">W</span>. Every arrow <span
+class="math inline">h</span> out of <span class="math inline">W</span>
+has a retraction, so transport along <span class="math inline">h</span>
+is injective at every type. Let <span class="math inline">N&#39;</span>
+be the property whose extension at each arrow <span
+class="math inline">h</span> out of <span class="math inline">W</span>
+is <span class="math inline">h\cdot N</span>, the set of transports of
+the numbers of <span class="math inline">\mathfrak R</span>, and define
+<span class="math inline">S&#39;</span>, <span
+class="math inline">X&#39;</span> and <span
+class="math inline">E&#39;</span> likewise; they are in the domain, the
+model being full, and they are rigid. The numbers and reals of <span
+class="math inline">\mathfrak R</span> are necessarily distinct, by
+injectivity. At <span class="math inline">h</span>, transport is an
+isomorphism from <span class="math inline">\mathfrak R</span> to <span
+class="math inline">(h\cdot N,h0,h\cdot S,h\cdot X,h\cdot E)</span>, and
+the clauses that quantify over properties say of the subsets of <span
+class="math inline">h\cdot N</span> just what they say of those of <span
+class="math inline">N</span>, every set of entities being an extension
+at both objects. So <span
+class="math inline">(N&#39;,0,S&#39;,X&#39;,E&#39;)</span> is a rigid
+structure that is necessarily a real number structure. For a represented
+power of arity <span class="math inline">k</span>, let <span
+class="math inline">Q&#39;</span>, for each set <span
+class="math inline">Q</span> of <span
+class="math inline">k</span>-tuples of numbers and reals of <span
+class="math inline">\mathfrak R</span>, be the relation with extension
+<span class="math inline">h\cdot Q</span> at each <span
+class="math inline">h</span>, and let <span class="math inline">\mathcal
+P</span> have as its extension at <span class="math inline">h</span> the
+set of the <span class="math inline">h\cdot Q&#39;</span>. It is a rigid
+property of rigid relations, and since every set of <span
+class="math inline">k</span>-tuples from <span
+class="math inline">h\cdot N\cup h\cdot X</span> is <span
+class="math inline">h\cdot Q</span> for some <span
+class="math inline">Q</span>, every <span
+class="math inline">k</span>-ary relation at <span
+class="math inline">h</span> agrees with one of its instances on the
+numbers and reals.</p>
+<p><em>General argument
+<code>arguments/analytic-necessitism-retractions</code>. It requires
+that The model is a full action model: an action model (Classicism,
+Appendix D) that is full at every object. Here: An action model, full at
+every object (Classicism, §3.5, p. 59; Appendix D). It requires that
+Every arrow out of the evaluation object has a retraction: an arrow back
+after which it composes to the identity. Here: <span
+class="math inline">j</span> retracts every nonidentity arrow out of
+<span class="math inline">r</span>. It requires that For each type, if
+there is a real number structure at that type at some object reachable
+from the evaluation point (Background, Analysis), there is one at the
+evaluation object. In a model that is extensionally full at every
+object: if the sets of natural numbers inject into the entities of a
+type at a reachable object, they inject into its entities at the
+evaluation object. Here: There are at most two individuals at each
+object. A relational type has at <span class="math inline">r</span> at
+least as many entities as there are sets of the arrows <span
+class="math inline">f_i</span>, so there is a real number structure at
+that type at <span class="math inline">r</span>. By Claude Opus 5.6
+(Anthropic), prompted by Cian Dorr, 2026-12-31.</em></p>
 <h3 id="holds-arithmetic-necessitism.">Holds Arithmetic
 Necessitism.</h3>
 <p>The numbers at a type <span class="math inline">\sigma</span> are the
@@ -963,6 +1048,26 @@ requires that There are infinitely many propositions at the evaluation
 world. Here: Distinct subsets of the countably many arrows give distinct
 propositions. By Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction,
 2026-10-06.</em></p>
+<h3 id="fails-infinity-schema-type-e-axiom-of-infinity-type-e.">Fails
+Infinity Schema (type e), Axiom of Infinity (type e).</h3>
+<p>Let there be <span class="math inline">n</span> individuals at the
+evaluation object. The instance of the Infinity schema at type <span
+class="math inline">e</span> that asks for <span
+class="math inline">n+1</span> individuals, any two of them distinct, is
+false there: an individual is identical to itself, so individuals that
+are distinct in the sense of the object language are different members
+of the domain. The Axiom of Infinity at type <span
+class="math inline">e</span> implies every instance of the schema in C
+(<a class="xref" data-xref="axiom-of-infinity-e-implies-infinity-e" data-default="1" href="../index.html#result/axiom-of-infinity-e-implies-infinity-e">Axiom
+of Infinity (type e) ⇒ Infinity Schema (type e)</a>), so it is false
+too. Nothing is assumed about the relational domains or about later
+objects, where there may be infinitely many individuals.</p>
+<p><em>General argument
+<code>arguments/infinity-fails-with-finitely-many-actual-individuals</code>.
+It requires that There are finitely many individuals at the evaluation
+object. (Later objects may have more.) Here: There is one individual at
+<span class="math inline">r</span>. By Claude Opus 5.6 (Anthropic),
+prompted by Cian Dorr, 2026-12-26.</em></p>
 <h3 id="holds-intensional-choice.">Holds □Intensional Choice.</h3>
 <p>For each object <span class="math inline">U</span> and type <span
 class="math inline">\sigma</span> fix a well-ordering <span

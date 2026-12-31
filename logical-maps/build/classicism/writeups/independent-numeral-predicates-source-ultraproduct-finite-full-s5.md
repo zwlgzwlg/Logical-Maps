@@ -11,8 +11,23 @@
 - **Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
 - **Infinity Schema (type t).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
 - **□Functional Choice.** Necessarily, every serial binary relation admits a selecting operation. Its output type is relational, as required by the type system.
+- **Finite Inextensibility.** Every inextensible relation, including a proposition, is finite.
+- **Finite Rigidity.** Every rigid relation, including a proposition, is finite.
+- **Finite Weak Inextensibility.** Every weakly inextensible relation, including a proposition, is finite.
+- **Finite Weak Rigidity.** Every weakly rigid relation, including a proposition, is finite.
+- **Finitude.** Every type is finite: for every tuple of types, including a single type, the universal relation is finite.
+- **□Finite Inextensibility.** Necessarily, every inextensible relation, including a proposition, is finite.
+- **□Finite Rigidity.** Necessarily, every rigid relation, including a proposition, is finite.
+- **□Finite Weak Inextensibility.** Necessarily, every weakly inextensible relation, including a proposition, is finite.
+- **□Finite Weak Rigidity.** Necessarily, every weakly rigid relation, including a proposition, is finite.
 - **¬ Witnessed Possibility.** For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.
 - **¬ Possible Infinity (type e).** Possibly there are not finitely many individuals: the Axiom of Infinity at this type, under a diamond.
+- **¬ Axiom of Infinity (type t).** There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
+- **¬ Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
+- **¬ □Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
+- **¬ □Potential Infinity (type t).** Necessarily, for every natural number there could be at least that many propositions.
+- **¬ Possible Infinity (type t).** Possibly there are not finitely many propositions: the Axiom of Infinity at this type, under a diamond.
+- **¬ Potential Infinity (type t).** For every natural number, there could be at least that many propositions: each number counted at type $t$ possibly holds of some property of propositions.
 
 ## Definition
 
@@ -51,6 +66,12 @@ Every finite approximation interprets the new constant by a closed pure numeral 
 The designated point of [[ultraproduct-finite-full-s5]] has these pure verdicts. The construction preserves its complete pure theory.
 
 *Write-up: [independent-numeral-predicates](independent-numeral-predicates.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#reduct-ultraproduct-finite-full-s5`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
+
+### Holds Finite Inextensibility, Finite Rigidity, Finite Weak Inextensibility, Finite Weak Rigidity, Finitude, □Finite Inextensibility, □Finite Rigidity, □Finite Weak Inextensibility, □Finite Weak Rigidity. Fails Axiom of Infinity (type t), Mathematical Possibilism, □Axiom of Infinity (type t), □Potential Infinity (type t), Possible Infinity (type t), Potential Infinity (type t).
+
+The same closed pure sentences are true here as at [[ultraproduct-finite-full-s5]]: The expansion is a model of the complete pure theory of the source's evaluation point. These hold there, and so here: [[finite-inextensibility-r]], [[finite-rigidity-r]], [[finite-weak-inextensibility-r]], [[finite-weak-rigidity-r]], [[finitude-r]], [[necessary-finite-inextensibility-r]], [[necessary-finite-rigidity-r]], [[necessary-finite-weak-inextensibility-r]], [[necessary-finite-weak-rigidity-r]]. These fail there, and so here: [[axiom-of-infinity-t]], [[forcing-possibilism]], [[necessary-axiom-of-infinity-t]], [[necessary-potential-infinity-t]], [[possible-infinity-t]], [[potential-infinity-t]].
+
+*Address: `independent-numeral-predicates-source-ultraproduct-finite-full-s5#same-pure-theory-as-ultraproduct-finite-full-s5`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
 
 
 ## Sources

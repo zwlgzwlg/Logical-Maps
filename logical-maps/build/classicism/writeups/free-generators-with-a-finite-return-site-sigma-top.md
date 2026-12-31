@@ -52,6 +52,8 @@
 - **¬ □Two-hat necessities are ND-necessary.** Necessarily, whatever is two-hat necessary is ND-necessary: the distinctness-preserving modality agrees with its hat. In C this is the identity $\hat{\hat\Box}=\Box_{\ne}$.
 - **¬ .2.** The Geach axiom, or .2: whatever is possibly necessary is necessarily possible.
 - **¬ ND (type t).** Distinct propositions are necessarily distinct.
+- **¬ Everything Entails Its ND-Necessity.** Every proposition entails that it is ND-necessary.
+- **¬ Irrecoverability.** Every truth could be true in such a way that, once it has been given up, it can be regained only at worlds from which everything now true is still possible.
 
 ## Definition
 
@@ -344,6 +346,12 @@ Let $h,h^{\prime}$ have no common later world, and let $p$ be the set of the wor
 Let $k$ out of the evaluation object have no retraction. The propositions $\bot$ and $\{1\}$ are in the domain, the model being full, and $k$ transports both to $\bot$: no arrow $m$ after $k$ has $m\circ k=1$. So $k$'s action at type $t$ is not injective, and ND fails there (Proposition 3.24(i)).
 
 *Source: Classicism, §3.5, Proposition 3.24(i). General argument `arguments/unretracted-arrow`. It requires that The model is full: at each object, the domain of each relational type contains every intension of that type. Here: Every intension of every relational type is present at every object (Classicism, §3.5, p. 59). It requires that Some arrow out of the evaluation object has no retraction. Here: Any generator $g$: no composite with $g$ first is $1_A$. By Claude Opus 5.5 (Anthropic), at Cian Dorr's direction, 2026-10-06.*
+
+### Fails Everything Entails Its ND-Necessity, Irrecoverability.
+
+This model and [[free-generators-with-a-finite-return-site]] differ only in how Σ is interpreted, so every closed pure term denotes the same in both. These fail there, and so here: [[everything-entails-its-nd-necessity]], [[irrecoverability]].
+
+*Address: `free-generators-with-a-finite-return-site-sigma-top#same-pure-theory-as-free-generators-with-a-finite-return-site`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
 
 
 ## Sources

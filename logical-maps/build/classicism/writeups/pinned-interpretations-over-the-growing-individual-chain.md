@@ -20,6 +20,8 @@
 - **Modal Well-Ordering.** Every type, including e, has a relation that is necessarily a well-order of it.
 - **Truths are ND-necessary.** Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.
 - **Vanishing Actuality.** There is an actual-world proposition that is, necessarily, impossible if false: a true proposition that entails every true proposition and that is true at every world from which it is possible.
+- **McKinsey.** The McKinsey axiom: whatever is necessarily possible is possibly necessary.
+- **□McKinsey.** Necessarily, whatever is necessarily possible is possibly necessary.
 - **¬ □BF.** Necessarily, the Barcan Formula holds at every type. The predicate formulation closes the formula schema using lambda abstraction.
 - **¬ □Potential Infinity (type e).** Necessarily, for every natural number there could be at least that many individuals.
 - **¬ □Potential Infinity (type t).** Necessarily, for every natural number there could be at least that many propositions.
@@ -107,9 +109,9 @@ Let $a$ be the proposition of the condition. It is true and entails every truth.
 
 *Revised 2026-12-26 by Claude Opus 5.6 (Anthropic), prompted by Cian Dorr:* Clause for Vanishing Actuality added, and the proof stated so as to give both. The Lean proof covers only the first clause.
 
-### Fails B for pure sentences.
+### Holds McKinsey, □McKinsey. Fails B for pure sentences.
 
-[[full-two-object-chain-new-individual]] is seen from this model: The root has arrows to every object of its one component, and so to the evaluation point of [[full-two-object-chain-new-individual]]. So every pure sentence necessary here is true there. These fail there, and so fail here: [[pure-b-r]].
+[[full-two-object-chain-new-individual]] is seen from this model: The root has arrows to every object of its one component, and so to the evaluation point of [[full-two-object-chain-new-individual]]. So every pure sentence necessary here is true there. These hold there, and pass from the one model to the other: [[mckinsey]]. These fail there, and so fail here: [[pure-b-r]]. Necessary here, since they are true here and necessary at the evaluation point of each model this one is recorded as seeing, and every other object here belongs to one of those: [[necessary-mckinsey]].
 
 *Address: `pinned-interpretations-over-the-growing-individual-chain#sees-full-two-object-chain-new-individual`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 

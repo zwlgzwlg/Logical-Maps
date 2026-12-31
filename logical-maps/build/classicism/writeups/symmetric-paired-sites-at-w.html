@@ -356,6 +356,27 @@ from the empty property.</li>
 necessary is necessarily possible.</li>
 <li><strong>□.2.</strong> Necessarily, whatever is possibly necessary is
 necessarily possible.</li>
+<li><strong>□Axiom of Infinity (type e).</strong> Necessarily, there are
+not finitely many individuals.</li>
+<li><strong>□Axiom of Infinity (type t).</strong> Necessarily, there are
+not finitely many propositions.</li>
+<li><strong>□Atomlessness.</strong> Necessarily, every possible
+proposition has a possible proposition strictly below it.</li>
+<li><strong>□Atoms are self-atoms.</strong> Necessarily, at each
+relational type, every atom is a self-atom: necessarily, if it is
+instantiated, it is an atom.</li>
+<li><strong>□Atoms are strong atoms.</strong> Necessarily, at each
+relational type, every atom is a strong atom: it necessarily entails
+every entity of the type or its negation.</li>
+<li><strong>□Self-atoms are atoms.</strong> Necessarily, at each
+relational type, every self-atom is an atom.</li>
+<li><strong>□Self-atoms are strong atoms.</strong> Necessarily, at each
+relational type, every self-atom is a strong atom: it necessarily
+entails every entity of the type or its negation.</li>
+<li><strong>B for pure sentences.</strong> The B instance for every
+closed sentence in the pure language.</li>
+<li><strong>B for sentences of Σ.</strong> The B instance for every
+closed sentence of the language of the fixed signature Sigma.</li>
 <li><strong>¬ 5-necessities are ND-necessary.</strong> Whatever is
 5-necessary is ND-necessary.</li>
 <li><strong>¬ Truths are two-hat necessary.</strong> Every truth is
@@ -374,6 +395,12 @@ second is.</li>
 <li><strong>¬ Intensional Choice.</strong> If a property is necessarily
 instantiated, then some property entailing it is necessarily uniquely
 instantiated.</li>
+<li><strong>¬ Self-Atomicity (type t).</strong> Every possible
+proposition is entailed by a self-atom: a possible proposition that
+necessarily, if true, is an atom, that is, one that entails that it is
+the actual world.</li>
+<li><strong>¬ Vicinity.</strong> There is a true proposition that
+entails the possibility of each true proposition.</li>
 <li><strong>¬ Relational Choice.</strong> Every serial binary relation
 has a functional subrelation.</li>
 <li><strong>¬ Witnessed Possibility.</strong> For pure-formulas P with
@@ -646,6 +673,218 @@ Cian Dorr:</em> Stated for permutations that preserve the extension of
 <span class="math inline">G</span>, with symmetry and pinning as the
 usual case, so that it no longer requires symmetric-domains and covers
 infinite pinning sets, sinks and symmetries that are not arrows.</p>
+<h3 id="holds-axiom-of-infinity-type-e.-1">Holds □Axiom of Infinity
+(type e).</h3>
+<p>In an action model a closed sentence holds at an arrow out of the
+evaluation object exactly when it holds at the identity arrow of the
+arrow’s target, closed terms denoting entities that every arrow carries
+to the corresponding denotations at its target (in a one-world or
+Kripke-style model, the reachable objects are the worlds the evaluation
+point sees); so it suffices that the Axiom of Infinity at type <span
+class="math inline">e</span> holds at the identity arrow of every
+reachable object <span class="math inline">v</span>. Fix such a <span
+class="math inline">v</span>, and let <span
+class="math inline">\Phi</span> be the entity of type <span
+class="math inline">(et)t</span> in the domain at <span
+class="math inline">v</span> that holds there of exactly the properties
+with finite extension. The domain is closed under the operations defined
+by closed terms, so it contains <span class="math inline">W:=\lambda
+Y^{(et)t}\, .\,\forall X^{et}\, .\,YX\to\Phi X</span>, which holds at
+<span class="math inline">1_v</span> of exactly the cardinalities
+holding there only of properties with finite extension. <span
+class="math inline">W</span> holds of <span class="math inline">\mathbf
+0_e</span>, which holds only of properties with empty extension. It
+passes from <span class="math inline">Y</span> to <span
+class="math inline">\operatorname{Suc}_e Y</span>: if <span
+class="math inline">\operatorname{Suc}_e Y</span> holds of <span
+class="math inline">X</span>, then <span class="math inline">Xy</span>
+and <span class="math inline">Y(\lambda u\, .\,Xu\land u\ne y)</span>
+for some <span class="math inline">y</span>, and since identity at <span
+class="math inline">e</span> is literal at <span
+class="math inline">1_v</span> the extension of <span
+class="math inline">\lambda u\, .\,Xu\land u\ne y</span> is that of
+<span class="math inline">X</span> less <span
+class="math inline">y</span>, which is finite as <span
+class="math inline">W</span> holds of <span
+class="math inline">Y</span>; so <span class="math inline">X</span> has
+finite extension. Hence every <span class="math inline">Z</span> that is
+a finite cardinality at <span class="math inline">1_v</span> falls under
+<span class="math inline">W</span>, and does not hold of <span
+class="math inline">\lambda u\, .\,\top</span>, whose extension, all the
+individuals at <span class="math inline">v</span>, is infinite. The step
+from the domain’s entity <span class="math inline">\Phi</span> is what
+rules out a nonstandard finite cardinality: without it the impredicative
+ancestral ranges only over the domain’s properties of cardinalities,
+which need not include one that excludes the universal property. No
+choice is used: “finite” means in bijection with a natural number, and
+an infinite set need not be Dedekind infinite.</p>
+<p><em>General argument
+<code>arguments/necessary-axiom-of-infinity-individuals</code>. It
+requires that At every object <span class="math inline">v</span>
+reachable from the evaluation point, and for <span
+class="math inline">\sigma=e</span> and <span
+class="math inline">\sigma=t</span>: identity at type <span
+class="math inline">\sigma</span> is literal at the identity arrow of
+<span class="math inline">v</span>, and some entity of type <span
+class="math inline">(\sigma t)t</span> in the domain at <span
+class="math inline">v</span> holds, at the identity arrow of <span
+class="math inline">v</span>, of exactly those entities of type <span
+class="math inline">\sigma t</span> in the domain there whose extension
+at that arrow is finite. Extensional fullness at every object gives
+this, and so does codomain-intensions, the intension with value <span
+class="math inline">S_U</span> at every arrow into <span
+class="math inline">U</span> being in the domain for any sets <span
+class="math inline">S_U</span>. Here: The profile that holds at each
+arrow of the entities of type <span class="math inline">\sigma t</span>
+with finite extension at its target depends only on the target, so it is
+pinned down by <span class="math inline">\emptyset</span>, and it is
+symmetric, since symmetries preserve finiteness. The haecceity of an
+entity is symmetric and pinned down by a set pinning the entity, so
+identity is literal. It requires that There are infinitely many
+individuals at every object reachable from the evaluation point. Here:
+Both objects have infinitely many points, which are the individuals. By
+Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-31.</em></p>
+<h3 id="holds-axiom-of-infinity-type-t.">Holds □Axiom of Infinity (type
+t).</h3>
+<p>As for individuals (necessary-axiom-of-infinity-individuals), at type
+<span class="math inline">t</span>. At the identity arrow of each
+reachable object <span class="math inline">v</span>, with <span
+class="math inline">\Phi</span> of type <span
+class="math inline">(tt)t</span> holding there of exactly the properties
+of propositions with finite extension, <span class="math inline">\lambda
+Y^{(tt)t}\, .\,\forall X^{tt}\, .\,YX\to\Phi X</span> is in the domain,
+holds of <span class="math inline">\mathbf 0_t</span>, and passes to
+successors, identity at <span class="math inline">t</span> being literal
+at <span class="math inline">1_v</span>; so every finite cardinality
+holds only of properties with finite extension, and none holds of the
+universal property of propositions, whose extension is the infinite set
+of propositions at <span class="math inline">v</span>. So the Axiom of
+Infinity at type <span class="math inline">t</span> holds at every
+reachable object, and its necessitation at the evaluation point.</p>
+<p><em>General argument
+<code>arguments/necessary-axiom-of-infinity-propositions</code>. It
+requires that At every object <span class="math inline">v</span>
+reachable from the evaluation point, and for <span
+class="math inline">\sigma=e</span> and <span
+class="math inline">\sigma=t</span>: identity at type <span
+class="math inline">\sigma</span> is literal at the identity arrow of
+<span class="math inline">v</span>, and some entity of type <span
+class="math inline">(\sigma t)t</span> in the domain at <span
+class="math inline">v</span> holds, at the identity arrow of <span
+class="math inline">v</span>, of exactly those entities of type <span
+class="math inline">\sigma t</span> in the domain there whose extension
+at that arrow is finite. Extensional fullness at every object gives
+this, and so does codomain-intensions, the intension with value <span
+class="math inline">S_U</span> at every arrow into <span
+class="math inline">U</span> being in the domain for any sets <span
+class="math inline">S_U</span>. Here: The profile that holds at each
+arrow of the entities of type <span class="math inline">\sigma t</span>
+with finite extension at its target depends only on the target, so it is
+pinned down by <span class="math inline">\emptyset</span>, and it is
+symmetric, since symmetries preserve finiteness. The haecceity of an
+entity is symmetric and pinned down by a set pinning the entity, so
+identity is literal. It requires that There are infinitely many
+propositions at every object reachable from the evaluation point. Here:
+For points <span class="math inline">a,b_0,b_1,\dots</span> in different
+blocks of either object, the propositions that <span
+class="math inline">a</span> and <span class="math inline">b_n</span>
+have the same image are different. By Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-10-31.</em></p>
+<h3
+id="holds-atomlessness-atoms-are-self-atoms-atoms-are-strong-atoms-self-atoms-are-atoms-self-atoms-are-strong-atoms.-fails-self-atomicity-type-t.">Holds
+□Atomlessness, □Atoms are self-atoms, □Atoms are strong atoms,
+□Self-atoms are atoms, □Self-atoms are strong atoms. Fails
+Self-Atomicity (type t).</h3>
+<p>An atom of a relational type at a reachable object would give, by
+existential projection, an atom of type <span
+class="math inline">t</span> there (as in the argument
+no-actuality-no-self-atoms), which the condition excludes; so no
+reachable object has an atom of any relational type, nor a self-atom,
+since a self-atom is an atom where it is instantiated. All four bridge
+principles therefore hold vacuously at every type and every reachable
+object, and Self-Atomicity (type t) fails at the evaluation point.</p>
+<p><em>General argument <code>arguments/no-atoms-no-self-atoms</code>.
+It requires that At every object reachable from the evaluation point, no
+proposition in the domain is an atom. Here: Let a proposition at either
+object be true at <span class="math inline">h</span> and pinned down by
+the finite set <span class="math inline">N</span>, let <span
+class="math inline">a</span> be a point, and let <span
+class="math inline">c</span> be a point of a block that contains neither
+<span class="math inline">a</span> nor a member of <span
+class="math inline">N</span>. The arrows that agree with <span
+class="math inline">h</span> outside the block of <span
+class="math inline">c</span> and send that block to a single point agree
+with <span class="math inline">h</span> on <span
+class="math inline">N</span>, so the proposition is true at them; and
+some of them give <span class="math inline">a</span> and <span
+class="math inline">c</span> the same image while others do not. By
+Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 25 October
+2026.</em></p>
+<p><em>Revised 2026-10-29 by Claude Opus 5.5 (Anthropic), prompted by
+Cian Dorr:</em> Now also gives □Atomlessness, which the condition
+states: a reachable object with no atom of type <span
+class="math inline">t</span> satisfies Atomlessness. The bridge verdicts
+and the failure of Self-Atomicity are now also consequences of
+□Atomlessness by recorded results.</p>
+<h3 id="fails-vicinity.">Fails Vicinity.</h3>
+<p>Vicinity asks for a true proposition <span
+class="math inline">p</span> that entails <span
+class="math inline">\Diamond q</span> for every true <span
+class="math inline">q</span>. Given any true <span
+class="math inline">p</span>, the condition supplies an arrow <span
+class="math inline">h</span> at which <span class="math inline">p</span>
+is true and a true <span class="math inline">q</span> that is impossible
+at <span class="math inline">h</span>. So <span
+class="math inline">p</span> does not entail <span
+class="math inline">\Diamond q</span>. In the case of an ideal: let
+<span class="math inline">N</span> be a set that pins <span
+class="math inline">p</span>, and let <span class="math inline">h</span>
+agree with the identity on <span class="math inline">N</span> and merge
+points <span class="math inline">x</span> and <span
+class="math inline">y</span> outside it; then <span
+class="math inline">p</span> is true at <span
+class="math inline">h</span>, while the proposition that <span
+class="math inline">x</span> and <span class="math inline">y</span> are
+sent to different points is true, and impossible at <span
+class="math inline">h</span>.</p>
+<p><em>General argument <code>arguments/no-vicinity</code>. It requires
+that For every true proposition <span class="math inline">p</span> at
+the evaluation object there is an arrow at which <span
+class="math inline">p</span> is true and some truth of the evaluation
+object is impossible. (For instance: domains are pinned by the sets in
+an ideal, and for each such set some arrow agrees with the identity on
+it but merges two points outside it that no later arrow separates.) In a
+model that is not literally an action model the arrow must be one, or
+belong to a set, that necessity does not disregard; where a model is
+obtained by compactness, this is asked of the models it is obtained
+from. Here: Let <span class="math inline">p</span> be true at the
+identity and pinned down by the finite set <span
+class="math inline">N</span>, let <span class="math inline">a</span> be
+a point, and let <span class="math inline">c</span> be a point of a
+block that contains neither <span class="math inline">a</span> nor a
+member of <span class="math inline">N</span>. The arrow that sends the
+block of <span class="math inline">c</span> to <span
+class="math inline">a</span> and fixes the other points is in <span
+class="math inline">p</span>. No later arrow separates <span
+class="math inline">a</span> and <span class="math inline">c</span>, so
+there the truth that they have different images is impossible. By Claude
+Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.</em></p>
+<h3 id="holds-b-for-pure-sentences.">Holds B for pure sentences.</h3>
+<p>Let <span class="math inline">\varphi</span> be a closed pure
+sentence true at the evaluation point. Every world seen sees a world at
+which <span class="math inline">\varphi</span> is true, so <span
+class="math inline">\Diamond\varphi</span> is true at every world seen;
+that is, <span class="math inline">\Box\Diamond\varphi</span>.</p>
+<p><em>General argument <code>arguments/pure-truths-recur-pure-b</code>.
+It requires that Every world seen from the evaluation point sees a world
+at which the same closed pure sentences are true as at the evaluation
+point: for instance one of the same object, or, where the later domains
+are ultrapowers, one of an ultrapower of that object. This is so in an
+action model if from the target of every arrow out of the evaluation
+object there is an arrow back to the evaluation object. (The model need
+not be an action model.) Here: There are arrows from each of the two
+objects to the other. By Claude Opus 5.6 (Anthropic), prompted by Cian
+Dorr, 2026-12-26.</em></p>
 <h3 id="fails-relational-choice.">Fails Relational Choice.</h3>
 <p>Suppose <span class="math inline">S</span> is a functional
 subrelation of <span class="math inline">U</span> at the evaluation
@@ -760,6 +999,17 @@ block permutation: every world sees a constant map at <span
 class="math inline">\star</span> and one into <span
 class="math inline">W</span>. By Claude Opus 5.5 (Anthropic), prompted
 by Cian Dorr, 2026-12-09.</em></p>
+<h3 id="holds-b-for-sentences-of-σ.">Holds B for sentences of Σ.</h3>
+<p>In a closed sentence of the signature replace every constant of type
+<span class="math inline">\tau</span> by the closed pure term <span
+class="math inline">\top_\tau</span>. Its denotation at every arrow is
+the denotation of the resulting pure sentence. The pure B instance for
+the replacement gives the signature B instance for the original
+sentence.</p>
+<p><em>General argument <code>arguments/sigma-top-pure-b</code>. It
+requires that Every constant of Σ is relational, and each denotes the
+top element of its type. Here: This is the interpretation. By OpenAI
+Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.</em></p>
 <h2 id="sources">Sources</h2>
 <ul>
 <li><strong>Dorr, 29 Oct 2026</strong> — Cian Dorr’s two-object

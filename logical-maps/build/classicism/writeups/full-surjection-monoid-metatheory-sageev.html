@@ -427,6 +427,9 @@ a diamond.</li>
 number, there could be at least that many individuals: each number
 counted at type <span class="math inline">e</span> possibly holds of
 some property of individuals.</li>
+<li><strong>¬ Irrecoverability.</strong> Every truth could be true in
+such a way that, once it has been given up, it can be regained only at
+worlds from which everything now true is still possible.</li>
 <li><strong>¬ Witnessed Possibility.</strong> For pure-formulas P with
 free variables among a finite tuple x, and distinct matching nonlogical
 constants c, a witness to P entails that P at those constants is
@@ -1261,6 +1264,57 @@ Possible Infinity each implying Potential Infinity.</p>
 that There is exactly one individual, at every world. Here: There is a
 single individual at every object. By Claude Fable 5.2 (Anthropic),
 prompted by Zachary Goodsell, 2026-11-24.</em></p>
+<h3 id="fails-irrecoverability.">Fails Irrecoverability.</h3>
+<p>Irrecoverability says that if <span class="math inline">p</span> is
+true, then it is possible that <span class="math inline">p</span> is
+true and that every truth <span class="math inline">q</span> is such
+that, necessarily, if <span class="math inline">p</span> has become
+false then necessarily, if <span class="math inline">p</span> is true
+again, <span class="math inline">q</span> is still possible. Let <span
+class="math inline">w</span> be the evaluation point or any world seen
+from it at which <span class="math inline">p</span> is true, and let
+<span class="math inline">v</span> be as in the condition, and <span
+class="math inline">q</span> the proposition true at <span
+class="math inline">w</span> and impossible at <span
+class="math inline">v</span>. From <span class="math inline">v</span>
+one sees a world at which <span class="math inline">p</span> is false,
+and from this a world at which <span class="math inline">p</span> is
+true. At the latter <span class="math inline">q</span> is not possible,
+since it is impossible at <span class="math inline">v</span>. So at
+<span class="math inline">w</span> the truth <span
+class="math inline">q</span> is a counterexample to the generalization.
+As <span class="math inline">w</span> was any such world,
+Irrecoverability fails for <span class="math inline">p</span>.</p>
+<p><em>General argument
+<code>arguments/regained-truth-irrecoverability</code>. It requires that
+Some proposition <span class="math inline">p</span> of the evaluation
+object is true there, and the following holds of the evaluation point
+and of every world <span class="math inline">w</span> seen from it at
+which <span class="math inline">p</span> is true. From <span
+class="math inline">w</span> one sees a world <span
+class="math inline">v</span> such that (i) some proposition true at
+<span class="math inline">w</span>, which may be any proposition of the
+object at which <span class="math inline">w</span> is, is impossible at
+<span class="math inline">v</span>, and (ii) from <span
+class="math inline">v</span> one sees a world at which <span
+class="math inline">p</span> is false and from which one sees a world at
+which <span class="math inline">p</span> is true. (The model need not be
+an action model.) Where entities are compared up to a filter or on
+trees, worlds are counted as they count for necessity: a set of arrows
+that necessity disregards is left out. In a Boolean-valued model a world
+includes a generic filter. Here: Fix a point <span
+class="math inline">a</span>, and let <span class="math inline">p</span>
+be true at the surjections that fix <span class="math inline">a</span>.
+From a surjection <span class="math inline">w</span> in <span
+class="math inline">p</span> go on by a surjection <span
+class="math inline">v</span> that is not injective: the proposition true
+at <span class="math inline">w</span> alone is impossible from then on,
+since no <span class="math inline">m\circ v</span> is the identity. A
+permutation then takes <span class="math inline">v(w(a))</span> to a
+point other than <span class="math inline">a</span>, making <span
+class="math inline">p</span> false, and another takes it to <span
+class="math inline">a</span>. By Claude Opus 5.6 (Anthropic), prompted
+by Cian Dorr, 2026-12-26.</em></p>
 <h3 id="holds-rigid-power-rigid-power.">Holds Rigid Power, □Rigid
 Power.</h3>
 <p>Write <span class="math inline">X_0(E)</span> for the intension <span

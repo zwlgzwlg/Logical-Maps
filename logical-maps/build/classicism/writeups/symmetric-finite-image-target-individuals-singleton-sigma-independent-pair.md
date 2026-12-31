@@ -12,6 +12,8 @@
 - **□Weak Rigid Comprehension.** Necessarily, every relation, including a proposition, is coextensive with a weakly rigid one.
 - **□Inextensible Comprehension.** Necessarily, every relation, including a proposition, is coextensive with an inextensible one.
 - **□Rigid Power.** Necessarily, if a relation is rigid, so is the property of being a rigid relation that entails it.
+- **Atoms are strong atoms.** At each relational type, every atom is a strong atom: it necessarily entails every entity of the type or its negation.
+- **Atoms are self-atoms.** At each relational type, every atom is a self-atom: necessarily, if it is instantiated, it is an atom.
 - **Boolean Completeness.** Every property of entities of a relational type has a greatest lower bound in that type.
 - **Axiom of Infinity (type t).** There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 - **Infinity Schema (type t).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
@@ -19,11 +21,17 @@
 - **.2.** The Geach axiom, or .2: whatever is possibly necessary is necessarily possible.
 - **□.2.** Necessarily, whatever is possibly necessary is necessarily possible.
 - **Independence (signature Σ).** No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.
+- **□Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
 - **McKinsey.** The McKinsey axiom: whatever is necessarily possible is possibly necessary.
 - **□McKinsey.** Necessarily, whatever is necessarily possible is possibly necessary.
 - **¬ Tame Rigidity.** Every weakly rigid relation, including a proposition, is rigid.
 - **¬ Rigid Comprehension.** Every relation, including a proposition, is coextensive with a rigid one.
 - **¬ Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
+- **¬ □Atoms are strong atoms (type t).** Necessarily, every atom is a strong atom.
+- **¬ □Strong Atomicity (type t).** Necessarily, every possible proposition is entailed by a strong atom, one that is possible and necessarily entails every proposition or its negation.
+- **¬ □Atoms are self-atoms (type t).** Necessarily, every atom is a self-atom: necessarily, if it is true, it is an atom.
+- **¬ □Self-Atomicity (type t).** Necessarily, every possible proposition is entailed by a self-atom: a possible proposition that necessarily, if true, is an atom, that is, one that entails that it is the actual world.
+- **¬ Atomicity (type t).** Every non-bottom proposition has an atom below it.
 - **¬ .3.** The axiom .3: of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
 - **¬ □.3.** Necessarily, of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
 - **¬ Finite Rigidity.** Every rigid relation, including a proposition, is finite.
@@ -34,6 +42,7 @@
 - **¬ Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
 - **¬ Possible Infinity (type e).** Possibly there are not finitely many individuals: the Axiom of Infinity at this type, under a diamond.
 - **¬ Potential Infinity (type e).** For every natural number, there could be at least that many individuals: each number counted at type $e$ possibly holds of some property of individuals.
+- **¬ B for pure sentences.** The B instance for every closed sentence in the pure language.
 - **¬ Relational Choice.** Every serial binary relation has a functional subrelation.
 - **¬ Analytic Necessitism.** If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type $\sigma$.
 
@@ -87,6 +96,12 @@ The permutation loops make one atom. The unrestricted entrance maps split on equ
 
 *Write-up: [finite-scalar-atoms-exclude-mathematical-possibilism](finite-scalar-atoms-exclude-mathematical-possibilism.html). Address: `symmetric-finite-image-target-individuals-singleton-sigma-independent-pair#finite-scalar-atom-obstruction`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
 
+### Holds Atoms are strong atoms, Atoms are self-atoms.
+
+Let $X$ be an atom of a relational type at the first object. It has no instances at an entrance: if it has the tuple $\bar y$ at the entrance $h$, let the finite set $N$ pin it down, and let $a\ne c$ be points with $c$ outside $N$; there are entrances that agree with $h$ on $N$ and give $a$ and $c$ the same image, and others that do not, and $\bar y$ is an instance of $X$ at all of them, so the proposition that $a$ and $c$ have the same image divides $X$. So $X$ becomes $\bot$ at every entrance. The other arrows are invertible, so it is an atom at each of them.
+
+*Address: `symmetric-finite-image-target-individuals-singleton-sigma-independent-pair#atoms-at-the-first-object`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
+
 ### Holds Boolean Completeness.
 
 At every relational type: a property $F$ of type-$\tau$ entities has a least upper bound, the union of the hulls of its instances. Let $F$ be pinned down by $N\supseteq M_0$. For each instance $u$ of $F$ at the identity, its hull is the closure of $u$ under the arrows that $N$ does not separate from the identity, transported along the arrows agreeing with the identity on $N$; it is symmetric, pinned down by $N$ (by (B1), which splices an arrow agreeing with $h'$ on the instance's pinning set with $h$ on $N$), and an upper bound of $u$. Every upper bound $z$ of all the instances, pinned down by $N'$, contains every hull: given a member of a hull, (B2) supplies a symmetry fixing $N$ and moving the instance's pinning set off $N'$, whose image is again an instance (by the orbit lemma, Lemma 35), lying under $z$; and $z$, pinned down by $N'$, cannot tell the moved instance's tuple from the original. The union of the hulls is pinned down by $N$ and symmetric, so it is in the domain, and it is the least upper bound.
@@ -96,6 +111,24 @@ At every relational type: a property $F$ of type-$\tau$ entities has a least upp
 *Revised 2026-10-06 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* The draft's main theorem, which the all-surjections and collapse-pair models each applied in an argument of their own, stated once; what each member does to meet its hypotheses is its reason for meeting hull-conditions. Proved in Lean (SymBase.lub_of_hull).
 
 *Revised 2026-10-06 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* No longer requires one-object-action-model: as the draft notes (proof of Proposition 40), nothing in the theorem uses a single object, pinning, separation, amalgamability and hulls all quantifying over arrows with a fixed target; the condition hull-conditions now says so.
+
+### Fails □Atoms are strong atoms (type t), □Strong Atomicity (type t).
+
+At the object given by the condition the principles fail. Let $p$, $h$, $j$, $j'$ be as given, and let $q$ be the proposition at the target of $h$ that contains $j$ and not $j'$. After $h$ the transport of $p$ is true at $j$ and at $j'$, so it entails neither $q$ nor $\neg q$. A strong atom necessarily entails every proposition or its negation. So the atom $p$ is not a strong atom. Nothing but $p$ itself and the bottom proposition entails $p$, so no strong atom entails it.
+
+*General argument `arguments/atom-divided-after-an-arrow-somewhere`. It requires that At some object reachable from the evaluation point some atom $p$ among the propositions has the following property. For some arrow $h$ and arrows $j,j'$ out of the target of $h$, both $j\circ h$ and $j'\circ h$ are in $p$, while some proposition at the target of $h$ contains $j$ and not $j'$. (So it is when an arrow $k=j\circ h=j'\circ h$, with $j\ne j'$, makes up a proposition by itself.) Here: At the second object let $p$ be true at the constant maps; they are all images of one another under permutations, so $p$ is an atom. For $k$ constant, $m\circ k$ is constant for every $m$, while the proposition true at the permutations separates the identity from the constant maps. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi; this formulation, Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
+
+### Fails □Atoms are self-atoms (type t), □Self-Atomicity (type t).
+
+At the object given by the condition the principles fail. Let $p$, $k$, $m$, $m'$ be as given, and let $q$ be the proposition at the target of $k$ that contains $m$ and not $m'$. The atom $p$ is true at $k$. There the transport $kp$ of $p$ is true at both $m$ and $m'$, so $kp\wedge q$ is not the bottom proposition, entails $kp$ and is not entailed by it. So $p$, though true at $k$, is not an atom there: it is not a self-atom. Nothing but $p$ itself and the bottom proposition entails $p$, so no self-atom entails it.
+
+*General argument `arguments/atom-divided-where-true-somewhere`. It requires that At some object reachable from the evaluation point some atom $p$ among the propositions has the following property. For some arrow $k$ in $p$ and arrows $m,m'$ out of the target of $k$, both $m\circ k$ and $m'\circ k$ are in $p$, while some proposition at the target of $k$ contains $m$ and not $m'$. (So it is when $k$ alone makes up a proposition, $m\circ k=k$ for some $m$ other than the identity, and some proposition at the target of $k$ contains the identity and not $m$.) Here: At the second object let $p$ be true at the constant maps; they are all images of one another under permutations, so $p$ is an atom. For $k$ constant, $m\circ k$ is constant for every $m$, while the proposition true at the permutations separates the identity from the constant maps. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi; this formulation, Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
+
+### Fails Atomicity (type t).
+
+An atom that entails $p$ would be an atom of the algebra of propositions that entail $p$, and this has none. So $p$ is possible and is entailed by no atom.
+
+*General argument `arguments/atomless-interval`. It requires that At the evaluation object some proposition $p$ other than the bottom one is such that the propositions that entail it form, under entailment, a Boolean algebra without atoms: such as the clopen subsets of Cantor space, or the subsets of an infinite set of numbers, two of them being identified when they differ by a finite set. Here: Let $p$ be true at the entrances. Let $q$ entail it, be true at the entrance $h$ and be pinned down by the finite set $N$; let $a\ne c$ be points, $c$ outside $N$. Every function is an entrance, so $q$ is true at entrances that agree with $h$ on $N$ and give $a$ and $c$ the same image, and at others that do not. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi; this formulation, Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 
 ### Holds Axiom of Infinity (type t), Infinity Schema (type t).
 
@@ -153,6 +186,12 @@ At the type of the condition's $F$. Suppose $G$ entails $F$ and is necessarily u
 
 *Revised 2026-12-26 by Claude Opus 5.6 (Anthropic), prompted by Cian Dorr:* Stated for permutations that preserve the extension of $G$, with symmetry and pinning as the usual case, so that it no longer requires symmetric-domains and covers infinite pinning sets, sinks and symmetries that are not arrows.
 
+### Holds □Axiom of Infinity (type t).
+
+As for individuals (necessary-axiom-of-infinity-individuals), at type $t$. At the identity arrow of each reachable object $v$, with $\Phi$ of type $(tt)t$ holding there of exactly the properties of propositions with finite extension, $\lambda Y^{(tt)t}\, .\,\forall X^{tt}\, .\,YX\to\Phi X$ is in the domain, holds of $\mathbf 0_t$, and passes to successors, identity at $t$ being literal at $1_v$; so every finite cardinality holds only of properties with finite extension, and none holds of the universal property of propositions, whose extension is the infinite set of propositions at $v$. So the Axiom of Infinity at type $t$ holds at every reachable object, and its necessitation at the evaluation point.
+
+*General argument `arguments/necessary-axiom-of-infinity-propositions`. It requires that At every object $v$ reachable from the evaluation point, and for $\sigma=e$ and $\sigma=t$: identity at type $\sigma$ is literal at the identity arrow of $v$, and some entity of type $(\sigma t)t$ in the domain at $v$ holds, at the identity arrow of $v$, of exactly those entities of type $\sigma t$ in the domain there whose extension at that arrow is finite. Extensional fullness at every object gives this, and so does codomain-intensions, the intension with value $S_U$ at every arrow into $U$ being in the domain for any sets $S_U$. Here: The profile that holds at each arrow of the entities of type $\sigma t$ with finite extension at its target depends only on the target, so it is pinned down by $\emptyset$, and it is symmetric, since symmetries preserve finiteness. The haecceity of an entity is symmetric and pinned down by a set pinning the entity, so identity is literal. It requires that There are infinitely many propositions at every object reachable from the evaluation point. Here: For points $a,b_0,b_1,\dots$ of either object, the propositions that $a$ and $b_n$ have the same image are different. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-31.*
+
 ### Fails Axiom of Infinity (type e), Infinity Schema (type e), Possible Infinity (type e).
 
 No two individuals are distinct, and the numeral $\operatorname{Suc}_e\mathbf{0}_e$ holds of the universal property at type $e$ at every world.
@@ -166,6 +205,12 @@ No two individuals are distinct, and the numeral $\operatorname{Suc}_e\mathbf{0}
 The numeral $\operatorname{Suc}_e\operatorname{Suc}_e\mathbf{0}_e$, a finite cardinality, holds of no property at any world: a property it holds of has two distinct instances, and no two individuals are distinct. So Potential Infinity (type $e$) fails, at that number. This is the strongest of the failures of infinity at type $e$ in such a model, the Axiom of Infinity and Possible Infinity each implying Potential Infinity.
 
 *General argument `arguments/potential-infinity-one-individual`. It requires that There is exactly one individual, at every world. Here: There is a single individual at every object. By Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell, 2026-11-24.*
+
+### Fails B for pure sentences.
+
+Let $\varphi$ be the sentence. It is true, and at the world in question $\Box\neg\varphi$ is true, so $\Diamond\varphi$ is possibly false: $\varphi\land\neg\Box\Diamond\varphi$. This contradicts B for pure sentences. The argument fewer-propositions-after is the case in which $\varphi$ says that there are at least $n$ propositions.
+
+*General argument `arguments/pure-truth-lost-pure-b`. It requires that Some closed pure sentence is true at the evaluation point, while at some world seen from there it is false for ever: false there and at every world seen from there. For example, there is exactly one individual at the evaluation object, and there are always several at some later object. (The model need not be an action model.) Here: Atomicity (type $t$) is false at the first object, by the argument atomless-interval. At the second object, from which no arrow leads elsewhere, every set of arrows that respects the symmetries is a proposition, so it is true there and at every later world. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 
 ### Fails Relational Choice.
 

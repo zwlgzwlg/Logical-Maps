@@ -20,6 +20,7 @@
 - **Transversal.** There is a property of properties that picks out exactly one property from each coextension class, that is, exactly one property coextensive with any given property.
 - **□Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
 - **Necessity of Second-Order Analysis.** Every second-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type $\sigma$ and each second-order analytical sentence.
+- **□Weakly Inextensible Comprehension.** Necessarily, every relation, including a proposition, is coextensive with a weakly inextensible one.
 - **¬ □Transversal.** Necessarily, there is a property of properties that picks out exactly one property from each coextension class, that is, exactly one property coextensive with any given property.
 - **¬ .3.** The axiom .3: of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
 - **¬ □.3.** Necessarily, of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
@@ -261,9 +262,9 @@ Let $F$ be the property. Then $\Box Fx$ is true for every proposition $x$ of the
 
 *General argument `arguments/untransported-proposition-barcan`. It requires that Some property of propositions at the evaluation object holds, at every world seen, of the images there of all the propositions of the evaluation object; and at some world seen it does not hold of every proposition of the object there. (The model need not be an action model.) Here: The property that holds at $o$, and at level 1 of $v$, of every proposition, and at level 0 of those whose value at a constant function and an integer is the same at the two levels. Once a constant function has been performed all later functions are constant and at level 0, so what has become of a proposition has the property. The proposition that the level is 1 lacks it. The property is unaffected by the symmetries. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 
-### Fails □Atomicity, □Atomicity (type t), □Atoms are self-atoms, □Atoms are self-atoms (type t), □Atoms are strong atoms, □Atoms are strong atoms (type t), □Vicinity.
+### Holds □Weakly Inextensible Comprehension. Fails □Atomicity, □Atomicity (type t), □Atoms are self-atoms, □Atoms are self-atoms (type t), □Atoms are strong atoms, □Atoms are strong atoms (type t), □Vicinity.
 
-[[transformation-tables-with-constant-level]] is seen from this model: The entrance $i$ leads to the object $v$, which with its arrows and domains is [[transformation-tables-with-constant-level]]. So every pure sentence necessary here is true there. Not necessary here, since they or their necessitations fail there: [[atomicity-r]], [[atomicity-t]], [[atoms-are-self-atoms-r]], [[atoms-are-self-atoms-t]], [[atoms-are-strong-atoms-r]], [[atoms-are-strong-atoms-t]], [[vicinity]].
+[[transformation-tables-with-constant-level]] is seen from this model: The entrance $i$ leads to the object $v$, which with its arrows and domains is [[transformation-tables-with-constant-level]]. So every pure sentence necessary here is true there. Not necessary here, since they or their necessitations fail there: [[atomicity-r]], [[atomicity-t]], [[atoms-are-self-atoms-r]], [[atoms-are-self-atoms-t]], [[atoms-are-strong-atoms-r]], [[atoms-are-strong-atoms-t]], [[vicinity]]. Necessary here, since they are true here and necessary at the evaluation point of each model this one is recorded as seeing, and every other object here belongs to one of those: [[necessary-weakly-inextensible-comprehension-r]].
 
 *Address: `transformation-tables-with-constant-level-root-isolated#sees-transformation-tables-with-constant-level`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 

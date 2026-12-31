@@ -36,6 +36,7 @@
 - **¬ □Truths are 5-necessary.** Necessarily, every truth is 5-necessary: necessary under every S5 operator. In C this is the identity $\Box_5=\lambda p\, .\,p$.
 - **¬ □Truths are two-hat necessary.** Necessarily, every truth is two-hat necessary. In C this is the identity $\hat{\hat\Box}=\lambda p\, .\,p$.
 - **¬ □Truths are ND-necessary.** Necessarily, every truth is ND-necessary. In C this is the identity $\Box_{\ne}=\lambda p\, .\,p$.
+- **¬ B for pure sentences.** The B instance for every closed sentence in the pure language.
 
 ## Definition
 
@@ -143,9 +144,9 @@ Let $c\in\Sigma$ have relational type $\tau$, so $c=\top_\tau$ necessarily. Witn
 
 *Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* Moved from the group finite-support-one-object to the topic; it uses nothing about the model.
 
-### Fails □McKinsey, □Truths are 5-necessary, □Truths are two-hat necessary, □Truths are ND-necessary.
+### Fails □McKinsey, □Truths are 5-necessary, □Truths are two-hat necessary, □Truths are ND-necessary, B for pure sentences.
 
-[[full-infinite-s5]] is seen from this model: A distinguished arrow leads to the evaluation point of the third component, which is [[full-infinite-s5]] with $W$ countable. So every pure sentence necessary here is true there. Not necessary here, since they or their necessitations fail there: [[mckinsey]], [[truth-implies-five-necessity]], [[truth-implies-two-hat-necessity]], [[truths-are-nd-necessary]].
+[[full-infinite-s5]] is seen from this model: A distinguished arrow leads to the evaluation point of the third component, which is [[full-infinite-s5]] with $W$ countable. So every pure sentence necessary here is true there. Not necessary here, since they or their necessitations fail there: [[mckinsey]], [[truth-implies-five-necessity]], [[truth-implies-two-hat-necessity]], [[truths-are-nd-necessary]]. Every pure truth is necessary there, and the two models differ on a pure principle ([[analytic-necessitism]]), so some pure truth here is false there for good.
 
 *Address: `coalesced-analytic-agreement-disagreeing-arithmetic#sees-full-infinite-s5`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 

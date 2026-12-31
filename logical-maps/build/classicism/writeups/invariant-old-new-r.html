@@ -392,6 +392,9 @@ a proposition, is coextensive with a persistent one.</li>
 <li><strong>Transversal.</strong> There is a property of properties that
 picks out exactly one property from each coextension class, that is,
 exactly one property coextensive with any given property.</li>
+<li><strong>Possible Infinity (type e).</strong> Possibly there are not
+finitely many individuals: the Axiom of Infinity at this type, under a
+diamond.</li>
 <li><strong>Necessity of Second-Order Analysis.</strong> Every
 second-order analytical sentence is either true in every real number
 structure in every possible world or false in every real number
@@ -425,6 +428,13 @@ are not finitely many individuals.</li>
 <li><strong>¬ Possible Infinity (type t).</strong> Possibly there are
 not finitely many propositions: the Axiom of Infinity at this type,
 under a diamond.</li>
+<li><strong>¬ Infinity Schema (type e).</strong> There are arbitrarily
+many pairwise distinct entities of this fixed type; one sentence for
+each positive integer n.</li>
+<li><strong>¬ Axiom of Infinity (type e).</strong> There are not
+finitely many individuals. No finite cardinality holds of the universal
+property, so the domain of the type cannot be exhausted by finitely many
+steps from the empty property.</li>
 <li><strong>¬ Intensional Choice.</strong> If a property is necessarily
 instantiated, then some property entailing it is necessarily uniquely
 instantiated.</li>
@@ -1057,6 +1067,27 @@ from <span class="math inline">R</span>, which its symmetries leave
 unchanged, so <span class="math inline">h\cdot E</span> is unchanged by
 them. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr,
 2026-12-26.</em></p>
+<h3 id="fails-infinity-schema-type-e-axiom-of-infinity-type-e.">Fails
+Infinity Schema (type e), Axiom of Infinity (type e).</h3>
+<p>Let there be <span class="math inline">n</span> individuals at the
+evaluation object. The instance of the Infinity schema at type <span
+class="math inline">e</span> that asks for <span
+class="math inline">n+1</span> individuals, any two of them distinct, is
+false there: an individual is identical to itself, so individuals that
+are distinct in the sense of the object language are different members
+of the domain. The Axiom of Infinity at type <span
+class="math inline">e</span> implies every instance of the schema in C
+(<a class="xref" data-xref="axiom-of-infinity-e-implies-infinity-e" data-default="1" href="../index.html#result/axiom-of-infinity-e-implies-infinity-e">Axiom
+of Infinity (type e) ⇒ Infinity Schema (type e)</a>), so it is false
+too. Nothing is assumed about the relational domains or about later
+objects, where there may be infinitely many individuals.</p>
+<p><em>General argument
+<code>arguments/infinity-fails-with-finitely-many-actual-individuals</code>.
+It requires that There are finitely many individuals at the evaluation
+object. (Later objects may have more.) Here: <span
+class="math inline">R</span> has the single point <span
+class="math inline">d</span>. By Claude Opus 5.6 (Anthropic), prompted
+by Cian Dorr, 2026-12-26.</em></p>
 <h3 id="fails-intensional-choice.">Fails Intensional Choice.</h3>
 <p>At the type of the condition’s <span class="math inline">F</span>.
 Suppose <span class="math inline">G</span> entails <span
@@ -1378,6 +1409,43 @@ and <span class="math inline">O</span>, which see each other, then <span
 class="math inline">T</span>; from <span class="math inline">O</span>
 one sees first the arrows that fix <span class="math inline">*</span>.
 By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr,
+2026-12-26.</em></p>
+<h3 id="holds-possible-infinity-type-e.">Holds Possible Infinity (type
+e).</h3>
+<p>Let <span class="math inline">v</span> be the reachable object with
+infinitely many individuals, and <span class="math inline">\Phi</span>
+the entity of type <span class="math inline">(et)t</span> there whose
+actual extension is the set of properties with finite actual extension.
+As a term with the parameter <span class="math inline">\Phi</span>
+defines it, there is at <span class="math inline">v</span> an entity
+<span class="math inline">W:=\lambda Y\, .\,\forall X\, .\,YX\to\Phi
+X</span>. It holds of <span class="math inline">\mathbf 0_e</span>, and
+identity being literal at <span class="math inline">v</span> it holds of
+<span class="math inline">\operatorname{Suc}_eY</span> whenever it holds
+of <span class="math inline">Y</span>, since removing one instance from
+a property with infinite actual extension leaves an infinite one. So at
+<span class="math inline">v</span> every finite cardinality holds only
+of properties with finite actual extension, and none holds of the
+universal property: the Axiom of Infinity at type <span
+class="math inline">e</span> is true at <span
+class="math inline">v</span>, and is therefore possible at the
+evaluation point.</p>
+<p><em>General argument
+<code>arguments/possible-infinity-infinitely-many-individuals-somewhere</code>.
+It requires that At some object <span class="math inline">v</span>
+reachable from the evaluation point there are infinitely many
+individuals, identity at type <span class="math inline">e</span> is
+literal, and some entity of type <span class="math inline">(et)t</span>
+has as its actual extension exactly the properties whose actual
+extensions are finite (as when every set of tuples, or every suitably
+supported one, is an actual extension at <span
+class="math inline">v</span>). What is true at <span
+class="math inline">v</span> is possible at the evaluation point. Here:
+At <span class="math inline">E</span> the individuals are <span
+class="math inline">d</span> and the natural numbers, and the domains
+hold the intension, symmetric and pinned down by <span
+class="math inline">\emptyset</span>, that holds of the properties with
+finite extension. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr,
 2026-12-26.</em></p>
 <h3
 id="fails-independence-signature-σ-witnessed-possibility-separated-structure-maximalism-signature-σ.">Fails

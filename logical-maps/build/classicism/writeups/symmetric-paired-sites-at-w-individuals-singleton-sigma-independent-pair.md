@@ -9,6 +9,27 @@
 - **.2.** The Geach axiom, or .2: whatever is possibly necessary is necessarily possible.
 - **□.2.** Necessarily, whatever is possibly necessary is necessarily possible.
 - **Independence (signature Σ).** No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.
+- **□Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
+- **□Atomlessness.** Necessarily, every possible proposition has a possible proposition strictly below it.
+- **□Atoms are self-atoms.** Necessarily, at each relational type, every atom is a self-atom: necessarily, if it is instantiated, it is an atom.
+- **□Atoms are strong atoms.** Necessarily, at each relational type, every atom is a strong atom: it necessarily entails every entity of the type or its negation.
+- **□Self-atoms are atoms.** Necessarily, at each relational type, every self-atom is an atom.
+- **□Self-atoms are strong atoms.** Necessarily, at each relational type, every self-atom is a strong atom: it necessarily entails every entity of the type or its negation.
+- **B for pure sentences.** The B instance for every closed sentence in the pure language.
+- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
+- **Boolean Completeness.** Every property of entities of a relational type has a greatest lower bound in that type.
+- **Boolean Completeness (type t).** Every property of propositions has a greatest lower bound.
+- **Countable Boolean Completeness.** Every countable property of entities of a relational type has a least upper bound in that type, where a property is countable relative to a type $\sigma$ when it injects into the finite cardinalities of properties of type $\sigma$; one instance for each $\sigma$.
+- **Countable Boolean Completeness (type t).** Every countable property of propositions has a least upper bound, where a property is countable relative to a type $\sigma$ when it injects into the finite cardinalities of properties of type $\sigma$; one instance for each $\sigma$.
+- **Inextensible Comprehension.** Every relation, including a proposition, is coextensive with a inextensible one.
+- **□Boolean Completeness.** Necessarily, every property of entities of a relational type has a greatest lower bound in that type.
+- **□Boolean Completeness (type t).** Necessarily, every property of propositions has a greatest lower bound.
+- **□Countable Boolean Completeness.** Necessarily, every countable property of entities of a relational type has a least upper bound in that type, with countability relative to a type $\sigma$ as in Countable Boolean Completeness; one instance for each $\sigma$.
+- **□Countable Boolean Completeness (type t).** Necessarily, every countable property of propositions has a least upper bound, with countability relative to a type $\sigma$ as in Countable Boolean Completeness (type t); one instance for each $\sigma$.
+- **□Inextensible Comprehension.** Necessarily, every relation, including a proposition, is coextensive with an inextensible one.
+- **□Weakly Inextensible Comprehension.** Necessarily, every relation, including a proposition, is coextensive with a weakly inextensible one.
+- **Necessity of Arithmetic.** Every arithmetical sentence is either necessarily true or necessarily false, given that possibly zero is not a successor and successor is injective on numbers, where the numbers are the finite cardinalities of properties of a type $\sigma$. One sentence for each type $\sigma$ and each arithmetical sentence at $\sigma$.
+- **Weakly Inextensible Comprehension.** Every relation, including a proposition, is coextensive with a weakly inextensible one.
 - **¬ Truths are two-hat necessary.** Every truth is two-hat necessary.
 - **¬ Truths are ND-necessary.** Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.
 - **¬ 5-necessities are two-hat necessary.** Whatever is 5-necessary is two-hat necessary.
@@ -17,9 +38,12 @@
 - **¬ Modal Freedom (signature Σ).** For pure formulas P and Q with free variables among the disjoint tuples x and y, and distinct constants c and d of matching types, if P is possible at c and Q is possible at d then P and Q are jointly possible there.
 - **¬ No Contingency (signature Σ).** Each closed sentence of the language of the fixed signature Sigma, if true, is necessary. A sentence schema, standing to No Pure Contingency as Possibility Maximalism (signature Σ) stands to Possibility Maximalism (pure).
 - **¬ Intensional Choice.** If a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.
+- **¬ Self-Atomicity (type t).** Every possible proposition is entailed by a self-atom: a possible proposition that necessarily, if true, is an atom, that is, one that entails that it is the actual world.
+- **¬ Vicinity.** There is a true proposition that entails the possibility of each true proposition.
 - **¬ Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 - **¬ Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
 - **¬ Possible Infinity (type e).** Possibly there are not finitely many individuals: the Axiom of Infinity at this type, under a diamond.
+- **¬ B for sentences of Σ.** The B instance for every closed sentence of the language of the fixed signature Sigma.
 - **¬ Potential Infinity (type e).** For every natural number, there could be at least that many individuals: each number counted at type $e$ possibly holds of some property of individuals.
 - **¬ Relational Choice.** Every serial binary relation has a functional subrelation.
 - **¬ McKinsey.** The McKinsey axiom: whatever is necessarily possible is possibly necessary.
@@ -88,6 +112,26 @@ At the type of the condition's $F$. Suppose $G$ entails $F$ and is necessarily u
 
 *Revised 2026-12-26 by Claude Opus 5.6 (Anthropic), prompted by Cian Dorr:* Stated for permutations that preserve the extension of $G$, with symmetry and pinning as the usual case, so that it no longer requires symmetric-domains and covers infinite pinning sets, sinks and symmetries that are not arrows.
 
+### Holds □Axiom of Infinity (type t).
+
+As for individuals (necessary-axiom-of-infinity-individuals), at type $t$. At the identity arrow of each reachable object $v$, with $\Phi$ of type $(tt)t$ holding there of exactly the properties of propositions with finite extension, $\lambda Y^{(tt)t}\, .\,\forall X^{tt}\, .\,YX\to\Phi X$ is in the domain, holds of $\mathbf 0_t$, and passes to successors, identity at $t$ being literal at $1_v$; so every finite cardinality holds only of properties with finite extension, and none holds of the universal property of propositions, whose extension is the infinite set of propositions at $v$. So the Axiom of Infinity at type $t$ holds at every reachable object, and its necessitation at the evaluation point.
+
+*General argument `arguments/necessary-axiom-of-infinity-propositions`. It requires that At every object $v$ reachable from the evaluation point, and for $\sigma=e$ and $\sigma=t$: identity at type $\sigma$ is literal at the identity arrow of $v$, and some entity of type $(\sigma t)t$ in the domain at $v$ holds, at the identity arrow of $v$, of exactly those entities of type $\sigma t$ in the domain there whose extension at that arrow is finite. Extensional fullness at every object gives this, and so does codomain-intensions, the intension with value $S_U$ at every arrow into $U$ being in the domain for any sets $S_U$. Here: The profile that holds at each arrow of the entities of type $\sigma t$ with finite extension at its target depends only on the target, so it is pinned down by $\emptyset$, and it is symmetric, since symmetries preserve finiteness. The haecceity of an entity is symmetric and pinned down by a set pinning the entity, so identity is literal. It requires that There are infinitely many propositions at every object reachable from the evaluation point. Here: For points $a,b_0,b_1,\dots$ in different blocks of either object, the propositions that $a$ and $b_n$ have the same image are different. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-31.*
+
+### Holds □Atomlessness, □Atoms are self-atoms, □Atoms are strong atoms, □Self-atoms are atoms, □Self-atoms are strong atoms. Fails Self-Atomicity (type t).
+
+An atom of a relational type at a reachable object would give, by existential projection, an atom of type $t$ there (as in the argument no-actuality-no-self-atoms), which the condition excludes; so no reachable object has an atom of any relational type, nor a self-atom, since a self-atom is an atom where it is instantiated. All four bridge principles therefore hold vacuously at every type and every reachable object, and Self-Atomicity (type t) fails at the evaluation point.
+
+*General argument `arguments/no-atoms-no-self-atoms`. It requires that At every object reachable from the evaluation point, no proposition in the domain is an atom. Here: Let a proposition at either object be true at $h$ and pinned down by the finite set $N$, let $a$ be a point, and let $c$ be a point of a block that contains neither $a$ nor a member of $N$. The arrows that agree with $h$ outside the block of $c$ and send that block to a single point agree with $h$ on $N$, so the proposition is true at them; and some of them give $a$ and $c$ the same image while others do not. By Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 25 October 2026.*
+
+*Revised 2026-10-29 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr:* Now also gives □Atomlessness, which the condition states: a reachable object with no atom of type $t$ satisfies Atomlessness. The bridge verdicts and the failure of Self-Atomicity are now also consequences of □Atomlessness by recorded results.
+
+### Fails Vicinity.
+
+Vicinity asks for a true proposition $p$ that entails $\Diamond q$ for every true $q$. Given any true $p$, the condition supplies an arrow $h$ at which $p$ is true and a true $q$ that is impossible at $h$. So $p$ does not entail $\Diamond q$. In the case of an ideal: let $N$ be a set that pins $p$, and let $h$ agree with the identity on $N$ and merge points $x$ and $y$ outside it; then $p$ is true at $h$, while the proposition that $x$ and $y$ are sent to different points is true, and impossible at $h$.
+
+*General argument `arguments/no-vicinity`. It requires that For every true proposition $p$ at the evaluation object there is an arrow at which $p$ is true and some truth of the evaluation object is impossible. (For instance: domains are pinned by the sets in an ideal, and for each such set some arrow agrees with the identity on it but merges two points outside it that no later arrow separates.) In a model that is not literally an action model the arrow must be one, or belong to a set, that necessity does not disregard; where a model is obtained by compactness, this is asked of the models it is obtained from. Here: Let $p$ be true at the identity and pinned down by the finite set $N$, let $a$ be a point, and let $c$ be a point of a block that contains neither $a$ nor a member of $N$. The arrow that sends the block of $c$ to $a$ and fixes the other points is in $p$. No later arrow separates $a$ and $c$, so there the truth that they have different images is impossible. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
+
 ### Fails Axiom of Infinity (type e), Infinity Schema (type e), Possible Infinity (type e).
 
 No two individuals are distinct, and the numeral $\operatorname{Suc}_e\mathbf{0}_e$ holds of the universal property at type $e$ at every world.
@@ -96,11 +140,23 @@ No two individuals are distinct, and the numeral $\operatorname{Suc}_e\mathbf{0}
 
 *Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* Moved from the group finite-support-one-object to the topic.
 
+### Fails B for sentences of Σ.
+
+The combination $r$ is denoted by a closed sentence $R$ of the language of Σ. $\Diamond R$ is true at the evaluation point. It is false at $h$ and at every later world, so $\Box\Diamond\Diamond R$ is false at the evaluation point. So B fails for $\Diamond R$.
+
+*General argument `arguments/pair-combination-lost`. It requires that Σ consists of exactly two propositional constants $c,d$ (type $t$), denoting propositions $p,q$ that meet the conditions of independent-pair. Here: This is the interpretation. It requires that Σ consists of two propositional constants denoting propositions $p$ and $q$ at the evaluation object. For some Boolean combination $r$ of $p$ and $q$, $r$ is true at some arrow out of the evaluation object, and for some arrow $h$ out of it, $r$ is false at $m\circ h$ for every arrow $m$. Here: After $h\in p$, which identifies $a$ and $b$, every arrow identifies them, and $q$ is false. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
+
 ### Fails Potential Infinity (type e).
 
 The numeral $\operatorname{Suc}_e\operatorname{Suc}_e\mathbf{0}_e$, a finite cardinality, holds of no property at any world: a property it holds of has two distinct instances, and no two individuals are distinct. So Potential Infinity (type $e$) fails, at that number. This is the strongest of the failures of infinity at type $e$ in such a model, the Axiom of Infinity and Possible Infinity each implying Potential Infinity.
 
 *General argument `arguments/potential-infinity-one-individual`. It requires that There is exactly one individual, at every world. Here: There is a single individual at every object. By Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell, 2026-11-24.*
+
+### Holds B for pure sentences.
+
+Let $\varphi$ be a closed pure sentence true at the evaluation point. Every world seen sees a world at which $\varphi$ is true, so $\Diamond\varphi$ is true at every world seen; that is, $\Box\Diamond\varphi$.
+
+*General argument `arguments/pure-truths-recur-pure-b`. It requires that Every world seen from the evaluation point sees a world at which the same closed pure sentences are true as at the evaluation point: for instance one of the same object, or, where the later domains are ultrapowers, one of an ultrapower of that object. This is so in an action model if from the target of every arrow out of the evaluation object there is an arrow back to the evaluation object. (The model need not be an action model.) Here: There are arrows from each of the two objects to the other. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 
 ### Fails Relational Choice.
 
@@ -113,6 +169,12 @@ Suppose $S$ is a functional subrelation of $U$ at the evaluation object. Take th
 Every world sees a $p$-world and a $\neg p$-world, so $\Box\Diamond p\land\Box\Diamond\neg p$, against McKinsey.
 
 *General argument `arguments/split-by-a-point-mckinsey`. It requires that For some point $a$ and set $E$ of points, the set $p$ of arrows $h$ out of the evaluation object with $h(a)\in E$ is in the domain, and after every arrow there are a later arrow in $p$ and a later arrow outside it. Here: $a$ a point, $E=\{\star\}$, fixed by every block permutation: every world sees a constant map at $\star$ and one into $W$. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
+
+### Holds Arithmetic Necessitism, Boolean Completeness, Boolean Completeness (type t), Countable Boolean Completeness, Countable Boolean Completeness (type t), Inextensible Comprehension, □Boolean Completeness, □Boolean Completeness (type t), □Countable Boolean Completeness, □Countable Boolean Completeness (type t), □Inextensible Comprehension, □Weakly Inextensible Comprehension, Necessity of Arithmetic, Weakly Inextensible Comprehension.
+
+This model and [[symmetric-paired-sites-at-w-sigma-independent-pair]] differ only in their individuals, and one of the two has a single individual. By [[single-individual-variants]], they agree on the principles about types built from $t$ alone, and a schema that holds in the other holds in the one with a single individual. These hold there, and so here: [[arithmetic-necessitism]], [[boolean-completeness-r]], [[boolean-completeness-t]], [[countable-boolean-completeness-r]], [[countable-boolean-completeness-t]], [[inextensible-comprehension-r]], [[necessary-boolean-completeness-r]], [[necessary-boolean-completeness-t]], [[necessary-countable-boolean-completeness-r]], [[necessary-countable-boolean-completeness-t]], [[necessary-inextensible-comprehension-r]], [[necessary-weakly-inextensible-comprehension-r]], [[necessity-of-arithmetic]], [[weakly-inextensible-comprehension-r]].
+
+*Address: `symmetric-paired-sites-at-w-individuals-singleton-sigma-independent-pair#single-individual-symmetric-paired-sites-at-w-sigma-independent-pair`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
 
 
 ## Sources

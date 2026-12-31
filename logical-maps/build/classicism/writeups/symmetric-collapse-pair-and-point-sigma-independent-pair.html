@@ -341,6 +341,9 @@ strong atom: a true proposition that necessarily entails every
 proposition or its negation.</li>
 <li><strong>□Boolean Completeness (type t).</strong> Necessarily, every
 property of propositions has a greatest lower bound.</li>
+<li><strong>□Truths are two-hat necessary.</strong> Necessarily, every
+truth is two-hat necessary. In C this is the identity <span
+class="math inline">\hat{\hat\Box}=\lambda p\, .\,p</span>.</li>
 <li><strong>Axiom of Infinity (type e).</strong> There are not finitely
 many individuals. No finite cardinality holds of the universal property,
 so the domain of the type cannot be exhausted by finitely many steps
@@ -390,6 +393,11 @@ every natural number there could be at least that many individuals.</li>
 <li><strong>□Potential Infinity (type t).</strong> Necessarily, for
 every natural number there could be at least that many
 propositions.</li>
+<li><strong>Possible Infinity (type e).</strong> Possibly there are not
+finitely many individuals: the Axiom of Infinity at this type, under a
+diamond.</li>
+<li><strong>B for pure sentences.</strong> The B instance for every
+closed sentence in the pure language.</li>
 <li><strong>Necessity of Second-Order Analysis.</strong> Every
 second-order analytical sentence is either true in every real number
 structure in every possible world or false in every real number
@@ -406,6 +414,11 @@ carrier type, every complete Boolean algebra whose carrier contains no
 power-closed subcollection strictly larger than the inexact ordinal
 benchmark over individuals is relationally order-isomorphic to the
 propositions entailing some proposition.</li>
+<li><strong>¬ □Two-hat necessities are ND-necessary.</strong>
+Necessarily, whatever is two-hat necessary is ND-necessary: the
+distinctness-preserving modality agrees with its hat. In C this is the
+identity <span
+class="math inline">\hat{\hat\Box}=\Box_{\ne}</span>.</li>
 <li><strong>¬ Relational Choice.</strong> Every serial binary relation
 has a functional subrelation.</li>
 <li><strong>¬ .3.</strong> The axiom .3: of any two propositions,
@@ -432,6 +445,11 @@ Possibility Maximalism (signature Σ) stands to Possibility Maximalism
 <li><strong>¬ Intensional Choice.</strong> If a property is necessarily
 instantiated, then some property entailing it is necessarily uniquely
 instantiated.</li>
+<li><strong>¬ B for sentences of Σ.</strong> The B instance for every
+closed sentence of the language of the fixed signature Sigma.</li>
+<li><strong>¬ Irrecoverability.</strong> Every truth could be true in
+such a way that, once it has been given up, it can be regained only at
+worlds from which everything now true is still possible.</li>
 <li><strong>¬ McKinsey.</strong> The McKinsey axiom: whatever is
 necessarily possible is possibly necessary.</li>
 </ul>
@@ -601,6 +619,34 @@ Address:
 <code>symmetric-collapse-pair-and-point-sigma-independent-pair#finite-scalar-atom-obstruction</code>.
 By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi,
 2026-11-27.</em></p>
+<h3
+id="holds-truths-are-two-hat-necessary.-fails-two-hat-necessities-are-nd-necessary.">Holds
+□Truths are two-hat necessary. Fails □Two-hat necessities are
+ND-necessary.</h3>
+<p>Let <span class="math inline">p</span> be true at <span
+class="math inline">1_{W_0}</span> and pinned down by the finite set
+<span class="math inline">N</span>, which we may take to include the
+fixed pair. The proposition true at the maps into <span
+class="math inline">W_0</span> that are one-to-one on <span
+class="math inline">N</span> is true at <span
+class="math inline">1_{W_0}</span>, and possible only where it is true;
+these maps are symmetries, so <span class="math inline">p</span> is true
+at them. So every truth at <span class="math inline">W_0</span> is
+ND-necessary. At <span class="math inline">W_1</span> the proposition
+<span class="math inline">a:=\{1_{W_1}\}</span> is true and entails
+every truth. It is possible at every world, since <span
+class="math inline">!\circ c_n=1_{W_1}</span>, so only what is necessary
+is ND-necessary there, and <span class="math inline">a</span> is not. At
+<span class="math inline">c_n</span>, <span class="math inline">a</span>
+becomes <span class="math inline">\{!\}</span>, which is false at <span
+class="math inline">1_{W_0}</span>, so that its negation is ND-necessary
+there. So <span class="math inline">a</span> is ND-possible only at
+<span class="math inline">1_{W_1}</span>, and it witnesses that every
+truth at <span class="math inline">W_1</span> is two-hat necessary.</p>
+<p><em>Address:
+<code>symmetric-collapse-pair-and-point-sigma-independent-pair#truths-at-the-point</code>.
+By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr,
+2026-12-31.</em></p>
 <h3 id="fails-relational-choice.">Fails Relational Choice.</h3>
 <p>At the types <span class="math inline">(e\to t)</span> and <span
 class="math inline">e</span>. Let <span class="math inline">U:=\lambda
@@ -1623,6 +1669,140 @@ axiom-of-infinity-t, and <span class="math inline">W_1</span> has the
 arrows <span class="math inline">c_n</span> to <span
 class="math inline">W_0</span>. By Claude Fable 5.2 (Anthropic),
 prompted by Zachary Goodsell, 2026-11-24.</em></p>
+<h3 id="fails-b-for-sentences-of-σ.">Fails B for sentences of Σ.</h3>
+<p>The combination <span class="math inline">r</span> is denoted by a
+closed sentence <span class="math inline">R</span> of the language of Σ.
+<span class="math inline">\Diamond R</span> is true at the evaluation
+point. It is false at <span class="math inline">h</span> and at every
+later world, so <span class="math inline">\Box\Diamond\Diamond R</span>
+is false at the evaluation point. So B fails for <span
+class="math inline">\Diamond R</span>.</p>
+<p><em>General argument <code>arguments/pair-combination-lost</code>. It
+requires that Σ consists of exactly two propositional constants <span
+class="math inline">c,d</span> (type <span
+class="math inline">t</span>), denoting propositions <span
+class="math inline">p,q</span> that meet the conditions of
+independent-pair. Here: This is the interpretation. It requires that Σ
+consists of two propositional constants denoting propositions <span
+class="math inline">p</span> and <span class="math inline">q</span> at
+the evaluation object. For some Boolean combination <span
+class="math inline">r</span> of <span class="math inline">p</span> and
+<span class="math inline">q</span>, <span class="math inline">r</span>
+is true at some arrow out of the evaluation object, and for some arrow
+<span class="math inline">h</span> out of it, <span
+class="math inline">r</span> is false at <span
+class="math inline">m\circ h</span> for every arrow <span
+class="math inline">m</span>. Here: After <span class="math inline">h\in
+p</span>, which identifies <span class="math inline">a</span> and <span
+class="math inline">b</span>, every arrow identifies them, and <span
+class="math inline">q</span> is false. By Claude Opus 5.6 (Anthropic),
+prompted by Cian Dorr, 2026-12-31.</em></p>
+<h3 id="holds-possible-infinity-type-e.">Holds Possible Infinity (type
+e).</h3>
+<p>The evaluation object has an arrow to an object <span
+class="math inline">u</span> with infinitely many individuals. By the
+argument necessary-axiom-of-infinity-individuals, applied at <span
+class="math inline">u</span> alone, the Axiom of Infinity at type <span
+class="math inline">e</span> holds at the identity arrow of <span
+class="math inline">u</span>, and with it the Infinity schema. So it is
+possible at the evaluation point that they hold.</p>
+<p><em>General argument
+<code>arguments/possible-infinity-individuals-eventually-everywhere</code>.
+It requires that At every object <span class="math inline">v</span>
+reachable from the evaluation point, and for <span
+class="math inline">\sigma=e</span> and <span
+class="math inline">\sigma=t</span>: identity at type <span
+class="math inline">\sigma</span> is literal at the identity arrow of
+<span class="math inline">v</span>, and some entity of type <span
+class="math inline">(\sigma t)t</span> in the domain at <span
+class="math inline">v</span> holds, at the identity arrow of <span
+class="math inline">v</span>, of exactly those entities of type <span
+class="math inline">\sigma t</span> in the domain there whose extension
+at that arrow is finite. Extensional fullness at every object gives
+this, and so does codomain-intensions, the intension with value <span
+class="math inline">S_U</span> at every arrow into <span
+class="math inline">U</span> being in the domain for any sets <span
+class="math inline">S_U</span>. Here: Every object’s domains hold the
+symmetric intensions pinned down by a finite set. The intension holding
+at each arrow, into <span class="math inline">U</span>, of exactly the
+entities of type <span class="math inline">\sigma t</span> at <span
+class="math inline">U</span> with finite extension at <span
+class="math inline">1_U</span> depends only on the codomain and is
+preserved by the symmetries, which preserve finiteness, so it is
+symmetric and pinned down by <span class="math inline">\emptyset</span>;
+the haecceity of an entity is symmetric and pinned down by the set
+pinning the entity, so identity is literal. It requires that Every
+object reachable from the evaluation point has an arrow to an object
+with infinitely many individuals. Here: <span
+class="math inline">W_0</span> has the natural numbers as its
+individuals, and <span class="math inline">W_1</span> has the arrows
+<span class="math inline">c_n</span> to <span
+class="math inline">W_0</span>. By Claude Opus 5.6 (Anthropic), prompted
+by Cian Dorr, 2026-12-31.</em></p>
+<h3 id="holds-b-for-pure-sentences.">Holds B for pure sentences.</h3>
+<p>Let <span class="math inline">\varphi</span> be a closed pure
+sentence true at the evaluation point. Every world seen sees a world at
+which <span class="math inline">\varphi</span> is true, so <span
+class="math inline">\Diamond\varphi</span> is true at every world seen;
+that is, <span class="math inline">\Box\Diamond\varphi</span>.</p>
+<p><em>General argument <code>arguments/pure-truths-recur-pure-b</code>.
+It requires that Every world seen from the evaluation point sees a world
+at which the same closed pure sentences are true as at the evaluation
+point: for instance one of the same object, or, where the later domains
+are ultrapowers, one of an ultrapower of that object. This is so in an
+action model if from the target of every arrow out of the evaluation
+object there is an arrow back to the evaluation object. (The model need
+not be an action model.) Here: There are arrows from each of the two
+objects to the other. By Claude Opus 5.6 (Anthropic), prompted by Cian
+Dorr, 2026-12-26.</em></p>
+<h3 id="fails-irrecoverability.">Fails Irrecoverability.</h3>
+<p>Irrecoverability says that if <span class="math inline">p</span> is
+true, then it is possible that <span class="math inline">p</span> is
+true and that every truth <span class="math inline">q</span> is such
+that, necessarily, if <span class="math inline">p</span> has become
+false then necessarily, if <span class="math inline">p</span> is true
+again, <span class="math inline">q</span> is still possible. Let <span
+class="math inline">w</span> be the evaluation point or any world seen
+from it at which <span class="math inline">p</span> is true, and let
+<span class="math inline">v</span> be as in the condition, and <span
+class="math inline">q</span> the proposition true at <span
+class="math inline">w</span> and impossible at <span
+class="math inline">v</span>. From <span class="math inline">v</span>
+one sees a world at which <span class="math inline">p</span> is false,
+and from this a world at which <span class="math inline">p</span> is
+true. At the latter <span class="math inline">q</span> is not possible,
+since it is impossible at <span class="math inline">v</span>. So at
+<span class="math inline">w</span> the truth <span
+class="math inline">q</span> is a counterexample to the generalization.
+As <span class="math inline">w</span> was any such world,
+Irrecoverability fails for <span class="math inline">p</span>.</p>
+<p><em>General argument
+<code>arguments/regained-truth-irrecoverability</code>. It requires that
+Some proposition <span class="math inline">p</span> of the evaluation
+object is true there, and the following holds of the evaluation point
+and of every world <span class="math inline">w</span> seen from it at
+which <span class="math inline">p</span> is true. From <span
+class="math inline">w</span> one sees a world <span
+class="math inline">v</span> such that (i) some proposition true at
+<span class="math inline">w</span>, which may be any proposition of the
+object at which <span class="math inline">w</span> is, is impossible at
+<span class="math inline">v</span>, and (ii) from <span
+class="math inline">v</span> one sees a world at which <span
+class="math inline">p</span> is false and from which one sees a world at
+which <span class="math inline">p</span> is true. (The model need not be
+an action model.) Where entities are compared up to a filter or on
+trees, worlds are counted as they count for necessity: a set of arrows
+that necessity disregards is left out. In a Boolean-valued model a world
+includes a generic filter. Here: Let <span class="math inline">p</span>
+be true at the arrows into <span class="math inline">W_0</span>. From
+any of these go on to a constant map. There the proposition that two
+chosen points have different images, which is true at the identity of
+<span class="math inline">W_0</span>, is impossible; and from there
+<span class="math inline">!</span> leads to <span
+class="math inline">W_1</span>, where <span class="math inline">p</span>
+is false, and then any <span class="math inline">c_n</span> leads back
+to <span class="math inline">W_0</span>. By Claude Opus 5.6 (Anthropic),
+prompted by Cian Dorr, 2026-12-26.</em></p>
 <h3 id="holds-necessity-of-second-order-analysis.">Holds Necessity of
 Second-Order Analysis.</h3>
 <p>Let <span class="math inline">v</span> be reachable from the

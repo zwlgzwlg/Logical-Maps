@@ -25,6 +25,10 @@
 - **¬ Separated Structure.** For each typed nonlogical constant c and closed same-typed terms F,G not containing c, equality after application to c implies equality of F and G.
 - **¬ Independence (signature Σ).** No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.
 - **¬ Maximalism (signature Σ).** The Maximalism schema for the fixed nonlogical signature Σ: every closed identity of its language not provable in C(Σ) is false.
+- **¬ McKinsey.** The McKinsey axiom: whatever is necessarily possible is possibly necessary.
+- **¬ .2.** The Geach axiom, or .2: whatever is possibly necessary is necessarily possible.
+- **¬ □McKinsey.** Necessarily, whatever is necessarily possible is possibly necessary.
+- **¬ □.2.** Necessarily, whatever is possibly necessary is necessarily possible.
 
 ## Definition
 
@@ -67,6 +71,12 @@ Let $c\in\Sigma$ have relational type $\tau$, so $c=\top_\tau$ necessarily. Witn
 *General argument `arguments/sigma-top`. It requires that Every constant of Σ is relational, and each denotes the top element of its type. Here: The sole constant is propositional and denotes top. By Claude Fable 5.1 (Anthropic), at Cian Dorr’s request, 2026-09-22.*
 
 *Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* Moved from the group finite-support-one-object to the topic; it uses nothing about the model.
+
+### Fails McKinsey, .2, □McKinsey, □.2.
+
+The same closed pure sentences are true here as at [[iterated-ultrafilter-fronts]]: Only the interpretation of Σ differs, so every closed pure term denotes the same in both. These fail there, and so here: [[mckinsey]], [[modal-dot-two]], [[necessary-mckinsey]], [[necessary-modal-dot-two]].
+
+*Address: `iterated-ultrafilter-fronts-top#same-pure-theory-as-iterated-ultrafilter-fronts`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
 
 
 ## Sources

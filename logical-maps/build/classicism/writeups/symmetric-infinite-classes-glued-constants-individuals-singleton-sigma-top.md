@@ -17,6 +17,26 @@
 - **No Pure Contingency.** Each closed sentence of the pure language, if true, is necessary. This is a sentence schema, not a quantifier over propositions.
 - **No Contingency (signature Σ).** Each closed sentence of the language of the fixed signature Sigma, if true, is necessary. A sentence schema, standing to No Pure Contingency as Possibility Maximalism (signature Σ) stands to Possibility Maximalism (pure).
 - **B for sentences of Σ.** The B instance for every closed sentence of the language of the fixed signature Sigma.
+- **BF.** The Barcan Formula at every type. The predicate formulation closes the formula schema using lambda abstraction.
+- **BF (relational types).** The Barcan Formula at every relational type, that is, at every type other than e.
+- **BF (type t).** If every proposition necessarily has a property, then necessarily every proposition has it.
+- **5-necessities are ND-necessary.** Whatever is 5-necessary is ND-necessary.
+- **5-necessities are two-hat necessary.** Whatever is 5-necessary is two-hat necessary.
+- **Functionality.** Operations with the same value on every argument are identical. The output type is relational.
+- **□BF.** Necessarily, the Barcan Formula holds at every type. The predicate formulation closes the formula schema using lambda abstraction.
+- **□BF (relational types).** Necessarily, BF holds at every relational type.
+- **□BF (type t).** Necessarily, if every proposition necessarily has a property, then necessarily every proposition has it.
+- **□5-necessities are ND-necessary.** Necessarily, whatever is 5-necessary is ND-necessary. In C this is the identity $\Box_5=\Box_{\ne}$.
+- **□5-necessities are two-hat necessary.** Necessarily, whatever is 5-necessary is two-hat necessary. In C this is the identity $\Box_5=\hat{\hat\Box}$.
+- **□Functionality.** Necessarily, operations with the same value on every argument are identical. The output type is relational.
+- **□Rigid Rigidity.** Necessarily, being rigid is a rigid property of relations, including propositions.
+- **□Tractarianism.** Necessarily, a proposition entailing every instance of a property entails its universal generalization.
+- **□Two-hat necessities are ND-necessary.** Necessarily, whatever is two-hat necessary is ND-necessary: the distinctness-preserving modality agrees with its hat. In C this is the identity $\hat{\hat\Box}=\Box_{\ne}$.
+- **□Weakly Rigid Weak Rigidity.** Necessarily, being weakly rigid is a weakly rigid property of relations, including propositions.
+- **Rigid Rigidity.** Being rigid is a rigid property of relations, including propositions.
+- **Tractarianism.** A proposition entailing every instance of a property entails its universal generalization.
+- **Two-hat necessities are ND-necessary.** Whatever is two-hat necessary is ND-necessary: the distinctness-preserving modality agrees with its hat.
+- **Weakly Rigid Weak Rigidity.** Being weakly rigid is a weakly rigid property of relations, including propositions.
 - **¬ McKinsey.** The McKinsey axiom: whatever is necessarily possible is possibly necessary.
 - **¬ .2.** The Geach axiom, or .2: whatever is possibly necessary is necessarily possible.
 - **¬ Vicinity.** There is a true proposition that entails the possibility of each true proposition.
@@ -32,6 +52,15 @@
 - **¬ Separated Structure.** For each typed nonlogical constant c and closed same-typed terms F,G not containing c, equality after application to c implies equality of F and G.
 - **¬ Independence (signature Σ).** No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.
 - **¬ Maximalism (signature Σ).** The Maximalism schema for the fixed nonlogical signature Σ: every closed identity of its language not provable in C(Σ) is false.
+- **¬ Irrecoverability.** Every truth could be true in such a way that, once it has been given up, it can be regained only at worlds from which everything now true is still possible.
+- **¬ □Irrecoverability.** Necessarily, every truth could be true in such a way that, once it has been given up, it can be regained only at worlds from which everything then true is still possible.
+- **¬ Everything Entails Its ND-Necessity.** Every proposition entails that it is ND-necessary.
+- **¬ □Truths are 5-necessary.** Necessarily, every truth is 5-necessary: necessary under every S5 operator. In C this is the identity $\Box_5=\lambda p\, .\,p$.
+- **¬ □Truths are two-hat necessary.** Necessarily, every truth is two-hat necessary. In C this is the identity $\hat{\hat\Box}=\lambda p\, .\,p$.
+- **¬ □Truths are ND-necessary.** Necessarily, every truth is ND-necessary. In C this is the identity $\Box_{\ne}=\lambda p\, .\,p$.
+- **¬ Truths are 5-necessary.** Every truth is 5-necessary: necessary under every S5 operator.
+- **¬ Truths are two-hat necessary.** Every truth is two-hat necessary.
+- **¬ Truths are ND-necessary.** Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.
 
 ## Definition
 
@@ -172,6 +201,18 @@ Each constant of Σ denotes what the closed pure term $\top_\tau$ of its type de
 *General argument `arguments/sigma-top-npc`. It requires that Every constant of Σ is relational, and each denotes the top element of its type. Here: This is the interpretation. By Cian Dorr (observation); recorded by Claude Opus 5.5 (Anthropic), 2026-10-02.*
 
 *Revised 2026-10-03 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* The argument sigma-single-top, for Σ a single constant of type $t$ denoting $\top$, stated for every interpretation of Σ by top elements, now that such interpretations have no individual constants. It replaces that argument and nc-sigma-homogeneous, which reached the same verdicts through an individual constant when the model's automorphisms carry every individual to every other. With an individual constant and no such automorphisms the verdicts were unknown in 19 models, and nowhere did the individual constants settle a verdict differently.
+
+### Fails Irrecoverability, □Irrecoverability.
+
+This model and [[symmetric-infinite-classes-glued-constants-individuals-singleton]] differ only in how Σ is interpreted, so every closed pure term denotes the same in both. These fail there, and so here: [[irrecoverability]], [[necessary-irrecoverability]].
+
+*Address: `symmetric-infinite-classes-glued-constants-individuals-singleton-sigma-top#same-pure-theory-as-symmetric-infinite-classes-glued-constants-individuals-singleton`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
+
+### Holds BF, BF (relational types), BF (type t), 5-necessities are ND-necessary, 5-necessities are two-hat necessary, Functionality, □BF, □BF (relational types), □BF (type t), □5-necessities are ND-necessary, □5-necessities are two-hat necessary, □Functionality, □Rigid Rigidity, □Tractarianism, □Two-hat necessities are ND-necessary, □Weakly Rigid Weak Rigidity, Rigid Rigidity, Tractarianism, Two-hat necessities are ND-necessary, Weakly Rigid Weak Rigidity. Fails Everything Entails Its ND-Necessity, □Truths are 5-necessary, □Truths are two-hat necessary, □Truths are ND-necessary, Truths are 5-necessary, Truths are two-hat necessary, Truths are ND-necessary.
+
+This model and [[symmetric-infinite-classes-glued-constants-sigma-top]] differ only in their individuals, and one of the two has a single individual. By [[single-individual-variants]], they agree on the principles about types built from $t$ alone, and a schema that holds in the other holds in the one with a single individual. These hold there, and so here: [[barcan-r]], [[barcan-relational]], [[barcan-t]], [[five-implies-nd-necessity]], [[five-implies-two-hat-necessity]], [[functionality-r]], [[necessary-barcan-r]], [[necessary-barcan-relational]], [[necessary-barcan-t]], [[necessary-five-implies-nd-necessity]], [[necessary-five-implies-two-hat-necessity]], [[necessary-functionality-r]], [[necessary-rigid-rigidity-r]], [[necessary-tractarianism-r]], [[necessary-two-hat-implies-nd-necessity]], [[necessary-weakly-rigid-weak-rigidity-r]], [[rigid-rigidity-r]], [[tractarianism-r]], [[two-hat-implies-nd-necessity]], [[weakly-rigid-weak-rigidity-r]]. These fail there, and so here: [[everything-entails-its-nd-necessity]], [[necessary-truth-implies-five-necessity]], [[necessary-truth-implies-two-hat-necessity]], [[necessary-truths-are-nd-necessary]], [[truth-implies-five-necessity]], [[truth-implies-two-hat-necessity]], [[truths-are-nd-necessary]].
+
+*Address: `symmetric-infinite-classes-glued-constants-individuals-singleton-sigma-top#single-individual-symmetric-infinite-classes-glued-constants-sigma-top`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
 
 
 ## Notes

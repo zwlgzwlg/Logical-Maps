@@ -384,8 +384,19 @@ relational type, every atom is a self-atom: necessarily, if it is
 instantiated, it is an atom.</li>
 <li><strong>¬ □Potential Infinity (type e).</strong> Necessarily, for
 every natural number there could be at least that many individuals.</li>
+<li><strong>¬ Potential Infinity (type e).</strong> For every natural
+number, there could be at least that many individuals: each number
+counted at type <span class="math inline">e</span> possibly holds of
+some property of individuals.</li>
 <li><strong>¬ .2.</strong> The Geach axiom, or .2: whatever is possibly
 necessary is necessarily possible.</li>
+<li><strong>¬ Infinity Schema (type e).</strong> There are arbitrarily
+many pairwise distinct entities of this fixed type; one sentence for
+each positive integer n.</li>
+<li><strong>¬ Axiom of Infinity (type e).</strong> There are not
+finitely many individuals. No finite cardinality holds of the universal
+property, so the domain of the type cannot be exhausted by finitely many
+steps from the empty property.</li>
 <li><strong>¬ Independence (signature Σ).</strong> No constant of Sigma
 is a pure operation applied to other constants: for a closed pure term A
 and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied
@@ -527,6 +538,32 @@ arrows out. What is true at that object is possible at the evaluation
 point. Here: At the objects of the finite diagrams there are finitely
 many arrows and individuals, so every type is finite. By Claude Opus 5.6
 (Anthropic), prompted by Cian Dorr, 2026-12-26.</em></p>
+<h3 id="fails-potential-infinity-type-e.">Fails Potential Infinity (type
+e).</h3>
+<p>Let <span class="math inline">n</span> bound the number of
+individuals at the objects reachable from the evaluation point (in a
+Kripke-style model, at the worlds the evaluation point sees). The
+numeral <span class="math inline">\operatorname{Suc}^{n+1}_e\mathbf
+0_e</span> is a closed term, and it denotes a finite cardinality, zero
+and the successor of a finite cardinality being finite cardinalities in
+C. At the identity arrow of a reachable object it holds of no property:
+a property it holds of has <span class="math inline">n+1</span>
+instances any two of which are distinct, hence literally distinct,
+identity being reflexive, and there are at most <span
+class="math inline">n</span> individuals there. A closed sentence holds
+at an arrow out of the evaluation object exactly when it holds at the
+identity arrow of the arrow’s target, so at no world does that numeral
+hold of a property. So Potential Infinity (type <span
+class="math inline">e</span>) fails, at that number. No choice is
+used.</p>
+<p><em>General argument
+<code>arguments/boundedly-many-individuals</code>. It requires that
+There is a natural number <span class="math inline">n</span> such that
+every object reachable from the evaluation point has at most <span
+class="math inline">n</span> individuals. Here: There are three
+individuals at <span class="math inline">F</span> and one elsewhere. By
+Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell,
+2026-11-24.</em></p>
 <h3 id="fails-potential-infinity-type-t.">Fails □Potential Infinity
 (type t).</h3>
 <p>As for individuals (the argument
@@ -587,6 +624,26 @@ class="math inline">h</span>, and likewise for <span
 class="math inline">q</span>. Here: True in the diagrams with index in a
 clopen set; the same with its complement. By Claude Opus 5.5
 (Anthropic), prompted by Cian Dorr, 2026-12-11.</em></p>
+<h3 id="fails-infinity-schema-type-e-axiom-of-infinity-type-e.">Fails
+Infinity Schema (type e), Axiom of Infinity (type e).</h3>
+<p>Let there be <span class="math inline">n</span> individuals at the
+evaluation object. The instance of the Infinity schema at type <span
+class="math inline">e</span> that asks for <span
+class="math inline">n+1</span> individuals, any two of them distinct, is
+false there: an individual is identical to itself, so individuals that
+are distinct in the sense of the object language are different members
+of the domain. The Axiom of Infinity at type <span
+class="math inline">e</span> implies every instance of the schema in C
+(<a class="xref" data-xref="axiom-of-infinity-e-implies-infinity-e" data-default="1" href="../index.html#result/axiom-of-infinity-e-implies-infinity-e">Axiom
+of Infinity (type e) ⇒ Infinity Schema (type e)</a>), so it is false
+too. Nothing is assumed about the relational domains or about later
+objects, where there may be infinitely many individuals.</p>
+<p><em>General argument
+<code>arguments/infinity-fails-with-finitely-many-actual-individuals</code>.
+It requires that There are finitely many individuals at the evaluation
+object. (Later objects may have more.) Here: There is one individual at
+the cluster. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr,
+2026-12-26.</em></p>
 <h3
 id="holds-necessity-of-arithmetic-necessity-of-second-order-analysis.">Holds
 Necessity of Arithmetic, Necessity of Second-Order Analysis.</h3>

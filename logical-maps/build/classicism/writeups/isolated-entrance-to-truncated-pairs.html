@@ -402,6 +402,13 @@ second is.</li>
 necessary is necessarily possible.</li>
 <li><strong>¬ □.2.</strong> Necessarily, whatever is possibly necessary
 is necessarily possible.</li>
+<li><strong>¬ Infinity Schema (type e).</strong> There are arbitrarily
+many pairwise distinct entities of this fixed type; one sentence for
+each positive integer n.</li>
+<li><strong>¬ Axiom of Infinity (type e).</strong> There are not
+finitely many individuals. No finite cardinality holds of the universal
+property, so the domain of the type cannot be exhausted by finitely many
+steps from the empty property.</li>
 <li><strong>¬ ND (type t).</strong> Distinct propositions are
 necessarily distinct.</li>
 <li><strong>¬ Plenitude.</strong> Every total single-valued binary
@@ -411,6 +418,8 @@ as required by the type system.</li>
 necessarily possible is possibly necessary.</li>
 <li><strong>¬ □McKinsey.</strong> Necessarily, whatever is necessarily
 possible is possibly necessary.</li>
+<li><strong>¬ B for pure sentences.</strong> The B instance for every
+closed sentence in the pure language.</li>
 </ul>
 <h2 id="definition">Definition</h2>
 <p>A root is added in front of one old action model, with designated
@@ -631,6 +640,26 @@ nonempty disjoint persistent propositions, as in
 disjoint-persistent-propositions. Here: At the root, as in
 disjoint-persistent-propositions. By Claude Opus 5.5 (Anthropic),
 prompted by Cian Dorr, 2026-12-11.</em></p>
+<h3 id="fails-infinity-schema-type-e-axiom-of-infinity-type-e.">Fails
+Infinity Schema (type e), Axiom of Infinity (type e).</h3>
+<p>Let there be <span class="math inline">n</span> individuals at the
+evaluation object. The instance of the Infinity schema at type <span
+class="math inline">e</span> that asks for <span
+class="math inline">n+1</span> individuals, any two of them distinct, is
+false there: an individual is identical to itself, so individuals that
+are distinct in the sense of the object language are different members
+of the domain. The Axiom of Infinity at type <span
+class="math inline">e</span> implies every instance of the schema in C
+(<a class="xref" data-xref="axiom-of-infinity-e-implies-infinity-e" data-default="1" href="../index.html#result/axiom-of-infinity-e-implies-infinity-e">Axiom
+of Infinity (type e) ⇒ Infinity Schema (type e)</a>), so it is false
+too. Nothing is assumed about the relational domains or about later
+objects, where there may be infinitely many individuals.</p>
+<p><em>General argument
+<code>arguments/infinity-fails-with-finitely-many-actual-individuals</code>.
+It requires that There are finitely many individuals at the evaluation
+object. (Later objects may have more.) Here: The individuals at the root
+are those of the component, which has one. By Claude Opus 5.6
+(Anthropic), prompted by Cian Dorr, 2026-12-26.</em></p>
 <h3 id="fails-nd-type-t-plenitude.">Fails ND (type t), Plenitude.</h3>
 <p>Let <span class="math inline">h</span> be an arrow other than the
 identity, and <span class="math inline">p</span> the proposition true at
@@ -754,6 +783,20 @@ that At some object reachable from the evaluation point, some
 proposition is split, as in split-proposition. Here: At the root, as in
 split-proposition. By Claude Opus 5.5 (Anthropic), prompted by Cian
 Dorr, 2026-12-11.</em></p>
+<h3 id="fails-b-for-pure-sentences.">Fails B for pure sentences.</h3>
+<p><a class="xref" data-xref="truncated-paired-stages" data-default="1" href="truncated-paired-stages.html">Truncated
+paired stages: glued proposition name</a> is seen from this model: The
+single entrance leads to the designated point of the component, which is
+<a class="xref" data-xref="truncated-paired-stages" data-default="1" href="truncated-paired-stages.html">Truncated
+paired stages: glued proposition name</a>. So every pure sentence
+necessary here is true there. Every pure truth is necessary there, and
+the two models differ on a pure principle
+(<a class="xref" data-xref="actuality" data-default="1" href="../index.html#principle/actuality">Actuality</a>),
+so some pure truth here is false there for good.</p>
+<p><em>Address:
+<code>isolated-entrance-to-truncated-pairs#sees-truncated-paired-stages</code>.
+By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr,
+2026-12-26.</em></p>
 <h2 id="sources">Sources</h2>
 <ul>
 <li><strong>Original component records</strong> — The original component

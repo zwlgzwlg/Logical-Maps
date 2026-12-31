@@ -9,9 +9,23 @@
 - **Analytic Necessitism.** If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type $\sigma$.
 - **Functional Choice.** Every serial binary relation admits a selecting operation. Its output type is relational, as required by the type system.
 - **□ND.** Necessarily, distinct things of any type are necessarily distinct.
+- **Axiom of Infinity (type t).** There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
+- **Infinity Schema (type t).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
+- **□Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
+- **□Countable Boolean Completeness.** Necessarily, every countable property of entities of a relational type has a least upper bound in that type, with countability relative to a type $\sigma$ as in Countable Boolean Completeness; one instance for each $\sigma$.
+- **□Countable Boolean Completeness (type t).** Necessarily, every countable property of propositions has a least upper bound, with countability relative to a type $\sigma$ as in Countable Boolean Completeness (type t); one instance for each $\sigma$.
+- **□Potential Infinity (type t).** Necessarily, for every natural number there could be at least that many propositions.
+- **Possible Infinity (type t).** Possibly there are not finitely many propositions: the Axiom of Infinity at this type, under a diamond.
+- **Potential Infinity (type t).** For every natural number, there could be at least that many propositions: each number counted at type $t$ possibly holds of some property of propositions.
 - **¬ Witnessed Possibility.** For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.
 - **¬ Non-contingency of the Continuum Hypothesis.** Either necessarily every real number structure satisfies the continuum hypothesis, or necessarily every real number structure falsifies it: that every subproperty of the continuum either injects into the natural numbers or is in bijection with the continuum. One sentence for each type $\sigma$.
 - **¬ Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
+- **¬ Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
+- **¬ Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
+- **¬ □Axiom of Infinity (type e).** Necessarily, there are not finitely many individuals.
+- **¬ □Potential Infinity (type e).** Necessarily, for every natural number there could be at least that many individuals.
+- **¬ Possible Infinity (type e).** Possibly there are not finitely many individuals: the Axiom of Infinity at this type, under a diamond.
+- **¬ Potential Infinity (type e).** For every natural number, there could be at least that many individuals: each number counted at type $e$ possibly holds of some property of individuals.
 
 ## Definition
 
@@ -44,6 +58,12 @@ The designated point of [[boolean-valued-collapse-without-new-reals]] has these 
 The indicated reduct has a fixed finite bound on its number of scalar atoms. In the Boolean-valued examples the second Boolean factor is atomless. The four-proposition entrance, the fixed one-point entrance to qualitative links and the old-and-new-individuals example have finite scalar carriers. In the three remaining symmetric cases all nonpermutation cylinders split. A finite upper bound on the number of scalar atoms is a single pure sentence, and is preserved by the expansion. Small finite Boolean algebras require arbitrarily many scalar atoms for Mathematical Possibilism.
 
 *Write-up: [finite-scalar-atoms-exclude-mathematical-possibilism](finite-scalar-atoms-exclude-mathematical-possibilism.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#finite-atoms-in-the-pure-reduct`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
+
+### Holds Axiom of Infinity (type t), Infinity Schema (type t), □Axiom of Infinity (type t), □Countable Boolean Completeness, □Countable Boolean Completeness (type t), □Potential Infinity (type t), Possible Infinity (type t), Potential Infinity (type t). Fails Axiom of Infinity (type e), Infinity Schema (type e), □Axiom of Infinity (type e), □Potential Infinity (type e), Possible Infinity (type e), Potential Infinity (type e).
+
+The same closed pure sentences are true here as at [[boolean-valued-collapse-without-new-reals]]: The expansion is a model of the complete pure theory of the source's evaluation point. These hold there, and so here: [[axiom-of-infinity-t]], [[infinity-t]], [[necessary-axiom-of-infinity-t]], [[necessary-countable-boolean-completeness-r]], [[necessary-countable-boolean-completeness-t]], [[necessary-potential-infinity-t]], [[possible-infinity-t]], [[potential-infinity-t]]. These fail there, and so here: [[axiom-of-infinity-e]], [[infinity-e]], [[necessary-axiom-of-infinity-e]], [[necessary-potential-infinity-e]], [[possible-infinity-e]], [[potential-infinity-e]].
+
+*Address: `independent-numeral-predicates-source-boolean-valued-collapse-without-new-reals#same-pure-theory-as-boolean-valued-collapse-without-new-reals`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
 
 
 ## Sources

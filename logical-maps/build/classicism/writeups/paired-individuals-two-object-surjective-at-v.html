@@ -1137,6 +1137,60 @@ constant of Σ unchanged. Here: There are arrows both ways between the
 two objects; every constant is relational and denotes top, and top is
 carried to top by every arrow. By Claude Opus 5.6 (Anthropic), prompted
 by Cian Dorr, 2026-12-26.</em></p>
+<h3 id="fails-countable-boolean-completeness-type-t.">Fails Countable
+Boolean Completeness (type t).</h3>
+<p>Let <span class="math inline">F</span> be the property whose actual
+extension is <span class="math inline">\{p_0,p_1,\dots\}</span>. The
+relation given with it maps its instances one to one into the numerals,
+so <span class="math inline">F</span> is countable. Let <span
+class="math inline">z</span> be any upper bound of <span
+class="math inline">F</span>, that is, a proposition entailed by every
+<span class="math inline">p_n</span>, and let <span
+class="math inline">r</span> be a proposition compatible with <span
+class="math inline">z</span> and incompatible with every <span
+class="math inline">p_n</span>. Then every <span
+class="math inline">p_n</span> entails <span
+class="math inline">z\wedge\neg r</span>, which is therefore an upper
+bound; and <span class="math inline">z</span> does not entail it, since
+<span class="math inline">z</span> is compatible with <span
+class="math inline">r</span>. So no upper bound is least.</p>
+<p><em>General argument
+<code>arguments/countable-family-without-join</code>. It requires that
+At the evaluation object there are pairwise distinct propositions <span
+class="math inline">p_0,p_1,\dots</span> such that every proposition
+there entailed by all of them is compatible with some proposition <span
+class="math inline">r</span> that is incompatible with each of them.
+Some property in the domain has <span
+class="math inline">\{p_0,p_1,\dots\}</span> as its actual extension,
+and some relation in the domain has as its actual extension a pairing of
+these propositions with numerals of some type, different propositions
+being paired with different numerals. (Where a model is obtained by
+compactness, this is asked of the models it is obtained from: no
+constant of Σ occurs in the principle.) Here: Let <span
+class="math inline">p_n</span> be true at the arrows <span
+class="math inline">V\to V</span> that are constant on <span
+class="math inline">\{0,\dots,2n-1\}</span> and first change value at
+<span class="math inline">2n</span>, for <span
+class="math inline">n\ge1</span>. A proposition <span
+class="math inline">z</span> entailed by every <span
+class="math inline">p_n</span> is pinned down by a finite set <span
+class="math inline">N</span>. Take <span
+class="math inline">m\ge1</span> such that every number in <span
+class="math inline">N</span> is less than <span
+class="math inline">2m</span>. Then <span class="math inline">z</span>
+is true at every arrow <span class="math inline">V\to V</span> constant
+on <span class="math inline">\{0,\dots,2m-1\}</span>, since it agrees on
+<span class="math inline">N</span> with one at which <span
+class="math inline">p_m</span> is true. Let <span
+class="math inline">r</span> be true at the arrows that first change
+value at <span class="math inline">2m+1</span>, which send the block
+<span class="math inline">\{2m,2m+1\}</span> one to one onto another.
+The domains hold every intension that depends only on the target of an
+arrow, so any set of propositions, and any pairing of them with the
+numerals of type <span class="math inline">t</span>, which are pairwise
+distinct, is an actual extension. By GPT-6.3 Astra (OpenAI), prompted by
+Daniel Kodsi; this formulation, Claude Opus 5.6 (Anthropic), prompted by
+Cian Dorr, 2026-12-26.</em></p>
 <h3 id="fails-.3.">Fails .3.</h3>
 <p>Let <span class="math inline">h\in p\setminus q</span> and <span
 class="math inline">h^{\prime}\in q\setminus p</span>. Since <span

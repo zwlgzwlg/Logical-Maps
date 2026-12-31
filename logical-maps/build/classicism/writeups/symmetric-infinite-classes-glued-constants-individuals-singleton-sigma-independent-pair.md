@@ -16,6 +16,26 @@
 - **□Self-atoms are atoms.** Necessarily, at each relational type, every self-atom is an atom.
 - **□Self-atoms are strong atoms.** Necessarily, at each relational type, every self-atom is a strong atom: it necessarily entails every entity of the type or its negation.
 - **No Pure Contingency.** Each closed sentence of the pure language, if true, is necessary. This is a sentence schema, not a quantifier over propositions.
+- **BF.** The Barcan Formula at every type. The predicate formulation closes the formula schema using lambda abstraction.
+- **BF (relational types).** The Barcan Formula at every relational type, that is, at every type other than e.
+- **BF (type t).** If every proposition necessarily has a property, then necessarily every proposition has it.
+- **5-necessities are ND-necessary.** Whatever is 5-necessary is ND-necessary.
+- **5-necessities are two-hat necessary.** Whatever is 5-necessary is two-hat necessary.
+- **Functionality.** Operations with the same value on every argument are identical. The output type is relational.
+- **□BF.** Necessarily, the Barcan Formula holds at every type. The predicate formulation closes the formula schema using lambda abstraction.
+- **□BF (relational types).** Necessarily, BF holds at every relational type.
+- **□BF (type t).** Necessarily, if every proposition necessarily has a property, then necessarily every proposition has it.
+- **□5-necessities are ND-necessary.** Necessarily, whatever is 5-necessary is ND-necessary. In C this is the identity $\Box_5=\Box_{\ne}$.
+- **□5-necessities are two-hat necessary.** Necessarily, whatever is 5-necessary is two-hat necessary. In C this is the identity $\Box_5=\hat{\hat\Box}$.
+- **□Functionality.** Necessarily, operations with the same value on every argument are identical. The output type is relational.
+- **□Rigid Rigidity.** Necessarily, being rigid is a rigid property of relations, including propositions.
+- **□Tractarianism.** Necessarily, a proposition entailing every instance of a property entails its universal generalization.
+- **□Two-hat necessities are ND-necessary.** Necessarily, whatever is two-hat necessary is ND-necessary: the distinctness-preserving modality agrees with its hat. In C this is the identity $\hat{\hat\Box}=\Box_{\ne}$.
+- **□Weakly Rigid Weak Rigidity.** Necessarily, being weakly rigid is a weakly rigid property of relations, including propositions.
+- **Rigid Rigidity.** Being rigid is a rigid property of relations, including propositions.
+- **Tractarianism.** A proposition entailing every instance of a property entails its universal generalization.
+- **Two-hat necessities are ND-necessary.** Whatever is two-hat necessary is ND-necessary: the distinctness-preserving modality agrees with its hat.
+- **Weakly Rigid Weak Rigidity.** Being weakly rigid is a weakly rigid property of relations, including propositions.
 - **¬ McKinsey.** The McKinsey axiom: whatever is necessarily possible is possibly necessary.
 - **¬ .2.** The Geach axiom, or .2: whatever is possibly necessary is necessarily possible.
 - **¬ Vicinity.** There is a true proposition that entails the possibility of each true proposition.
@@ -28,7 +48,17 @@
 - **¬ Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 - **¬ Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
 - **¬ Possible Infinity (type e).** Possibly there are not finitely many individuals: the Axiom of Infinity at this type, under a diamond.
+- **¬ B for sentences of Σ.** The B instance for every closed sentence of the language of the fixed signature Sigma.
 - **¬ Potential Infinity (type e).** For every natural number, there could be at least that many individuals: each number counted at type $e$ possibly holds of some property of individuals.
+- **¬ Irrecoverability.** Every truth could be true in such a way that, once it has been given up, it can be regained only at worlds from which everything now true is still possible.
+- **¬ □Irrecoverability.** Necessarily, every truth could be true in such a way that, once it has been given up, it can be regained only at worlds from which everything then true is still possible.
+- **¬ Everything Entails Its ND-Necessity.** Every proposition entails that it is ND-necessary.
+- **¬ □Truths are 5-necessary.** Necessarily, every truth is 5-necessary: necessary under every S5 operator. In C this is the identity $\Box_5=\lambda p\, .\,p$.
+- **¬ □Truths are two-hat necessary.** Necessarily, every truth is two-hat necessary. In C this is the identity $\hat{\hat\Box}=\lambda p\, .\,p$.
+- **¬ □Truths are ND-necessary.** Necessarily, every truth is ND-necessary. In C this is the identity $\Box_{\ne}=\lambda p\, .\,p$.
+- **¬ Truths are 5-necessary.** Every truth is 5-necessary: necessary under every S5 operator.
+- **¬ Truths are two-hat necessary.** Every truth is two-hat necessary.
+- **¬ Truths are ND-necessary.** Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.
 
 ## Definition
 
@@ -154,11 +184,29 @@ No two individuals are distinct, and the numeral $\operatorname{Suc}_e\mathbf{0}
 
 *Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* Moved from the group finite-support-one-object to the topic.
 
+### Fails B for sentences of Σ.
+
+The combination $r$ is denoted by a closed sentence $R$ of the language of Σ. $\Diamond R$ is true at the evaluation point. It is false at $h$ and at every later world, so $\Box\Diamond\Diamond R$ is false at the evaluation point. So B fails for $\Diamond R$.
+
+*General argument `arguments/pair-combination-lost`. It requires that Σ consists of exactly two propositional constants $c,d$ (type $t$), denoting propositions $p,q$ that meet the conditions of independent-pair. Here: This is the interpretation. It requires that Σ consists of two propositional constants denoting propositions $p$ and $q$ at the evaluation object. For some Boolean combination $r$ of $p$ and $q$, $r$ is true at some arrow out of the evaluation object, and for some arrow $h$ out of it, $r$ is false at $m\circ h$ for every arrow $m$. Here: After an arrow whose word is $y$, the word always ends in $y$, and $p$ is false. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
+
 ### Fails Potential Infinity (type e).
 
 The numeral $\operatorname{Suc}_e\operatorname{Suc}_e\mathbf{0}_e$, a finite cardinality, holds of no property at any world: a property it holds of has two distinct instances, and no two individuals are distinct. So Potential Infinity (type $e$) fails, at that number. This is the strongest of the failures of infinity at type $e$ in such a model, the Axiom of Infinity and Possible Infinity each implying Potential Infinity.
 
 *General argument `arguments/potential-infinity-one-individual`. It requires that There is exactly one individual, at every world. Here: There is a single individual at every object. By Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell, 2026-11-24.*
+
+### Fails Irrecoverability, □Irrecoverability.
+
+This model and [[symmetric-infinite-classes-glued-constants-individuals-singleton]] differ only in how Σ is interpreted, so every closed pure term denotes the same in both. These fail there, and so here: [[irrecoverability]], [[necessary-irrecoverability]].
+
+*Address: `symmetric-infinite-classes-glued-constants-individuals-singleton-sigma-independent-pair#same-pure-theory-as-symmetric-infinite-classes-glued-constants-individuals-singleton`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
+
+### Holds BF, BF (relational types), BF (type t), 5-necessities are ND-necessary, 5-necessities are two-hat necessary, Functionality, □BF, □BF (relational types), □BF (type t), □5-necessities are ND-necessary, □5-necessities are two-hat necessary, □Functionality, □Rigid Rigidity, □Tractarianism, □Two-hat necessities are ND-necessary, □Weakly Rigid Weak Rigidity, Rigid Rigidity, Tractarianism, Two-hat necessities are ND-necessary, Weakly Rigid Weak Rigidity. Fails Everything Entails Its ND-Necessity, □Truths are 5-necessary, □Truths are two-hat necessary, □Truths are ND-necessary, Truths are 5-necessary, Truths are two-hat necessary, Truths are ND-necessary.
+
+This model and [[symmetric-infinite-classes-glued-constants-sigma-independent-pair]] differ only in their individuals, and one of the two has a single individual. By [[single-individual-variants]], they agree on the principles about types built from $t$ alone, and a schema that holds in the other holds in the one with a single individual. These hold there, and so here: [[barcan-r]], [[barcan-relational]], [[barcan-t]], [[five-implies-nd-necessity]], [[five-implies-two-hat-necessity]], [[functionality-r]], [[necessary-barcan-r]], [[necessary-barcan-relational]], [[necessary-barcan-t]], [[necessary-five-implies-nd-necessity]], [[necessary-five-implies-two-hat-necessity]], [[necessary-functionality-r]], [[necessary-rigid-rigidity-r]], [[necessary-tractarianism-r]], [[necessary-two-hat-implies-nd-necessity]], [[necessary-weakly-rigid-weak-rigidity-r]], [[rigid-rigidity-r]], [[tractarianism-r]], [[two-hat-implies-nd-necessity]], [[weakly-rigid-weak-rigidity-r]]. These fail there, and so here: [[everything-entails-its-nd-necessity]], [[necessary-truth-implies-five-necessity]], [[necessary-truth-implies-two-hat-necessity]], [[necessary-truths-are-nd-necessary]], [[truth-implies-five-necessity]], [[truth-implies-two-hat-necessity]], [[truths-are-nd-necessary]].
+
+*Address: `symmetric-infinite-classes-glued-constants-individuals-singleton-sigma-independent-pair#single-individual-symmetric-infinite-classes-glued-constants-sigma-independent-pair`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
 
 
 ## Notes

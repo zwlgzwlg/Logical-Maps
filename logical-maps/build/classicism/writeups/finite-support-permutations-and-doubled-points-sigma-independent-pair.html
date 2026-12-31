@@ -442,6 +442,13 @@ two-hat necessary.</li>
 <li><strong>¬ Two-hat necessities are ND-necessary.</strong> Whatever is
 two-hat necessary is ND-necessary: the distinctness-preserving modality
 agrees with its hat.</li>
+<li><strong>¬ Countable Boolean Completeness (type t).</strong> Every
+countable property of propositions has a least upper bound, where a
+property is countable relative to a type <span
+class="math inline">\sigma</span> when it injects into the finite
+cardinalities of properties of type <span
+class="math inline">\sigma</span>; one instance for each <span
+class="math inline">\sigma</span>.</li>
 <li><strong>¬ □.3.</strong> Necessarily, of any two propositions,
 necessarily the first is false unless settled true, or necessarily the
 second is.</li>
@@ -1110,6 +1117,63 @@ Here: Ideally full with the ideal of finite sets at both objects: every
 intension pinned down by a finite set is in the domain, and every entity
 in a domain is one. By Claude Fable 5.1 (Anthropic), prompted by Zachary
 Goodsell, 2026-10-23.</em></p>
+<h3 id="fails-countable-boolean-completeness-type-t.">Fails Countable
+Boolean Completeness (type t).</h3>
+<p>Let <span class="math inline">F</span> be the property whose actual
+extension is <span class="math inline">\{p_0,p_1,\dots\}</span>. The
+relation given with it maps its instances one to one into the numerals,
+so <span class="math inline">F</span> is countable. Let <span
+class="math inline">z</span> be any upper bound of <span
+class="math inline">F</span>, that is, a proposition entailed by every
+<span class="math inline">p_n</span>, and let <span
+class="math inline">r</span> be a proposition compatible with <span
+class="math inline">z</span> and incompatible with every <span
+class="math inline">p_n</span>. Then every <span
+class="math inline">p_n</span> entails <span
+class="math inline">z\wedge\neg r</span>, which is therefore an upper
+bound; and <span class="math inline">z</span> does not entail it, since
+<span class="math inline">z</span> is compatible with <span
+class="math inline">r</span>. So no upper bound is least.</p>
+<p><em>General argument
+<code>arguments/countable-family-without-join</code>. It requires that
+At the evaluation object there are pairwise distinct propositions <span
+class="math inline">p_0,p_1,\dots</span> such that every proposition
+there entailed by all of them is compatible with some proposition <span
+class="math inline">r</span> that is incompatible with each of them.
+Some property in the domain has <span
+class="math inline">\{p_0,p_1,\dots\}</span> as its actual extension,
+and some relation in the domain has as its actual extension a pairing of
+these propositions with numerals of some type, different propositions
+being paired with different numerals. (Where a model is obtained by
+compactness, this is asked of the models it is obtained from: no
+constant of Σ occurs in the principle.) Here: Let <span
+class="math inline">p_n</span> be true at the permutations <span
+class="math inline">h</span> of <span class="math inline">\mathbb
+N</span> with <span class="math inline">h0=n</span> and <span
+class="math inline">hn=0</span>, for <span
+class="math inline">n\ge1</span>; they are pairwise incompatible. Let
+<span class="math inline">z</span> be entailed by every <span
+class="math inline">p_n</span> and pinned down by a finite set <span
+class="math inline">N</span>, and take <span class="math inline">n\ne
+c</span> outside <span class="math inline">N\cup\{0\}</span>. The
+permutation taking <span class="math inline">0</span> to <span
+class="math inline">n</span>, <span class="math inline">n</span> to
+<span class="math inline">c</span> and <span
+class="math inline">c</span> to <span class="math inline">0</span>, and
+fixing the rest, agrees on <span class="math inline">N</span> with the
+exchange of <span class="math inline">0</span> and <span
+class="math inline">n</span>, at which <span
+class="math inline">p_n</span> is true, so <span
+class="math inline">z</span> is true at it. Let <span
+class="math inline">r</span> be true at the permutations <span
+class="math inline">h</span> with <span class="math inline">h0=n</span>
+and <span class="math inline">hn=c</span>. The domains hold every
+intension that depends only on the target of an arrow, so any set of
+propositions, and any pairing of them with the numerals of type <span
+class="math inline">t</span>, which are pairwise distinct, is an actual
+extension. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi; this
+formulation, Claude Opus 5.6 (Anthropic), prompted by Cian Dorr,
+2026-12-26.</em></p>
 <h3 id="fails-.3.">Fails □.3.</h3>
 <p>The argument crossing-persistent-dot-three at the identity of that
 object refutes .3 there; an arrow into it is a world at which .3

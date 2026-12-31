@@ -9,6 +9,8 @@
 - **□Boolean Completeness (type t).** Necessarily, every property of propositions has a greatest lower bound.
 - **¬ Possible Infinity (type t).** Possibly there are not finitely many propositions: the Axiom of Infinity at this type, under a diamond.
 - **¬ □Potential Infinity (type t).** Necessarily, for every natural number there could be at least that many propositions.
+- **¬ Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
+- **¬ Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 
 ## Definition
 
@@ -31,6 +33,12 @@ A common period allows each prescribed tuple to enter the periodic site. For the
 Every root numeral is realized at the hyperfinite site. There a larger internal numeral cannot be realized, since that site sees only its own internally finite domain. The other sites have finite scalar algebras. Boolean Completeness at the hyperfinite site follows by transfer.
 
 *Write-up: [witness-trees-with-group-exits](witness-trees-with-group-exits.html). Address: `ultraproduct-finite-binary-trees-exits-hyperfinite#hyperfinite-counts`. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2026-12-25.*
+
+### Fails Infinity Schema (type e), Axiom of Infinity (type e).
+
+Let there be $n$ individuals at the evaluation object. The instance of the Infinity schema at type $e$ that asks for $n+1$ individuals, any two of them distinct, is false there: an individual is identical to itself, so individuals that are distinct in the sense of the object language are different members of the domain. The Axiom of Infinity at type $e$ implies every instance of the schema in C ([[axiom-of-infinity-e-implies-infinity-e]]), so it is false too. Nothing is assumed about the relational domains or about later objects, where there may be infinitely many individuals.
+
+*General argument `arguments/infinity-fails-with-finitely-many-actual-individuals`. It requires that There are finitely many individuals at the evaluation object. (Later objects may have more.) Here: The root of the tree has one individual in every factor. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 
 
 ## Notes

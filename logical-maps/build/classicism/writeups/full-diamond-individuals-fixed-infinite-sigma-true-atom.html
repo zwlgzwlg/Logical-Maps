@@ -335,6 +335,11 @@ prompted by Cian Dorr, 11 December 2026.
 <ul>
 <li><strong>□Grz.</strong> Necessarily, every truth could be true and
 necessarily impossible if false.</li>
+<li><strong>□Vanishing Actuality.</strong> Necessarily, there is an
+actual-world proposition that is, necessarily, impossible if false.</li>
+<li><strong>□Truths are ND-necessary.</strong> Necessarily, every truth
+is ND-necessary. In C this is the identity <span
+class="math inline">\Box_{\ne}=\lambda p\, .\,p</span>.</li>
 <li><strong>Analytic Necessitism.</strong> If there could be a real
 number structure, there is a rigid one that is necessarily a real number
 structure: rigid numbers and reals, necessarily distinct, with rigid
@@ -483,6 +488,11 @@ for the fixed nonlogical signature Σ: every closed identity of its
 language not provable in C(Σ) is false.</li>
 <li><strong>¬ ND (type t).</strong> Distinct propositions are
 necessarily distinct.</li>
+<li><strong>¬ No Pure Contingency.</strong> Each closed sentence of the
+pure language, if true, is necessary. This is a sentence schema, not a
+quantifier over propositions.</li>
+<li><strong>¬ B for pure sentences.</strong> The B instance for every
+closed sentence in the pure language.</li>
 </ul>
 <h2 id="definition">Definition</h2>
 <p>Four objects <span class="math inline">W_0</span>, <span
@@ -535,6 +545,40 @@ every world.</p>
 <code>full-diamond-individuals-fixed-infinite-sigma-true-atom#grz-finite-partial-orders</code>.
 By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
 2026-12-11.</em></p>
+<h3 id="holds-vanishing-actuality-truths-are-nd-necessary.">Holds
+□Vanishing Actuality, □Truths are ND-necessary.</h3>
+<p>At each object in question let <span class="math inline">a</span> be
+the proposition of the condition. It is true there and entails every
+truth. No world outside <span class="math inline">a</span> sees a world
+in <span class="math inline">a</span>, so <span
+class="math inline">\Box(\Diamond a\to a)</span>. That is Vanishing
+Actuality. If <span class="math inline">p</span> is true there, <span
+class="math inline">a</span> entails <span class="math inline">p</span>,
+so <span class="math inline">\Box(\Diamond a\to p)</span>, and <span
+class="math inline">a</span> witnesses that <span
+class="math inline">p</span> is ND-necessary. As this is so at the
+evaluation object and at the target of every arrow out of it, both
+principles are necessary.</p>
+<p><em>General argument
+<code>arguments/actual-world-isolated-everywhere</code>. It requires
+that At the evaluation object, and at the target of every arrow out of
+it, some proposition <span class="math inline">a</span> in the domain is
+true and entails every truth there, and no world outside <span
+class="math inline">a</span> sees a world in <span
+class="math inline">a</span>: once false, <span
+class="math inline">a</span> is false for good. (So it is when the
+proposition true at the identity alone is in the domain and no arrow but
+the identity has a left inverse.) In a model that is not literally an
+action model, the last clause says that, necessarily, <span
+class="math inline">a</span> is impossible if false; in a Boolean-valued
+model, that these claims have value one. Where a model is obtained by
+compactness, this is asked of the models it is obtained from: no
+constant of Σ occurs in the principles concerned. Here: Every object has
+unrestricted domains, and no arrow but an identity has a left inverse,
+so the proposition true at the identity alone is false for good once it
+is false. By Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, and
+GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi; this formulation,
+Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.</em></p>
 <h3
 id="holds-analytic-necessitism-second-order-analytic-necessitism.">Holds
 Analytic Necessitism, Second-Order Analytic Necessitism.</h3>
@@ -1205,6 +1249,17 @@ codomain. (As for extensionally-full, this excludes models whose tables
 are compared only up to a filter.) Here: The domains are full at every
 object. By Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, at Cian
 Dorr’s suggestion, 2026-10-03.</em></p>
+<h3 id="holds-grz.-1">Holds □Grz.</h3>
+<p>The argument maximal-partial-order-grz at the identity of every
+reachable object gives Grz there, so Grz is necessary.</p>
+<p><em>General argument
+<code>arguments/maximal-partial-order-necessary-grz</code>. It requires
+that At every object reachable from the evaluation point, the arrows out
+of it form a partial order in which every nonempty set has a maximal
+member, as in maximal-partial-order. Here: There are finitely many
+arrows, and no two different ones out of the same object are each later
+than the other. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
+2026-12-09.</em></p>
 <h3 id="holds-truths-are-nd-necessary-vanishing-actuality.">Holds Truths
 are ND-necessary, Vanishing Actuality.</h3>
 <p>Let <span class="math inline">a</span> be the proposition of the
@@ -1763,6 +1818,25 @@ Some arrow out of the evaluation object has no retraction. Here: No
 arrow leads back into <span class="math inline">W_0</span>, so <span
 class="math inline">h_1</span> has no retraction. By Claude Opus 5.5
 (Anthropic), at Cian Dorr’s direction, 2026-10-06.</em></p>
+<h3 id="fails-no-pure-contingency-b-for-pure-sentences.">Fails No Pure
+Contingency, B for pure sentences.</h3>
+<p>This model and
+<a class="xref" data-xref="full-diamond-sigma-true-atom" data-default="1" href="full-diamond-sigma-true-atom.html">Full
+action model: a diamond [Σ true atom]</a> differ only in their
+individuals, and one of the two has a single individual. By
+<a class="xref" data-xref="single-individual-variants" data-default="1" href="../index.html#background/models/single-individual-variants">Lemma
+(replacing the individuals by a single one)</a>, they agree on the
+principles about types built from <span class="math inline">t</span>
+alone, and a schema that holds in the other holds in the one with a
+single individual. These fail there, and so here:
+<a class="xref" data-xref="no-pure-contingency-r" data-default="1" href="../index.html#principle/no-pure-contingency-r">No
+Pure Contingency</a>,
+<a class="xref" data-xref="pure-b-r" data-default="1" href="../index.html#principle/pure-b-r">B
+for pure sentences</a>.</p>
+<p><em>Address:
+<code>full-diamond-individuals-fixed-infinite-sigma-true-atom#single-individual-full-diamond-sigma-true-atom</code>.
+By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr,
+2026-12-31.</em></p>
 <h2 id="sources">Sources</h2>
 <ul>
 <li><strong>Dorr 11 Dec</strong> — Cian Dorr, suggestion of 11 December

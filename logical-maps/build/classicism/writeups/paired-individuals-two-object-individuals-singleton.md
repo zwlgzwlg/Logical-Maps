@@ -16,6 +16,57 @@
 - **Transversal Choice.** Every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.
 - **□Transversal Choice.** Necessarily, every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.
 - **□Relational Choice.** Necessarily, every serial binary relation has a functional subrelation.
+- **Atomlessness.** Atomlessness in the displayed closed propositional formulation.
+- **Atoms are self-atoms.** At each relational type, every atom is a self-atom: necessarily, if it is instantiated, it is an atom.
+- **Atoms are self-atoms (type t).** Every atom is a self-atom: necessarily, if it is true, it is an atom.
+- **Atoms are strong atoms.** At each relational type, every atom is a strong atom: it necessarily entails every entity of the type or its negation.
+- **Atoms are strong atoms (type t).** Every atom is a strong atom.
+- **Axiom of Infinity (type t).** There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
+- **BF.** The Barcan Formula at every type. The predicate formulation closes the formula schema using lambda abstraction.
+- **BF (relational types).** The Barcan Formula at every relational type, that is, at every type other than e.
+- **BF (type t).** If every proposition necessarily has a property, then necessarily every proposition has it.
+- **Functionality.** Operations with the same value on every argument are identical. The output type is relational.
+- **Infinity Schema (type t).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
+- **Intensional Choice.** If a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.
+- **Modal Well-Ordering.** Every type, including e, has a relation that is necessarily a well-order of it.
+- **Modalized Relational Choice.** Every necessarily serial relation is entailed by a necessarily functional relation.
+- **□Atomlessness.** Necessarily, every possible proposition has a possible proposition strictly below it.
+- **□Atoms are self-atoms.** Necessarily, at each relational type, every atom is a self-atom: necessarily, if it is instantiated, it is an atom.
+- **□Atoms are self-atoms (type t).** Necessarily, every atom is a self-atom: necessarily, if it is true, it is an atom.
+- **□Atoms are strong atoms.** Necessarily, at each relational type, every atom is a strong atom: it necessarily entails every entity of the type or its negation.
+- **□Atoms are strong atoms (type t).** Necessarily, every atom is a strong atom.
+- **□Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
+- **□BF.** Necessarily, the Barcan Formula holds at every type. The predicate formulation closes the formula schema using lambda abstraction.
+- **□BF (relational types).** Necessarily, BF holds at every relational type.
+- **□BF (type t).** Necessarily, if every proposition necessarily has a property, then necessarily every proposition has it.
+- **□Functionality.** Necessarily, operations with the same value on every argument are identical. The output type is relational.
+- **□Intensional Choice.** Necessarily, if a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.
+- **□Modalized Relational Choice.** Necessarily, every necessarily serial relation is entailed by a necessarily functional relation.
+- **□Potential Infinity (type t).** Necessarily, for every natural number there could be at least that many propositions.
+- **□Rigid Power.** Necessarily, if a relation is rigid, so is the property of being a rigid relation that entails it.
+- **□Rigid Rigidity.** Necessarily, being rigid is a rigid property of relations, including propositions.
+- **□Self-atoms are atoms.** Necessarily, at each relational type, every self-atom is an atom.
+- **□Self-atoms are atoms (type t).** Necessarily, every self-atom is an atom.
+- **□Self-atoms are strong atoms.** Necessarily, at each relational type, every self-atom is a strong atom: it necessarily entails every entity of the type or its negation.
+- **□Self-atoms are strong atoms (type t).** Necessarily, every self-atom is a strong atom.
+- **□Tame Rigidity.** Necessarily, every weakly rigid relation, including a proposition, is rigid.
+- **□Tractarianism.** Necessarily, a proposition entailing every instance of a property entails its universal generalization.
+- **□Weakly Rigid Power.** Necessarily, if a relation is weakly rigid, so is the property of being a weakly rigid relation that entails it.
+- **□Weakly Rigid Weak Rigidity.** Necessarily, being weakly rigid is a weakly rigid property of relations, including propositions.
+- **Possible Infinity (type t).** Possibly there are not finitely many propositions: the Axiom of Infinity at this type, under a diamond.
+- **Potential Infinity (type t).** For every natural number, there could be at least that many propositions: each number counted at type $t$ possibly holds of some property of propositions.
+- **Rigid Power.** If a relation is rigid, so is the property of being a rigid relation that entails it.
+- **Rigid Rigidity.** Being rigid is a rigid property of relations, including propositions.
+- **Self-atoms are atoms.** At each relational type, every self-atom is an atom.
+- **Self-atoms are atoms (type t).** Every self-atom is an atom.
+- **Self-atoms are strong atoms.** At each relational type, every self-atom is a strong atom: it necessarily entails every entity of the type or its negation.
+- **Self-atoms are strong atoms (type t).** Every self-atom is a strong atom.
+- **Tame Rigidity.** Every weakly rigid relation, including a proposition, is rigid.
+- **Tractarianism.** A proposition entailing every instance of a property entails its universal generalization.
+- **Two-hat necessities are ND-necessary.** Whatever is two-hat necessary is ND-necessary: the distinctness-preserving modality agrees with its hat.
+- **Weakly Rigid Power.** If a relation is weakly rigid, so is the property of being a weakly rigid relation that entails it.
+- **Weakly Rigid Weak Rigidity.** Being weakly rigid is a weakly rigid property of relations, including propositions.
+- **¬ Countable Boolean Completeness (type t).** Every countable property of propositions has a least upper bound, where a property is countable relative to a type $\sigma$ when it injects into the finite cardinalities of properties of type $\sigma$; one instance for each $\sigma$.
 - **¬ .3.** The axiom .3: of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
 - **¬ □.3.** Necessarily, of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
 - **¬ Truths are 5-necessary.** Every truth is 5-necessary: necessary under every S5 operator.
@@ -31,6 +82,8 @@
 - **¬ Independence (signature Σ).** No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.
 - **¬ Maximalism (signature Σ).** The Maximalism schema for the fixed nonlogical signature Σ: every closed identity of its language not provable in C(Σ) is false.
 - **¬ McKinsey.** The McKinsey axiom: whatever is necessarily possible is possibly necessary.
+- **¬ Atomicity (type t).** Every non-bottom proposition has an atom below it.
+- **¬ □Atomicity (type t).** Necessarily, every non-bottom proposition has an atom below it.
 
 ## Definition
 
@@ -61,6 +114,12 @@ The numbers at a type $\sigma$ are the instances of $\mathbb N_\sigma$, the leas
 The truth value of a closed sentence at an arrow $m$ is its truth value at the identity of the target of $m$ when each constant $c$ denotes the transport of its denotation along $m$. Let $P$ be a closed sentence of the language of Σ that is true at the evaluation point, let $h$ be any arrow out of the evaluation object, and take $k$ as in the condition. The target of $k\circ h$ is the evaluation object and every constant denotes there what it denotes at the evaluation point, so $P$ is true at $k\circ h$. Hence $\Diamond P$ is true at $h$. As $h$ was arbitrary, $\Box\Diamond P$. Pure sentences are a special case.
 
 *General argument `arguments/arrows-back-fixing-names`. It requires that The model is an action model, its domains perhaps restricted. After every arrow $h$ out of the evaluation object, whatever its target, there is an arrow $k$ back to the evaluation object such that $k\circ h$ leaves the denotation of every constant of Σ unchanged. Here: There are arrows both ways between the two objects; every constant is relational and denotes top, and top is carried to top by every arrow. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
+
+### Fails Countable Boolean Completeness (type t).
+
+Let $F$ be the property whose actual extension is $\{p_0,p_1,\dots\}$. The relation given with it maps its instances one to one into the numerals, so $F$ is countable. Let $z$ be any upper bound of $F$, that is, a proposition entailed by every $p_n$, and let $r$ be a proposition compatible with $z$ and incompatible with every $p_n$. Then every $p_n$ entails $z\wedge\neg r$, which is therefore an upper bound; and $z$ does not entail it, since $z$ is compatible with $r$. So no upper bound is least.
+
+*General argument `arguments/countable-family-without-join`. It requires that At the evaluation object there are pairwise distinct propositions $p_0,p_1,\dots$ such that every proposition there entailed by all of them is compatible with some proposition $r$ that is incompatible with each of them. Some property in the domain has $\{p_0,p_1,\dots\}$ as its actual extension, and some relation in the domain has as its actual extension a pairing of these propositions with numerals of some type, different propositions being paired with different numerals. (Where a model is obtained by compactness, this is asked of the models it is obtained from: no constant of Σ occurs in the principle.) Here: Let $p_n$ be true at the arrows $W_0\to W_0$ that are constant on $\{0,\dots,2n-1\}$ and first change value at $2n$, for $n\ge1$. A proposition $z$ entailed by every $p_n$ is pinned down by a finite set $N$. Take $m\ge1$ such that every number in $N$ is less than $2m$. Then $z$ is true at every arrow $W_0\to W_0$ constant on $\{0,\dots,2m-1\}$, since it agrees on $N$ with one at which $p_m$ is true. Let $r$ be true at the arrows that first change value at $2m+1$, which send the block $\{2m,2m+1\}$ one to one onto another. The domains hold every intension that depends only on the target of an arrow, so any set of propositions, and any pairing of them with the numerals of type $t$, which are pairwise distinct, is an actual extension. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi; this formulation, Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 
 ### Fails .3.
 
@@ -181,6 +240,12 @@ Take any object reachable from the evaluation point. For an equivalence relation
 In a closed sentence of the signature replace every constant of type $\tau$ by the closed pure term $\top_\tau$. Its denotation at every arrow is the denotation of the resulting pure sentence. The pure B instance for the replacement gives the signature B instance for the original sentence.
 
 *General argument `arguments/sigma-top-pure-b`. It requires that Every constant of Σ is relational, and each denotes the top element of its type. Here: This is the interpretation. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-26.*
+
+### Holds Atomlessness, Atoms are self-atoms, Atoms are self-atoms (type t), Atoms are strong atoms, Atoms are strong atoms (type t), Axiom of Infinity (type t), BF, BF (relational types), BF (type t), Functionality, Infinity Schema (type t), Intensional Choice, Modal Well-Ordering, Modalized Relational Choice, □Atomlessness, □Atoms are self-atoms, □Atoms are self-atoms (type t), □Atoms are strong atoms, □Atoms are strong atoms (type t), □Axiom of Infinity (type t), □BF, □BF (relational types), □BF (type t), □Functionality, □Intensional Choice, □Modalized Relational Choice, □Potential Infinity (type t), □Rigid Power, □Rigid Rigidity, □Self-atoms are atoms, □Self-atoms are atoms (type t), □Self-atoms are strong atoms, □Self-atoms are strong atoms (type t), □Tame Rigidity, □Tractarianism, □Weakly Rigid Power, □Weakly Rigid Weak Rigidity, Possible Infinity (type t), Potential Infinity (type t), Rigid Power, Rigid Rigidity, Self-atoms are atoms, Self-atoms are atoms (type t), Self-atoms are strong atoms, Self-atoms are strong atoms (type t), Tame Rigidity, Tractarianism, Two-hat necessities are ND-necessary, Weakly Rigid Power, Weakly Rigid Weak Rigidity. Fails Atomicity (type t), □Atomicity (type t).
+
+This model and [[paired-individuals-two-object]] differ only in their individuals, and one of the two has a single individual. By [[single-individual-variants]], they agree on the principles about types built from $t$ alone, and a schema that holds in the other holds in the one with a single individual. These hold there, and so here: [[atomlessness]], [[atoms-are-self-atoms-r]], [[atoms-are-self-atoms-t]], [[atoms-are-strong-atoms-r]], [[atoms-are-strong-atoms-t]], [[axiom-of-infinity-t]], [[barcan-r]], [[barcan-relational]], [[barcan-t]], [[functionality-r]], [[infinity-t]], [[intensional-choice-r]], [[modal-well-ordering-r]], [[modalized-relational-choice-r]], [[necessary-atomlessness]], [[necessary-atoms-are-self-atoms-r]], [[necessary-atoms-are-self-atoms-t]], [[necessary-atoms-are-strong-atoms-r]], [[necessary-atoms-are-strong-atoms-t]], [[necessary-axiom-of-infinity-t]], [[necessary-barcan-r]], [[necessary-barcan-relational]], [[necessary-barcan-t]], [[necessary-functionality-r]], [[necessary-intensional-choice-r]], [[necessary-modalized-relational-choice-r]], [[necessary-potential-infinity-t]], [[necessary-rigid-power-r]], [[necessary-rigid-rigidity-r]], [[necessary-self-atoms-are-atoms-r]], [[necessary-self-atoms-are-atoms-t]], [[necessary-self-atoms-are-strong-atoms-r]], [[necessary-self-atoms-are-strong-atoms-t]], [[necessary-tame-rigidity-r]], [[necessary-tractarianism-r]], [[necessary-weakly-rigid-power-r]], [[necessary-weakly-rigid-weak-rigidity-r]], [[possible-infinity-t]], [[potential-infinity-t]], [[rigid-power-r]], [[rigid-rigidity-r]], [[self-atoms-are-atoms-r]], [[self-atoms-are-atoms-t]], [[self-atoms-are-strong-atoms-r]], [[self-atoms-are-strong-atoms-t]], [[tame-rigidity-r]], [[tractarianism-r]], [[two-hat-implies-nd-necessity]], [[weakly-rigid-power-r]], [[weakly-rigid-weak-rigidity-r]]. These fail there, and so here: [[atomicity-t]], [[necessary-atomicity-t]].
+
+*Address: `paired-individuals-two-object-individuals-singleton#single-individual-paired-individuals-two-object`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
 
 
 ## Notes

@@ -30,6 +30,7 @@
 - **Strong Actuality.** There is a true strong atom: a true proposition that necessarily entails every proposition or its negation.
 - **□Strong Actuality.** Necessarily, there is a true strong atom: a true proposition that necessarily entails every proposition or its negation.
 - **□Truths are two-hat necessary.** Necessarily, every truth is two-hat necessary. In C this is the identity $\hat{\hat\Box}=\lambda p\, .\,p$.
+- **B for pure sentences.** The B instance for every closed sentence in the pure language.
 - **¬ McKinsey.** The McKinsey axiom: whatever is necessarily possible is possibly necessary.
 - **¬ Irrecoverability.** Every truth could be true in such a way that, once it has been given up, it can be regained only at worlds from which everything now true is still possible.
 - **¬ Everything Entails Its ND-Necessity.** Every proposition entails that it is ND-necessary.
@@ -326,6 +327,12 @@ Let $V$ be the evaluation object or the target of an arrow out of it, let $p$ be
 Let $k$ out of the evaluation object have no retraction. The propositions $\bot$ and $\{1\}$ are in the domain, the model being full, and $k$ transports both to $\bot$: no arrow $m$ after $k$ has $m\circ k=1$. So $k$'s action at type $t$ is not injective, and ND fails there (Proposition 3.24(i)).
 
 *Source: Classicism, §3.5, Proposition 3.24(i). General argument `arguments/unretracted-arrow`. It requires that The model is full: at each object, the domain of each relational type contains every intension of that type. Here: Every intension of every relational type is present at every object (Classicism, §3.5, p. 59). It requires that Some arrow out of the evaluation object has no retraction. Here: $j$ has no retraction, since $h\circ j=k\ne1$, the one arrow from $W_0$ to $W_1$ being $h$. By Claude Opus 5.5 (Anthropic), at Cian Dorr's direction, 2026-10-06.*
+
+### Holds B for pure sentences.
+
+This model and [[full-two-object-retract-at-w1-individuals-fixed-infinite-metatheory-socks]] differ only in how Σ is interpreted, so every closed pure term denotes the same in both. These hold there, and so here: [[pure-b-r]].
+
+*Address: `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom-metatheory-socks#same-pure-theory-as-full-two-object-retract-at-w1-individuals-fixed-infinite-metatheory-socks`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
 
 
 ## Notes

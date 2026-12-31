@@ -398,6 +398,10 @@ every natural number there could be at least that many individuals.</li>
 <li><strong>¬ □Potential Infinity (type t).</strong> Necessarily, for
 every natural number there could be at least that many
 propositions.</li>
+<li><strong>¬ □Axiom of Infinity (type e).</strong> Necessarily, there
+are not finitely many individuals.</li>
+<li><strong>¬ □Axiom of Infinity (type t).</strong> Necessarily, there
+are not finitely many propositions.</li>
 <li><strong>¬ ND (type t).</strong> Distinct propositions are
 necessarily distinct.</li>
 <li><strong>¬ Plenitude.</strong> Every total single-valued binary
@@ -529,6 +533,55 @@ href="isolated-entrances-to-existing-components.html">isolated-entrances-to-exis
 From the group </em>Coalesced sums<em>, shared argument
 <code>coalesced-sums#three-point-catalogue-component</code>. By OpenAI
 Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3 id="fails-potential-infinity-type-e.">Fails □Potential Infinity
+(type e).</h3>
+<p>Let <span class="math inline">v</span> and <span
+class="math inline">n</span> be as the condition says. By the argument
+boundedly-many-individuals, with <span class="math inline">v</span> in
+place of the evaluation object, Potential Infinity (type <span
+class="math inline">e</span>) fails at the identity arrow of <span
+class="math inline">v</span>: the numeral <span
+class="math inline">\operatorname{Suc}^{n+1}_e\mathbf 0_e</span> is a
+finite cardinality there and holds of no property at the identity arrow
+of any object reachable from <span class="math inline">v</span>. A
+closed sentence holds at an arrow out of the evaluation object exactly
+when it holds at the identity arrow of the arrow’s target (at the world
+seen, in a Kripke-style model), so the arrow into <span
+class="math inline">v</span> is a world at which Potential Infinity
+fails, and its necessitation fails at the evaluation point. No choice is
+used.</p>
+<p><em>General argument
+<code>arguments/boundedly-many-individuals-somewhere</code>. It requires
+that There are an object <span class="math inline">v</span> reachable
+from the evaluation point and a natural number <span
+class="math inline">n</span> such that every object reachable from <span
+class="math inline">v</span> has at most <span
+class="math inline">n</span> individuals. Here: A point of the catalogue
+has one individual and leads nowhere else. By Claude Fable 5.2
+(Anthropic), prompted by Zachary Goodsell, 2026-11-24.</em></p>
+<h3 id="fails-potential-infinity-type-t.">Fails □Potential Infinity
+(type t).</h3>
+<p>As for individuals (the argument
+boundedly-many-individuals-somewhere), at type <span
+class="math inline">t</span>. With <span class="math inline">v</span>
+and <span class="math inline">n</span> as the condition says, the
+numeral <span class="math inline">\operatorname{Suc}^{n+1}_t\mathbf
+0_t</span> is a finite cardinality at <span class="math inline">v</span>
+and holds of no property of propositions at the identity arrow of any
+object reachable from <span class="math inline">v</span>, so Potential
+Infinity (type <span class="math inline">t</span>) fails at the identity
+arrow of <span class="math inline">v</span>, and at the arrow into <span
+class="math inline">v</span>; its necessitation fails at the evaluation
+point. No choice is used.</p>
+<p><em>General argument
+<code>arguments/boundedly-many-propositions-somewhere</code>. It
+requires that There are an object <span class="math inline">v</span>
+reachable from the evaluation point and a natural number <span
+class="math inline">n</span> such that every object reachable from <span
+class="math inline">v</span> has at most <span
+class="math inline">n</span> propositions. Here: A point of the
+catalogue has two propositions and leads nowhere else. By Claude Fable
+5.2 (Anthropic), prompted by Zachary Goodsell, 2026-11-24.</em></p>
 <h3 id="holds-transversal-choice-relational-choice-well-ordering.">Holds
 Transversal Choice, Relational Choice, Well-Ordering.</h3>
 <p>Let <span class="math inline">M</span> be the universe of the
@@ -569,6 +622,41 @@ extensionally-full, the model need not be an action model.) Here: The
 actual extension of an entity at the root is an arbitrary set of tuples,
 whatever its transport along the entrance. By Claude Opus 5.6
 (Anthropic), prompted by Cian Dorr, 2026-12-26.</em></p>
+<h3 id="fails-axiom-of-infinity-type-e.">Fails □Axiom of Infinity (type
+e).</h3>
+<p>At the identity arrow of a reachable object <span
+class="math inline">v</span> with <span class="math inline">n</span>
+individuals there are not <span class="math inline">n+1</span>
+individuals any two of which are distinct, distinctness implying literal
+distinctness, identity being reflexive. So the Infinity schema at type
+<span class="math inline">e</span> fails there, and with it the Axiom of
+Infinity at type <span class="math inline">e</span>, which implies it in
+C (axiom-of-infinity-e-implies-infinity-e). A closed sentence holds at
+an arrow out of the evaluation object exactly when it holds at the
+identity arrow of the arrow’s target (at the world seen, in a
+Kripke-style model), so the arrow into <span
+class="math inline">v</span> is a world at which the Axiom fails, and
+its necessitation fails at the evaluation point.</p>
+<p><em>General argument
+<code>arguments/finitely-many-individuals-somewhere</code>. It requires
+that Some object reachable from the evaluation point has finitely many
+individuals. Here: Each point of the catalogue has one individual. By
+Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-31.</em></p>
+<h3 id="fails-axiom-of-infinity-type-t.">Fails □Axiom of Infinity (type
+t).</h3>
+<p>As for individuals (finitely-many-individuals-somewhere), at type
+<span class="math inline">t</span>: at the identity arrow of a reachable
+object with <span class="math inline">n</span> propositions the Infinity
+schema at type <span class="math inline">t</span> fails, and so does the
+Axiom of Infinity at type <span class="math inline">t</span>, which
+implies it in C (axiom-of-infinity-t-implies-infinity-t); so its
+necessitation fails at the evaluation point.</p>
+<p><em>General argument
+<code>arguments/finitely-many-propositions-somewhere</code>. It requires
+that Some object reachable from the evaluation point has finitely many
+propositions. Here: Each point of the catalogue has a single world, and
+so two propositions. By Claude Opus 5.5 (Anthropic), prompted by Cian
+Dorr, 2026-10-31.</em></p>
 <h3 id="fails-nd-type-t-plenitude.">Fails ND (type t), Plenitude.</h3>
 <p>Let <span class="math inline">h</span> be an arrow other than the
 identity, and <span class="math inline">p</span> the proposition true at

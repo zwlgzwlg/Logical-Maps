@@ -343,6 +343,19 @@ rigidity convention.</li>
 <li><strong>□Atoms are self-atoms.</strong> Necessarily, at each
 relational type, every atom is a self-atom: necessarily, if it is
 instantiated, it is an atom.</li>
+<li><strong>Analytic Necessitism.</strong> If there could be a real
+number structure, there is a rigid one that is necessarily a real number
+structure: rigid numbers and reals, necessarily distinct, with rigid
+successor and membership. One sentence for each type <span
+class="math inline">\sigma</span>.</li>
+<li><strong>Second-Order Analytic Necessitism.</strong> If there could
+be a real number structure, there is a rigid one, necessarily a real
+number structure, together with represented powers of every arity up to
+<span class="math inline">n</span>: rigid properties of rigid relations
+among the structure’s numbers and reals that necessarily represent every
+relation on them. One sentence for each type <span
+class="math inline">\sigma</span> and each <span
+class="math inline">n\ge1</span>.</li>
 <li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero
 is not a successor and successor is injective on numbers, the numbers at
 <span class="math inline">\sigma</span> form a rigid property. One
@@ -567,6 +580,78 @@ the failure of Analytic Necessitism, 2026-10-29.</em></p>
 Zachary Goodsell:</em> Reworded for real number structures as numbers
 and reals with a membership relation (Background, Analysis), in place of
 complete ordered fields. The verdict is unchanged.</p>
+<h3
+id="holds-analytic-necessitism-second-order-analytic-necessitism.-1">Holds
+Analytic Necessitism, Second-Order Analytic Necessitism.</h3>
+<p>Every instance, type by type (write-up, §§1 and 4). The model holds
+every intension depending only on the codomain, so every set of tuples
+at a reachable object is the extension there of a relation in the
+domain; hence a real number structure at a type at an object makes the
+sets of natural numbers inject into the entities of that type there (its
+numbers <span class="math inline">0</span>, its successor, and so on are
+pairwise distinct, and each set of them is the set of members among them
+of exactly one real). Type <span class="math inline">e</span>: one
+individual, so no real number structure, and the instance is vacuous.
+Type <span class="math inline">t</span>: the propositions at each
+reachable object are countable, so by Cantor’s theorem the instance is
+vacuous. Type <span class="math inline">e^kt</span>: with one individual
+<span class="math inline">a</span>, <span class="math inline">Y\mapsto
+Y(a,\dots,a)</span> injects the entities of this type at an object into
+its propositions, so the instance is vacuous again. Every other type is
+<span class="math inline">\bar\sigma t</span> with an argument type
+<span class="math inline">\sigma_i</span> that is <span
+class="math inline">t</span> or relational, and so has at each reachable
+object <span class="math inline">U</span> a sequence of pairwise
+distinct entities, <span class="math inline">\lambda\bar
+x\,.\,p^U_n</span> for the enumerated propositions <span
+class="math inline">p^U_n</span>. For <span
+class="math inline">A\subseteq\mathbb N</span> let <span
+class="math inline">d_A</span> be the intension whose extension at an
+arrow into <span class="math inline">U</span> is the set of <span
+class="math inline">\bar\sigma</span>-tuples whose <span
+class="math inline">i</span>th entry is the <span
+class="math inline">n</span>th term of that sequence for some <span
+class="math inline">n\in A</span>. It depends only on the codomain; its
+transport along an arrow into <span class="math inline">U&#39;</span> is
+the like intension at <span class="math inline">U&#39;</span>, and these
+are pairwise distinct at every object; the relations among the <span
+class="math inline">d_A</span> whose extension at an arrow is a set of
+tuples of their transports, and the properties of those relations,
+depend only on the codomain too. So the <span
+class="math inline">d_A</span> carry a structure that is at every arrow
+an isomorphic copy of the numbers and their sets, a real number
+structure there, rigid, with necessarily distinct numbers and reals and
+with represented powers of every arity. So Analytic Necessitism and its
+second-order form hold. No choice is used.</p>
+<p><em>Write-up: <a
+href="analytic-necessitism-instance-by-instance.html">analytic-necessitism-instance-by-instance</a>.
+General argument
+<code>arguments/analytic-necessitism-countable-propositions-one-individual</code>.
+It requires that The model is an action model, its domains perhaps
+restricted, and at every object reachable from the evaluation point the
+domain contains every intension whose value at an arrow depends only on
+the arrow’s codomain. (As for extensionally-full, this excludes models
+whose tables are compared only up to a filter.) Here: An assignment of
+extensions depending only on the target of the arrow is constant on
+every indexed family, so it satisfies the condition on that family. It
+requires that At every object reachable from the evaluation point the
+propositions are countably infinite, an enumeration without repetition
+being given for each object. Here: A proposition at <span
+class="math inline">R</span> is a truth value at <span
+class="math inline">1_R</span> with a locally constant function from
+Cantor space to the sets of diagram arrows out of <span
+class="math inline">U</span>, <span class="math inline">L</span> and
+<span class="math inline">V</span>, of which there are finitely many;
+and one at <span class="math inline">U</span>, <span
+class="math inline">L</span> or <span class="math inline">V</span> is a
+set of diagram arrows with a proposition at <span
+class="math inline">R</span>. The clopen subsets of Cantor space are
+countably many, and are enumerated by the finite sets of finite binary
+words. It requires that There is exactly one individual, at every world.
+Here: There is one individual at every object. By Claude Fable 5.2
+(Anthropic), prompted by Cian Dorr; the constant-intension construction
+at every relational type with infinitely many argument tuples was
+suggested by Cian Dorr, 2026-12-12.</em></p>
 <h3 id="holds-arithmetic-necessitism.">Holds Arithmetic
 Necessitism.</h3>
 <p>The numbers at a type <span class="math inline">\sigma</span> are the

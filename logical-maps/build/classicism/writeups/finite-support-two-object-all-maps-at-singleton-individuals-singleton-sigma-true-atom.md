@@ -15,6 +15,53 @@
 - **Necessity of Arithmetic.** Every arithmetical sentence is either necessarily true or necessarily false, given that possibly zero is not a successor and successor is injective on numbers, where the numbers are the finite cardinalities of properties of a type $\sigma$. One sentence for each type $\sigma$ and each arithmetical sentence at $\sigma$.
 - **Necessity of Second-Order Analysis.** Every second-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type $\sigma$ and each second-order analytical sentence.
 - **Transversal Choice.** Every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.
+- **B for pure sentences.** The B instance for every closed sentence in the pure language.
+- **Actuality.** There is a true proposition that entails every true proposition.
+- **Atomicity.** Every non-bottom entity of each relational type has an atom below it.
+- **Atomicity (type t).** Every non-bottom proposition has an atom below it.
+- **Axiom of Infinity (type t).** There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
+- **Boolean Completeness.** Every property of entities of a relational type has a greatest lower bound in that type.
+- **Boolean Completeness (type t).** Every property of propositions has a greatest lower bound.
+- **Countable Boolean Completeness.** Every countable property of entities of a relational type has a least upper bound in that type, where a property is countable relative to a type $\sigma$ when it injects into the finite cardinalities of properties of type $\sigma$; one instance for each $\sigma$.
+- **Countable Boolean Completeness (type t).** Every countable property of propositions has a least upper bound, where a property is countable relative to a type $\sigma$ when it injects into the finite cardinalities of properties of type $\sigma$; one instance for each $\sigma$.
+- **ND.** Distinct things of any type are necessarily distinct.
+- **ND (type t).** Distinct propositions are necessarily distinct.
+- **5-necessities are two-hat necessary.** Whatever is 5-necessary is two-hat necessary.
+- **Functional Choice.** Every serial binary relation admits a selecting operation. Its output type is relational, as required by the type system.
+- **Gallin Extensional Comprehension.** Every relation is coextensive with one that is persistent and has a persistent pointwise negation. This is the source’s comparison with Gallin’s different rigidity convention.
+- **Inextensible Comprehension.** Every relation, including a proposition, is coextensive with a inextensible one.
+- **Infinity Schema (type t).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
+- **Irrecoverability.** Every truth could be true in such a way that, once it has been given up, it can be regained only at worlds from which everything now true is still possible.
+- **B.** Brouwer's axiom: Every true proposition is necessarily possible.
+- **.3.** The axiom .3: of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
+- **5.** Every possible proposition is necessarily possible.
+- **□Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
+- **□5-necessities are two-hat necessary.** Necessarily, whatever is 5-necessary is two-hat necessary. In C this is the identity $\Box_5=\hat{\hat\Box}$.
+- **□Potential Infinity (type t).** Necessarily, for every natural number there could be at least that many propositions.
+- **□Rigid Power.** Necessarily, if a relation is rigid, so is the property of being a rigid relation that entails it.
+- **□Self-atoms are atoms.** Necessarily, at each relational type, every self-atom is an atom.
+- **□Self-atoms are atoms (type t).** Necessarily, every self-atom is an atom.
+- **□Self-atoms are strong atoms.** Necessarily, at each relational type, every self-atom is a strong atom: it necessarily entails every entity of the type or its negation.
+- **□Self-atoms are strong atoms (type t).** Necessarily, every self-atom is a strong atom.
+- **Persistent Comprehension.** Every relation, including a proposition, is coextensive with a persistent one.
+- **Plenitude.** Every total single-valued binary relation is represented by an operation. Its output type is relational, as required by the type system.
+- **Possible Infinity (type t).** Possibly there are not finitely many propositions: the Axiom of Infinity at this type, under a diamond.
+- **Potential Infinity (type t).** For every natural number, there could be at least that many propositions: each number counted at type $t$ possibly holds of some property of propositions.
+- **Rigid Comprehension.** Every relation, including a proposition, is coextensive with a rigid one.
+- **Rigid Power.** If a relation is rigid, so is the property of being a rigid relation that entails it.
+- **Self-atoms are atoms.** At each relational type, every self-atom is an atom.
+- **Self-atoms are atoms (type t).** Every self-atom is an atom.
+- **Self-atoms are strong atoms.** At each relational type, every self-atom is a strong atom: it necessarily entails every entity of the type or its negation.
+- **Self-atoms are strong atoms (type t).** Every self-atom is a strong atom.
+- **Strong Actuality.** There is a true strong atom: a true proposition that necessarily entails every proposition or its negation.
+- **Tame Rigidity.** Every weakly rigid relation, including a proposition, is rigid.
+- **Truths are 5-necessary.** Every truth is 5-necessary: necessary under every S5 operator.
+- **Truths are two-hat necessary.** Every truth is two-hat necessary.
+- **Vicinity.** There is a true proposition that entails the possibility of each true proposition.
+- **Weak Rigid Comprehension.** Every relation, including a proposition, is coextensive with a weakly rigid one, that is, with one that is weakly persistent and weakly inextensible.
+- **Weakly Inextensible Comprehension.** Every relation, including a proposition, is coextensive with a weakly inextensible one.
+- **Weakly Rigid Power.** If a relation is weakly rigid, so is the property of being a weakly rigid relation that entails it.
+- **¬ □Countable Boolean Completeness (type t).** Necessarily, every countable property of propositions has a least upper bound, with countability relative to a type $\sigma$ as in Countable Boolean Completeness (type t); one instance for each $\sigma$.
 - **¬ □.3.** Necessarily, of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
 - **¬ Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 - **¬ Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
@@ -22,15 +69,8 @@
 - **¬ Potential Infinity (type e).** For every natural number, there could be at least that many individuals: each number counted at type $e$ possibly holds of some property of individuals.
 - **¬ McKinsey.** The McKinsey axiom: whatever is necessarily possible is possibly necessary.
 - **¬ □Actuality.** Necessarily, there is a true proposition that entails every true proposition.
-- **¬ □Boolean Completeness.** Necessarily, every property of entities of a relational type has a greatest lower bound in that type.
-- **¬ □Boolean Completeness (type t).** Necessarily, every property of propositions has a greatest lower bound.
-- **¬ □Finite Inextensibility.** Necessarily, every inextensible relation, including a proposition, is finite.
-- **¬ □Finite Rigidity.** Necessarily, every rigid relation, including a proposition, is finite.
-- **¬ □Finite Weak Inextensibility.** Necessarily, every weakly inextensible relation, including a proposition, is finite.
-- **¬ □Finite Weak Rigidity.** Necessarily, every weakly rigid relation, including a proposition, is finite.
 - **¬ □Inextensible Comprehension.** Necessarily, every relation, including a proposition, is coextensive with an inextensible one.
 - **¬ □Persistent Comprehension.** Necessarily, every relation, including a proposition, is coextensive with a persistent one.
-- **¬ □Rigid Comprehension.** Necessarily, every relation, including a proposition, is coextensive with a rigid one.
 - **¬ □Self-Atomicity.** Necessarily, at each relational type, every possible entity (one distinct from bottom) is entailed by a self-atom: a possible entity that necessarily, if instantiated, is an atom.
 - **¬ □Self-Atomicity (type t).** Necessarily, every possible proposition is entailed by a self-atom: a possible proposition that necessarily, if true, is an atom, that is, one that entails that it is the actual world.
 - **¬ □Strong Actuality.** Necessarily, there is a true strong atom: a true proposition that necessarily entails every proposition or its negation.
@@ -41,9 +81,26 @@
 - **¬ □Truths are ND-necessary.** Necessarily, every truth is ND-necessary. In C this is the identity $\Box_{\ne}=\lambda p\, .\,p$.
 - **¬ □Vanishing Actuality.** Necessarily, there is an actual-world proposition that is, necessarily, impossible if false.
 - **¬ □Vicinity.** Necessarily, there is a true proposition that entails the possibility of each true proposition.
-- **¬ □Weak Rigid Comprehension.** Necessarily, every relation, including a proposition, is coextensive with a weakly rigid one.
 - **¬ □Weakly Inextensible Comprehension.** Necessarily, every relation, including a proposition, is coextensive with a weakly inextensible one.
-- **¬ Finitude.** Every type is finite: for every tuple of types, including a single type, the universal relation is finite.
+- **¬ Atomlessness.** Atomlessness in the displayed closed propositional formulation.
+- **¬ Atoms are self-atoms (type t).** Every atom is a self-atom: necessarily, if it is true, it is an atom.
+- **¬ Atoms are strong atoms (type t).** Every atom is a strong atom.
+- **¬ BF (type t).** If every proposition necessarily has a property, then necessarily every proposition has it.
+- **¬ Everything Entails Its ND-Necessity.** Every proposition entails that it is ND-necessary.
+- **¬ 5-necessities are ND-necessary.** Whatever is 5-necessary is ND-necessary.
+- **¬ □Atomicity (type t).** Necessarily, every non-bottom proposition has an atom below it.
+- **¬ □Atomlessness.** Necessarily, every possible proposition has a possible proposition strictly below it.
+- **¬ □Atoms are self-atoms (type t).** Necessarily, every atom is a self-atom: necessarily, if it is true, it is an atom.
+- **¬ □Atoms are strong atoms (type t).** Necessarily, every atom is a strong atom.
+- **¬ □BF (type t).** Necessarily, if every proposition necessarily has a property, then necessarily every proposition has it.
+- **¬ □5-necessities are ND-necessary.** Necessarily, whatever is 5-necessary is ND-necessary. In C this is the identity $\Box_5=\Box_{\ne}$.
+- **¬ □Irrecoverability.** Necessarily, every truth could be true in such a way that, once it has been given up, it can be regained only at worlds from which everything then true is still possible.
+- **¬ □Two-hat necessities are ND-necessary.** Necessarily, whatever is two-hat necessary is ND-necessary: the distinctness-preserving modality agrees with its hat. In C this is the identity $\hat{\hat\Box}=\Box_{\ne}$.
+- **¬ Truths are ND-necessary.** Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.
+- **¬ Two-hat necessities are ND-necessary.** Whatever is two-hat necessary is ND-necessary: the distinctness-preserving modality agrees with its hat.
+- **¬ Vanishing Actuality.** There is an actual-world proposition that is, necessarily, impossible if false: a true proposition that entails every true proposition and that is true at every world from which it is possible.
+- **¬ □Tame Rigidity.** Necessarily, every weakly rigid relation, including a proposition, is rigid.
+- **¬ □Weakly Rigid Power.** Necessarily, if a relation is weakly rigid, so is the property of being a weakly rigid relation that entails it.
 
 ## Definition
 
@@ -68,6 +125,12 @@ Every instance, type by type (write-up, §§1–3). Call a family $(d_A)_{A\subs
 The numbers at a type $\sigma$ are the instances of $\mathbb N_\sigma$, the least property containing $\mathbf 0_\sigma$ and closed under $\operatorname{Suc}_\sigma$ (Background); the numerals $\mathbf 0_\sigma$, $\operatorname{Suc}_\sigma\mathbf 0_\sigma,\ldots$ are closed terms, so each denotes at every object, and transport along an arrow carries its denotation at the source to its denotation at the target. At any object $v$ reachable from the evaluation point, extensional fullness gives a property whose extension at $v$ is exactly the numerals there; it contains $\mathbf 0_\sigma$ and is closed under successor, so the numbers at $v$ are exactly the numerals, every numeral being an instance of every inductive property. Persistence of $\mathbb N_\sigma$ and, given $\Box I^*_\sigma$, the necessary distinctness of the numbers are theorems of C (the proof of necessary-rigid-comprehension-implies-arithmetic-necessitism). Inextensibility, $\Box\forall X\,.\,(\forall n\,.\,\mathbb N_\sigma n\to\Box Xn)\to\mathbb N_\sigma\le X$: at a reachable $v$ and for an arrow $j$ from $v$ to $u$, the numbers at $u$ are the numerals there, which are the transports along $j$ of the numbers at $v$, so any $X$ that necessarily holds of the numbers at $v$ holds at $u$ of the numbers there. So $\mathbb N_\sigma$ is rigid, and Arithmetic Necessitism holds at every type. No choice is used.
 
 *General argument `arguments/arithmetic-necessitism-extensionally-full`. It requires that The model is an action model, its domains perhaps restricted, that is extensionally full at every object: every set of tuples from the domains at an object is the extension, at the identity arrow, of an element of the domain of the matching relational type there. (A model whose tables are compared only up to a filter is not an action model: what is necessary need not hold at any one arrow, and the arguments that use this condition can fail.) Here: The model is ideally full, hence extensionally full at every object (Appendix D, the remark after Definition D.3): for any set $R$ of tuples from the domains at an object $V$, the intension that assigns to every arrow out of $V$ into an object $U$ a fixed set $R_U$ of tuples from $U$’s domains, with $R_V=R$, is pinned down by $\emptyset$, so it is the intension of an element of $V^{\bar\sigma\to t}$ with extension $R$ at $1_V$. By Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell, 2026-10-23.*
+
+### Fails □Countable Boolean Completeness (type t).
+
+At the object given by the condition, Countable Boolean Completeness fails at type $t$, so it is not necessary there or at the evaluation point. Let $F$ be the property whose actual extension is $\{p_0,p_1,\dots\}$. The relation given with it maps its instances one to one into the numerals, so $F$ is countable. Let $z$ be any upper bound of $F$, that is, a proposition entailed by every $p_n$, and let $r$ be a proposition compatible with $z$ and incompatible with every $p_n$. Then every $p_n$ entails $z\wedge\neg r$, which is therefore an upper bound; and $z$ does not entail it, since $z$ is compatible with $r$. So no upper bound is least.
+
+*General argument `arguments/countable-family-without-join-somewhere`. It requires that At some object reachable from the evaluation point there are pairwise distinct propositions $p_0,p_1,\dots$ such that every proposition there entailed by all of them is compatible with some proposition $r$ that is incompatible with each of them. Some property in the domain has $\{p_0,p_1,\dots\}$ as its actual extension, and some relation in the domain has as its actual extension a pairing of these propositions with numerals of some type, different propositions being paired with different numerals. In a model that compares tables along a filter or trees, a reachable object is the target of some entrance in every set of entrances belonging to the filter. Here: At $W_0$ let $p_n$ be true at the maps from $\mathbb N$ to itself that are constant on $\{0,\dots,2n-1\}$ and first change value at $2n$, for $n\ge1$. A proposition $z$ entailed by every $p_n$ is pinned down by the numbers below some $m$, so it is true at every map constant on them. Let $r$ be true at the maps that first change value at $2m+1$. The domains hold every intension that depends only on the target of an arrow, so any set of propositions, and any pairing of them with the numerals of type $t$, which are pairwise distinct, is an actual extension. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi; this formulation, Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 
 ### Fails □.3.
 
@@ -157,11 +220,23 @@ Take any object reachable from the evaluation point. For an equivalence relation
 
 *Revised 2026-12-26 by Claude Opus 5.6 (Anthropic), prompted by Cian Dorr:* The necessary forms added: the condition is about every object, and so is the argument.
 
-### Fails □Actuality, □Boolean Completeness, □Boolean Completeness (type t), □Finite Inextensibility, □Finite Rigidity, □Finite Weak Inextensibility, □Finite Weak Rigidity, □Inextensible Comprehension, □Persistent Comprehension, □Rigid Comprehension, □Self-Atomicity, □Self-Atomicity (type t), □Strong Actuality, □Strong Atomicity, □Strong Atomicity (type t), □Truths are 5-necessary, □Truths are two-hat necessary, □Truths are ND-necessary, □Vanishing Actuality, □Vicinity, □Weak Rigid Comprehension, □Weakly Inextensible Comprehension, Finitude.
+### Fails □Actuality, □Inextensible Comprehension, □Persistent Comprehension, □Self-Atomicity, □Self-Atomicity (type t), □Strong Actuality, □Strong Atomicity, □Strong Atomicity (type t), □Truths are 5-necessary, □Truths are two-hat necessary, □Truths are ND-necessary, □Vanishing Actuality, □Vicinity, □Weakly Inextensible Comprehension, □Tame Rigidity, □Weakly Rigid Power.
 
-[[finite-support-two-object-all-maps-individuals-singleton]] is seen from this model: The two records evaluate the same model at different objects, and there are arrows from this one to the other. So every pure sentence necessary here is true there. Not necessary here, since they or their necessitations fail there: [[actuality]], [[boolean-completeness-r]], [[boolean-completeness-t]], [[finite-inextensibility-r]], [[finite-rigidity-r]], [[finite-weak-inextensibility-r]], [[finite-weak-rigidity-r]], [[inextensible-comprehension-r]], [[persistent-comprehension-r]], [[rigid-comprehension-r]], [[self-atomicity-r]], [[self-atomicity-t]], [[strong-actuality]], [[strong-atomicity-r]], [[strong-atomicity-t]], [[truth-implies-five-necessity]], [[truth-implies-two-hat-necessity]], [[truths-are-nd-necessary]], [[vanishing-actuality]], [[vicinity]], [[weak-rigid-comprehension-r]], [[weakly-inextensible-comprehension-r]]. These fail there, and so fail here: [[finitude-r]].
+[[finite-support-two-object-all-maps-individuals-singleton]] is seen from this model: The two records evaluate the same model at different objects, and there are arrows from this one to the other. So every pure sentence necessary here is true there. Not necessary here, since they or their necessitations fail there: [[actuality]], [[inextensible-comprehension-r]], [[persistent-comprehension-r]], [[self-atomicity-r]], [[self-atomicity-t]], [[strong-actuality]], [[strong-atomicity-r]], [[strong-atomicity-t]], [[truth-implies-five-necessity]], [[truth-implies-two-hat-necessity]], [[truths-are-nd-necessary]], [[vanishing-actuality]], [[vicinity]], [[weakly-inextensible-comprehension-r]], [[tame-rigidity-r]], [[weakly-rigid-power-r]].
 
 *Address: `finite-support-two-object-all-maps-at-singleton-individuals-singleton-sigma-true-atom#sees-finite-support-two-object-all-maps-individuals-singleton`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
+
+### Holds B for pure sentences.
+
+This model and [[finite-support-two-object-all-maps-at-singleton-individuals-singleton]] differ only in how Σ is interpreted, so every closed pure term denotes the same in both. These hold there, and so here: [[pure-b-r]].
+
+*Address: `finite-support-two-object-all-maps-at-singleton-individuals-singleton-sigma-true-atom#same-pure-theory-as-finite-support-two-object-all-maps-at-singleton-individuals-singleton`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
+
+### Holds Actuality, Atomicity, Atomicity (type t), Axiom of Infinity (type t), Boolean Completeness, Boolean Completeness (type t), Countable Boolean Completeness, Countable Boolean Completeness (type t), ND, ND (type t), 5-necessities are two-hat necessary, Functional Choice, Gallin Extensional Comprehension, Inextensible Comprehension, Infinity Schema (type t), Irrecoverability, B, .3, 5, □Axiom of Infinity (type t), □5-necessities are two-hat necessary, □Potential Infinity (type t), □Rigid Power, □Self-atoms are atoms, □Self-atoms are atoms (type t), □Self-atoms are strong atoms, □Self-atoms are strong atoms (type t), Persistent Comprehension, Plenitude, Possible Infinity (type t), Potential Infinity (type t), Rigid Comprehension, Rigid Power, Self-atoms are atoms, Self-atoms are atoms (type t), Self-atoms are strong atoms, Self-atoms are strong atoms (type t), Strong Actuality, Tame Rigidity, Truths are 5-necessary, Truths are two-hat necessary, Vicinity, Weak Rigid Comprehension, Weakly Inextensible Comprehension, Weakly Rigid Power. Fails Atomlessness, Atoms are self-atoms (type t), Atoms are strong atoms (type t), BF (type t), Everything Entails Its ND-Necessity, 5-necessities are ND-necessary, □Atomicity (type t), □Atomlessness, □Atoms are self-atoms (type t), □Atoms are strong atoms (type t), □BF (type t), □5-necessities are ND-necessary, □Irrecoverability, □Two-hat necessities are ND-necessary, Truths are ND-necessary, Two-hat necessities are ND-necessary, Vanishing Actuality.
+
+This model and [[finite-support-two-object-all-maps-at-singleton-sigma-true-atom]] differ only in their individuals, and one of the two has a single individual. By [[single-individual-variants]], they agree on the principles about types built from $t$ alone, and a schema that holds in the other holds in the one with a single individual. These hold there, and so here: [[actuality]], [[atomicity-r]], [[atomicity-t]], [[axiom-of-infinity-t]], [[boolean-completeness-r]], [[boolean-completeness-t]], [[countable-boolean-completeness-r]], [[countable-boolean-completeness-t]], [[distinctness-necessary-r]], [[distinctness-necessary-t]], [[five-implies-two-hat-necessity]], [[functional-choice-r]], [[gallin-extensional-comprehension-r]], [[inextensible-comprehension-r]], [[infinity-t]], [[irrecoverability]], [[modal-b]], [[modal-dot-three]], [[modal-five]], [[necessary-axiom-of-infinity-t]], [[necessary-five-implies-two-hat-necessity]], [[necessary-potential-infinity-t]], [[necessary-rigid-power-r]], [[necessary-self-atoms-are-atoms-r]], [[necessary-self-atoms-are-atoms-t]], [[necessary-self-atoms-are-strong-atoms-r]], [[necessary-self-atoms-are-strong-atoms-t]], [[persistent-comprehension-r]], [[plenitude-r]], [[possible-infinity-t]], [[potential-infinity-t]], [[rigid-comprehension-r]], [[rigid-power-r]], [[self-atoms-are-atoms-r]], [[self-atoms-are-atoms-t]], [[self-atoms-are-strong-atoms-r]], [[self-atoms-are-strong-atoms-t]], [[strong-actuality]], [[tame-rigidity-r]], [[truth-implies-five-necessity]], [[truth-implies-two-hat-necessity]], [[vicinity]], [[weak-rigid-comprehension-r]], [[weakly-inextensible-comprehension-r]], [[weakly-rigid-power-r]]. These fail there, and so here: [[atomlessness]], [[atoms-are-self-atoms-t]], [[atoms-are-strong-atoms-t]], [[barcan-t]], [[everything-entails-its-nd-necessity]], [[five-implies-nd-necessity]], [[necessary-atomicity-t]], [[necessary-atomlessness]], [[necessary-atoms-are-self-atoms-t]], [[necessary-atoms-are-strong-atoms-t]], [[necessary-barcan-t]], [[necessary-five-implies-nd-necessity]], [[necessary-irrecoverability]], [[necessary-two-hat-implies-nd-necessity]], [[truths-are-nd-necessary]], [[two-hat-implies-nd-necessity]], [[vanishing-actuality]].
+
+*Address: `finite-support-two-object-all-maps-at-singleton-individuals-singleton-sigma-true-atom#single-individual-finite-support-two-object-all-maps-at-singleton-sigma-true-atom`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
 
 
 ## Notes

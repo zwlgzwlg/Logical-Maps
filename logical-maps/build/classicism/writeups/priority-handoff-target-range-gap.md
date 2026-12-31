@@ -14,6 +14,8 @@
 - **Necessity of Second-Order Analysis.** Every second-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type $\sigma$ and each second-order analytical sentence.
 - **Truths are ND-necessary.** Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.
 - **Necessity of Arithmetic.** Every arithmetical sentence is either necessarily true or necessarily false, given that possibly zero is not a successor and successor is injective on numbers, where the numbers are the finite cardinalities of properties of a type $\sigma$. One sentence for each type $\sigma$ and each arithmetical sentence at $\sigma$.
+- **□Tame Rigidity.** Necessarily, every weakly rigid relation, including a proposition, is rigid.
+- **□Transversal.** Necessarily, there is a property of properties that picks out exactly one property from each coextension class, that is, exactly one property coextensive with any given property.
 - **¬ Analytic Necessitism.** If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type $\sigma$.
 - **¬ Self-Atomicity (type t).** Every possible proposition is entailed by a self-atom: a possible proposition that necessarily, if true, is an atom, that is, one that entails that it is the actual world.
 - **¬ Functional Choice.** Every serial binary relation admits a selecting operation. Its output type is relational, as required by the type system.
@@ -148,9 +150,9 @@ Let $v$ be reachable from the evaluation point. If every type is finite at $v$ t
 
 *Revised 2026-11-26 by Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell:* Reworded for real number structures as numbers and reals with a membership relation (Background, Analysis), in place of complete ordered fields. The verdict is unchanged.
 
-### Fails □.3.
+### Holds □Tame Rigidity, □Transversal. Fails □.3.
 
-[[symmetric-range-gap-individuals-singleton]] is seen from this model: Every entity has a component at the exit, compared exactly and unchanged by the letters, so whatever is necessary is true at the exit. The exit leads to the evaluation point of [[symmetric-range-gap]] with one individual. So every pure sentence necessary here is true there. Not necessary here, since they or their necessitations fail there: [[modal-dot-three]].
+[[symmetric-range-gap-individuals-singleton]] is seen from this model: Every entity has a component at the exit, compared exactly and unchanged by the letters, so whatever is necessary is true at the exit. The exit leads to the evaluation point of [[symmetric-range-gap]] with one individual. So every pure sentence necessary here is true there. Not necessary here, since they or their necessitations fail there: [[modal-dot-three]]. Necessary here, since they are true here and necessary at the evaluation point of each model this one is recorded as seeing, and every other object here belongs to one of those: [[necessary-tame-rigidity-r]], [[necessary-transversal-r]].
 
 *Address: `priority-handoff-target-range-gap#sees-symmetric-range-gap-individuals-singleton`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 

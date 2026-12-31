@@ -13,8 +13,50 @@
 - **No Pure Contingency.** Each closed sentence of the pure language, if true, is necessary. This is a sentence schema, not a quantifier over propositions.
 - **Truths are ND-necessary.** Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.
 - **Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
+- **Analytic Necessitism.** If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type $\sigma$.
+- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
+- **Boolean Completeness.** Every property of entities of a relational type has a greatest lower bound in that type.
+- **Boolean Completeness (type t).** Every property of propositions has a greatest lower bound.
+- **Countable Boolean Completeness.** Every countable property of entities of a relational type has a least upper bound in that type, where a property is countable relative to a type $\sigma$ when it injects into the finite cardinalities of properties of type $\sigma$; one instance for each $\sigma$.
+- **Countable Boolean Completeness (type t).** Every countable property of propositions has a least upper bound, where a property is countable relative to a type $\sigma$ when it injects into the finite cardinalities of properties of type $\sigma$; one instance for each $\sigma$.
+- **Intensional Choice.** If a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.
+- **Modal Well-Ordering.** Every type, including e, has a relation that is necessarily a well-order of it.
+- **Modalized Relational Choice.** Every necessarily serial relation is entailed by a necessarily functional relation.
+- **□Boolean Completeness.** Necessarily, every property of entities of a relational type has a greatest lower bound in that type.
+- **□Boolean Completeness (type t).** Necessarily, every property of propositions has a greatest lower bound.
+- **□Countable Boolean Completeness.** Necessarily, every countable property of entities of a relational type has a least upper bound in that type, with countability relative to a type $\sigma$ as in Countable Boolean Completeness; one instance for each $\sigma$.
+- **□Countable Boolean Completeness (type t).** Necessarily, every countable property of propositions has a least upper bound, with countability relative to a type $\sigma$ as in Countable Boolean Completeness (type t); one instance for each $\sigma$.
+- **□Intensional Choice.** Necessarily, if a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.
+- **□Modalized Relational Choice.** Necessarily, every necessarily serial relation is entailed by a necessarily functional relation.
+- **□Relational Choice.** Necessarily, every serial binary relation has a functional subrelation.
+- **□Rigid Comprehension.** Necessarily, every relation, including a proposition, is coextensive with a rigid one.
+- **□Rigid Power.** Necessarily, if a relation is rigid, so is the property of being a rigid relation that entails it.
+- **□Tame Rigidity.** Necessarily, every weakly rigid relation, including a proposition, is rigid.
+- **□Transversal Choice.** Necessarily, every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.
+- **□Weak Rigid Comprehension.** Necessarily, every relation, including a proposition, is coextensive with a weakly rigid one.
+- **□Weakly Rigid Power.** Necessarily, if a relation is weakly rigid, so is the property of being a weakly rigid relation that entails it.
+- **□Well-Ordering.** Necessarily, every type, including e, is well-ordered by some relation.
+- **Relational Choice.** Every serial binary relation has a functional subrelation.
+- **Rigid Comprehension.** Every relation, including a proposition, is coextensive with a rigid one.
+- **Rigid Power.** If a relation is rigid, so is the property of being a rigid relation that entails it.
+- **Second-Order Analytic Necessitism.** If there could be a real number structure, there is a rigid one, necessarily a real number structure, together with represented powers of every arity up to $n$: rigid properties of rigid relations among the structure's numbers and reals that necessarily represent every relation on them. One sentence for each type $\sigma$ and each $n\ge1$.
+- **Tame Rigidity.** Every weakly rigid relation, including a proposition, is rigid.
+- **Transversal Choice.** Every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.
+- **Weak Rigid Comprehension.** Every relation, including a proposition, is coextensive with a weakly rigid one, that is, with one that is weakly persistent and weakly inextensible.
+- **Weakly Rigid Power.** If a relation is weakly rigid, so is the property of being a weakly rigid relation that entails it.
+- **Well-Ordering.** Every type, including e, is well-ordered by some relation.
+- **Zorn's Lemma.** If a preorder is such that every chain, that is, every property it totally orders, has an upper bound, then something is maximal: everything above it is also below it.
 - **¬ Witnessed Possibility.** For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.
 - **¬ Strong Atomicity (type t).** Every possible proposition is entailed by a strong atom, one that is possible and necessarily entails every proposition or its negation.
+- **¬ Grz.** The Grzegorczyk axiom: every truth could be true and necessarily impossible if false.
+- **¬ Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
+- **¬ Irrecoverability.** Every truth could be true in such a way that, once it has been given up, it can be regained only at worlds from which everything now true is still possible.
+- **¬ McKinsey.** The McKinsey axiom: whatever is necessarily possible is possibly necessary.
+- **¬ .2.** The Geach axiom, or .2: whatever is possibly necessary is necessarily possible.
+- **¬ □Grz.** Necessarily, every truth could be true and necessarily impossible if false.
+- **¬ □Irrecoverability.** Necessarily, every truth could be true in such a way that, once it has been given up, it can be regained only at worlds from which everything then true is still possible.
+- **¬ □McKinsey.** Necessarily, whatever is necessarily possible is possibly necessary.
+- **¬ □.2.** Necessarily, whatever is possibly necessary is necessarily possible.
 
 ## Definition
 
@@ -59,6 +101,12 @@ The designated point of [[full-monoid-ac-equals-bc]] has these pure verdicts. Th
 At both chosen source settings there is one individual throughout, the actual extensions are unrestricted, and arbitrarily many scalar atoms give finite principal intervals. Thus every small algebra has a representation there. The expansion preserves each pure instance.
 
 *Write-up: [countable-bases-and-mathematical-possibilism](countable-bases-and-mathematical-possibilism.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#finite-benchmark-sources-satisfying-possibilism`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
+
+### Holds Analytic Necessitism, Arithmetic Necessitism, Boolean Completeness, Boolean Completeness (type t), Countable Boolean Completeness, Countable Boolean Completeness (type t), Intensional Choice, Modal Well-Ordering, Modalized Relational Choice, □Boolean Completeness, □Boolean Completeness (type t), □Countable Boolean Completeness, □Countable Boolean Completeness (type t), □Intensional Choice, □Modalized Relational Choice, □Relational Choice, □Rigid Comprehension, □Rigid Power, □Tame Rigidity, □Transversal Choice, □Weak Rigid Comprehension, □Weakly Rigid Power, □Well-Ordering, Relational Choice, Rigid Comprehension, Rigid Power, Second-Order Analytic Necessitism, Tame Rigidity, Transversal Choice, Weak Rigid Comprehension, Weakly Rigid Power, Well-Ordering, Zorn's Lemma. Fails Grz, Infinity Schema (type e), Irrecoverability, McKinsey, .2, □Grz, □Irrecoverability, □McKinsey, □.2.
+
+The same closed pure sentences are true here as at [[full-monoid-ac-equals-bc]]: The expansion is a model of the complete pure theory of the source's evaluation point. These hold there, and so here: [[analytic-necessitism]], [[arithmetic-necessitism]], [[boolean-completeness-r]], [[boolean-completeness-t]], [[countable-boolean-completeness-r]], [[countable-boolean-completeness-t]], [[intensional-choice-r]], [[modal-well-ordering-r]], [[modalized-relational-choice-r]], [[necessary-boolean-completeness-r]], [[necessary-boolean-completeness-t]], [[necessary-countable-boolean-completeness-r]], [[necessary-countable-boolean-completeness-t]], [[necessary-intensional-choice-r]], [[necessary-modalized-relational-choice-r]], [[necessary-relational-choice-r]], [[necessary-rigid-comprehension-r]], [[necessary-rigid-power-r]], [[necessary-tame-rigidity-r]], [[necessary-transversal-choice-r]], [[necessary-weak-rigid-comprehension-r]], [[necessary-weakly-rigid-power-r]], [[necessary-well-ordering-r]], [[relational-choice-r]], [[rigid-comprehension-r]], [[rigid-power-r]], [[second-order-analytic-necessitism]], [[tame-rigidity-r]], [[transversal-choice-r]], [[weak-rigid-comprehension-r]], [[weakly-rigid-power-r]], [[well-ordering-r]], [[zorn-r]]. These fail there, and so here: [[grz]], [[infinity-e]], [[irrecoverability]], [[mckinsey]], [[modal-dot-two]], [[necessary-grz]], [[necessary-irrecoverability]], [[necessary-mckinsey]], [[necessary-modal-dot-two]].
+
+*Address: `independent-numeral-predicates-source-full-monoid-ac-equals-bc#same-pure-theory-as-full-monoid-ac-equals-bc`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
 
 
 ## Sources

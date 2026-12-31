@@ -17,6 +17,9 @@
 - **Vanishing Actuality.** There is an actual-world proposition that is, necessarily, impossible if false: a true proposition that entails every true proposition and that is true at every world from which it is possible.
 - **Persistent Comprehension.** Every relation, including a proposition, is coextensive with a persistent one.
 - **Transversal.** There is a property of properties that picks out exactly one property from each coextension class, that is, exactly one property coextensive with any given property.
+- **□5-necessities are ND-necessary.** Necessarily, whatever is 5-necessary is ND-necessary. In C this is the identity $\Box_5=\Box_{\ne}$.
+- **□5-necessities are two-hat necessary.** Necessarily, whatever is 5-necessary is two-hat necessary. In C this is the identity $\Box_5=\hat{\hat\Box}$.
+- **□Two-hat necessities are ND-necessary.** Necessarily, whatever is two-hat necessary is ND-necessary: the distinctness-preserving modality agrees with its hat. In C this is the identity $\hat{\hat\Box}=\Box_{\ne}$.
 - **¬ Grz.** The Grzegorczyk axiom: every truth could be true and necessarily impossible if false.
 - **¬ Possibly Witnessed Possibility.** For pure formulas P with free variables among a finite tuple x and distinct matching constants c, a possible witness to P entails that P at those constants is possible. Equivalently, P necessary at the constants is necessary universally.
 - **¬ □Boolean Completeness (type t).** Necessarily, every property of propositions has a greatest lower bound.
@@ -36,6 +39,7 @@
 - **¬ □Truths are 5-necessary.** Necessarily, every truth is 5-necessary: necessary under every S5 operator. In C this is the identity $\Box_5=\lambda p\, .\,p$.
 - **¬ □Truths are two-hat necessary.** Necessarily, every truth is two-hat necessary. In C this is the identity $\hat{\hat\Box}=\lambda p\, .\,p$.
 - **¬ □Truths are ND-necessary.** Necessarily, every truth is ND-necessary. In C this is the identity $\Box_{\ne}=\lambda p\, .\,p$.
+- **¬ B for pure sentences.** The B instance for every closed sentence in the pure language.
 
 ## Definition
 
@@ -139,9 +143,9 @@ The argument split-proposition-mckinsey at the identity of that object refutes M
 
 *General argument `arguments/split-proposition-necessary-mckinsey`. It requires that At some object reachable from the evaluation point, some proposition is split, as in split-proposition. Here: At the root, as in split-proposition. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.*
 
-### Fails □Countable Boolean Completeness (type t), □Intensional Choice, □Truths are 5-necessary, □Truths are two-hat necessary, □Truths are ND-necessary.
+### Holds □5-necessities are ND-necessary, □5-necessities are two-hat necessary, □Two-hat necessities are ND-necessary. Fails □Countable Boolean Completeness (type t), □Intensional Choice, □Truths are 5-necessary, □Truths are two-hat necessary, □Truths are ND-necessary, B for pure sentences.
 
-[[bounded-partial-injections]] is seen from this model: The single entrance leads to the designated point of the component, which is [[bounded-partial-injections]]. So every pure sentence necessary here is true there. Not necessary here, since they or their necessitations fail there: [[countable-boolean-completeness-t]], [[intensional-choice-r]], [[truth-implies-five-necessity]], [[truth-implies-two-hat-necessity]], [[truths-are-nd-necessary]].
+[[bounded-partial-injections]] is seen from this model: The single entrance leads to the designated point of the component, which is [[bounded-partial-injections]]. So every pure sentence necessary here is true there. Not necessary here, since they or their necessitations fail there: [[countable-boolean-completeness-t]], [[intensional-choice-r]], [[truth-implies-five-necessity]], [[truth-implies-two-hat-necessity]], [[truths-are-nd-necessary]]. Every pure truth is necessary there, and the two models differ on a pure principle ([[actuality]]), so some pure truth here is false there for good. Necessary here, since they are true here and necessary at the evaluation point of each model this one is recorded as seeing, and every other object here belongs to one of those: [[necessary-five-implies-nd-necessity]], [[necessary-five-implies-two-hat-necessity]], [[necessary-two-hat-implies-nd-necessity]].
 
 *Address: `isolated-entrance-to-truncated-pairs-component-partial-injections#sees-bounded-partial-injections`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 

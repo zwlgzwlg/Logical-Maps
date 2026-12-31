@@ -358,6 +358,12 @@ relation, including a proposition, is coextensive with an inextensible
 one.</li>
 <li><strong>□Rigid Power.</strong> Necessarily, if a relation is rigid,
 so is the property of being a rigid relation that entails it.</li>
+<li><strong>Atoms are strong atoms.</strong> At each relational type,
+every atom is a strong atom: it necessarily entails every entity of the
+type or its negation.</li>
+<li><strong>Atoms are self-atoms.</strong> At each relational type,
+every atom is a self-atom: necessarily, if it is instantiated, it is an
+atom.</li>
 <li><strong>Boolean Completeness.</strong> Every property of entities of
 a relational type has a greatest lower bound in that type.</li>
 <li><strong>Axiom of Infinity (type t).</strong> There are not finitely
@@ -373,6 +379,8 @@ true and necessarily impossible if false.</li>
 necessary is necessarily possible.</li>
 <li><strong>□.2.</strong> Necessarily, whatever is possibly necessary is
 necessarily possible.</li>
+<li><strong>□Axiom of Infinity (type t).</strong> Necessarily, there are
+not finitely many propositions.</li>
 <li><strong>McKinsey.</strong> The McKinsey axiom: whatever is
 necessarily possible is possibly necessary.</li>
 <li><strong>□McKinsey.</strong> Necessarily, whatever is necessarily
@@ -386,6 +394,20 @@ carrier type, every complete Boolean algebra whose carrier contains no
 power-closed subcollection strictly larger than the inexact ordinal
 benchmark over individuals is relationally order-isomorphic to the
 propositions entailing some proposition.</li>
+<li><strong>¬ □Atoms are strong atoms (type t).</strong> Necessarily,
+every atom is a strong atom.</li>
+<li><strong>¬ □Strong Atomicity (type t).</strong> Necessarily, every
+possible proposition is entailed by a strong atom, one that is possible
+and necessarily entails every proposition or its negation.</li>
+<li><strong>¬ □Atoms are self-atoms (type t).</strong> Necessarily,
+every atom is a self-atom: necessarily, if it is true, it is an
+atom.</li>
+<li><strong>¬ □Self-Atomicity (type t).</strong> Necessarily, every
+possible proposition is entailed by a self-atom: a possible proposition
+that necessarily, if true, is an atom, that is, one that entails that it
+is the actual world.</li>
+<li><strong>¬ Atomicity (type t).</strong> Every non-bottom proposition
+has an atom below it.</li>
 <li><strong>¬ .3.</strong> The axiom .3: of any two propositions,
 necessarily the first is false unless settled true, or necessarily the
 second is.</li>
@@ -411,6 +433,8 @@ a diamond.</li>
 number, there could be at least that many individuals: each number
 counted at type <span class="math inline">e</span> possibly holds of
 some property of individuals.</li>
+<li><strong>¬ B for pure sentences.</strong> The B instance for every
+closed sentence in the pure language.</li>
 <li><strong>¬ Relational Choice.</strong> Every serial binary relation
 has a functional subrelation.</li>
 <li><strong>¬ Modal Freedom (signature Σ).</strong> For pure formulas P
@@ -582,6 +606,29 @@ Address:
 <code>symmetric-finite-image-target-individuals-singleton-sigma-true-atom#finite-scalar-atom-obstruction</code>.
 By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi,
 2026-11-27.</em></p>
+<h3 id="holds-atoms-are-strong-atoms-atoms-are-self-atoms.">Holds Atoms
+are strong atoms, Atoms are self-atoms.</h3>
+<p>Let <span class="math inline">X</span> be an atom of a relational
+type at the first object. It has no instances at an entrance: if it has
+the tuple <span class="math inline">\bar y</span> at the entrance <span
+class="math inline">h</span>, let the finite set <span
+class="math inline">N</span> pin it down, and let <span
+class="math inline">a\ne c</span> be points with <span
+class="math inline">c</span> outside <span class="math inline">N</span>;
+there are entrances that agree with <span class="math inline">h</span>
+on <span class="math inline">N</span> and give <span
+class="math inline">a</span> and <span class="math inline">c</span> the
+same image, and others that do not, and <span class="math inline">\bar
+y</span> is an instance of <span class="math inline">X</span> at all of
+them, so the proposition that <span class="math inline">a</span> and
+<span class="math inline">c</span> have the same image divides <span
+class="math inline">X</span>. So <span class="math inline">X</span>
+becomes <span class="math inline">\bot</span> at every entrance. The
+other arrows are invertible, so it is an atom at each of them.</p>
+<p><em>Address:
+<code>symmetric-finite-image-target-individuals-singleton-sigma-true-atom#atoms-at-the-first-object</code>.
+By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr,
+2026-12-31.</em></p>
 <h3 id="holds-boolean-completeness.">Holds Boolean Completeness.</h3>
 <p>At every relational type: a property <span
 class="math inline">F</span> of type-<span
@@ -657,6 +704,123 @@ notes (proof of Proposition 40), nothing in the theorem uses a single
 object, pinning, separation, amalgamability and hulls all quantifying
 over arrows with a fixed target; the condition hull-conditions now says
 so.</p>
+<h3
+id="fails-atoms-are-strong-atoms-type-t-strong-atomicity-type-t.">Fails
+□Atoms are strong atoms (type t), □Strong Atomicity (type t).</h3>
+<p>At the object given by the condition the principles fail. Let <span
+class="math inline">p</span>, <span class="math inline">h</span>, <span
+class="math inline">j</span>, <span class="math inline">j&#39;</span> be
+as given, and let <span class="math inline">q</span> be the proposition
+at the target of <span class="math inline">h</span> that contains <span
+class="math inline">j</span> and not <span
+class="math inline">j&#39;</span>. After <span
+class="math inline">h</span> the transport of <span
+class="math inline">p</span> is true at <span
+class="math inline">j</span> and at <span
+class="math inline">j&#39;</span>, so it entails neither <span
+class="math inline">q</span> nor <span class="math inline">\neg
+q</span>. A strong atom necessarily entails every proposition or its
+negation. So the atom <span class="math inline">p</span> is not a strong
+atom. Nothing but <span class="math inline">p</span> itself and the
+bottom proposition entails <span class="math inline">p</span>, so no
+strong atom entails it.</p>
+<p><em>General argument
+<code>arguments/atom-divided-after-an-arrow-somewhere</code>. It
+requires that At some object reachable from the evaluation point some
+atom <span class="math inline">p</span> among the propositions has the
+following property. For some arrow <span class="math inline">h</span>
+and arrows <span class="math inline">j,j&#39;</span> out of the target
+of <span class="math inline">h</span>, both <span
+class="math inline">j\circ h</span> and <span
+class="math inline">j&#39;\circ h</span> are in <span
+class="math inline">p</span>, while some proposition at the target of
+<span class="math inline">h</span> contains <span
+class="math inline">j</span> and not <span
+class="math inline">j&#39;</span>. (So it is when an arrow <span
+class="math inline">k=j\circ h=j&#39;\circ h</span>, with <span
+class="math inline">j\ne j&#39;</span>, makes up a proposition by
+itself.) Here: At the second object let <span
+class="math inline">p</span> be true at the constant maps; they are all
+images of one another under permutations, so <span
+class="math inline">p</span> is an atom. For <span
+class="math inline">k</span> constant, <span class="math inline">m\circ
+k</span> is constant for every <span class="math inline">m</span>, while
+the proposition true at the permutations separates the identity from the
+constant maps. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi; this
+formulation, Claude Opus 5.6 (Anthropic), prompted by Cian Dorr,
+2026-12-26.</em></p>
+<h3 id="fails-atoms-are-self-atoms-type-t-self-atomicity-type-t.">Fails
+□Atoms are self-atoms (type t), □Self-Atomicity (type t).</h3>
+<p>At the object given by the condition the principles fail. Let <span
+class="math inline">p</span>, <span class="math inline">k</span>, <span
+class="math inline">m</span>, <span class="math inline">m&#39;</span> be
+as given, and let <span class="math inline">q</span> be the proposition
+at the target of <span class="math inline">k</span> that contains <span
+class="math inline">m</span> and not <span
+class="math inline">m&#39;</span>. The atom <span
+class="math inline">p</span> is true at <span
+class="math inline">k</span>. There the transport <span
+class="math inline">kp</span> of <span class="math inline">p</span> is
+true at both <span class="math inline">m</span> and <span
+class="math inline">m&#39;</span>, so <span class="math inline">kp\wedge
+q</span> is not the bottom proposition, entails <span
+class="math inline">kp</span> and is not entailed by it. So <span
+class="math inline">p</span>, though true at <span
+class="math inline">k</span>, is not an atom there: it is not a
+self-atom. Nothing but <span class="math inline">p</span> itself and the
+bottom proposition entails <span class="math inline">p</span>, so no
+self-atom entails it.</p>
+<p><em>General argument
+<code>arguments/atom-divided-where-true-somewhere</code>. It requires
+that At some object reachable from the evaluation point some atom <span
+class="math inline">p</span> among the propositions has the following
+property. For some arrow <span class="math inline">k</span> in <span
+class="math inline">p</span> and arrows <span
+class="math inline">m,m&#39;</span> out of the target of <span
+class="math inline">k</span>, both <span class="math inline">m\circ
+k</span> and <span class="math inline">m&#39;\circ k</span> are in <span
+class="math inline">p</span>, while some proposition at the target of
+<span class="math inline">k</span> contains <span
+class="math inline">m</span> and not <span
+class="math inline">m&#39;</span>. (So it is when <span
+class="math inline">k</span> alone makes up a proposition, <span
+class="math inline">m\circ k=k</span> for some <span
+class="math inline">m</span> other than the identity, and some
+proposition at the target of <span class="math inline">k</span> contains
+the identity and not <span class="math inline">m</span>.) Here: At the
+second object let <span class="math inline">p</span> be true at the
+constant maps; they are all images of one another under permutations, so
+<span class="math inline">p</span> is an atom. For <span
+class="math inline">k</span> constant, <span class="math inline">m\circ
+k</span> is constant for every <span class="math inline">m</span>, while
+the proposition true at the permutations separates the identity from the
+constant maps. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi; this
+formulation, Claude Opus 5.6 (Anthropic), prompted by Cian Dorr,
+2026-12-26.</em></p>
+<h3 id="fails-atomicity-type-t.">Fails Atomicity (type t).</h3>
+<p>An atom that entails <span class="math inline">p</span> would be an
+atom of the algebra of propositions that entail <span
+class="math inline">p</span>, and this has none. So <span
+class="math inline">p</span> is possible and is entailed by no atom.</p>
+<p><em>General argument <code>arguments/atomless-interval</code>. It
+requires that At the evaluation object some proposition <span
+class="math inline">p</span> other than the bottom one is such that the
+propositions that entail it form, under entailment, a Boolean algebra
+without atoms: such as the clopen subsets of Cantor space, or the
+subsets of an infinite set of numbers, two of them being identified when
+they differ by a finite set. Here: Let <span
+class="math inline">p</span> be true at the entrances. Let <span
+class="math inline">q</span> entail it, be true at the entrance <span
+class="math inline">h</span> and be pinned down by the finite set <span
+class="math inline">N</span>; let <span class="math inline">a\ne
+c</span> be points, <span class="math inline">c</span> outside <span
+class="math inline">N</span>. Every function is an entrance, so <span
+class="math inline">q</span> is true at entrances that agree with <span
+class="math inline">h</span> on <span class="math inline">N</span> and
+give <span class="math inline">a</span> and <span
+class="math inline">c</span> the same image, and at others that do not.
+By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi; this formulation,
+Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.</em></p>
 <h3 id="holds-axiom-of-infinity-type-t-infinity-schema-type-t.">Holds
 Axiom of Infinity (type t), Infinity Schema (type t).</h3>
 <p>The Infinity schema at type <span class="math inline">t</span> holds,
@@ -1030,6 +1194,52 @@ Cian Dorr:</em> Stated for permutations that preserve the extension of
 <span class="math inline">G</span>, with symmetry and pinning as the
 usual case, so that it no longer requires symmetric-domains and covers
 infinite pinning sets, sinks and symmetries that are not arrows.</p>
+<h3 id="holds-axiom-of-infinity-type-t.">Holds □Axiom of Infinity (type
+t).</h3>
+<p>As for individuals (necessary-axiom-of-infinity-individuals), at type
+<span class="math inline">t</span>. At the identity arrow of each
+reachable object <span class="math inline">v</span>, with <span
+class="math inline">\Phi</span> of type <span
+class="math inline">(tt)t</span> holding there of exactly the properties
+of propositions with finite extension, <span class="math inline">\lambda
+Y^{(tt)t}\, .\,\forall X^{tt}\, .\,YX\to\Phi X</span> is in the domain,
+holds of <span class="math inline">\mathbf 0_t</span>, and passes to
+successors, identity at <span class="math inline">t</span> being literal
+at <span class="math inline">1_v</span>; so every finite cardinality
+holds only of properties with finite extension, and none holds of the
+universal property of propositions, whose extension is the infinite set
+of propositions at <span class="math inline">v</span>. So the Axiom of
+Infinity at type <span class="math inline">t</span> holds at every
+reachable object, and its necessitation at the evaluation point.</p>
+<p><em>General argument
+<code>arguments/necessary-axiom-of-infinity-propositions</code>. It
+requires that At every object <span class="math inline">v</span>
+reachable from the evaluation point, and for <span
+class="math inline">\sigma=e</span> and <span
+class="math inline">\sigma=t</span>: identity at type <span
+class="math inline">\sigma</span> is literal at the identity arrow of
+<span class="math inline">v</span>, and some entity of type <span
+class="math inline">(\sigma t)t</span> in the domain at <span
+class="math inline">v</span> holds, at the identity arrow of <span
+class="math inline">v</span>, of exactly those entities of type <span
+class="math inline">\sigma t</span> in the domain there whose extension
+at that arrow is finite. Extensional fullness at every object gives
+this, and so does codomain-intensions, the intension with value <span
+class="math inline">S_U</span> at every arrow into <span
+class="math inline">U</span> being in the domain for any sets <span
+class="math inline">S_U</span>. Here: The profile that holds at each
+arrow of the entities of type <span class="math inline">\sigma t</span>
+with finite extension at its target depends only on the target, so it is
+pinned down by <span class="math inline">\emptyset</span>, and it is
+symmetric, since symmetries preserve finiteness. The haecceity of an
+entity is symmetric and pinned down by a set pinning the entity, so
+identity is literal. It requires that There are infinitely many
+propositions at every object reachable from the evaluation point. Here:
+For points <span class="math inline">a,b_0,b_1,\dots</span> of either
+object, the propositions that <span class="math inline">a</span> and
+<span class="math inline">b_n</span> have the same image are different.
+By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
+2026-10-31.</em></p>
 <h3
 id="fails-axiom-of-infinity-type-e-infinity-schema-type-e-possible-infinity-type-e.">Fails
 Axiom of Infinity (type e), Infinity Schema (type e), Possible Infinity
@@ -1061,6 +1271,27 @@ Possible Infinity each implying Potential Infinity.</p>
 that There is exactly one individual, at every world. Here: There is a
 single individual at every object. By Claude Fable 5.2 (Anthropic),
 prompted by Zachary Goodsell, 2026-11-24.</em></p>
+<h3 id="fails-b-for-pure-sentences.">Fails B for pure sentences.</h3>
+<p>Let <span class="math inline">\varphi</span> be the sentence. It is
+true, and at the world in question <span
+class="math inline">\Box\neg\varphi</span> is true, so <span
+class="math inline">\Diamond\varphi</span> is possibly false: <span
+class="math inline">\varphi\land\neg\Box\Diamond\varphi</span>. This
+contradicts B for pure sentences. The argument fewer-propositions-after
+is the case in which <span class="math inline">\varphi</span> says that
+there are at least <span class="math inline">n</span> propositions.</p>
+<p><em>General argument <code>arguments/pure-truth-lost-pure-b</code>.
+It requires that Some closed pure sentence is true at the evaluation
+point, while at some world seen from there it is false for ever: false
+there and at every world seen from there. For example, there is exactly
+one individual at the evaluation object, and there are always several at
+some later object. (The model need not be an action model.) Here:
+Atomicity (type <span class="math inline">t</span>) is false at the
+first object, by the argument atomless-interval. At the second object,
+from which no arrow leads elsewhere, every set of arrows that respects
+the symmetries is a proposition, so it is true there and at every later
+world. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr,
+2026-12-26.</em></p>
 <h3 id="fails-relational-choice.">Fails Relational Choice.</h3>
 <p>Suppose <span class="math inline">S</span> is a functional
 subrelation of <span class="math inline">U</span> at the evaluation

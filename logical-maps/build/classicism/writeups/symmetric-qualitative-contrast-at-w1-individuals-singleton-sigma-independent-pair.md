@@ -14,6 +14,8 @@
 - **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
 - **Independence (signature Σ).** No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.
 - **□Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
+- **Analytic Necessitism.** If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type $\sigma$.
+- **Second-Order Analytic Necessitism.** If there could be a real number structure, there is a rigid one, necessarily a real number structure, together with represented powers of every arity up to $n$: rigid properties of rigid relations among the structure's numbers and reals that necessarily represent every relation on them. One sentence for each type $\sigma$ and each $n\ge1$.
 - **¬ Actuality.** There is a true proposition that entails every true proposition.
 - **¬ Atomicity (type t).** Every non-bottom proposition has an atom below it.
 - **¬ Boolean Completeness (type t).** Every property of propositions has a greatest lower bound.
@@ -126,6 +128,12 @@ The numeral $\operatorname{Suc}_e\operatorname{Suc}_e\mathbf{0}_e$, a finite car
 [[symmetric-qualitative-contrast-individuals-singleton]] is seen from this model: The two records evaluate the same model at different objects, and there are arrows from this one to the other. So every pure sentence necessary here is true there. Not necessary here, since they or their necessitations fail there: [[modalized-relational-choice-r]], [[relational-choice-r]], [[transversal-choice-r]], [[well-ordering-r]]. These fail there, and so fail here: [[modal-well-ordering-r]], [[no-pure-contingency-r]].
 
 *Address: `symmetric-qualitative-contrast-at-w1-individuals-singleton-sigma-independent-pair#sees-symmetric-qualitative-contrast-individuals-singleton`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
+
+### Holds Analytic Necessitism, Second-Order Analytic Necessitism.
+
+This model and [[symmetric-qualitative-contrast-at-w1-individuals-singleton]] differ only in how Σ is interpreted, so every closed pure term denotes the same in both. These hold there, and so here: [[analytic-necessitism]], [[second-order-analytic-necessitism]].
+
+*Address: `symmetric-qualitative-contrast-at-w1-individuals-singleton-sigma-independent-pair#same-pure-theory-as-symmetric-qualitative-contrast-at-w1-individuals-singleton`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-31.*
 
 
 ## Notes

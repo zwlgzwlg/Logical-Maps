@@ -20,6 +20,11 @@
 - **Transversal.** There is a property of properties that picks out exactly one property from each coextension class, that is, exactly one property coextensive with any given property.
 - **Possible Infinity (type t).** Possibly there are not finitely many propositions: the Axiom of Infinity at this type, under a diamond.
 - **Potential Infinity (type t).** For every natural number, there could be at least that many propositions: each number counted at type $t$ possibly holds of some property of propositions.
+- **□Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
+- **□Inextensible Comprehension.** Necessarily, every relation, including a proposition, is coextensive with an inextensible one.
+- **□Potential Infinity (type t).** Necessarily, for every natural number there could be at least that many propositions.
+- **□Transversal.** Necessarily, there is a property of properties that picks out exactly one property from each coextension class, that is, exactly one property coextensive with any given property.
+- **□Weakly Inextensible Comprehension.** Necessarily, every relation, including a proposition, is coextensive with a weakly inextensible one.
 - **¬ Grz.** The Grzegorczyk axiom: every truth could be true and necessarily impossible if false.
 - **¬ Possibly Witnessed Possibility.** For pure formulas P with free variables among a finite tuple x and distinct matching constants c, a possible witness to P entails that P at those constants is possible. Equivalently, P necessary at the constants is necessary universally.
 - **¬ □Actuality.** Necessarily, there is a true proposition that entails every true proposition.
@@ -41,6 +46,7 @@
 - **¬ □Transversal Choice.** Necessarily, every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.
 - **¬ □Well-Ordering.** Necessarily, every type, including e, is well-ordered by some relation.
 - **¬ Modal Well-Ordering.** Every type, including e, has a relation that is necessarily a well-order of it.
+- **¬ B for pure sentences.** The B instance for every closed sentence in the pure language.
 
 ## Definition
 
@@ -156,9 +162,9 @@ The argument split-proposition-mckinsey at the identity of that object refutes M
 
 *General argument `arguments/split-proposition-necessary-mckinsey`. It requires that At some object reachable from the evaluation point, some proposition is split, as in split-proposition. Here: At the root, as in split-proposition. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.*
 
-### Holds Possible Infinity (type t), Potential Infinity (type t). Fails □Intensional Choice, □Modalized Relational Choice, □Relational Choice, □Transversal Choice, □Well-Ordering, Modal Well-Ordering.
+### Holds Possible Infinity (type t), Potential Infinity (type t), □Axiom of Infinity (type t), □Inextensible Comprehension, □Potential Infinity (type t), □Transversal, □Weakly Inextensible Comprehension. Fails □Intensional Choice, □Modalized Relational Choice, □Relational Choice, □Transversal Choice, □Well-Ordering, Modal Well-Ordering, B for pure sentences.
 
-[[symmetric-integer-paired-stages]] is seen from this model: The single entrance leads to the designated point of the component, which is [[symmetric-integer-paired-stages]]. So every pure sentence necessary here is true there. Not necessary here, since they or their necessitations fail there: [[intensional-choice-r]], [[modalized-relational-choice-r]], [[relational-choice-r]], [[transversal-choice-r]], [[well-ordering-r]]. These hold there, and pass from the one model to the other: [[possible-infinity-t]], [[potential-infinity-t]]. These fail there, and so fail here: [[modal-well-ordering-r]].
+[[symmetric-integer-paired-stages]] is seen from this model: The single entrance leads to the designated point of the component, which is [[symmetric-integer-paired-stages]]. So every pure sentence necessary here is true there. Not necessary here, since they or their necessitations fail there: [[intensional-choice-r]], [[modalized-relational-choice-r]], [[relational-choice-r]], [[transversal-choice-r]], [[well-ordering-r]]. These hold there, and pass from the one model to the other: [[possible-infinity-t]], [[potential-infinity-t]]. These fail there, and so fail here: [[modal-well-ordering-r]]. Every pure truth is necessary there, and the two models differ on a pure principle ([[actuality]]), so some pure truth here is false there for good. Necessary here, since they are true here and necessary at the evaluation point of each model this one is recorded as seeing, and every other object here belongs to one of those: [[necessary-axiom-of-infinity-t]], [[necessary-inextensible-comprehension-r]], [[necessary-potential-infinity-t]], [[necessary-transversal-r]], [[necessary-weakly-inextensible-comprehension-r]].
 
 *Address: `isolated-entrance-to-truncated-pairs-component-integer-pairs#sees-symmetric-integer-paired-stages`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 

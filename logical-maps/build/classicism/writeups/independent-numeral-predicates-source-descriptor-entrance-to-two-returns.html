@@ -343,6 +343,68 @@ to the d’s. With n = 0, no constant denotes a pure entity.</li>
 <li><strong>Self-Atomicity.</strong> At each relational type, every
 possible entity (one distinct from bottom) is entailed by a self-atom: a
 possible entity that necessarily, if instantiated, is an atom.</li>
+<li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero
+is not a successor and successor is injective on numbers, the numbers at
+<span class="math inline">\sigma</span> form a rigid property. One
+sentence for each type <span class="math inline">\sigma</span>.</li>
+<li><strong>□Relational Choice.</strong> Necessarily, every serial
+binary relation has a functional subrelation.</li>
+<li><strong>□Transversal Choice.</strong> Necessarily, every equivalence
+relation, at any type including e, has a transversal, that is, a
+property with exactly one instance in each of its cells.</li>
+<li><strong>□Truths are 5-necessary.</strong> Necessarily, every truth
+is 5-necessary: necessary under every S5 operator. In C this is the
+identity <span class="math inline">\Box_5=\lambda p\, .\,p</span>.</li>
+<li><strong>□Truths are two-hat necessary.</strong> Necessarily, every
+truth is two-hat necessary. In C this is the identity <span
+class="math inline">\hat{\hat\Box}=\lambda p\, .\,p</span>.</li>
+<li><strong>□Well-Ordering.</strong> Necessarily, every type, including
+e, is well-ordered by some relation.</li>
+<li><strong>Necessity of Analysis.</strong> Every first-order analytical
+sentence is either true in every real number structure in every possible
+world or false in every real number structure in every possible world.
+One sentence for each type <span class="math inline">\sigma</span> and
+each first-order analytical sentence.</li>
+<li><strong>Necessity of Arithmetic.</strong> Every arithmetical
+sentence is either necessarily true or necessarily false, given that
+possibly zero is not a successor and successor is injective on numbers,
+where the numbers are the finite cardinalities of properties of a type
+<span class="math inline">\sigma</span>. One sentence for each type
+<span class="math inline">\sigma</span> and each arithmetical sentence
+at <span class="math inline">\sigma</span>.</li>
+<li><strong>Necessity of Second-Order Analysis.</strong> Every
+second-order analytical sentence is either true in every real number
+structure in every possible world or false in every real number
+structure in every possible world. One sentence for each type <span
+class="math inline">\sigma</span> and each second-order analytical
+sentence.</li>
+<li><strong>Non-contingency of the Continuum Hypothesis.</strong> Either
+necessarily every real number structure satisfies the continuum
+hypothesis, or necessarily every real number structure falsifies it:
+that every subproperty of the continuum either injects into the natural
+numbers or is in bijection with the continuum. One sentence for each
+type <span class="math inline">\sigma</span>.</li>
+<li><strong>Relational Choice.</strong> Every serial binary relation has
+a functional subrelation.</li>
+<li><strong>Transversal Choice.</strong> Every equivalence relation, at
+any type including e, has a transversal, that is, a property with
+exactly one instance in each of its cells.</li>
+<li><strong>Truths are 5-necessary.</strong> Every truth is 5-necessary:
+necessary under every S5 operator.</li>
+<li><strong>Truths are two-hat necessary.</strong> Every truth is
+two-hat necessary.</li>
+<li><strong>Truths are ND-necessary.</strong> Every truth is
+ND-necessary, that is, necessary under the distinctness-preserving
+modality.</li>
+<li><strong>Vanishing Actuality.</strong> There is an actual-world
+proposition that is, necessarily, impossible if false: a true
+proposition that entails every true proposition and that is true at
+every world from which it is possible.</li>
+<li><strong>Well-Ordering.</strong> Every type, including e, is
+well-ordered by some relation.</li>
+<li><strong>Zorn’s Lemma.</strong> If a preorder is such that every
+chain, that is, every property it totally orders, has an upper bound,
+then something is maximal: everything above it is also below it.</li>
 <li><strong>¬ Witnessed Possibility.</strong> For pure-formulas P with
 free variables among a finite tuple x, and distinct matching nonlogical
 constants c, a witness to P entails that P at those constants is
@@ -350,6 +412,37 @@ possible.</li>
 <li><strong>¬ □Strong Actuality.</strong> Necessarily, there is a true
 strong atom: a true proposition that necessarily entails every
 proposition or its negation.</li>
+<li><strong>¬ Atomicity.</strong> Every non-bottom entity of each
+relational type has an atom below it.</li>
+<li><strong>¬ Atomicity (type t).</strong> Every non-bottom proposition
+has an atom below it.</li>
+<li><strong>¬ Axiom of Infinity (type e).</strong> There are not
+finitely many individuals. No finite cardinality holds of the universal
+property, so the domain of the type cannot be exhausted by finitely many
+steps from the empty property.</li>
+<li><strong>¬ Infinity Schema (type e).</strong> There are arbitrarily
+many pairwise distinct entities of this fixed type; one sentence for
+each positive integer n.</li>
+<li><strong>¬ .3.</strong> The axiom .3: of any two propositions,
+necessarily the first is false unless settled true, or necessarily the
+second is.</li>
+<li><strong>¬ □Atomicity.</strong> Necessarily, every non-bottom entity
+of each relational type has an atom below it.</li>
+<li><strong>¬ □Atomicity (type t).</strong> Necessarily, every
+non-bottom proposition has an atom below it.</li>
+<li><strong>¬ □Axiom of Infinity (type e).</strong> Necessarily, there
+are not finitely many individuals.</li>
+<li><strong>¬ □Axiom of Infinity (type t).</strong> Necessarily, there
+are not finitely many propositions.</li>
+<li><strong>¬ □Potential Infinity (type e).</strong> Necessarily, for
+every natural number there could be at least that many individuals.</li>
+<li><strong>¬ □Potential Infinity (type t).</strong> Necessarily, for
+every natural number there could be at least that many
+propositions.</li>
+<li><strong>¬ Self-atoms are atoms.</strong> At each relational type,
+every self-atom is an atom.</li>
+<li><strong>¬ Self-atoms are atoms (type t).</strong> Every self-atom is
+an atom.</li>
 </ul>
 <h2 id="definition">Definition</h2>
 <p>Use
@@ -398,6 +491,85 @@ reducts<em>, shared argument
 <code>expansions-of-pure-reducts#reduct-descriptor-entrance-to-two-returns</code>.
 By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi,
 2026-11-27.</em></p>
+<h3
+id="holds-arithmetic-necessitism-relational-choice-transversal-choice-truths-are-5-necessary-truths-are-two-hat-necessary-well-ordering-necessity-of-analysis-necessity-of-arithmetic-necessity-of-second-order-analysis-non-contingency-of-the-continuum-hypothesis-relational-choice-transversal-choice-truths-are-5-necessary-truths-are-two-hat-necessary-truths-are-nd-necessary-vanishing-actuality-well-ordering-zorns-lemma.-fails-atomicity-atomicity-type-t-axiom-of-infinity-type-e-infinity-schema-type-e-.3-atomicity-atomicity-type-t-axiom-of-infinity-type-e-axiom-of-infinity-type-t-potential-infinity-type-e-potential-infinity-type-t-self-atoms-are-atoms-self-atoms-are-atoms-type-t.">Holds
+Arithmetic Necessitism, □Relational Choice, □Transversal Choice, □Truths
+are 5-necessary, □Truths are two-hat necessary, □Well-Ordering,
+Necessity of Analysis, Necessity of Arithmetic, Necessity of
+Second-Order Analysis, Non-contingency of the Continuum Hypothesis,
+Relational Choice, Transversal Choice, Truths are 5-necessary, Truths
+are two-hat necessary, Truths are ND-necessary, Vanishing Actuality,
+Well-Ordering, Zorn’s Lemma. Fails Atomicity, Atomicity (type t), Axiom
+of Infinity (type e), Infinity Schema (type e), .3, □Atomicity,
+□Atomicity (type t), □Axiom of Infinity (type e), □Axiom of Infinity
+(type t), □Potential Infinity (type e), □Potential Infinity (type t),
+Self-atoms are atoms, Self-atoms are atoms (type t).</h3>
+<p>The same closed pure sentences are true here as at
+<a class="xref" data-xref="descriptor-entrance-to-two-returns" data-default="1" href="descriptor-entrance-to-two-returns.html">Descriptor
+entrance to the two-return category</a>: The expansion is a model of the
+complete pure theory of the source’s evaluation point. These hold there,
+and so here:
+<a class="xref" data-xref="arithmetic-necessitism" data-default="1" href="../index.html#principle/arithmetic-necessitism">Arithmetic
+Necessitism</a>,
+<a class="xref" data-xref="necessary-relational-choice-r" data-default="1" href="../index.html#principle/necessary-relational-choice-r">□Relational
+Choice</a>,
+<a class="xref" data-xref="necessary-transversal-choice-r" data-default="1" href="../index.html#principle/necessary-transversal-choice-r">□Transversal
+Choice</a>,
+<a class="xref" data-xref="necessary-truth-implies-five-necessity" data-default="1" href="../index.html#principle/necessary-truth-implies-five-necessity">□Truths
+are 5-necessary</a>,
+<a class="xref" data-xref="necessary-truth-implies-two-hat-necessity" data-default="1" href="../index.html#principle/necessary-truth-implies-two-hat-necessity">□Truths
+are two-hat necessary</a>,
+<a class="xref" data-xref="necessary-well-ordering-r" data-default="1" href="../index.html#principle/necessary-well-ordering-r">□Well-Ordering</a>,
+<a class="xref" data-xref="necessity-of-analysis" data-default="1" href="../index.html#principle/necessity-of-analysis">Necessity
+of Analysis</a>,
+<a class="xref" data-xref="necessity-of-arithmetic" data-default="1" href="../index.html#principle/necessity-of-arithmetic">Necessity
+of Arithmetic</a>,
+<a class="xref" data-xref="necessity-of-second-order-analysis" data-default="1" href="../index.html#principle/necessity-of-second-order-analysis">Necessity
+of Second-Order Analysis</a>,
+<a class="xref" data-xref="non-contingency-of-ch" data-default="1" href="../index.html#principle/non-contingency-of-ch">Non-contingency
+of the Continuum Hypothesis</a>,
+<a class="xref" data-xref="relational-choice-r" data-default="1" href="../index.html#principle/relational-choice-r">Relational
+Choice</a>,
+<a class="xref" data-xref="transversal-choice-r" data-default="1" href="../index.html#principle/transversal-choice-r">Transversal
+Choice</a>,
+<a class="xref" data-xref="truth-implies-five-necessity" data-default="1" href="../index.html#principle/truth-implies-five-necessity">Truths
+are 5-necessary</a>,
+<a class="xref" data-xref="truth-implies-two-hat-necessity" data-default="1" href="../index.html#principle/truth-implies-two-hat-necessity">Truths
+are two-hat necessary</a>,
+<a class="xref" data-xref="truths-are-nd-necessary" data-default="1" href="../index.html#principle/truths-are-nd-necessary">Truths
+are ND-necessary</a>,
+<a class="xref" data-xref="vanishing-actuality" data-default="1" href="../index.html#principle/vanishing-actuality">Vanishing
+Actuality</a>,
+<a class="xref" data-xref="well-ordering-r" data-default="1" href="../index.html#principle/well-ordering-r">Well-Ordering</a>,
+<a class="xref" data-xref="zorn-r" data-default="1" href="../index.html#principle/zorn-r">Zorn's
+Lemma</a>. These fail there, and so here:
+<a class="xref" data-xref="atomicity-r" data-default="1" href="../index.html#principle/atomicity-r">Atomicity</a>,
+<a class="xref" data-xref="atomicity-t" data-default="1" href="../index.html#principle/atomicity-t">Atomicity
+(type t)</a>,
+<a class="xref" data-xref="axiom-of-infinity-e" data-default="1" href="../index.html#principle/axiom-of-infinity-e">Axiom
+of Infinity (type e)</a>,
+<a class="xref" data-xref="infinity-e" data-default="1" href="../index.html#principle/infinity-e">Infinity
+Schema (type e)</a>,
+<a class="xref" data-xref="modal-dot-three" data-default="1" href="../index.html#principle/modal-dot-three">.3</a>,
+<a class="xref" data-xref="necessary-atomicity-r" data-default="1" href="../index.html#principle/necessary-atomicity-r">□Atomicity</a>,
+<a class="xref" data-xref="necessary-atomicity-t" data-default="1" href="../index.html#principle/necessary-atomicity-t">□Atomicity
+(type t)</a>,
+<a class="xref" data-xref="necessary-axiom-of-infinity-e" data-default="1" href="../index.html#principle/necessary-axiom-of-infinity-e">□Axiom
+of Infinity (type e)</a>,
+<a class="xref" data-xref="necessary-axiom-of-infinity-t" data-default="1" href="../index.html#principle/necessary-axiom-of-infinity-t">□Axiom
+of Infinity (type t)</a>,
+<a class="xref" data-xref="necessary-potential-infinity-e" data-default="1" href="../index.html#principle/necessary-potential-infinity-e">□Potential
+Infinity (type e)</a>,
+<a class="xref" data-xref="necessary-potential-infinity-t" data-default="1" href="../index.html#principle/necessary-potential-infinity-t">□Potential
+Infinity (type t)</a>,
+<a class="xref" data-xref="self-atoms-are-atoms-r" data-default="1" href="../index.html#principle/self-atoms-are-atoms-r">Self-atoms
+are atoms</a>,
+<a class="xref" data-xref="self-atoms-are-atoms-t" data-default="1" href="../index.html#principle/self-atoms-are-atoms-t">Self-atoms
+are atoms (type t)</a>.</p>
+<p><em>Address:
+<code>independent-numeral-predicates-source-descriptor-entrance-to-two-returns#same-pure-theory-as-descriptor-entrance-to-two-returns</code>.
+By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr,
+2026-12-31.</em></p>
 <h2 id="sources">Sources</h2>
 <ul>
 <li><strong>Codex via Kodsi 27 Nov</strong> — OpenAI Codex (GPT-6.2

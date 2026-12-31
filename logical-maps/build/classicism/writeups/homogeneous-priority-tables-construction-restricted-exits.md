@@ -12,6 +12,8 @@
 - **Truths are ND-necessary.** Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.
 - **Necessity of Arithmetic.** Every arithmetical sentence is either necessarily true or necessarily false, given that possibly zero is not a successor and successor is injective on numbers, where the numbers are the finite cardinalities of properties of a type $\sigma$. One sentence for each type $\sigma$ and each arithmetical sentence at $\sigma$.
 - **Necessity of Second-Order Analysis.** Every second-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type $\sigma$ and each second-order analytical sentence.
+- **□Transversal.** Necessarily, there is a property of properties that picks out exactly one property from each coextension class, that is, exactly one property coextensive with any given property.
+- **□Truths are 5-necessary.** Necessarily, every truth is 5-necessary: necessary under every S5 operator. In C this is the identity $\Box_5=\lambda p\, .\,p$.
 - **¬ □Rigid Power.** Necessarily, if a relation is rigid, so is the property of being a rigid relation that entails it.
 - **¬ □Tame Rigidity.** Necessarily, every weakly rigid relation, including a proposition, is rigid.
 - **¬ □5-necessities are two-hat necessary.** Necessarily, whatever is 5-necessary is two-hat necessary. In C this is the identity $\Box_5=\hat{\hat\Box}$.
@@ -31,6 +33,7 @@
 - **¬ □Self-atoms are atoms (type t).** Necessarily, every self-atom is an atom.
 - **¬ □Self-atoms are strong atoms.** Necessarily, at each relational type, every self-atom is a strong atom: it necessarily entails every entity of the type or its negation.
 - **¬ □Self-atoms are strong atoms (type t).** Necessarily, every self-atom is a strong atom.
+- **¬ B for pure sentences.** The B instance for every closed sentence in the pure language.
 - **¬ □McKinsey.** Necessarily, whatever is necessarily possible is possibly necessary.
 
 ## Definition
@@ -155,9 +158,9 @@ Let $v$ be reachable from the evaluation point. If every type is finite at $v$ t
 
 *Revised 2026-11-26 by Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell:* Reworded for real number structures as numbers and reals with a membership relation (Background, Analysis), in place of complete ordered fields. The verdict is unchanged.
 
-### Fails □Atomicity, □Atomicity (type t), □Intensional Choice, □Self-atoms are atoms, □Self-atoms are atoms (type t), □Self-atoms are strong atoms, □Self-atoms are strong atoms (type t).
+### Holds □Transversal, □Truths are 5-necessary. Fails □Atomicity, □Atomicity (type t), □Intensional Choice, □Self-atoms are atoms, □Self-atoms are atoms (type t), □Self-atoms are strong atoms, □Self-atoms are strong atoms (type t), B for pure sentences.
 
-[[symmetric-qualitative-links]] is seen from this model: Every entity has a component at the exit to [[symmetric-qualitative-links]], compared exactly and unchanged by the letters, so whatever is necessary is true at that exit. Only components pinned down by $\{a\}$ are transported there, but the quantifiers of that model range over all its entities. So every pure sentence necessary here is true there. Not necessary here, since they or their necessitations fail there: [[atomicity-r]], [[atomicity-t]], [[intensional-choice-r]], [[self-atoms-are-atoms-r]], [[self-atoms-are-atoms-t]], [[self-atoms-are-strong-atoms-r]], [[self-atoms-are-strong-atoms-t]].
+[[symmetric-qualitative-links]] is seen from this model: Every entity has a component at the exit to [[symmetric-qualitative-links]], compared exactly and unchanged by the letters, so whatever is necessary is true at that exit. Only components pinned down by $\{a\}$ are transported there, but the quantifiers of that model range over all its entities. So every pure sentence necessary here is true there. Not necessary here, since they or their necessitations fail there: [[atomicity-r]], [[atomicity-t]], [[intensional-choice-r]], [[self-atoms-are-atoms-r]], [[self-atoms-are-atoms-t]], [[self-atoms-are-strong-atoms-r]], [[self-atoms-are-strong-atoms-t]]. Every pure truth is necessary there, and the two models differ on a pure principle ([[actuality]]), so some pure truth here is false there for good. Necessary here, since they are true here and necessary at the evaluation point of each model this one is recorded as seeing, and every other object here belongs to one of those: [[necessary-transversal-r]], [[necessary-truth-implies-five-necessity]].
 
 *Address: `homogeneous-priority-tables-construction-restricted-exits#sees-symmetric-qualitative-links`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 
