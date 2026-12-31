@@ -590,6 +590,11 @@ principle. A link reaches the variants of this model that differ from it only in
 verdicts not already recorded or derivable, repeating until nothing is added; so do not write
 those arguments by hand, and do not record a link whose reason has not been checked.
 
+Mark a link `same_pure_theory: true` when the two models agree on every closed pure sentence, as when
+one is made from the other by changing only the interpretation of Σ, or by a construction that
+preserves its complete pure theory. Every verdict on a principle not listed as `impure` then passes,
+both ways.
+
 ## Viewer
 
 An optional `topics/<topic>/theme.css` overrides the shared palette for that

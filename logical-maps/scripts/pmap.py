@@ -656,9 +656,13 @@ def expand_member(rec: dict, groups: dict, settings: dict | None = None, library
     return out
 
 
-def _sees_text(why: str, target: str, forward: bool, got: dict) -> str:
+def _sees_text(why: str, target: str, forward: bool, got: dict, same: bool = False) -> str:
     """The text of the argument a link gives: why the one model sees the other, then what passes."""
     both = lambda xs: ", ".join(f"[[{x}]]" for x in xs)
+    if same:
+        out = [f"The same closed pure sentences are true here as at [[{target}]]: {why.strip()}"]
+        say = {"same-holds": "These hold there, and so here: {}.", "same-fails": "These fail there, and so here: {}."}
+        return " ".join(out + [say[k].format(both(v)) for k, v in got.items() if v])
     out = [(f"[[{target}]] is seen from this model: " if forward else f"This model is seen from [[{target}]]: ") + why.strip(),
            "So every pure sentence necessary here is true there." if forward else "So every pure sentence necessary there is true here."]
     say = {"box-fails": "Not necessary here, since they or their necessitations fail there: {}.",
@@ -674,7 +678,8 @@ def apply_sees(models: list, sources: list, results: list, principles: list, rul
     """The verdicts that pass along the links `sees` of the model records, as arguments of the
     records they reach, marked `sees`. A link stands for the record at its own settings, with those
     its `when` names, and for the variants that differ from it only in the settings the rules
-    ignore. Verdicts are closed under the proved results, passed, and closed again until nothing is
+    ignore. A link marked `same_pure_theory` passes every verdict on a pure principle, both ways.
+    Verdicts are closed under the proved results, passed, and closed again until nothing is
     new; each is given by the first link to reach it, so no explanation is circular."""
     flat = {m["id"]: m for m in models}
     skip = set(rules.get("ignored_settings") or [])
@@ -709,7 +714,7 @@ def apply_sees(models: list, sources: list, results: list, principles: list, rul
         key = (m["id"], other["id"], forward)
         a = made.get(key)
         if a is None:
-            a = made[key] = {"id": ("sees-" if forward else "seen-from-") + other["id"], "sees": other["id"], "by": e.get("by"),
+            a = made[key] = {"id": ("same-pure-theory-as-" if e.get("same_pure_theory") else "sees-" if forward else "seen-from-") + other["id"], "sees": other["id"], "by": e.get("by"),
                              "date": e.get("date"), "holds": [], "fails": [], "_got": {}}
             a = {k: v for k, v in a.items() if v is not None}
             made[key] = a
@@ -720,7 +725,7 @@ def apply_sees(models: list, sources: list, results: list, principles: list, rul
             a["_got"].setdefault(k, []).extend(x for x in v if x not in a["_got"].get(k, []))
         a["holds"] += holds
         a["fails"] += fails
-        a["text"] = _sees_text(e.get("text", ""), other["id"], forward, a["_got"])
+        a["text"] = _sees_text(e.get("text", ""), other["id"], forward, a["_got"], bool(e.get("same_pure_theory")))
         m["satisfies"] = m["satisfies"] + holds
         m["violates"] = m["violates"] + fails
         one = Engine(E.ids, proved, [m], background)  # close it again, so that what is given next is new
@@ -732,6 +737,17 @@ def apply_sees(models: list, sources: list, results: list, principles: list, rul
     while not E.model_conflicts:  # validation reports a contradiction
         changed = False
         for m, n, e in links:
+            if e.get("same_pure_theory"):
+                for a, b, forward in ((m, n, True), (n, m, False)):
+                    ha, fa, hb, fb = E.holds[a["id"]], E.fails[a["id"]], E.holds[b["id"]], E.fails[b["id"]]
+                    holds = [p for p in E.ids if p in hb and p not in ha and p not in impure]
+                    fails = [p for p in E.ids if p in fb and p not in fa and p not in impure]
+                    changed |= give(a, b, e, forward, {"same-holds": holds, "same-fails": fails}, holds, fails)
+                    if E.model_conflicts:
+                        break
+                if E.model_conflicts:
+                    break
+                continue
             hm, fm, hn, fn = E.holds[m["id"]], E.fails[m["id"]], E.holds[n["id"]], E.fails[n["id"]]
             there = [(p, b) for p, b in boxed if b not in fm and (p in fn or b in fn)]
             fails = [p for p in persistent if p in fn and p not in fm]
@@ -6861,6 +6877,9 @@ def _selftest_sees():
     assert got[3] == (["necessary-p", "p", "q"], ["back"]), got
     got, _ = run([], [], [], ["p"], when={"size": "two"})
     assert got == [([], []), ([], []), ([], ["necessary-p"]), ([], ["p"])], got
+    got, made = run(["p", "sig"], ["q"], ["back", "free"], ["sig"], same_pure_theory=True)
+    assert got[0] == (["back", "free", "p", "sig"], ["q"]) and got[3] == (["back", "free", "p"], ["q", "sig"]), got
+    assert made[0]["id"] == "same-pure-theory-as-n" and made[0]["text"].endswith("and so here: [[back]], [[free]].")
     data = {"visibility": {"boxed": ["q"]}, "models": [{"id": "m", "settings": {}}], "model_sources": [{"id": "m", "_file": "m", "sees": [{**link, "model": "x"}]}]}
     assert len(visibility_errors(data, {"q"})) == 2, "a rule without its box and a link to no model"
 

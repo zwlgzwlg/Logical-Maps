@@ -28,4 +28,332 @@ purpose: >-
   Shows [[independence-signature-r]] for one relational constant consistent with the complete pure
   theory of each source model while [[witnessed-possibility-r]] fails, signature B and No
   Contingency for the signature carrying over where the source has their pure forms.
+# What the expansion takes from each source: the complete pure theory of its evaluation point (31 December
+# 2026, Claude Opus 5.6, prompted by Cian Dorr). A verdict on a pure principle recorded at the source later
+# is given here too.
+sees:
+- model: absorbing-entrance-hyperfinite-group
+  same_pure_theory: true
+  when: {source: absorbing-entrance-hyperfinite-group}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: absorbing-entrance-swappable-pairs
+  same_pure_theory: true
+  when: {source: absorbing-entrance-swappable-pairs}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: boolean-valued-collapse-without-new-reals
+  same_pure_theory: true
+  when: {source: boolean-valued-collapse-without-new-reals}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: descriptor-entrance-to-two-returns
+  same_pure_theory: true
+  when: {source: descriptor-entrance-to-two-returns}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: finite-support-sections-and-projection
+  same_pure_theory: true
+  when: {source: finite-support-sections-and-projection}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: finite-support-truncations
+  same_pure_theory: true
+  when: {source: finite-support-truncations}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: finite-support-two-object-all-maps-at-singleton
+  same_pure_theory: true
+  when: {source: finite-support-two-object-all-maps-at-singleton}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: four-proposition-entrance-to-paired-stages
+  same_pure_theory: true
+  when: {source: four-proposition-entrance-to-paired-stages}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: full-boolean-valued-atom-and-cohen-real-universe-constructible
+  same_pure_theory: true
+  when: {source: full-boolean-valued-atom-and-cohen-real-universe-constructible}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: full-infinite-s5-metatheory-socks
+  same_pure_theory: true
+  when: {source: full-infinite-s5-metatheory-socks}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: full-monoid-ac-equals-bc
+  same_pure_theory: true
+  when: {source: full-monoid-ac-equals-bc}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: full-omega-chain-new-individuals
+  same_pure_theory: true
+  when: {source: full-omega-chain-new-individuals}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: full-two-object-double-retraction-individuals-fixed-infinite
+  same_pure_theory: true
+  when: {source: full-two-object-double-retraction-individuals-fixed-infinite}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: iterated-ultrafilter-fronts
+  same_pure_theory: true
+  when: {source: iterated-ultrafilter-fronts}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: paired-individuals-two-object
+  same_pure_theory: true
+  when: {source: paired-individuals-two-object}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: paired-stages-with-zero-arrows
+  same_pure_theory: true
+  when: {source: paired-stages-with-zero-arrows}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: profinite-s5-regular-world
+  same_pure_theory: true
+  when: {source: profinite-s5-regular-world}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: stationary-entrance-successor
+  same_pure_theory: true
+  when: {source: stationary-entrance-successor}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: stitched-ch-reversing-universe-constructible
+  same_pure_theory: true
+  when: {source: stitched-ch-reversing-universe-constructible}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: stone-terminal-cantor
+  same_pure_theory: true
+  when: {source: stone-terminal-cantor}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: supported-diagonal-tail-permutations
+  same_pure_theory: true
+  when: {source: supported-diagonal-tail-permutations}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: symmetric-class-reflecting-surjections
+  same_pure_theory: true
+  when: {source: symmetric-class-reflecting-surjections}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: symmetric-collapse-pair
+  same_pure_theory: true
+  when: {source: symmetric-collapse-pair}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: symmetric-entrance-qualitative-links
+  same_pure_theory: true
+  when: {source: symmetric-entrance-qualitative-links}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: symmetric-infinite-classes
+  same_pure_theory: true
+  when: {source: symmetric-infinite-classes}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: symmetric-old-new-individuals
+  same_pure_theory: true
+  when: {source: symmetric-old-new-individuals}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: symmetric-qualitative-links
+  same_pure_theory: true
+  when: {source: symmetric-qualitative-links}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: symmetric-two-object-unpinned
+  same_pure_theory: true
+  when: {source: symmetric-two-object-unpinned}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: symmetry-constrained-full-point-and-three
+  same_pure_theory: true
+  when: {source: symmetry-constrained-full-point-and-three}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion has the source's domains and transports, with a copy of an object for each arrow that
+    leads to it, so every closed pure term denotes what it did.
+- model: symmetry-constrained-full-point-and-three-forward
+  same_pure_theory: true
+  when: {source: symmetry-constrained-full-point-and-three-forward}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion has the source's domains and transports, with a copy of an object for each arrow that
+    leads to it, so every closed pure term denotes what it did.
+- model: ultralimit-fork
+  same_pure_theory: true
+  when: {source: ultralimit-fork}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: ultraproduct-finite-full-s5
+  same_pure_theory: true
+  when: {source: ultraproduct-finite-full-s5}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: universal-actual-diagonal-tails
+  same_pure_theory: true
+  when: {source: universal-actual-diagonal-tails}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: closed-cohen-forcing-with-free-words
+  same_pure_theory: true
+  when: {source: closed-cohen-forcing-with-free-words}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: finite-cohen-forcing-with-free-words
+  same_pure_theory: true
+  when: {source: finite-cohen-forcing-with-free-words}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: full-boolean-valued-atom-and-atomless
+  same_pure_theory: true
+  when: {source: full-boolean-valued-atom-and-atomless}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: gallin-root-over-transformation-monoids
+  same_pure_theory: true
+  when: {source: gallin-root-over-transformation-monoids}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: increasing-hyperfinite-stages
+  same_pure_theory: true
+  when: {source: increasing-hyperfinite-stages}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: integer-stages-with-decreasing-subgroups
+  same_pure_theory: true
+  when: {source: integer-stages-with-decreasing-subgroups}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: invariant-return-pair
+  same_pure_theory: true
+  when: {source: invariant-return-pair}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: pair-shift-with-an-ultrafilter-character
+  same_pure_theory: true
+  when: {source: pair-shift-with-an-ultrafilter-character}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: priority-profiles-maximalist-exit
+  same_pure_theory: true
+  when: {source: priority-profiles-maximalist-exit}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: recurrent-worlds-with-disagreeing-arithmetic-theory-opposite
+  same_pure_theory: true
+  when: {source: recurrent-opposite-continua-positive}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: settling-words-glued-constants
+  same_pure_theory: true
+  when: {source: settling-words-glued-constants}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: truncated-paired-stages
+  same_pure_theory: true
+  when: {source: truncated-paired-stages}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
+- model: two-returning-sites-with-named-witnesses
+  same_pure_theory: true
+  when: {source: two-returning-sites-with-named-witnesses}
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    The expansion is a model of the complete pure theory of the source's evaluation point.
 arguments: []

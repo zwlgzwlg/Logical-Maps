@@ -84,6 +84,10 @@
             "type": "string"
           }
         },
+        "same_pure_theory": {
+          "type": "boolean",
+          "description": "The same closed pure sentences are true at both evaluation points, so every verdict on a pure principle passes, both ways."
+        },
         "by": {
           "type": "string",
           "minLength": 1
