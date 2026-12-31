@@ -1,0 +1,551 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Necessity of Second-Order Analysis from ND, Atomicity and □Countable Boolean Completeness</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Necessity of Second-Order Analysis from ND, Atomicity and □Countable Boolean Completeness</h1></header><p>GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi. 31 December 2026.
+Presentation by Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31
+December 2026.</p>
+<p><strong>Theorem.</strong> In C, ND, Atomicity and □Countable Boolean
+Completeness imply the Necessity of Second-Order Analysis.</p>
+<p>Atomicity and Boolean Completeness <a
+href="atomicity-r-and-countable-boolean-completeness-r-imply-necessity-of-analysis.html">also
+imply it</a>. That proof represents each relation among numbers and
+properties of numbers by a join, which need not be the join of countably
+many things. Here ND is assumed instead, and no such join is needed:
+rather than compare what is true with what an atom entails, we compare
+what two atoms entail.</p>
+<p>ND is used in two forms: distinct numbers are necessarily distinct;
+and, at type <span class="math inline">t</span>, whatever is possible is
+necessarily possible (<a
+href="../index.html#result/distinctness-necessary-t-implies-modal-five">5</a>).</p>
+<h2 id="what-has-to-be-shown">What has to be shown</h2>
+<p>Fix a type <span class="math inline">\sigma</span>, and put <span
+class="math inline">N:=\mathbb N_\sigma</span> and <span
+class="math inline">\nu:=\nu_\sigma</span>. We use the translation <span
+class="math inline">A\mapsto A^N</span> of the <a
+href="atomicity-r-and-countable-boolean-completeness-r-imply-necessity-of-analysis.html">write-up
+just cited</a>, with its notation, its equivalence (1), <span
+class="math inline">\operatorname{Real}_\sigma(\mathfrak
+R)\to(A(\mathfrak R)\leftrightarrow A^N)</span>, and its steps (a)–(e),
+which need only Atomicity and Countable Boolean Completeness. In the
+translation, relation variables range over <em>invariant</em> relations:
+those that are indifferent to replacing a property of numbers by one
+that agrees with it on <span class="math inline">N</span>. Say that a
+proposition <em>allows analysis</em> if it is an atom and entails <span
+class="math inline">\exists\mathfrak R\,
+.\,\operatorname{Real}_\sigma(\mathfrak R)</span>.</p>
+<p>Suppose that the theorem fails for a second-order analytical sentence
+<span class="math inline">A</span>. Then by (1) both <span
+class="math inline">\exists\mathfrak R\,
+.\,\operatorname{Real}_\sigma(\mathfrak R)\land A^N</span> and <span
+class="math inline">\exists\mathfrak R\,
+.\,\operatorname{Real}_\sigma(\mathfrak R)\land\neg A^N</span> are
+possible. By Atomicity there are <span class="math inline">p</span> and
+<span class="math inline">q</span> that allow analysis, with <span
+class="math inline">p\le A^N</span> and <span
+class="math inline">q\le\neg A^N</span>. So it is enough to show, for
+any <span class="math inline">p</span> and <span
+class="math inline">q</span> that allow analysis, <span
+class="math display">
+p\le A^N\ \leftrightarrow\ q\le A^N .
+</span> Fix such <span class="math inline">p</span> and <span
+class="math inline">q</span>.</p>
+<h2 id="rigid-representatives-of-properties-of-numbers">Rigid
+representatives of properties of numbers</h2>
+<p>For <span class="math inline">X^{\nu t}</span>, <span
+class="math inline">\hat X</span> is the least upper bound of the
+haecceities of the numbers that have <span class="math inline">X</span>.
+It exists by Countable Boolean Completeness, and <span
+class="math inline">\hat X\le N</span>, since the numbers are
+persistent.</p>
+<p><strong>Lemma 1.</strong> <span class="math inline">\hat X</span> is
+rigid.</p>
+<p><em>Proof.</em> <span class="math inline">N</span> is rigid, by <a
+href="../index.html#result/necessary-countable-boolean-completeness-implies-arithmetic-necessitism">□Countable
+Boolean Completeness</a>. If <span class="math inline">n</span> is a
+number with <span class="math inline">Xn</span>, then <span
+class="math inline">\Box\hat Xn</span>. So <span
+class="math inline">\lambda n\, .\,\Box\hat Xn</span> is an upper bound
+of the haecceities that were joined, by 4, and <span
+class="math inline">\hat X</span> is persistent. If <span
+class="math inline">n</span> is a number with <span
+class="math inline">\neg Xn</span>, then every number <span
+class="math inline">m</span> with <span class="math inline">Xm</span> is
+distinct from <span class="math inline">n</span>, and necessarily so by
+ND. So <span class="math inline">\lambda m\, .\,m\ne n</span> is an
+upper bound, <span class="math inline">\hat X</span> entails it, and
+<span class="math inline">\Box\neg\hat Xn</span>. So every number <span
+class="math inline">n</span> has <span class="math inline">\Box\hat
+Xn\lor\Box\neg\hat Xn</span>, and has it necessarily, by 4. As <span
+class="math inline">N</span> is weakly inextensible, <span
+class="math display">
+\Box\forall n\in N\, .\,\Box\hat Xn\lor\Box\neg\hat Xn .
+</span> It remains to show that, necessarily, <span
+class="math inline">\hat X</span> is weakly inextensible. Suppose that
+<span class="math inline">\forall n\, .\,\hat Xn\to\Box Zn</span>. By
+what was just shown, every number <span class="math inline">n</span> has
+<span class="math inline">\Box(\hat Xn\to Zn)</span>, whether <span
+class="math inline">\Box\hat Xn</span> or <span
+class="math inline">\Box\neg\hat Xn</span>. As <span
+class="math inline">N</span> is weakly inextensible, <span
+class="math inline">\Box\forall n\in N\, .\,\hat Xn\to Zn</span>, and
+since <span class="math inline">\hat X\le N</span>, <span
+class="math inline">\hat X\le Z</span>. <span
+class="math inline">\square</span></p>
+<p>So, by <a
+href="../index.html#background/rigidity/coextensive-weakly-rigid-identical">the
+identity of coextensive weakly rigid relations</a>, <span
+class="math display">
+\Box\forall Y^{\nu t}\, .\,\operatorname{Rigid}(Y)\land Y\le
+N\land(\forall n\in N\, .\,Yn\leftrightarrow\hat Xn)\to Y=\hat X .
+\tag{2}
+</span></p>
+<h2 id="the-comparison-of-p-and-q">The comparison of <span
+class="math inline">p</span> and <span class="math inline">q</span></h2>
+<p>A <em>standard tuple</em> is a tuple, of the sorts of a given
+relation variable, whose entries are numbers and properties <span
+class="math inline">\hat X</span>. Call a relation <span
+class="math inline">Q</span> of the corresponding type <em>balanced</em>
+if <span class="math inline">p</span> and <span
+class="math inline">q</span> both entail that <span
+class="math inline">Q</span> is invariant and, for every standard tuple
+<span class="math inline">u</span>, <span class="math inline">p\le
+Q[u]</span> iff <span class="math inline">q\le Q[u]</span>.</p>
+<p><strong>Lemma 2.</strong> Let <span
+class="math inline">\varphi</span> be a translated second-order formula
+whose free variables take as values numbers, properties <span
+class="math inline">\hat X</span> and balanced relations. Then <span
+class="math inline">p\le\varphi</span> iff <span
+class="math inline">q\le\varphi</span>.</p>
+<p>For a sentence, this is what has to be shown.</p>
+<p><em>Proof.</em> By induction on <span
+class="math inline">\varphi</span>.</p>
+<p><em>Atomic formulas.</em> For identities, sums and products of
+numbers, for membership, and for agreement of <span
+class="math inline">\hat X</span> and <span class="math inline">\hat
+Y</span> on <span class="math inline">N</span>, steps (a), (b) and (d)
+say that <span class="math inline">p</span> and <span
+class="math inline">q</span> each entail the formula if it is true and
+its negation if it is false. For <span class="math inline">Q[u]</span>,
+<span class="math inline">Q</span> is balanced.</p>
+<p><em>Boolean operations.</em> These go through because <span
+class="math inline">p</span> and <span class="math inline">q</span> are
+atoms.</p>
+<p><em>Quantifiers over numbers and properties of numbers.</em> Suppose
+that <span class="math inline">p\le\exists n\in N\,
+.\,\varphi(n)</span>. By (c), <span
+class="math inline">p\le\varphi(n)</span> for some number <span
+class="math inline">n</span>. So <span
+class="math inline">q\le\varphi(n)</span> by the induction hypothesis,
+and <span class="math inline">q\le\exists n\in N\, .\,\varphi(n)</span>.
+Similarly, suppose that <span class="math inline">p\le\exists X\,
+.\,\varphi(X)</span>. Given <span class="math inline">p</span>, <span
+class="math inline">\varphi</span> is invariant in <span
+class="math inline">X</span>, as its relation parameters are invariant.
+So by (e), <span class="math inline">p\le\varphi(\hat X)</span> for some
+<span class="math inline">X</span>, and <span
+class="math inline">q\le\varphi(\hat X)</span>. The same holds with
+<span class="math inline">p</span> and <span
+class="math inline">q</span> exchanged.</p>
+<p><em>Quantifiers over relations.</em> Suppose that <span
+class="math inline">p</span> entails that some invariant <span
+class="math inline">Y</span> has <span
+class="math inline">\varphi(Y)</span>. By Atomicity at the type of
+properties of such relations, there is an atom <span
+class="math inline">W</span> that entails <span
+class="math inline">\lambda Y\, .\,p\land Y\text{ is
+invariant}\land\varphi(Y)</span>. The proposition <span
+class="math inline">\exists Y\, .\,WY</span> is possible and entails the
+atom <span class="math inline">p</span>, so it is <span
+class="math inline">p</span>. For tuples <span
+class="math inline">u</span> and <span class="math inline">v</span> of
+the right sorts write <span class="math inline">u\equiv v</span> when
+their numbers are identical and their properties agree on <span
+class="math inline">N</span>. Put <span class="math display">
+D:=\lambda u\, .\,\exists v\, .\,v\equiv
+u\land\Theta(v)\land\Diamond\exists Y\, .\,WY\land Y[v],
+</span> where <span class="math inline">\Theta(v)</span> says that each
+property <span class="math inline">Z</span> among the entries of <span
+class="math inline">v</span> is rigid and has <span
+class="math inline">Z\le N</span>. Necessarily, <span
+class="math inline">D</span> is invariant.</p>
+<ol type="i">
+<li><em>Let <span class="math inline">u</span> be a standard tuple. If
+<span class="math inline">W\le\lambda Y\, .\,Y[u]</span>, then <span
+class="math inline">\Box D[u]</span>. Otherwise <span
+class="math inline">W\le\lambda Y\, .\,\neg Y[u]</span> and <span
+class="math inline">\Box\neg D[u]</span>.</em> By Lemma 1, <span
+class="math inline">\Box\Theta(u)</span>. By (2), necessarily, a tuple
+<span class="math inline">v</span> with <span
+class="math inline">v\equiv u</span> and <span
+class="math inline">\Theta(v)</span> is <span
+class="math inline">u</span>. So <span class="math display">
+\Box\bigl(D[u]\leftrightarrow\Diamond\exists Y\, .\,WY\land Y[u]\bigr) .
+</span> If <span class="math inline">W\le\lambda Y\, .\,Y[u]</span>,
+then <span class="math inline">\exists Y\, .\,WY\land Y[u]</span> is
+<span class="math inline">p</span>, which is possible and so, by 5,
+necessarily possible. Otherwise <span class="math inline">W\le\lambda
+Y\, .\,\neg Y[u]</span>, as <span class="math inline">W</span> is an
+atom. Then <span class="math inline">\exists Y\, .\,WY\land Y[u]</span>
+is impossible and so, by 4, necessarily impossible.</li>
+</ol>
+<p>So <span class="math inline">D</span> is balanced.</p>
+<ol start="2" type="i">
+<li><em><span class="math inline">p</span> entails that every <span
+class="math inline">Y</span> with <span class="math inline">WY</span>
+agrees with <span class="math inline">D</span> on all tuples of the
+right sorts.</em> Otherwise <span class="math inline">p</span> entails
+that some such tuple <span class="math inline">v</span> and some <span
+class="math inline">Y</span> with <span class="math inline">WY</span>
+have <span class="math inline">\neg(Y[v]\leftrightarrow D[v])</span>.
+Given <span class="math inline">p</span>, this condition on <span
+class="math inline">v</span> is invariant, since <span
+class="math inline">D</span> and every <span
+class="math inline">Y</span> with <span class="math inline">WY</span>
+are. So (c) and (e), applied to one entry at a time, give a standard
+tuple <span class="math inline">u</span> such that <span
+class="math inline">p</span> entails that some <span
+class="math inline">Y</span> with <span class="math inline">WY</span>
+has <span class="math inline">\neg(Y[u]\leftrightarrow D[u])</span>.
+This contradicts (i).</li>
+</ol>
+<p>Since <span class="math inline">p\le\exists Y\, .\,WY</span>, <span
+class="math inline">p</span> entails that some <span
+class="math inline">Y</span> with <span
+class="math inline">\varphi(Y)</span> agrees with <span
+class="math inline">D</span> on all tuples of the right sorts. The truth
+of <span class="math inline">\varphi(Y)</span> depends only on which of
+these tuples <span class="math inline">Y</span> holds of, so <span
+class="math inline">p\le\varphi(D)</span>. As <span
+class="math inline">D</span> is balanced, <span
+class="math inline">q\le\varphi(D)</span> by the induction hypothesis,
+and <span class="math inline">q</span> entails that some invariant <span
+class="math inline">Y</span> has <span
+class="math inline">\varphi(Y)</span>. The same holds with <span
+class="math inline">p</span> and <span class="math inline">q</span>
+exchanged. <span class="math inline">\square</span></p>
+</body></html>

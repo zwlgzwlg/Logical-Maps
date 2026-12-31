@@ -32,7 +32,6 @@
 - **¬ Separated Structure.** For each typed nonlogical constant c and closed same-typed terms F,G not containing c, equality after application to c implies equality of F and G.
 - **¬ Independence (signature Σ).** No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.
 - **¬ Maximalism (signature Σ).** The Maximalism schema for the fixed nonlogical signature Σ: every closed identity of its language not provable in C(Σ) is false.
-- **¬ □Intensional Choice.** Necessarily, if a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.
 
 ## Definition
 
@@ -107,12 +106,6 @@ No Contingency (signature Σ) fails, since the Σ-sentence $\forall\bar x\, .\,c
 *Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* The verbatim copies in ten records (finite-support, symmetric and full action models) stated once for the topic. Its B clause is now sigma-true-atom-b, which needs an arrow from which the actual world is out of reach. "$a$ is fixed by no arrow but the identity" became "some arrow does not fix $a$": in a symmetric model the actual-world proposition is the symmetry group, which its members fix, and the conclusion needs only the weaker claim.
 
 *Revised 2026-12-12 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr:* Dropped the closing remark that no closed pure term denotes $\lambda\bar x\, .\,a$. It is false in some models meeting the conditions: in the full two-object chain $W_0\to W_1$ the closed pure sentence $\exists p\,(\Diamond p\wedge\Diamond\neg p)$ denotes the actual-world proposition. No verdict depended on it (found by the Lean work of 12 December 2026).
-
-### Fails □Intensional Choice.
-
-[[symmetric-surjections-free-words-glued]] is seen from this model: The entrance $e$ leads to $O$, which is the object of [[symmetric-surjections-free-words-glued]] apart from the interpretation of Σ. Only entities invariant under the permutations are transported from the root, but the quantifiers at $O$ range over all its entities. So every pure sentence necessary here is true there. Not necessary here, since they or their necessitations fail there: [[intensional-choice-r]].
-
-*Address: `fixed-traces-before-symmetric-surjections-sigma-true-atom#sees-symmetric-surjections-free-words-glued`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 
 
 ## Sources

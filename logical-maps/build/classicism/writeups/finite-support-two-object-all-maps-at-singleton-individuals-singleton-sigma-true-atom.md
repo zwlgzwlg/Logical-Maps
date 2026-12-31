@@ -24,6 +24,10 @@
 - **¬ □Actuality.** Necessarily, there is a true proposition that entails every true proposition.
 - **¬ □Boolean Completeness.** Necessarily, every property of entities of a relational type has a greatest lower bound in that type.
 - **¬ □Boolean Completeness (type t).** Necessarily, every property of propositions has a greatest lower bound.
+- **¬ □Finite Inextensibility.** Necessarily, every inextensible relation, including a proposition, is finite.
+- **¬ □Finite Rigidity.** Necessarily, every rigid relation, including a proposition, is finite.
+- **¬ □Finite Weak Inextensibility.** Necessarily, every weakly inextensible relation, including a proposition, is finite.
+- **¬ □Finite Weak Rigidity.** Necessarily, every weakly rigid relation, including a proposition, is finite.
 - **¬ □Inextensible Comprehension.** Necessarily, every relation, including a proposition, is coextensive with an inextensible one.
 - **¬ □Persistent Comprehension.** Necessarily, every relation, including a proposition, is coextensive with a persistent one.
 - **¬ □Rigid Comprehension.** Necessarily, every relation, including a proposition, is coextensive with a rigid one.
@@ -153,9 +157,9 @@ Take any object reachable from the evaluation point. For an equivalence relation
 
 *Revised 2026-12-26 by Claude Opus 5.6 (Anthropic), prompted by Cian Dorr:* The necessary forms added: the condition is about every object, and so is the argument.
 
-### Fails □Actuality, □Boolean Completeness, □Boolean Completeness (type t), □Inextensible Comprehension, □Persistent Comprehension, □Rigid Comprehension, □Self-Atomicity, □Self-Atomicity (type t), □Strong Actuality, □Strong Atomicity, □Strong Atomicity (type t), □Truths are 5-necessary, □Truths are two-hat necessary, □Truths are ND-necessary, □Vanishing Actuality, □Vicinity, □Weak Rigid Comprehension, □Weakly Inextensible Comprehension, Finitude.
+### Fails □Actuality, □Boolean Completeness, □Boolean Completeness (type t), □Finite Inextensibility, □Finite Rigidity, □Finite Weak Inextensibility, □Finite Weak Rigidity, □Inextensible Comprehension, □Persistent Comprehension, □Rigid Comprehension, □Self-Atomicity, □Self-Atomicity (type t), □Strong Actuality, □Strong Atomicity, □Strong Atomicity (type t), □Truths are 5-necessary, □Truths are two-hat necessary, □Truths are ND-necessary, □Vanishing Actuality, □Vicinity, □Weak Rigid Comprehension, □Weakly Inextensible Comprehension, Finitude.
 
-[[finite-support-two-object-all-maps-individuals-singleton]] is seen from this model: The two records evaluate the same model at different objects, and there are arrows from this one to the other. So every pure sentence necessary here is true there. Not necessary here, since they or their necessitations fail there: [[actuality]], [[boolean-completeness-r]], [[boolean-completeness-t]], [[inextensible-comprehension-r]], [[persistent-comprehension-r]], [[rigid-comprehension-r]], [[self-atomicity-r]], [[self-atomicity-t]], [[strong-actuality]], [[strong-atomicity-r]], [[strong-atomicity-t]], [[truth-implies-five-necessity]], [[truth-implies-two-hat-necessity]], [[truths-are-nd-necessary]], [[vanishing-actuality]], [[vicinity]], [[weak-rigid-comprehension-r]], [[weakly-inextensible-comprehension-r]]. These fail there, and so fail here: [[finitude-r]].
+[[finite-support-two-object-all-maps-individuals-singleton]] is seen from this model: The two records evaluate the same model at different objects, and there are arrows from this one to the other. So every pure sentence necessary here is true there. Not necessary here, since they or their necessitations fail there: [[actuality]], [[boolean-completeness-r]], [[boolean-completeness-t]], [[finite-inextensibility-r]], [[finite-rigidity-r]], [[finite-weak-inextensibility-r]], [[finite-weak-rigidity-r]], [[inextensible-comprehension-r]], [[persistent-comprehension-r]], [[rigid-comprehension-r]], [[self-atomicity-r]], [[self-atomicity-t]], [[strong-actuality]], [[strong-atomicity-r]], [[strong-atomicity-t]], [[truth-implies-five-necessity]], [[truth-implies-two-hat-necessity]], [[truths-are-nd-necessary]], [[vanishing-actuality]], [[vicinity]], [[weak-rigid-comprehension-r]], [[weakly-inextensible-comprehension-r]]. These fail there, and so fail here: [[finitude-r]].
 
 *Address: `finite-support-two-object-all-maps-at-singleton-individuals-singleton-sigma-true-atom#sees-finite-support-two-object-all-maps-individuals-singleton`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 
