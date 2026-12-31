@@ -44,6 +44,14 @@ meets:
     when: {component: [truncated-pairs, partial-class-isomorphisms, truncation-words]}
     text: >-
       The individuals at the root are those of the component, which has one.
+  finitely-many-individuals-somewhere:
+    when: {component: [integer-pairs-catalogue, qualitative-links-catalogue, three-point-catalogue]}
+    text: >-
+      Each point of the catalogue has one individual.
+  finitely-many-propositions-somewhere:
+    when: {component: [integer-pairs-catalogue, qualitative-links-catalogue, three-point-catalogue]}
+    text: >-
+      Each point of the catalogue has a single world, and so two propositions.
   full-actual-extensions: >-
     The actual extension of an entity at the root is an arbitrary set of tuples, whatever its
     transport along the entrance.
@@ -95,7 +103,6 @@ sees:
     makes the same closed pure sentences true there as
     [[ultraproduct-countable-full-s5-finite-individuals]] does.
 - model: symmetric-integer-paired-stages
-  all_others: true
   when: {component: integer-pairs-catalogue}
   by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
   date: '2026-12-26'
@@ -104,7 +111,6 @@ sees:
     [[symmetric-integer-paired-stages]]. The entrances to the catalogue are further arrows and
     make no difference.
 - model: symmetric-qualitative-links
-  all_others: true
   when: {component: qualitative-links-catalogue}
   by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
   date: '2026-12-26'
@@ -113,7 +119,6 @@ sees:
     [[symmetric-qualitative-links]]. The entrances to the catalogue are further arrows and make
     no difference.
 - model: symmetry-constrained-full-point-and-three-forward
-  all_others: true
   when: {component: three-point-catalogue}
   by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
   date: '2026-12-26'
