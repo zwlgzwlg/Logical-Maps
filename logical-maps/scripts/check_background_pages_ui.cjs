@@ -54,7 +54,7 @@ const data = {
 const errors = [], vc = new VirtualConsole(); vc.on('jsdomError', e => errors.push(String(e)));
 const template = fs.readFileSync(path.join(root, 'viewer/template.html'), 'utf8');
 const dom = new JSDOM('<!doctype html>' + template.replace('<!--__PMAP_THEME__-->', () => prepared.head).replace('/*__PMAP_DATA__*/null', () => JSON.stringify(data)), {
-  runScripts: 'dangerously', pretendToBeVisual: true, url: 'https://maps.example/bg/#background/second/later-lemma', virtualConsole: vc
+  runScripts: 'dangerously', pretendToBeVisual: true, url: 'https://maps.example/bg/?keep=1#background/second/later-lemma', virtualConsole: vc
 });
 const w = dom.window, d = w.document;
 const text = el => el.textContent.replace(/\s+/g, ' ').trim();
@@ -64,6 +64,7 @@ const shown = () => [...d.querySelectorAll('#background [data-bg-page]')].filter
   assert.deepEqual([...d.querySelectorAll('#background [data-bg-nav]')].map(a => a.textContent), ['First page', 'Second page', 'Literature']);
   assert.equal(d.querySelector('.tab[data-tab="background"]').getAttribute('aria-selected'), 'true', 'A #background route opens the tab');
   assert.deepEqual(shown(), ['second'], 'and the page it names');
+  assert.equal(d.getElementById('bg-page-first').childElementCount, 0, 'Skip unvisited chapters on a deep link');
   const lemma = d.getElementById('bg-later-lemma');
   assert.equal(text(lemma.querySelector('.bg-item-head')), 'Lemma (a lemma)');
   assert.equal(text(lemma.querySelector('.bg-meta')), 'Credit: Someone, 1 January 2026 · Sources: A paper, p. 2');
@@ -103,6 +104,21 @@ const shown = () => [...d.querySelectorAll('#background [data-bg-page]')].filter
   assert.ok(cite, 'A result citing a lemma links to it');
   cite.click();
   assert.deepEqual(shown(), ['second']);
+  const chapter = w.location.hash;
+  d.querySelector('[data-tab="theorems"]').click();
+  assert.equal(w.location.hash, '#tab/results', 'Leaving a chapter replaces its link');
+  assert.equal(w.location.search, '?keep=1');
+  const reload = new JSDOM(template.replace('/*__PMAP_DATA__*/null', () => JSON.stringify(data)),
+    {runScripts: 'dangerously', pretendToBeVisual: true, url: w.location.href, virtualConsole: vc});
+  try {
+    assert.equal(reload.window.document.getElementById('pane-theorems').dataset.active, 'true');
+  } finally { reload.window.close(); }
+  d.querySelector('[data-tab="results"]').click();
+  assert.equal(w.location.hash, '#tab/changes');
+  d.querySelector('[data-tab="background"]').click();
+  assert.equal(w.location.hash, chapter, 'Returning restores the chapter link');
+  d.querySelector('[data-tab="graph"]').click();
+  assert.equal(w.location.hash, '', 'The default tab keeps the short URL');
   assert.deepEqual(errors, []);
   console.log('PASS: Background pages, items, Lean links, cross-references both ways, routes and the Literature page.');
 })().then(() => w.close()).catch(e => { console.error(e); w.close(); process.exit(1); });

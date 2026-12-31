@@ -9,6 +9,16 @@ function page(file) {
   const vc = new VirtualConsole(); vc.on('jsdomError', e => errors.push(e));
   const dom = new JSDOM(fs.readFileSync(file, 'utf8'), {url: 'https://maps.example/', runScripts: 'dangerously', pretendToBeVisual: true, virtualConsole: vc,
     beforeParse(w) { w.matchMedia = () => ({matches: false, addEventListener() {}}); }});
+  // jsdom does not fetch the starter's lazy chunks. Serve them from the extracted archive.
+  const head = dom.window.document.head, append = head.appendChild.bind(head);
+  head.appendChild = el => {
+    const result = append(el);
+    if (el.tagName === 'SCRIPT' && el.src) {
+      dom.window.eval(fs.readFileSync(path.join(path.dirname(file), path.basename(el.src)), 'utf8'));
+      el.onload();
+    }
+    return result;
+  };
   pages.push(dom); return dom;
 }
 try {
@@ -30,9 +40,9 @@ try {
       d.querySelector('[data-tab="open"]').click();
       const recorded = d.getElementById('open-recorded'); recorded.open = true; recorded.dispatchEvent(new dom.window.Event('toggle'));
       assert.ok(recorded.querySelector('button[data-open-result="connected-symmetric-implies-transitive"]'), 'the tutorial conjecture is listed with its notes');
-      assert.ok(recorded.querySelector('[data-starred="bronze"]'), 'and starred bronze for them');
+      assert.ok(recorded.querySelector('.stars.none'), 'the tutorial record has notes but no rating');
       d.querySelector('[data-tab="models"]').click();
-      assert.ok(d.querySelector('[data-model="identity-on-two"]'));
+      assert.ok(d.querySelector('[data-ex-inspect="model"][data-id="identity-on-two"]'));
     }
   }
   const dom = page(path.join(root, 'build/unbounded-utility/index.html')), d = dom.window.document;
