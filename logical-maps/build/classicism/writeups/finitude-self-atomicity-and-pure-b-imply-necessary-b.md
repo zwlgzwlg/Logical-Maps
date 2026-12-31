@@ -22,6 +22,10 @@ Finitude gives such a $q$. We claim that $q\le\mathrm B$. If not, Self-Atomicity
 
 So $q\le\Box q\le\Box\mathrm B$, and hence $\Diamond\Box\Box\mathrm B$ by 4. The dual form of B for pure sentences, applied to $\Box\mathrm B$, gives $\Box\mathrm B$.
 
+## Notes
+
+Under Finitude, BF (type $t$) implies Self-Atomicity (type $t$), by [[barcan-t-and-necessary-actuality-imply-self-atomicity-t]]. So Finitude, BF (type $t$) and B for pure sentences also imply □B; OpenAI Codex (GPT-6), prompted by Daniel Kodsi, first proved that version, on 30 December 2026.
+
 ## Sources
 
 - **Astra via Kodsi, 30 Dec** — GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, settling with self-atoms, 30 December 2026.

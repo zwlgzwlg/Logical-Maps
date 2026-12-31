@@ -981,6 +981,16 @@ def analytic_necessitism_necessary_rigid_comprehension_and_rigid_power_imply_sec
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.RigidPower.schemaIn →
     Classicism.Meta.AxiomSet.Entails Ax (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.secondOrderAnalyticNecessitism)
 
+/-- `analytic-necessitism-transversal-and-finite-rigidity-imply-finitude`
+
+Analytic Necessitism ∧ Transversal ∧ Finite Rigidity ⇒ Finitude -/
+def analytic_necessitism_transversal_and_finite_rigidity_imply_finitude : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} (_ : Sig.Admitted) (Ax : Classicism.Meta.AxiomSet Sig),
+    Classicism.Meta.AxiomSet.Entails Ax (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.analyticNecessitism) →
+    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.Transversal.schemaIn →
+    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.FiniteRigidity.listSchemaIn →
+    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.Finitude.listSchemaIn
+
 /-- `analytic-necessitism-transversal-and-potential-infinity-t-imply-necessary-potential-infinity-t`
 
 Analytic Necessitism ∧ Transversal ∧ Potential Infinity (type t) ⇒ □Potential Infinity (type t) -/
@@ -1159,16 +1169,6 @@ def atomicity_modal_five_and_tame_rigidity_imply_rigid_power : Prop :=
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.TameRigidity.schemaIn →
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.RigidPower.schemaIn
 
-/-- `atomicity-modal-five-and-tame-rigidity-imply-weakly-rigid-power`
-
-Atomicity ∧ 5 ∧ Tame Rigidity ⇒ Weakly Rigid Power -/
-def atomicity_modal_five_and_tame_rigidity_imply_weakly_rigid_power : Prop :=
-  ∀ {Sig : Classicism.Meta.Signature} (_ : Sig.Admitted) (Ax : Classicism.Meta.AxiomSet Sig),
-    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.Atomicity.schemaIn →
-    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.ModalFive.schemaIn →
-    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.TameRigidity.schemaIn →
-    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.WeaklyRigidPower.schemaIn
-
 /-- `atomicity-r-and-atoms-are-self-atoms-r-imply-self-atomicity-r`
 
 Atomicity ∧ Atoms are self-atoms ⇒ Self-Atomicity -/
@@ -1315,6 +1315,17 @@ def atomicity_t_necessary_rigid_comprehension_and_rigid_power_imply_atomicity : 
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.RigidPower.schemaIn →
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.Atomicity.schemaIn
 
+/-- `atomicity-t-self-atomicity-t-rigid-comprehension-and-rigid-power-imply-atomicity`
+
+Rigid Comprehension ∧ Rigid Power ∧ Atomicity (type t) ∧ Self-Atomicity (type t) ⇒ Atomicity -/
+def atomicity_t_self_atomicity_t_rigid_comprehension_and_rigid_power_imply_atomicity : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} (_ : Sig.Admitted) (Ax : Classicism.Meta.AxiomSet Sig),
+    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.RigidComprehension.schemaIn →
+    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.RigidPower.schemaIn →
+    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.AtomicityT.schemaIn →
+    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.SelfAtomicityT.schemaIn →
+    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.Atomicity.schemaIn
+
 /-- `atomlessness-implies-atoms-are-strong-atoms-r`
 
 Atomlessness ⇒ Atoms are strong atoms -/
@@ -1391,6 +1402,16 @@ def atoms_are_self_atoms_t_and_self_atoms_are_strong_atoms_t_imply_atoms_are_str
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.AtomsAreSelfAtomsT.schemaIn →
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.SelfAtomsAreStrongAtomsT.schemaIn →
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.AtomsAreStrongAtomsT.schemaIn
+
+/-- `atoms-are-self-atoms-t-finite-rigidity-and-potential-infinity-e-imply-axiom-of-infinity-t`
+
+Atoms are self-atoms (type t) ∧ Finite Rigidity ∧ Potential Infinity (type e) ⇒ Axiom of Infinity (type t) -/
+def atoms_are_self_atoms_t_finite_rigidity_and_potential_infinity_e_imply_axiom_of_infinity_t : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} (_ : Sig.Admitted) (Ax : Classicism.Meta.AxiomSet Sig),
+    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.AtomsAreSelfAtomsT.schemaIn →
+    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.FiniteRigidity.listSchemaIn →
+    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.PotentialInfinityE.schemaIn →
+    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.AxiomOfInfinityT.schemaIn
 
 /-- `atoms-are-self-atoms-t-finite-rigidity-and-potential-infinity-t-imply-axiom-of-infinity-t`
 
@@ -1686,16 +1707,6 @@ def barcan_t_and_necessary_actuality_imply_self_atomicity_t : Prop :=
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.BarcanT.schemaIn →
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.NecActuality.schemaIn →
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.SelfAtomicityT.schemaIn
-
-/-- `barcan-t-finite-rigidity-and-potential-infinity-e-imply-axiom-of-infinity-t`
-
-BF (type t) ∧ Finite Rigidity ∧ Potential Infinity (type e) ⇒ Axiom of Infinity (type t) -/
-def barcan_t_finite_rigidity_and_potential_infinity_e_imply_axiom_of_infinity_t : Prop :=
-  ∀ {Sig : Classicism.Meta.Signature} (_ : Sig.Admitted) (Ax : Classicism.Meta.AxiomSet Sig),
-    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.BarcanT.schemaIn →
-    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.FiniteRigidity.listSchemaIn →
-    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.PotentialInfinityE.schemaIn →
-    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.AxiomOfInfinityT.schemaIn
 
 /-- `barcan-t-implies-atoms-are-strong-atoms-t`
 
@@ -2447,16 +2458,6 @@ def finitude_irrecoverability_and_two_hat_implies_nd_imply_necessary_five_implie
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.TwoHatImpliesNdNecessity.schemaIn →
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.NecFiveImpliesNdNecessity.schemaIn
 
-/-- `finitude-propositional-bf-and-pure-b-imply-necessary-b`
-
-Finitude ∧ BF (type t) ∧ B for pure sentences ⇒ □B -/
-def finitude_propositional_bf_and_pure_b_imply_necessary_b : Prop :=
-  ∀ {Sig : Classicism.Meta.Signature} (_ : Sig.Admitted) (Ax : Classicism.Meta.AxiomSet Sig),
-    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.Finitude.listSchemaIn →
-    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.BarcanT.schemaIn →
-    Classicism.Meta.AxiomSet.Entails Ax (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.signatureB) →
-    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.NecModalB.schemaIn
-
 /-- `finitude-r-and-everything-entails-its-nd-necessity-imply-necessary-two-hat-implies-nd-necessity`
 
 Finitude ∧ Everything Entails Its ND-Necessity ⇒ □Two-hat necessities are ND-necessary -/
@@ -2520,6 +2521,16 @@ def five_implies_nd_and_truth_implies_five_imply_truth_implies_nd : Prop :=
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.FiveImpliesNdNecessity.schemaIn →
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.TruthImpliesFiveNecessity.schemaIn →
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `five-implies-nd-finite-rigidity-and-potential-infinity-t-imply-axiom-of-infinity-t`
+
+5-necessities are ND-necessary ∧ Finite Rigidity ∧ Potential Infinity (type t) ⇒ Axiom of Infinity (type t) -/
+def five_implies_nd_finite_rigidity_and_potential_infinity_t_imply_axiom_of_infinity_t : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} (_ : Sig.Admitted) (Ax : Classicism.Meta.AxiomSet Sig),
+    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.FiveImpliesNdNecessity.schemaIn →
+    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.FiniteRigidity.listSchemaIn →
+    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.PotentialInfinityT.schemaIn →
+    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.AxiomOfInfinityT.schemaIn
 
 /-- `five-implies-nd-implies-five-implies-two-hat`
 
@@ -7346,6 +7357,16 @@ def self_atomicity_t_implies_two_hat_implies_nd : Prop :=
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.SelfAtomicityT.schemaIn →
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.TwoHatImpliesNdNecessity.schemaIn
 
+/-- `self-atomicity-t-pure-b-and-witnessed-possibility-imply-axiom-of-infinity-t`
+
+Self-Atomicity (type t) ∧ B for pure sentences ∧ Witnessed Possibility ⇒ Axiom of Infinity (type t) -/
+def self_atomicity_t_pure_b_and_witnessed_possibility_imply_axiom_of_infinity_t : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} (_ : Sig.Admitted) (Ax : Classicism.Meta.AxiomSet Sig),
+    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.SelfAtomicityT.schemaIn →
+    Classicism.Meta.AxiomSet.Entails Ax (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.signatureB) →
+    Classicism.Meta.AxiomSet.Entails Ax (Classicism.Meta.AxiomSet.witnessedPossibility _) →
+    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.AxiomOfInfinityT.schemaIn
+
 /-- `self-atomicity-zorn-and-weak-rigid-comprehension-imply-intensional-choice`
 
 Self-Atomicity ∧ Zorn's Lemma ∧ Weak Rigid Comprehension ⇒ Intensional Choice -/
@@ -7661,16 +7682,6 @@ def strong_atomicity_t_rigid_comprehension_and_barcan_relational_imply_necessary
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.RigidComprehension.schemaIn →
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.BarcanRelational.schemaIn →
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.NecRigidComprehension.schemaIn
-
-/-- `strong-atomicity-t-rigid-comprehension-and-rigid-power-imply-atomicity`
-
-Rigid Comprehension ∧ Rigid Power ∧ Strong Atomicity (type t) ⇒ Atomicity -/
-def strong_atomicity_t_rigid_comprehension_and_rigid_power_imply_atomicity : Prop :=
-  ∀ {Sig : Classicism.Meta.Signature} (_ : Sig.Admitted) (Ax : Classicism.Meta.AxiomSet Sig),
-    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.RigidComprehension.schemaIn →
-    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.RigidPower.schemaIn →
-    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.StrongAtomicityT.schemaIn →
-    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.Atomicity.schemaIn
 
 /-- `strong-atomicity-t-rigid-comprehension-and-self-atoms-are-atoms-t-imply-necessary-dot-three`
 

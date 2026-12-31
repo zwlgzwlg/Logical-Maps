@@ -20,6 +20,10 @@ Let $F^{\bar\sigma t}$ be rigid, and put $P:=\lambda X^{\bar\sigma t}\, .\,\oper
 
 *In Step 3*, $P$ has been shown to be weakly rigid, using Atomicity at $(\bar\sigma t)t$ in Step 2, and Rigid Comprehension serves only to give Tame Rigidity at $(\bar\sigma t)t$, which is now a premise.
 
+## Notes
+
+With [[nd-tame-rigidity-and-rigid-power-imply-weakly-rigid-power]] the same premises give Weakly Rigid Power, since 5 implies ND. (Astra's write-up also proved that directly.)
+
 ## Sources
 
 - **Astra via Kodsi, 31 Dec** — GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Pulling back a rigid part with just one atom, 31 December 2026.

@@ -14,7 +14,7 @@
 
 ## Proof
 
-The premises and the conclusion are all boxed, so it is enough to derive the unboxed conclusion from the unboxed premises in C. Suppose that 5-necessities are ND-necessary and that Finite Rigidity and Potential Infinity (type $t$) hold, but that the Axiom of Infinity (type $t$) fails. Then there are finitely many propositions, so [[actuality|Actuality]] holds ([[finitely-many-truths]]). Since 5-necessities are ND-necessary, this gives [[inextensible-comprehension-r|Inextensible Comprehension]] ([[actuality-and-five-implies-nd-necessity-imply-inextensible-comprehension]]), and with Finite Rigidity that gives Finitude ([[inextensible-comprehension-and-finite-rigidity-imply-finitude]]). But Finitude is incompatible with Potential Infinity (type $t$) ([[finitude-and-potential-infinity-t-incompatible]]).
+The necessitated version of [[five-implies-nd-finite-rigidity-and-potential-infinity-t-imply-axiom-of-infinity-t]].
 
 ## Sources
 
