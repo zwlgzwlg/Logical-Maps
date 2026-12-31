@@ -595,6 +595,14 @@ one is made from the other by changing only the interpretation of Σ, or by a co
 preserves its complete pure theory. Every verdict on a principle not listed as `impure` then passes,
 both ways.
 
+Two optional rules of `visibility.yaml` link the variants of one member of a group without any link in
+its record. `same_pure_reduct` names a setting, such as `sigma`, that changes only the interpretation of Σ, and the
+`groups` in which it does: variants that differ only there agree on every pure principle.
+`single_individual` names the setting and `value` that put a single individual at every object and
+change nothing else: the variant with that value agrees with the others on the `free` principles, and what
+holds of the `schematic` ones in another variant holds in it. When you add a principle about types built from $t$ alone, or a
+schema that Background, [[single-individual-variants]] covers, add it to the right list.
+
 ## Viewer
 
 An optional `topics/<topic>/theme.css` overrides the shared palette for that
