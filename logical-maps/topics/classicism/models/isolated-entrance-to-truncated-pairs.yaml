@@ -52,6 +52,14 @@ meets:
     when: {component: [integer-pairs-catalogue, qualitative-links-catalogue, three-point-catalogue]}
     text: >-
       Each point of the catalogue has a single world, and so two propositions.
+  boundedly-many-individuals-somewhere:
+    when: {component: [integer-pairs-catalogue, qualitative-links-catalogue, three-point-catalogue]}
+    text: >-
+      A point of the catalogue has one individual and leads nowhere else.
+  boundedly-many-propositions-somewhere:
+    when: {component: [integer-pairs-catalogue, qualitative-links-catalogue, three-point-catalogue]}
+    text: >-
+      A point of the catalogue has two propositions and leads nowhere else.
   full-actual-extensions: >-
     The actual extension of an entity at the root is an arbitrary set of tuples, whatever its
     transport along the entrance.
