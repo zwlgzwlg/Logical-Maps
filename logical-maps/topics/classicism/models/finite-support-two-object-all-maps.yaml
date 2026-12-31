@@ -34,6 +34,13 @@ purpose: >-
   with a surjection, but the one-individual object $W_1$ refutes BF.
 meets:
   # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  countable-family-without-join: >-
+    Let $p_n$ be true at the maps from $\mathbb N$ to itself that are constant on $\{0,\dots,2n-1\}$
+    and first change value at $2n$, for $n\ge1$. A proposition $z$ entailed by every $p_n$ is pinned
+    down by the numbers below some $m$, so it is true at every map constant on them. Let $r$ be true
+    at the maps that first change value at $2m+1$. The domains hold every intension that depends
+    only on the target of an arrow, so any set of propositions, and any pairing of them with the
+    numerals of type $t$, which are pairwise distinct, is an actual extension.
   pair-combination-lost:
     when: {sigma: independent-pair}
     text: >-

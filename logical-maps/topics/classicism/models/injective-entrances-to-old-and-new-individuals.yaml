@@ -44,6 +44,12 @@ purpose: >-
   local BF do not give necessary Inextensible Comprehension.
 meets:
   # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  countable-family-without-join: >-
+    Let $x_0,x_1,\dots$ be different points of $R$, and $p_n$ the proposition that $x_{2n}$ is sent
+    to $*$. A proposition $z$ entailed by every $p_n$ is pinned down by a finite set $N$, so it is
+    true at some arrow that sends $x_{2m+1}$ to $*$, for any $x_{2m+1}$ outside $N$: such an arrow
+    can agree on $N$ with one that sends $x_{2n}$ to $*$, for some $x_{2n}$ outside $N$. Let $r$ be
+    the proposition that $x_{2m+1}$ is sent to $*$. Actual extensions at $R$ are unrestricted.
   pair-combination-lost:
     when: {sigma: independent-pair}
     text: >-

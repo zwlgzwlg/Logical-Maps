@@ -41,6 +41,13 @@ purpose: >-
   [[inextensible-comprehension-r]]: Actuality holds here and Inextensible Comprehension fails.
 meets:
   # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  countable-family-without-join: >-
+    Let $p_n$ be true at the sections $f_T$ whose sequence $T$ begins with exactly $2n$ zeros. A
+    proposition $z$ entailed by every $p_n$ is pinned down by the numbers below some $m$, so it is
+    true at every $f_T$ for which $T$ begins with $m$ zeros. Let $r$ be true at the $f_T$ for which
+    $T$ begins with exactly $2m+1$ zeros. The domains hold every intension that depends only on the
+    target of an arrow, so any set of propositions, and any pairing of them with the numerals of
+    type $t$, which are pairwise distinct, is an actual extension.
   arrows-back-fixing-names: >-
     Every arrow out of $W_0$ has a retraction, and the composite of the two, the identity, fixes
     every entity.
