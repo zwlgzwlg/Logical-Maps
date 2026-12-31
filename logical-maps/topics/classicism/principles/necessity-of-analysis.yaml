@@ -52,8 +52,10 @@ notes: >-
   numbers. It fails likewise in the stitched models built over $L$
   ([[stitched-cohen-extension-universe-constructible]], [[stitched-ch-reversing-universe-constructible]]),
   with □Rigid Comprehension and □Atomicity at type $t$. In the same models built over an arbitrary
-  ground model it is left unknown: with a proper class of Woodin cardinals, projective truth is
-  invariant under set forcing and it holds in them.
+  ground model it is left unknown, since it depends on the ground: it holds, for instance, over a ground to which
+  $\aleph_1$ Cohen reals have been added
+  ([Analysis over a universe with many Cohen reals](writeups/analysis-over-cohen-reals.html)). With a proper class of
+  Woodin cardinals projective truth is invariant under all set forcing.
 changes:
 - date: '2026-10-25'
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr

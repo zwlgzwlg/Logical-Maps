@@ -78,15 +78,20 @@ arguments:
   date: '2026-12-03'
   text: >-
     The record is built in an arbitrary model $V$ of ZFC, and whether Necessity of Analysis holds
-    depends on which. It fails when $V=L$: that is [[full-boolean-valued-atom-and-cohen-real-universe-constructible]], where the analytical sentence that every
-    real is constructible is true at the atom and false throughout $A$, which adds a Cohen real
-    (the group's argument necessity-of-analysis-constructible). It holds when $V$ has a proper class of
-    Woodin cardinals, if there is such a model of ZFC. As in the argument for the contingency of CH,
-    the value of a first-order analytical sentence about a real number structure has as its
-    $\pi$-coordinate its truth in $V$ and as its $\rho$-coordinate its value in $V^A$; by Woodin's
-    projective absoluteness every such sentence, being projective, has the same truth value in $V$ and
-    in every set-generic extension, so that value is $\top$ or $\bot$ and each instance of the
-    principle has value $\top$.
+    depends on which. It fails when $V=L$: that is
+    [[full-boolean-valued-atom-and-cohen-real-universe-constructible]], where the analytical sentence
+    that every real is constructible is true at the atom and false throughout $A$, which adds a Cohen
+    real (the group's argument necessity-of-analysis-constructible). It holds when $V=W[c]$ for a real
+    $c$ Cohen-generic over an inner model $W$ of ZFC, as when $V=L[c]$ with $c$ Cohen over $L$: then
+    even the Necessity of Second-Order Analysis holds, by the argument
+    second-order-analysis-in-a-cohen-extension. No large cardinals are needed. (If $V$ has a proper
+    class of Woodin cardinals it holds too, by Woodin's projective absoluteness.)
+  revisions:
+  - date: '2026-12-31'
+    by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+    note: >-
+      The principle had been said to hold given a proper class of Woodin cardinals. A universe of the kind
+      now described makes it hold with no large cardinals.
 # Added 3 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): a universe, needing no large
 # cardinals, in which even the second-order schema holds.
 - id: second-order-analysis-in-a-cohen-extension

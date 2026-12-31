@@ -198,18 +198,24 @@ arguments:
   choice: free
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
   date: '2026-12-03'
+  writeup: analysis-over-cohen-reals
   text: >-
-    In a universe $V$ with an inaccessible cardinal $\kappa$ that is a limit of Woodin cardinals, if there
-    is one, let $M$ be the transitive collapse of a countable elementary submodel of $V_\kappa$, so that
-    $M$ satisfies ZFC with a proper class of Woodin cardinals and the same sentences of second-order
-    arithmetic as $V_\kappa$, and so as $V$. Let $N_+$ be $M$'s extension by a generic collapse of the
-    continuum to $\aleph_1$ and $N_-$ its extension adding $\aleph_2$ Cohen reals, generics existing as $M$
-    is countable. By projective absoluteness in $M$, both satisfy the same sentences of second-order
-    arithmetic as $M$, and so as $V$. In the notation of the argument
-    arithmetic-depends-on-the-components, each component's real number structures, at any type, are
-    isomorphic to $N_\pm$'s own $(\omega,\mathcal P(\omega))$, and the root's to $V$'s, its root parts
-    being arbitrary; so every world with a real number structure agrees with $V$ on every first-order
-    analytical sentence, and the Necessity of Analysis holds.
+    Let $V=W[G]$, for $W$ a model of ZFC + CH with an inaccessible cardinal $\kappa$ and $G$ generic
+    over it for $\operatorname{Add}(\omega,\omega_1)$. Let $N_+$ be the transitive collapse of a
+    countable elementary submodel of $V_\kappa$ with a predicate for the members of $W$. Then $N_+$ satisfies ZFC + CH and the same sentences of
+    second-order arithmetic as $V$. Let $N_-$ be an extension of $N_+$ that adds $\aleph_2$ Cohen reals,
+    a generic existing as $N_+$ is countable. By the corollary in the write-up, applied in $N_+$, both
+    satisfy the same sentences of second-order arithmetic, and so the same as $V$. In the notation of
+    the argument arithmetic-depends-on-the-components, each component's real number structures, at any
+    type, are isomorphic to $N_\pm$'s own $(\omega,\mathcal P(\omega))$, and the root's to $V$'s, its
+    root parts being arbitrary; so every world with a real number structure agrees with $V$ on every
+    first-order analytical sentence, and the Necessity of Analysis holds.
+  revisions:
+  - date: '2026-12-31'
+    by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+    note: >-
+      The components had been taken from a universe with an inaccessible limit of Woodin cardinals. One
+      inaccessible cardinal is enough.
 - id: rigid-power-countable-components
   can_fail: [rigid-power-r]
   choice: free

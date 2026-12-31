@@ -86,27 +86,37 @@ arguments:
 # universe, and the analytical verdicts depend on it.
 - id: analysis-depends-on-the-universe
   when: {universe: zfc}
-  can_hold: [necessity-of-analysis]
   can_fail: [necessity-of-analysis]
   choice: free
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
   date: '2026-12-03'
+  writeup: analysis-over-cohen-reals
   text: >-
     The ground universe $V$ is an arbitrary model of ZFC, and $\mu$ any strong limit of countable
     cofinality there. At the root, every actual extension on the identity classes of the existing
-    entities is available, so the root read at the root is the full hierarchy of $V$ over its
-    domains; at a point of the component with algebra $B$ the model is the full $B$-valued model over
-    $\omega$, whose type hierarchy is that of $V^B$, so a formula about real number structures holds
-    there iff the point forces it (see the argument ch-contingent). So a first-order analytical
-    sentence holds in every real number structure at the root, or in none, according as it holds in
-    the second-order arithmetic of $V$, and at a point according as the point forces it to hold in
-    that of $V^B$. Built in $L$, Necessity of Analysis fails: that is
-    [[modalized-lottery-cloud-universe-constructible]], by the group's argument
-    necessity-of-analysis-constructible. Built in a universe with a proper class of Woodin cardinals,
-    if there is such a model of ZFC, it holds: every first-order analytical sentence is projective, and
-    by Woodin's projective absoluteness has the same truth value in $V$ and in every set-generic
-    extension, so it is forced by $1$ in each component exactly when it is true in $V$, and each
-    instance holds at the root and at every cloud point.
+    entities is available, so the root read at the root is the full hierarchy of $V$ over its domains;
+    at a point of the component with algebra $B$ the model is the full $B$-valued model over $\omega$,
+    whose type hierarchy is that of $V^B$, so a formula about real number structures holds there iff the
+    point forces it (see the argument ch-contingent). So a first-order analytical sentence holds in
+    every real number structure at the root, or in none, according as it holds in the second-order
+    arithmetic of $V$, and at a point according as the point forces it to hold in that of $V^B$. Built
+    in $L$, Necessity of Analysis fails: that is [[modalized-lottery-cloud-universe-constructible]], by
+    the group's argument necessity-of-analysis-constructible. It is not known, by the standards of this
+    map, that the principle can hold. That would require $V$ to agree about every first-order analytical
+    sentence with all its extensions by forcings of size less than $\mu$, and by the proposition in the
+    write-up $\omega_1$ would then be weakly compact in $L$. That goes beyond the consistency of ZFC
+    with infinitely many inaccessible cardinals, which is about as much as the map takes to be known.
+    Built in a universe with a proper class of Woodin cardinals, if there is such a model of ZFC, the
+    principle holds: every first-order analytical sentence is projective, and by Woodin's projective
+    absoluteness has the same truth value in $V$ and in every set-generic extension, so it is forced by
+    $1$ in each component exactly when it is true in $V$, and each instance holds at the root and at
+    every cloud point.
+  revisions:
+  - date: '2026-12-31'
+    by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+    note: >-
+      No longer recorded as a case where the principle can hold, since a hypothesis stronger than those
+      the map relies on is needed. The bound is new.
 - id: infinity-t
   holds: [axiom-of-infinity-t]
   choice: free

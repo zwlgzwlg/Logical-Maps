@@ -54,15 +54,24 @@ arguments:
   - necessity-of-analysis
   can_fail:
   - necessity-of-analysis
+  writeup: analysis-over-cohen-reals
   text: >-
     The record is built in an arbitrary model $V$ of ZFC, and whether Necessity of Analysis holds
-    depends on which. As in [[full-boolean-valued-atom-and-atomless]], which has the same algebra,
-    it fails when $V=L$: the forcing adds a Cohen real, so the analytical sentence that every real
-    is constructible is true at the atom and false throughout $A$ (the group's argument
-    necessity-of-analysis-constructible, which uses real number structures at type $t$). It holds
-    when $V$ has a proper class of Woodin cardinals, if there is such a model of ZFC. The value of a
-    first-order analytical sentence about a real number structure has as its coordinate at the atom
-    its truth in $V$ and as its other coordinate its value in $V^A$, at any type; by Woodin's
-    projective absoluteness every such sentence, being projective, has the same truth value in $V$
-    and in every set-generic extension, whichever algebra the case on CH chooses, so that value is
-    $\top$ or $\bot$ and each instance of the principle has value $\top$.
+    depends on which. As in [[full-boolean-valued-atom-and-atomless]], which has the same algebra, it
+    fails when $V=L$: the forcing adds a Cohen real, so the analytical sentence that every real is
+    constructible is true at the atom and false throughout $A$ (the group's argument
+    necessity-of-analysis-constructible, which uses real number structures at type $t$). It holds when
+    $V=W[G]$, for $W$ a model of ZFC + CH and $G$ generic over it for
+    $\operatorname{Add}(\omega,\omega_1)$; there is such a model if ZFC is consistent. CH is true in
+    $V$, so $A$ is the algebra of $\operatorname{Add}(\omega,\omega_2)$. By the corollary in the
+    write-up, $V$ and its extensions by this forcing agree about every first-order analytical sentence.
+    The value of such a sentence about a real number structure has as its coordinate at the atom its
+    truth in $V$, and as its other coordinate its value in $V^A$, as in the argument for the contingency
+    of CH. So the value is $\top$ or $\bot$, and each instance of the principle has value $\top$. (If
+    $V$ has a proper class of Woodin cardinals it holds too, by Woodin's projective absoluteness.)
+  revisions:
+  - date: '2026-12-31'
+    by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+    note: >-
+      The principle had been said to hold given a proper class of Woodin cardinals. A universe of the kind
+      now described makes it hold with no large cardinals.

@@ -81,6 +81,7 @@ arguments:
   choice: free
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
   date: '2026-12-03'
+  writeup: analysis-over-cohen-reals
   text: >-
     The ground $V$ is an arbitrary model of ZFC. As in the group's argument
     continuum-hypothesis-changed, the root read at the root is the full hierarchy of $V$ over its
@@ -90,7 +91,15 @@ arguments:
     only itself, so an instance holds at the root iff $V$ and $V[G]$ agree on the sentence. Over $L$,
     where $P=\operatorname{Add}(\omega,\omega_2)$ adds nonconstructible reals, the principle fails: that
     is [[stitched-ch-reversing-universe-constructible]], by the group's argument
-    necessity-of-analysis-constructible. In a ground with a proper class of Woodin cardinals, if there
-    is such a model of ZFC, it holds: every first-order analytical sentence is projective, and by
-    Woodin's projective absoluteness has the same truth value in $V$ and in every set-generic
-    extension, whichever of the two forcings $P$ is.
+    necessity-of-analysis-constructible. It holds when $V=W[H]$, for $W$ a model of ZFC + CH and $H$
+    generic over it for $\operatorname{Add}(\omega,\omega_1)$; there is such a model if ZFC is
+    consistent. CH is true in $V$, so $P=\operatorname{Add}(\omega,\omega_2)$. By the corollary in the
+    write-up, $V$ and its extensions by this forcing agree about every first-order analytical sentence.
+    So $V$ and $V[G]$ agree. (If $V$ has a proper class of
+    Woodin cardinals it holds too, by Woodin's projective absoluteness.)
+  revisions:
+  - date: '2026-12-31'
+    by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+    note: >-
+      The principle had been said to hold given a proper class of Woodin cardinals. A universe of the kind
+      now described makes it hold with no large cardinals.
