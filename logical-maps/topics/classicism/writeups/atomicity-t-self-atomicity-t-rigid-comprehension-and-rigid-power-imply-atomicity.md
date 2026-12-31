@@ -1,9 +1,12 @@
-# Strong Atomicity (type t), Rigid Comprehension and Rigid Power imply Atomicity
+# Atomicity (type t), Self-Atomicity (type t), Rigid Comprehension and Rigid Power imply Atomicity
 
 GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi. 31 December 2026; presentation by Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
 
-**Theorem.** In C, Rigid Comprehension and Rigid Power at $(\bar\sigma t)t$ and Strong Atomicity (type $t$) imply
-Atomicity at $\bar\sigma t$. All premises are unboxed.
+**Theorem.** In C, Rigid Comprehension and Rigid Power at $(\bar\sigma t)t$, Atomicity (type $t$) and Self-Atomicity
+(type $t$) imply Atomicity at $\bar\sigma t$. All premises are unboxed.
+
+Astra's proof assumed Strong Atomicity (type $t$), which implies both Atomicity and Self-Atomicity at $t$. That these two
+suffice is an observation of Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
 
 The proof develops that of
 [the version with Atomicity (type $t$) and □Rigid Comprehension](atomicity-t-necessary-rigid-comprehension-and-rigid-power-imply-atomicity.html),
@@ -11,11 +14,13 @@ but forms no rigid relations by comprehension under $\Diamond$.
 
 ## Proof
 
-Let $P^{\bar\sigma t}\ne\bot$. By Strong Atomicity (type $t$) let $w$ be a strong atom with
-$w\le\exists\bar x\, .\,P[\bar x]$. Of $w$ we use only two things: it is an atom, and
+Let $P^{\bar\sigma t}\ne\bot$. By Self-Atomicity (type $t$) let $s$ be a
+[self-atom](../index.html#background/atoms/self-atoms) with $s\le\exists\bar x\, .\,P[\bar x]$, and by Atomicity (type $t$)
+let $w$ be an atom with $w\le s$. Then
 $$
 \Box(w\to\operatorname{Atom}(w)).\tag{1}
 $$
+For necessarily, if $w$ is true, then so is $s$, which is therefore an atom; and $w$ is possible and entails $s$, so $w=s$.
 Put $w^*:=\lambda\bar x^{\bar\sigma}\, .\,w$. By Rigid Comprehension let $A$ be rigid and coextensive with
 $\lambda X^{\bar\sigma t}\, .\,X\le w^*$. Since $X\le w^*$ is necessary if true, the weak inextensibility of $A$ gives
 $$
@@ -71,12 +76,3 @@ By the weak inextensibility of $A$, $A\le\lambda X\, .\,ZX\to TX$. As $Z\le A$, 
 
 It matters that the relations in $A$ entail $w^*$. An $X$ with $w\le\neg X[\bar y]$ is not in $Z$, but it comes to be in $Z$
 if $w$ is impossible, and we need to know that it is then identical to a relation already in $Z$.
-
-## A weaker premise
-
-By (1) and the choice of $w$, the proof needs only that every possible proposition is entailed by an atom that is also a
-[self-atom](../index.html#background/atoms/self-atoms). This follows from Atomicity (type $t$) and
-Self-Atomicity (type $t$) together. Let $s$ be a self-atom entailing the given proposition and $w$ an atom with $w\le s$.
-Necessarily, if $w$ is true then $s$ is a true atom and $w\le s$ is possible, so $w=s$ and $w$ is an atom. So Strong
-Atomicity (type $t$) can be replaced by these two principles, which it implies. (This remark is by
-Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.)

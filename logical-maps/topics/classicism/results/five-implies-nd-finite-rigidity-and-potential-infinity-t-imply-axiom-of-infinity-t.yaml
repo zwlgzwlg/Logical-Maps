@@ -1,0 +1,24 @@
+id: five-implies-nd-finite-rigidity-and-potential-infinity-t-imply-axiom-of-infinity-t
+premises: [five-implies-nd-necessity, finite-rigidity-r, potential-infinity-t]
+conclusion: axiom-of-infinity-t
+status: proved
+certificate:
+  source_id: misc
+  produced_by: >-
+    GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi; presentation by Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026
+  recorded_by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026
+  checked_by: ['Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026']
+  date: '2026-12-31'
+sources:
+- >-
+  GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, At a point with finitely many propositions, 31 December 2026, section on local Finite Rigidity.
+source_names:
+- Astra via Kodsi, 31 Dec
+references: []
+proof: >-
+  Suppose that the Axiom of Infinity (type $t$) fails. Then there are finitely many propositions, so
+  [[actuality|Actuality]] holds ([[finitely-many-truths]]). Since 5-necessities are ND-necessary, this gives
+  [[inextensible-comprehension-r|Inextensible Comprehension]]
+  ([[actuality-and-five-implies-nd-necessity-imply-inextensible-comprehension]]), and with Finite Rigidity that gives
+  Finitude ([[inextensible-comprehension-and-finite-rigidity-imply-finitude]]). But Finitude is incompatible with
+  Potential Infinity (type $t$) ([[finitude-and-potential-infinity-t-incompatible]]).

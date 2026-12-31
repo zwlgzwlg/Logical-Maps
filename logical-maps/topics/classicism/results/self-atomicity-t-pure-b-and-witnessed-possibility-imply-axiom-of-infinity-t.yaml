@@ -1,0 +1,22 @@
+id: self-atomicity-t-pure-b-and-witnessed-possibility-imply-axiom-of-infinity-t
+premises: [self-atomicity-t, pure-b-r, witnessed-possibility-r]
+conclusion: axiom-of-infinity-t
+status: proved
+certificate:
+  source_id: misc
+  produced_by: >-
+    Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026, from a lemma of OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  recorded_by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026
+  checked_by: []
+  date: '2026-12-31'
+sources:
+- >-
+  Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026, from the proof in OpenAI Codex (GPT-6), prompted by Daniel Kodsi, settling finitely many propositions, 30 December 2026.
+source_names:
+- Claude 31 Dec, from Codex via Kodsi
+references: []
+proof: >-
+  Suppose that the Axiom of Infinity (type $t$) fails, so that there are finitely many propositions. The proof of
+  [[finitude-self-atomicity-and-pure-b-imply-necessary-b]] uses Finitude only for this. So, by that proof,
+  Self-Atomicity (type $t$) and B for pure sentences imply □B, and hence B. But B is incompatible with Witnessed
+  Possibility ([[modal-b-implies-signature-b-r]], [[signature-b-and-witnessed-possibility-incompatible]]).

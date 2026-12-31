@@ -1,0 +1,27 @@
+id: analytic-necessitism-transversal-and-finite-rigidity-imply-finitude
+premises: [analytic-necessitism, transversal-r, finite-rigidity-r]
+conclusion: finitude-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: >-
+    GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi; presentation by Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026
+  recorded_by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026
+  checked_by: ['Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026']
+  date: '2026-12-31'
+sources:
+- >-
+  GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, A guard for the numerical codes, 31 December 2026.
+source_names:
+- Astra via Kodsi, 31 Dec
+references: []
+proof: >-
+  The proof is that of
+  [[analytic-necessitism-countable-boolean-completeness-and-finite-rigidity-imply-finitude]], except that Transversal
+  takes over in part (1). Suppose that $I^*_\sigma$ holds, that is, that zero is not a successor and successor is
+  injective on the numbers counted at $\sigma$. Then Transversal gives a real number structure at the type
+  $((\sigma t)t)t$, by the first section of the write-up of
+  [[analytic-necessitism-and-transversal-imply-arithmetic-necessitism]]. (That section assumes $\Box I^*_\sigma$, but uses
+  only $I^*_\sigma$.) Parts (2) and (3) use only Analytic Necessitism and Finite Rigidity: there could not be a real
+  number structure at any type, so there are finitely many entities of each type, and finitely many tuples of each
+  sequence of types.

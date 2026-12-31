@@ -34,3 +34,6 @@ proof: >-
 
   *In Step 3*, $P$ has been shown to be weakly rigid, using Atomicity at $(\bar\sigma t)t$ in Step 2, and Rigid
   Comprehension serves only to give Tame Rigidity at $(\bar\sigma t)t$, which is now a premise.
+notes: >-
+  With [[nd-tame-rigidity-and-rigid-power-imply-weakly-rigid-power]] the same premises give Weakly Rigid Power, since
+  5 implies ND. (Astra's write-up also proved that directly.)

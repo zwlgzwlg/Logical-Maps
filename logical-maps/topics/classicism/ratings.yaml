@@ -1403,3 +1403,50 @@ results:
   strong-actuality-and-b-imply-necessary-dot-two: 0
   strong-atomicity-t-and-rigid-comprehension-imply-necessary-strong-atomicity-t: 0
   witnessing-the-nd-truth-condition: 0
+  # PROVISIONAL: the results from Kodsi PR #41, proposed by Claude (Opus 5.6), 31 December 2026, and not yet
+  # reviewed by Cian Dorr.
+  atomicity-and-strong-atomicity-t-with-rigid-comprehension-imply-bf-t: 2
+  atomicity-t-necessary-boolean-completeness-and-intensional-choice-imply-necessary-actuality: 2
+  boolean-completeness-relational-choice-and-intensional-choice-imply-modalized-relational-choice: 2
+  finitude-self-atomicity-and-pure-b-imply-necessary-b: 2
+  nd-atomicity-and-necessary-countable-boolean-completeness-imply-necessity-of-second-order-analysis: 2
+  pure-b-arithmetic-necessitism-and-finite-rigidity-imply-finitude: 2
+  analytic-necessitism-countable-boolean-completeness-and-finite-rigidity-imply-finitude: 1
+  analytic-necessitism-finite-rigidity-and-potential-infinity-e-imply-axiom-of-infinity-t: 1
+  analytic-necessitism-necessary-rigid-comprehension-and-rigid-power-imply-second-order-analytic-necessitism: 1
+  analytic-necessitism-transversal-and-finite-rigidity-imply-finitude: 1
+  arithmetic-necessitism-and-necessary-potential-infinity-e-exclude-finite-rigidity: 1
+  atomicity-modal-five-and-tame-rigidity-imply-rigid-power: 1
+  atomicity-t-boolean-completeness-and-intensional-choice-imply-necessary-transversal: 1
+  atomicity-t-necessary-rigid-comprehension-and-rigid-power-imply-atomicity: 1
+  atomicity-t-self-atomicity-t-rigid-comprehension-and-rigid-power-imply-atomicity: 1
+  barcan-relational-dot-three-and-necessary-barcan-t-imply-necessary-barcan-relational: 1
+  barcan-t-pure-b-and-witnessed-possibility-imply-axiom-of-infinity-t: 1
+  barcan-t-self-atoms-are-atoms-t-and-witnessed-possibility-imply-necessary-axiom-of-infinity-t: 1
+  boolean-completeness-relational-choice-and-relational-bf-imply-modalized-relational-choice: 1
+  finite-weak-inextensibility-npc-and-atoms-are-self-atoms-t-imply-necessary-self-atoms-are-atoms: 1
+  finite-weak-rigidity-weakly-inextensible-comprehension-and-two-hat-implies-nd-imply-actuality: 1
+  intensional-choice-rigid-comprehension-and-necessary-atomicity-t-imply-necessary-atomicity: 1
+  nd-intensional-choice-and-necessary-rigid-comprehension-imply-necessary-atomicity: 1
+  nd-tame-rigidity-and-rigid-power-imply-weakly-rigid-power: 1
+  necessary-irrecoverability-pure-b-and-scalar-atomicity-imply-npc: 1
+  npc-atoms-are-self-atoms-t-and-mathematical-possibilism-imply-necessary-actuality: 1
+  possibly-witnessed-possibility-self-atoms-are-atoms-t-and-necessary-axiom-of-infinity-t-imply-necessary-self-atoms-are-atoms: 1
+  relational-barcan-dot-three-and-necessary-self-atomicity-imply-necessary-relational-barcan: 1
+  self-atomicity-t-pure-b-and-witnessed-possibility-imply-axiom-of-infinity-t: 1
+  strong-atomicity-t-rigid-comprehension-and-self-atoms-are-atoms-t-imply-necessary-dot-three: 1
+  witnessing-irrecoverability-and-pure-b-imply-npc: 1
+  analytic-necessitism-countable-boolean-completeness-and-potential-infinity-t-imply-necessary-potential-infinity-t: 0
+  analytic-necessitism-finite-rigidity-and-necessary-potential-infinity-e-imply-necessary-axiom-of-infinity-t: 0
+  analytic-necessitism-finite-rigidity-and-necessary-potential-infinity-t-imply-necessary-axiom-of-infinity-t: 0
+  analytic-necessitism-finite-rigidity-and-potential-infinity-t-imply-axiom-of-infinity-t: 0
+  analytic-necessitism-necessary-potential-infinity-e-and-potential-infinity-t-imply-necessary-potential-infinity-t: 0
+  analytic-necessitism-transversal-and-potential-infinity-t-imply-necessary-potential-infinity-t: 0
+  arithmetic-necessitism-and-necessary-potential-infinity-t-exclude-finite-rigidity: 0
+  arithmetic-necessitism-necessary-potential-infinity-e-and-potential-infinity-t-imply-possible-infinity-t: 0
+  atoms-are-self-atoms-t-finite-rigidity-and-potential-infinity-e-imply-axiom-of-infinity-t: 0
+  atoms-are-self-atoms-t-finite-rigidity-and-potential-infinity-t-imply-axiom-of-infinity-t: 0
+  finitude-irrecoverability-and-two-hat-implies-nd-imply-necessary-five-implies-nd: 0
+  five-implies-nd-finite-rigidity-and-potential-infinity-t-imply-axiom-of-infinity-t: 0
+  necessary-atomicity-t-necessary-rigid-comprehension-and-necessary-rigid-power-imply-necessary-atomicity: 0
+  necessary-five-implies-nd-necessary-finite-rigidity-and-necessary-potential-infinity-t-imply-necessary-axiom-of-infinity-t: 0
