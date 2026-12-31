@@ -83,6 +83,9 @@
   .changes-summary { color: var(--ink-2); font-size: 13px; margin: 4px 0 8px; }
   table.changes tr.new td.mono { font-weight: 600; }
   .changes-more { margin: 10px 0; }
+  /* The credit is one clipped line, given in full on hover, so that it never sets a row's height. */
+  table.changes td.credit { width: 15em; }
+  table.changes td.credit div { width: 15em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   /* Progress over time, above the Changes list: one step chart, four views. */
   .history-box { margin: 0 0 14px; border: 1px solid var(--line); border-radius: 4px; background: var(--panel); }
   .history-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 8px 10px 0; }
@@ -3950,8 +3953,12 @@ function sharedArgumentRowHtml({ date, argument: s }) {
   const stmt = `${conjectured}${verdicts || 'An argument applies'} in ${where}.${s.added ? '' : ` <span class="revision-list">Argument revised: ${esc(s.note || '')}</span>`}`;
   const badge = `<span class="badge indep${s.added ? '' : ' revised'}">model verdict${holds.length + fails.length > 1 ? 's' : ''}</span>`;
   const cls = [s.added ? '' : 'revision', date >= lastVisit.since ? 'new' : ''].join(' ').trim();
-  return `<tr data-kind="${general ? 'argument' : 'group'}" data-id="${esc(general || s.a.group)}" class="${cls}"><td class="mono nowrap">${esc(date)}</td><td>${badge}</td><td class="stmt">${stmt}</td><td></td><td class="mono">${esc(s.by || '')}</td></tr>`;
+  return `<tr data-kind="${general ? 'argument' : 'group'}" data-id="${esc(general || s.a.group)}" class="${cls}"><td class="mono nowrap">${esc(date)}</td><td>${badge}</td>${changeStars(null)}<td class="stmt">${stmt}</td><td></td>${creditCell(s.by)}</tr>`;
 }
+// A change's credit, clipped to one line.
+const creditCell = by => `<td class="mono credit">${by ? `<div title="${esc(by)}">${esc(by)}</div>` : ''}</td>`;
+// The interest stars of the result or model a row is about; the column is left out while nothing is rated.
+const changeStars = x => RATED.results || RATED.models ? `<td class="stars-cell">${starsHtml(x)}</td>` : '';
 function changesRowHtml(row) {
   if (row.argument) return sharedArgumentRowHtml(row);
   const { date, x, change } = row;
@@ -3960,10 +3967,10 @@ function changesRowHtml(row) {
   const stmt = change
     ? `${title} &nbsp; ${esc(change.summary || '')}${(change.satisfies || []).length ? ` <span class="revision-list">Now satisfies: ${change.satisfies.map(name).map(esc).join(', ')}.</span>` : ''}${(change.violates || []).length ? ` <span class="revision-list">Now violates: ${change.violates.map(name).map(esc).join(', ')}.</span>` : ''}`
     : k === 'principle' ? `${title} &nbsp; ${esc(x.statement)}` : k === 'result' ? title : `${title} &nbsp; ${modelStmt(x)}`;
-  const by = change ? esc(change.by || '') : k === 'principle' ? '' : esc(x.certificate.produced_by || '');
+  const by = change ? change.by : k === 'principle' ? '' : x.certificate.produced_by;
   const badge = change ? `<span class="badge ${k === 'model' ? 'indep' : 'kind'} revised">revised ${k}</span>` : `<span class="badge ${k === 'model' ? 'indep' : 'kind'}">${x.status === 'conjectured' ? 'conjecture' : k}</span>`;
   const cls = [k !== 'principle' && !passes(x) ? 'filtered' : '', change ? 'revision' : '', change?.minor ? 'minor' : '', date >= lastVisit.since ? 'new' : ''].join(' ').trim();
-  return `<tr data-kind="${k}" data-id="${x.id}" class="${cls}"><td class="mono nowrap">${esc(date)}</td><td>${badge}</td><td class="stmt">${stmt}</td><td>${k === 'principle' ? '' : certBadges(x)}</td><td class="mono">${by}</td></tr>`;
+  return `<tr data-kind="${k}" data-id="${x.id}" class="${cls}"><td class="mono nowrap">${esc(date)}</td><td>${badge}</td>${changeStars(k === 'principle' ? null : x)}<td class="stmt">${stmt}</td><td>${k === 'principle' ? '' : certBadges(x)}</td>${creditCell(by)}</tr>`;
 }
 function scheduleChanges() { clearTimeout(changesView.timer); changesView.timer = setTimeout(flushChanges, 200); }
 function flushChanges() {
