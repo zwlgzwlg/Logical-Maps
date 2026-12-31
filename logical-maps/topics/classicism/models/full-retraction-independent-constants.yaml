@@ -52,6 +52,16 @@ purpose: >-
   Built for Independence and Functional Choice, for every admitted set-sized signature, at a point
   where the Barcan Formula fails at individual type and distinctness is necessary at every type.
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  nonidentity-isomorphism: >-
+    Σ has a relational constant (Background, Signatures), so $G$ has a member $g\ne0$, and $(1,g)$
+    is its own inverse.
+  real-number-structures-from-the-start: >-
+    If Σ is finite, every type has finitely many entities at both objects, and there is no real
+    number structure. If Σ is infinite, so is $G$, and every relational type has at $r$ at least as
+    many entities as there are sets of arrows into $r$, so at least as many as there are sets of
+    natural numbers. The individuals at $s$ are one more than those at $r$; so if the sets of
+    natural numbers inject into them, they inject into those at $r$.
   comparable-arrows: >-
     The arrows out of $r$ are $(1,g)$ and $(h,g)$; $(1,g^{\prime})=(1,g^{\prime}-g)\circ(1,g)$ and $(h,g^{\prime})=(h,g^{\prime}-g)\circ(1,g)$.
   comparable-arrows-everywhere: >-
@@ -67,7 +77,7 @@ meets:
   retractions: Every arrow out of the designated root is a split monomorphism, including each with a group label.
   noninvertible-retracted-arrow: The entrance with the neutral group label has left inverse $j$ and its other composite is the proper idempotent $hj$.
   nonepic-arrow: The distinct target maps $1_s$ and $hj$, both with neutral group label, agree after $h$.
-sigma_scope: "any set-sized Σ"
+sigma_scope: "any set-sized Σ; the verdicts that vary with Σ are recorded as can_hold and can_fail"
 arguments:
 - id: independent-constants
   holds: [independence-signature-r]
@@ -85,3 +95,36 @@ arguments:
     At each arrow let an individual property have exactly the transported root
     individuals as its extension. Each current individual necessarily satisfies it,
     but the new individual at $s$ fails it at $h$.
+- id: finite-signature
+  can_hold: [finitude-r]
+  can_fail: [possible-infinity-e, possible-infinity-t, potential-infinity-e, potential-infinity-t,
+    infinity-e, infinity-t, forcing-possibilism]
+  choice: free
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    If Σ is finite, there are finitely many arrows out of each object and finitely many individuals
+    at each. By induction every type then has finitely many entities at each object, and Finitude
+    holds; the principles of infinity fail. There are finitely many propositional atoms, while
+    Mathematical Possibilism requires propositions with arbitrarily large finite Boolean algebras
+    below them.
+- id: infinite-signature-finitely-many-individual-names
+  can_hold: [necessary-axiom-of-infinity-t, forcing-possibilism]
+  can_fail: [finite-rigidity-r]
+  choice: uses
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    If Σ is infinite but has finitely many individual names, each object has infinitely many
+    propositions and at most a fixed finite number of individuals. As the model is full, the Axiom
+    of Infinity (type $t$) is necessary; Finite Rigidity fails and Mathematical Possibilism holds,
+    as in the general arguments finite-rigidity-codomain-constants-propositions and
+    forcing-possibilism-full-bounded-individuals.
+- id: infinitely-many-individual-names
+  can_hold: [necessary-axiom-of-infinity-e]
+  choice: free
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    If Σ has infinitely many individual names, there are infinitely many individuals at both
+    objects, and, the model being full, the Axiom of Infinity (type $e$) is necessary.

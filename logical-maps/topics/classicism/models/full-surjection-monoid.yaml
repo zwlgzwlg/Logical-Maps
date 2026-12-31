@@ -42,6 +42,18 @@ purpose: >-
   object whose arrows are the surjections of an infinite set, so that there are infinitely many
   worlds and every arrow is epic.
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  pair-combination-lost:
+    when: {sigma: independent-pair, metatheory: [choice, no-countable-choice-reals, cohen-basic, sageev]}
+    text: >-
+      After a surjection $h$ with $h0=h1$, $p$ is false.
+  truth-regained-after-losses:
+    when: {metatheory: [choice, no-countable-choice-reals, cohen-basic, sageev]}
+    text: >-
+      Fix a point $a$, and let $p$ be true at the surjections that fix $a$. From a surjection $w$
+      in $p$ go on by a surjection $v$ that is not injective: the proposition true at $w$ alone is
+      impossible from then on, since no $m\circ v$ is the identity. A permutation then takes
+      $v(w(a))$ to a point other than $a$, making $p$ false, and another takes it to $a$.
   undirected-arrows: >-
     On $X=\mathbb N$, let $h(2n)=h(2n+1)=n$ and $h^{\prime}(0)=0$,
     $h^{\prime}(2n+1)=h^{\prime}(2n+2)=n+1$. A common later world would be constant on the classes

@@ -42,6 +42,10 @@ purpose: >-
   algebra at $W_0$ atomic while [[boolean-completeness-t]] still fails: with current ND and □Strong
   Actuality, it separates [[atomicity-t]] from Boolean Completeness at type $t$.
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  arrows-back-fixing-names: >-
+    Every arrow out of $W_0$ has a retraction, and the composite of the two, the identity, fixes
+    every entity.
   comparable-arrows: >-
     The arrows out of $W_0$ are $1$ and the $f_j$, with $f_i=e_i\circ f_j$.
   comparable-arrows-everywhere: >-

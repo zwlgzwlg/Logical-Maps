@@ -42,6 +42,13 @@ purpose: >-
 # full-model conditions are the group's; sigma-apart added, opening the Σ-top and Σ-true-atom
 # variants, and the argument for Independence (Σ) gated to its own interpretation of Σ.
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  finitely-many-actual-individuals: >-
+    There is one individual at $r$.
+  real-number-structures-from-the-start: >-
+    There are at most two individuals at each object. A relational type has at $r$ at least as many
+    entities as there are sets of the arrows $f_i$, so there is a real number structure at that type
+    at $r$.
   comparable-arrows: >-
     The arrows out of $r$ are $1$ and the $f_i$, with $f_k=e_k\circ f_i$.
   comparable-arrows-everywhere: >-

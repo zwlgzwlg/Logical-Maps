@@ -43,6 +43,12 @@ purpose: >-
   holds at every type, yet a successor fails Inextensible Comprehension, so Strong Atomicity and
   local BF do not give necessary Inextensible Comprehension.
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  pair-combination-lost:
+    when: {sigma: independent-pair}
+    text: >-
+      After an arrow $h:R\to O$ with $hx_0\ne *$, $p$ is false: an arrow out of $O$ that stays in
+      $O$ is a permutation fixing $*$.
   crossing-persistent-propositions: >-
     $p=\{k:\operatorname{cod}k\ne R,\ k(y)\ne*\}$ and $q=\{k:\operatorname{cod}k\ne R,\ k(x)\ne*\}$ for distinct individuals $x,y$ of $R$: symmetric, pinned down by $\{y\}$ and $\{x\}$, and persistent, since no arrow out of $E$ or $O$ sends a point other than $*$ to $*$ (the root's identity is left out, since some injection into $O$ after it sends $y$ to $*$); an injection into $O$ sending $x$ to $*$ is in $p\setminus q$, one sending $y$ to $*$ in $q\setminus p$.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026: the root's identity left out of

@@ -37,6 +37,11 @@ settings:
   individuals: base
   sigma: top
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  pair-combination-lost:
+    when: {sigma: independent-pair}
+    text: >-
+      After $h\in p$, which identifies $a$ and $b$, every arrow identifies them, and $q$ is false.
   crossing-persistent-propositions: >-
     $p=\{k:k(0)=k(2)\}$ and $q=\{k:k(2)=k(4)\}$, points of $W$ in different blocks, symmetric, pinned down by finite sets, and persistent, since a later arrow keeps identified points identified; an arrow mapping the blocks of $0$ and $2$ identically onto one block and the other blocks onto distinct blocks is in $p\setminus q$, one doing so for the blocks of $2$ and $4$ in $q\setminus p$.
   crossing-persistent-propositions-somewhere: >-

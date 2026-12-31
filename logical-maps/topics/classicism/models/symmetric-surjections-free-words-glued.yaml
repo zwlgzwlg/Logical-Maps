@@ -33,6 +33,11 @@ settings:
       the word coordinate, chosen interpretations witnessing every satisfiable $\mathcal L(\Sigma)$-sentence
       (see the write-up).
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  pair-combination-lost:
+    when: {sigma: independent-pair}
+    text: >-
+      After an arrow whose word is $y$, the word always ends in $y$, and $p$ is false.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-
