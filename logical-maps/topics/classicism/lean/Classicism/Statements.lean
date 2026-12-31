@@ -5736,15 +5736,6 @@ def necessary_vicinity_and_necessary_finite_rigidity_imply_necessary_finite_inex
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.NecFiniteRigidity.listSchemaIn →
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.NecFiniteInextensibility.listSchemaIn
 
-/-- `necessary-vicinity-and-necessary-five-necessity-of-truths-imply-necessary-actuality`
-
-□Truths are 5-necessary ∧ □Vicinity ⇒ □Actuality -/
-def necessary_vicinity_and_necessary_five_necessity_of_truths_imply_necessary_actuality : Prop :=
-  ∀ {Sig : Classicism.Meta.Signature} (_ : Sig.Admitted) (Ax : Classicism.Meta.AxiomSet Sig),
-    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.NecTruthImpliesFiveNecessity.schemaIn →
-    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.NecVicinity.schemaIn →
-    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.NecActuality.schemaIn
-
 /-- `necessary-vicinity-and-necessary-relational-choice-imply-necessary-transversal-choice`
 
 □Vicinity ∧ □Relational Choice ⇒ □Transversal Choice -/
@@ -5761,6 +5752,15 @@ def necessary_vicinity_and_necessary_truths_are_nd_necessary_imply_necessary_act
   ∀ {Sig : Classicism.Meta.Signature} (_ : Sig.Admitted) (Ax : Classicism.Meta.AxiomSet Sig),
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.NecVicinity.schemaIn →
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.NecTruthsAreNDNecessary.schemaIn →
+    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.NecActuality.schemaIn
+
+/-- `necessary-vicinity-and-necessary-truths-are-two-hat-necessary-imply-necessary-actuality`
+
+□Vicinity ∧ □Truths are two-hat necessary ⇒ □Actuality -/
+def necessary_vicinity_and_necessary_truths_are_two_hat_necessary_imply_necessary_actuality : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} (_ : Sig.Admitted) (Ax : Classicism.Meta.AxiomSet Sig),
+    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.NecVicinity.schemaIn →
+    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.NecTruthImpliesTwoHatNecessity.schemaIn →
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.NecActuality.schemaIn
 
 /-- `necessary-vicinity-and-necessary-weakly-inextensible-comprehension-imply-necessary-actuality`
@@ -8022,15 +8022,6 @@ def vicinity_and_finite_weak_inextensibility_imply_finitude : Prop :=
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.FiniteWeakInextensibility.listSchemaIn →
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.Finitude.listSchemaIn
 
-/-- `vicinity-and-five-necessity-of-truths-imply-actuality`
-
-Truths are 5-necessary ∧ Vicinity ⇒ Actuality -/
-def vicinity_and_five_necessity_of_truths_imply_actuality : Prop :=
-  ∀ {Sig : Classicism.Meta.Signature} (_ : Sig.Admitted) (Ax : Classicism.Meta.AxiomSet Sig),
-    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.TruthImpliesFiveNecessity.schemaIn →
-    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.Vicinity.schemaIn →
-    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.Actuality.schemaIn
-
 /-- `vicinity-and-relational-choice-imply-transversal-choice`
 
 Vicinity ∧ Relational Choice ⇒ Transversal Choice -/
@@ -8047,6 +8038,15 @@ def vicinity_and_truths_are_nd_necessary_imply_actuality : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} (_ : Sig.Admitted) (Ax : Classicism.Meta.AxiomSet Sig),
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.Vicinity.schemaIn →
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.TruthsAreNDNecessary.schemaIn →
+    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.Actuality.schemaIn
+
+/-- `vicinity-and-truths-are-two-hat-necessary-imply-actuality`
+
+Vicinity ∧ Truths are two-hat necessary ⇒ Actuality -/
+def vicinity_and_truths_are_two_hat_necessary_imply_actuality : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} (_ : Sig.Admitted) (Ax : Classicism.Meta.AxiomSet Sig),
+    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.Vicinity.schemaIn →
+    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.TruthImpliesTwoHatNecessity.schemaIn →
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.Actuality.schemaIn
 
 /-- `vicinity-and-weakly-inextensible-comprehension-imply-actuality`

@@ -1313,7 +1313,7 @@ results:
   well-ordering-and-boolean-completeness-t-imply-vicinity: 2
   boolean-completeness-and-necessary-relational-choice-imply-necessary-transversal-choice: 2
   modal-b-and-necessary-rigid-comprehension-imply-atomicity: 2
-  vicinity-and-five-necessity-of-truths-imply-actuality: 2
+  vicinity-and-truths-are-two-hat-necessary-imply-actuality: 2
   necessary-rigid-comprehension-r-and-atoms-are-self-atoms-t-imply-five-implies-nd-necessity: 2
   modal-dot-three-and-necessary-barcan-relational-imply-necessary-weakly-rigid-power-r: 2
   two-atoms-rigid-power: 2
@@ -1391,7 +1391,7 @@ results:
   necessary-rigid-comprehension-r-and-necessary-atoms-are-self-atoms-t-imply-necessary-five-implies-nd-necessity: 0
   necessary-self-atomicity-t-and-necessary-self-atoms-are-atoms-t-imply-necessary-modal-dot-three: 0
   necessary-vicinity-and-necessary-finite-rigidity-imply-necessary-finite-inextensibility: 0
-  necessary-vicinity-and-necessary-five-necessity-of-truths-imply-necessary-actuality: 0
+  necessary-vicinity-and-necessary-truths-are-two-hat-necessary-imply-necessary-actuality: 0
   necessary-weakly-inextensible-comprehension-and-necessary-five-implies-nd-necessity-imply-necessary-inextensible-comprehension: 0
   necessary-well-ordering-and-necessary-boolean-completeness-t-imply-necessary-vicinity: 0
   no-pure-contingency-r-and-potential-infinity-e-imply-infinity-e: 0
