@@ -38,6 +38,15 @@ settings:
   sigma: top
 meets:
   # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  infinitely-many-individuals-everywhere:
+    when: {individuals: base}
+    text: >-
+      Both objects have infinitely many points, which are the individuals.
+  finite-extension-properties-everywhere: >-
+    The profile that holds at each arrow of the entities of type $\sigma t$ with finite extension at
+    its target depends only on the target, so it is pinned down by $\emptyset$, and it is symmetric,
+    since symmetries preserve finiteness. The haecceity of an entity is symmetric and pinned down by
+    a set pinning the entity, so identity is literal.
   pair-combination-lost:
     when: {sigma: independent-pair}
     text: >-

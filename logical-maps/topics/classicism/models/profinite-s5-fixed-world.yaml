@@ -27,6 +27,9 @@ settings:
   details: >-
     Worlds consist of countably many fixed points, one regular group orbit, and the induced Stone spaces of the countable algebras specified in the write-up. Evaluate at one of the countably many fixed points.
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  one-individual: >-
+    The cluster has one individual.
   profinite-stone-worlds: The worlds are the fixed points, the regular orbit and the Stone spaces.
   profinite-fixed-point: The evaluation world is a fixed point.
 purpose: >-

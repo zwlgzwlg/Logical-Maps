@@ -46,6 +46,11 @@ arguments:
     forcing, lift it along the witnessing path before pasting the constants on disjoint ordinary
     cylinders.
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  one-individual:
+    when: {forcing: collapse}
+    text: >-
+      There is a single individual at every object.
   closed-forcing: These are the conditions used.
   initial-collapse: The variant that starts before the first collapse.
   actual-world-isolated-everywhere: >-

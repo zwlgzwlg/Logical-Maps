@@ -57,6 +57,17 @@ purpose: >-
   object of the old individuals Inextensible Comprehension fails, because arrows miss the new individual.
 definition: '{{site}}'
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  infinitely-many-individuals-somewhere: >-
+    At $E$ the individuals are $d$ and the natural numbers, and the domains hold the intension,
+    symmetric and pinned down by $\emptyset$, that holds of the properties with finite extension.
+  finite-extension-properties-at-evaluation: >-
+    The construction gives this at every object ([[symmetric-ideally-full]]): the domains hold every
+    symmetric intension pinned down by a finite set.
+  finitely-many-actual-individuals:
+    when: {site: root}
+    text: >-
+      $R$ has the single point $d$.
   dead-end-arrows-everywhere: The arrow to the sink $T$.
   directed-arrows-everywhere: Any two arrows are followed by the one arrow to $T$.
   finite-reachable-object: >-

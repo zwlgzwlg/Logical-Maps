@@ -117,6 +117,11 @@ definition: >-
 
   {{terms}}
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  finitely-many-actual-individuals:
+    when: {terms: mates}
+    text: >-
+      There is a single individual at the evaluation object.
   no-atoms-anywhere:
     when:
       terms: bare

@@ -146,5 +146,8 @@ notes: >-
   relational types implies the converse by making $\mathbb N_t$ weakly inextensible
   ([[countable-boolean-completeness-and-potential-infinity-t-imply-possible-infinity-t]]).
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  one-individual: >-
+    Every factor has a single individual at each object, so the ultraproduct has one.
   pure-named-constant: >-
     Every relational constant denotes the top element of its type.

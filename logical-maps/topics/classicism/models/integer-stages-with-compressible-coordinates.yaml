@@ -51,6 +51,10 @@ settings:
     text: >-
       Profiles are equivariant under the target symmetries, which act by coordinatewise permutations.
   sigma: top
+meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  one-individual: >-
+    There is a single individual at every object.
 arguments:
 - id: homogeneity-and-joins
   holds: [no-pure-contingency-r, necessary-boolean-completeness-r, necessary-weak-rigid-comprehension-r, necessary-inextensible-comprehension-r]

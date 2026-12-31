@@ -68,6 +68,9 @@ arguments:
     and K yields $Xp$. This proves $\Box_5p$ for every such $p$ at every
     object reached from the root.
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  one-individual: >-
+    There is a single individual at every object.
   unattainable-images: >-
     Take one of the two targets $v$, with entrances $b_n:r\to v$. $E$ consists of $\bot$ and,
     for each even $n$, the proposition true just at $b_n$ and the arrows after it; $H$ is the

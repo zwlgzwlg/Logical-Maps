@@ -93,7 +93,7 @@ definition: >-
 meets:
   one-individual:
     when:
-      construction: finite
+      construction: [finite, arithmetic]
     text: >-
       There is one individual, both in the realizability model and in each of the one-world models that
       provide projections.

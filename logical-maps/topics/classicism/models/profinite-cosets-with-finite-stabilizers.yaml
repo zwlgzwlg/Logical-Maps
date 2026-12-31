@@ -27,6 +27,9 @@ settings:
   details: >-
     Worlds consist of one regular group orbit and, for each n, the coset space of the nth order-two subgroup. Evaluate at the identity of the regular group orbit.
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  one-individual: >-
+    The cluster has one individual.
   profinite-regular-point: The evaluation world is the identity of the regular orbit.
 purpose: >-
   Varies the worlds of [[profinite-s5-regular-world]] so that every world has a well-order of every

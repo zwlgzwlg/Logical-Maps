@@ -99,6 +99,9 @@ arguments:
     extensions at every arrow. Full current subsets and graphs give the ordinary guarded
     sentence theories; target-specific well-orders give Modal Well-Ordering.
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  one-individual: >-
+    There is a single individual at every object.
   later-witnesses-glued:
     when: {sigma: glued-name}
     text: >-

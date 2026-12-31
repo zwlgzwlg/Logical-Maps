@@ -25,4 +25,17 @@ purpose: >-
   settle Analytic Necessitism and its second-order form, and the collapse variant makes CH
   contingent. With Cantor rotations, splitting on a fresh bit gives necessary Atomlessness
   while the same power failures persist on the individuals.
+meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  dedekind-infinite-individuals-everywhere:
+    when: {setting: rotations}
+    text: >-
+      The individuals at every stage are the first uncountable ordinal, or its image in a generic
+      ultrapower. The relation of $n$ to $n+1$, for natural numbers $n$, is an entity at each
+      stage: its tables do not depend on the bits, and at a site its return coordinate is the
+      constant sequence.
+  one-individual:
+    when: {setting: [countable, continuum, power-of-continuum, collapse]}
+    text: >-
+      There is a single individual at every object.
 arguments: []

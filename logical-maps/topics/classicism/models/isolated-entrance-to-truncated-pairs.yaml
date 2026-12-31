@@ -39,6 +39,11 @@ purpose: >-
   other old components after the same entrance.
 arguments: []
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  finitely-many-actual-individuals:
+    when: {component: [truncated-pairs, partial-class-isomorphisms, truncation-words]}
+    text: >-
+      The individuals at the root are those of the component, which has one.
   full-actual-extensions: >-
     The actual extension of an entity at the root is an arbitrary set of tuples, whatever its
     transport along the entrance.

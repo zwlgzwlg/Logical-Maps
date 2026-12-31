@@ -45,6 +45,9 @@ sigma_scope: >-
   Any set-sized Σ containing a relational constant, including a propositional constant as a special case;
   every relational type.
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  finitely-many-actual-individuals: >-
+    At $r$ there is one individual.
   extensionally-full: >-
     Repeat the given extension at every loop and make it empty at the other object; no generator changes
     the result.

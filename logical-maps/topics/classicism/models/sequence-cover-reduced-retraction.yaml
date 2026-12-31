@@ -40,6 +40,10 @@ purpose: >-
 # definition; still standalone, now cross-referenced from the about texts of sequence-covers and
 # reduced-power-retractions.
 sigma_scope: "Σ consisting of a single propositional constant"
+meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  finitely-many-actual-individuals: >-
+    The root has one individual.
 arguments:
 - id: complete-strong-atoms
   holds: [boolean-completeness-r, strong-atomicity-r, necessary-atoms-are-strong-atoms-r]
