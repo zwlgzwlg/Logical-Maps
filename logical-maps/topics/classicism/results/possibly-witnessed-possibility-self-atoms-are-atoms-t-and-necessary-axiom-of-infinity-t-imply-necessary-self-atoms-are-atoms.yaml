@@ -1,0 +1,18 @@
+id: possibly-witnessed-possibility-self-atoms-are-atoms-t-and-necessary-axiom-of-infinity-t-imply-necessary-self-atoms-are-atoms
+premises: [possibly-witnessed-possibility-r, self-atoms-are-atoms-t, necessary-axiom-of-infinity-t]
+conclusion: necessary-self-atoms-are-atoms-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi; presentation by Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: ['Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026']
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two orientations of a true atom, 31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+proof: >-
+  See the write-up. If there are more than four propositions, the negation of a true atom is not a self-atom. If Actuality is possible, Possibly
+  Witnessed Possibility makes each of two propositions possible: that $p$ is a true atom and that $\neg p$ is, where $p$ says that some relational constant is
+  instantiated. Each of the two rules out the possibility of the other, so their disjunction is a self-atom that is not an atom. So Actuality is
+  impossible, and necessarily there are no self-atoms.

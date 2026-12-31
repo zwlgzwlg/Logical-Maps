@@ -1,0 +1,19 @@
+id: atomicity-modal-five-and-tame-rigidity-imply-weakly-rigid-power
+premises: [atomicity-r, modal-five, tame-rigidity-r]
+conclusion: weakly-rigid-power-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: >-
+    GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi; presentation by Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: ['Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026']
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Pulling back a rigid part with just one atom, 31
+    December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+proof: >-
+  The premises give Rigid Power by [[atomicity-modal-five-and-tame-rigidity-imply-rigid-power]], and 5 gives ND by [[modal-five-implies-modal-b]] and
+  [[modal-b-implies-distinctness-necessary-r]]. ND, Tame Rigidity and Rigid Power give Weakly Rigid Power by
+  [[nd-tame-rigidity-and-rigid-power-imply-weakly-rigid-power]].

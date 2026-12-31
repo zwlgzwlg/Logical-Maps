@@ -1,0 +1,25 @@
+id: strong-atomicity-t-rigid-comprehension-and-rigid-power-imply-atomicity
+premises: [rigid-comprehension-r, rigid-power-r, strong-atomicity-t]
+conclusion: atomicity-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: >-
+    GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi; presentation by Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: ['Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026']
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, An atom from a rigid part, 31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+proof: >-
+  See the write-up. As in [[atomicity-t-necessary-rigid-comprehension-and-rigid-power-imply-atomicity]], an atom below a possible
+  relation $P$ is determined by an atom $w$ below $\exists\bar x\, .\,P[\bar x]$ and a rigid property of relations
+  that lists the properties of one tuple instantiating $P$, and Rigid Power allows the list to be found among the
+  actual properties of relations. There □Rigid Comprehension made the list rigid. Here Rigid Comprehension
+  is assumed only unboxed, and the list is shown to be rigid directly, using two facts: $w$, being a strong atom, is
+  still an atom when it is true, and the relations listed can all be restricted to $w$, so that they coincide if
+  $w$ is impossible.
+notes: >-
+  Strong Atomicity (type $t$) can be weakened to Atomicity (type $t$) with Self-Atomicity (type $t$); see the
+  write-up. Rigid Comprehension and Rigid Power are used at type $(\bar\sigma t)t$ for Atomicity at $\bar\sigma t$.

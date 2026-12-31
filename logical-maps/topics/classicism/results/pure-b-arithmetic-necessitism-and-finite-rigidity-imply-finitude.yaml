@@ -1,0 +1,34 @@
+id: pure-b-arithmetic-necessitism-and-finite-rigidity-imply-finitude
+premises: [pure-b-r, arithmetic-necessitism, finite-rigidity-r]
+conclusion: finitude-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi; presentation by Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: ['Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026']
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Pure B and the finiteness of every type, 31 December
+    2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+proof: >-
+  Suppose that there are infinitely many entities of some type $\sigma$. Then Potential Infinity holds
+  at $\sigma$: every number counted at $\sigma$ could hold of some property
+  ([[potential-infinity-forms]]). Write $P$ for this closed pure sentence. By B for pure sentences,
+  $\Box\Diamond P$. But $\Diamond P\to P$ is a theorem of C (the same lemma), so it is necessary, and
+  hence $\Box P$. This is the argument of
+  [[potential-infinity-t-and-pure-b-imply-necessary-potential-infinity-t]], which applies at every
+  type.
+
+
+  $\Box P$ is equivalent to $\Box I^*_\sigma$, the antecedent of Arithmetic Necessitism at $\sigma$.
+  So $\mathbb N_\sigma$ is rigid, and by Finite Rigidity it is finite. But $I^*_\sigma$ holds, so
+  $\operatorname{Suc}_\sigma$ is a bijection between $\mathbb N_\sigma$ and a subproperty of it that
+  omits $\mathbf 0_\sigma$, which is impossible for a finite property
+  ([[finite-subrelations-and-minimal-instances]]).
+
+
+  So there are finitely many entities of each type. For a tuple of types $\bar\sigma$, haecceities
+  inject the tuples into the entities of type $\bar\sigma t$, so there are finitely many tuples too
+  (the same lemma).

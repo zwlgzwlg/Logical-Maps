@@ -1,0 +1,23 @@
+id: boolean-completeness-relational-choice-and-relational-bf-imply-modalized-relational-choice
+premises: [boolean-completeness-r, relational-choice-r, barcan-relational]
+conclusion: modalized-relational-choice-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi; presentation by Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: ['Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026']
+  date: '2026-12-30'
+sources:
+- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, maximal partial selections, 30 December 2026.
+source_names:
+- Codex via Kodsi, 30 Dec
+references: []
+proof: >-
+  The proof is that of [[boolean-completeness-relational-choice-and-intensional-choice-imply-modalized-relational-choice]], which uses
+  Intensional Choice only to show that if $\Diamond\exists y^\tau\, .\,Py$, then some $G^{\tau t}$ necessarily has
+  at most one instance and $\Diamond\exists y\, .\,Py\land Gy$. This follows from BF at $\tau t$, a relational
+  type even if $\tau$ is $e$. Let $\operatorname{Uniq}(Q):=\forall y\,z\, .\,Qy\land Qz\to y=z$. Necessarily, if
+  $Py$, then the haecceity $H_y$ has $\operatorname{Uniq}(H_y)\land\exists z\, .\,Pz\land H_yz$. So by BF some
+  $Q^{\tau t}$ has $\Diamond(\operatorname{Uniq}(Q)\land\exists z\, .\,Pz\land Qz)$. Put
+  $G:=\lambda y\, .\,Qy\land\operatorname{Uniq}(Q)$.

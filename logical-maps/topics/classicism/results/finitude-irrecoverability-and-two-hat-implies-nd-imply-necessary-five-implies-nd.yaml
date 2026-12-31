@@ -1,0 +1,17 @@
+id: finitude-irrecoverability-and-two-hat-implies-nd-imply-necessary-five-implies-nd
+premises: [finitude-r, irrecoverability, two-hat-implies-nd-necessity]
+conclusion: necessary-five-implies-nd-necessity
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi; presentation by Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: ['Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026']
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Counting on a return, 31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+proof: >-
+  See the write-up. Under Finitude the conclusion holds without its box. Suppose that it could fail. Irrecoverability is applied once, to the truth that it
+  does not fail but could. It follows that a failure is possible, and that any failure, together with a property of exactly $n$ propositions, could be followed by a failure
+  together with a property of exactly $n+1$. So Potential Infinity holds at $t$, contrary to Finitude.

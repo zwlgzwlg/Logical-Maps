@@ -1,0 +1,24 @@
+id: necessary-five-implies-nd-necessary-finite-rigidity-and-necessary-potential-infinity-t-imply-necessary-axiom-of-infinity-t
+premises: [necessary-five-implies-nd-necessity, necessary-finite-rigidity-r, necessary-potential-infinity-t]
+conclusion: necessary-axiom-of-infinity-t
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi; presentation by Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: ['Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026']
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, At a point with finitely many propositions, 31 December
+    2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+proof: >-
+  The premises and the conclusion are all boxed, so it is enough to derive the unboxed conclusion from
+  the unboxed premises in C. Suppose that 5-necessities are ND-necessary and that Finite Rigidity and
+  Potential Infinity (type $t$) hold, but that the Axiom of Infinity (type $t$) fails. Then there are
+  finitely many propositions, so [[actuality|Actuality]] holds ([[finitely-many-truths]]). Since
+  5-necessities are ND-necessary, this gives [[inextensible-comprehension-r|Inextensible
+  Comprehension]] ([[actuality-and-five-implies-nd-necessity-imply-inextensible-comprehension]]), and
+  with Finite Rigidity that gives Finitude
+  ([[inextensible-comprehension-and-finite-rigidity-imply-finitude]]). But Finitude is incompatible
+  with Potential Infinity (type $t$) ([[finitude-and-potential-infinity-t-incompatible]]).

@@ -1,0 +1,28 @@
+id: analytic-necessitism-countable-boolean-completeness-and-potential-infinity-t-imply-necessary-potential-infinity-t
+premises: [analytic-necessitism, countable-boolean-completeness-r, potential-infinity-t]
+conclusion: necessary-potential-infinity-t
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi; presentation by Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: ['Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026']
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, A guard for the numerical codes, 31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+proof: >-
+  Potential Infinity (type $t$) says that zero is not a successor and successor is injective on the
+  numbers counted at $t$ ([[potential-infinity-forms]]). So Countable Boolean Completeness gives a
+  real number structure at the type $((tt)t)t$, by part (1) of the proof of
+  [[analytic-necessitism-countable-boolean-completeness-and-finite-rigidity-imply-finitude]]. So there could be one, and Analytic Necessitism
+  gives a rigid one, $\mathfrak R$, that is necessarily a real number structure.
+
+
+  The type $((tt)t)t$ is built from $t$ alone. The section "A bound in the numbers of the structure"
+  in the write-up of [[analytic-necessitism-and-potential-infinity-t-imply-possible-infinity-t]] shows
+  that a rigid and necessary real number structure at such a type gives □Potential Infinity (type
+  $t$). In outline: if Potential Infinity (type $t$) could fail, then it would be possible that some
+  number of $\mathfrak R$ is, necessarily, greater than the number of propositions. That bound passes
+  from each type $\sigma$ to $\sigma t$, and so, in three steps, to $((tt)t)t$. But the entities of
+  that type include the numbers of $\mathfrak R$, of which there are more than any one of them counts.

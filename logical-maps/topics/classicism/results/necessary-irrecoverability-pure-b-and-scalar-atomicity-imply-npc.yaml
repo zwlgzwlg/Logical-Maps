@@ -1,0 +1,21 @@
+id: necessary-irrecoverability-pure-b-and-scalar-atomicity-imply-npc
+premises: [necessary-irrecoverability, pure-b-r, atomicity-t]
+conclusion: no-pure-contingency-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi; presentation by Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: ['Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026']
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two consequences of earlier proofs, 31 December
+    2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+proof: >-
+  Suppose that some closed pure sentence is true but not necessary. As shown in the proof of
+  [[necessary-irrecoverability-and-pure-b-imply-necessity-of-arithmetic]], □Irrecoverability and B for pure sentences then
+  imply □B. This gives □ND ([[necessary-modal-b-implies-necessary-distinctness-necessary-r]]), and so BF
+  ([[necessary-nd-implies-bf]]), which with Atomicity at $t$ gives Atomicity ([[atomicity-t-and-bf-imply-atomicity]]). By the
+  theorem of Goodsell and Yli-Vakkuri, □ND and Atomicity imply No Pure Contingency
+  ([[c5-and-atomicity-imply-no-pure-contingency]]), contrary to the supposition.

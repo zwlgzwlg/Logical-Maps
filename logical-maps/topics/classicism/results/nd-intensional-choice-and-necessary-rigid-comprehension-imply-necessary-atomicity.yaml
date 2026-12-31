@@ -1,0 +1,24 @@
+id: nd-intensional-choice-and-necessary-rigid-comprehension-imply-necessary-atomicity
+premises: [distinctness-necessary-r, intensional-choice-r, necessary-rigid-comprehension-r]
+conclusion: necessary-atomicity-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: >-
+    GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi; presentation by Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: ['Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026']
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Rigid fields and weakly rigid parts, 31 December
+    2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+proof: >-
+  See the write-up. By [[intensional-choice-rigid-comprehension-and-necessary-atomicity-t-imply-necessary-atomicity]] it is enough to
+  prove □Atomicity (type $t$). The premises give Atomicity (type $t$) and Rigid Power. If Atomicity (type $t$) could
+  fail, some atom $h$ would entail that it fails. Take a rigid property $N$ of exactly those properties of
+  propositions that necessarily have one instance if $h$ and none otherwise. By Intensional Choice, if $h$ is true
+  then every proposition is the instance of some instance of $N$. So under $h$ a rigid part of $N$ can record,
+  for every proposition, whether it is true in a given possible case. Rigid Power allows such a record to be
+  found under $h$ itself, before the case arises, and it determines an atom below any given possible
+  proposition. This contradicts the choice of $h$.

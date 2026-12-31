@@ -1,0 +1,22 @@
+id: atomicity-t-necessary-boolean-completeness-and-intensional-choice-imply-necessary-actuality
+premises: [atomicity-t, necessary-boolean-completeness-r, intensional-choice-r]
+conclusion: necessary-actuality
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi; presentation by Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: ['Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026']
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two joins recover Actuality, 31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+proof: >-
+  See the write-up. If Actuality could fail, some atom $a$ would entail that it fails. Call $X^{tt}$ a
+  selector if necessarily, if $a$, it holds of exactly one proposition, a true one, and if not $a$, of none.
+  By Boolean Completeness, let $D$ be the join of the haecceities of the selectors. Leastness shows that $D$ is
+  persistent, that necessarily its instances are selectors, and that distinct ones are necessarily
+  distinct if $a$. By Intensional Choice, $a$ entails that every truth is picked out by some instance of
+  $D$. Given $a$, a second join records which truth each instance of $D$ picks out. That $a$ holds and that
+  everything so recorded is true is then a truth that entails every truth. So $a$ entails Actuality, a
+  contradiction.

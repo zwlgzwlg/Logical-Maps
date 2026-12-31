@@ -1,0 +1,27 @@
+id: arithmetic-necessitism-and-necessary-potential-infinity-e-exclude-finite-rigidity
+premises: [arithmetic-necessitism, necessary-potential-infinity-e, finite-rigidity-r]
+conclusion: 'false'
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi; presentation by Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: ['Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026']
+  date: '2026-12-30'
+sources:
+- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, the number property under Potential Infinity at type e, 30 December 2026.
+source_names:
+- Codex via Kodsi, 30 Dec
+references: []
+proof: >-
+  □Potential Infinity (type $e$) says that necessarily zero is not a successor and successor is
+  injective on the numbers counted at $e$, that is, $\Box I^*_e$ ([[potential-infinity-forms]]). So
+  Arithmetic Necessitism makes $\mathbb N_e$ rigid, and Finite Rigidity makes it finite. But, by the
+  same conditions on zero and successor, $\operatorname{Suc}_e$ is a bijection between $\mathbb N_e$
+  and the property of being a successor of a number, a subproperty of $\mathbb N_e$ that omits
+  $\mathbf 0_e$. No finite property is in bijection with such a subproperty
+  ([[finite-subrelations-and-minimal-instances]]).
+notes: >-
+  This weakens the infinity premise of
+  [[arithmetic-necessitism-and-necessary-axiom-of-infinity-t-incompatible-with-finite-rigidity]], and
+  counts at $e$ instead of $t$.

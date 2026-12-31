@@ -1,0 +1,24 @@
+id: barcan-t-pure-b-and-witnessed-possibility-imply-axiom-of-infinity-t
+premises: [barcan-t, pure-b-r, witnessed-possibility-r]
+conclusion: axiom-of-infinity-t
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi; presentation by Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026, who also replaced the submitted proof by a shorter one
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: ['Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026']
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two constant markers, 31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+proof: >-
+  Suppose that the Axiom of Infinity fails at $t$, so that there are finitely many propositions. By the first part of
+  the proof of [[finitude-self-atomicity-and-pure-b-imply-necessary-b]], which uses no more than this, there is a
+  proposition $q$ such that $\Diamond q$, $q\le\Box q$, and $q\le\Box\neg p\lor\Box\Diamond p$ for every $p$. By BF at $t$,
+  $$
+  \Box\forall p^t\, .\,q\to\Box\neg p\lor\Box\Diamond p.
+  $$
+  So $q$ entails that every truth is necessarily possible, that is, $q$ entails B. As $q\le\Box q$, it entails
+  $\Box$B, and so $\Diamond\Box$B. B is a closed pure sentence, so B holds, by Pure B in its dual form.
+  But B is incompatible with Witnessed Possibility ([[modal-b-implies-signature-b-r]],
+  [[signature-b-and-witnessed-possibility-incompatible]]).

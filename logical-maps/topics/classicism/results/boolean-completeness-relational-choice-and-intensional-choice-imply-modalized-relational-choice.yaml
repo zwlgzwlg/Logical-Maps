@@ -1,0 +1,23 @@
+id: boolean-completeness-relational-choice-and-intensional-choice-imply-modalized-relational-choice
+premises: [boolean-completeness-r, relational-choice-r, intensional-choice-r]
+conclusion: modalized-relational-choice-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi; presentation by Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: ['Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026']
+  date: '2026-12-30'
+sources:
+- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, maximal partial selections, 30 December 2026.
+source_names:
+- Codex via Kodsi, 30 Dec
+references: []
+proof: >-
+  See the write-up. Given a necessarily serial $R$, consider the relations that entail $R$ and necessarily
+  relate each thing to at most one thing. By Boolean Completeness, a chain of these ordered by $\le$ has a
+  least upper bound, and two uses of leastness show that it is another. Boolean Completeness and Relational
+  Choice give Zorn's Lemma, and so a maximal such relation $M$. If something could have no value by $M$,
+  Intensional Choice would give a property $G$, necessarily with exactly one instance, which if possible is a
+  value by $R$ of something that has none by $M$. Adding these values to $M$ would extend it. So $M$ is
+  necessarily functional.

@@ -1,0 +1,32 @@
+id: witnessing-irrecoverability-and-pure-b-imply-npc
+premises: [irrecoverability, pure-b-r, witnessed-possibility-r]
+conclusion: no-pure-contingency-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi; presentation by Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: ['Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026']
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Witnessed Possibility and returns, 31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+proof: >-
+  Write $\mathrm B$ for the closed pure sentence $\forall p^t\, .\,p\to\Box\Diamond p$. Since $\mathrm B$ is incompatible with Witnessed Possibility
+  ([[modal-b-implies-signature-b-r]], [[signature-b-and-witnessed-possibility-incompatible]]), it is enough to derive
+  $\mathrm B$ from Irrecoverability, B for pure sentences, and a failure of No Pure Contingency.
+
+
+  *Claim.* If $S$ is a true closed pure sentence and $\Diamond\neg S$, then $\Diamond(S\land\mathrm B)$. By B for pure sentences,
+  in its 5 form, $\Box\Diamond S$ and $\Box\Diamond\neg S$. By Irrecoverability it is possible that
+  $$
+  S\land\forall q^t\, .\,q\to\Box(\neg S\to\Box(S\to\Diamond q)).
+  $$
+  Suppose this is so; we show that $\mathrm B$ is then true. If not, some truth $q$ has $\Diamond\Box\neg q$. So, by 4 and $\Box\Diamond\neg S$, it is
+  possible that $\Box\neg q$ and $\neg S$. In that case $\Box(S\to\Diamond q)$, and also $\Diamond S$, so $\Diamond\Diamond q$, and hence
+  $\Diamond q$. This contradicts $\Box\neg q$.
+
+
+  Now let $S$ be a true closed pure sentence that is not necessary. By the claim, $\Diamond\mathrm B$. If $\mathrm B$ were
+  false, then $\neg\mathrm B$ would be a true closed pure sentence with $\Diamond\neg\neg\mathrm B$, and the claim would give
+  $\Diamond(\neg\mathrm B\land\mathrm B)$, which is absurd. So $\mathrm B$ is true.
