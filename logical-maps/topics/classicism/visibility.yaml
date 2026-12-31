@@ -112,6 +112,10 @@ inherited:
 # it fails at M.
 uniform: no-pure-contingency-r
 
+# This principle says that every pure truth is necessarily possible. If every pure truth is necessary at
+# N, and M and N differ on a pure principle, some pure truth of M is false at N for good, and it fails at M.
+recurs: pure-b-r
+
 # The principles about Σ, to which no rule applies.
 impure:
 - converse-witnessed-possibility-r

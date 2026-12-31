@@ -694,7 +694,8 @@ def _sees_text(why: str, target: str, forward: bool, got: dict, same: bool = Fal
            "all-others": "Necessary here, since they are true here and necessary at the evaluation point of each model this one is recorded as seeing, and every other object here belongs to one of those: {}.",
            "holds": "These hold there, and pass from the one model to the other: {}.",
            "fails": "These fail there, and so fail here: {}.",
-           "differ": "The two models differ on a pure principle ({}), so not every pure truth here is necessary."}
+           "differ": "The two models differ on a pure principle ({}), so not every pure truth here is necessary.",
+           "lost": "Every pure truth is necessary there, and the two models differ on a pure principle ({}), so some pure truth here is false there for good."}
     out += [say[k].format(both(v)) for k, v in got.items() if v]
     return " ".join(out)
 
@@ -734,7 +735,7 @@ def apply_sees(models: list, sources: list, results: list, principles: list, rul
     free, schematic = boxes(single.get("free")), boxes(single.get("schematic"))
     boxed = [(p, f"necessary-{p}") for p in rules.get("boxed") or [] if p in known and f"necessary-{p}" in known]
     persistent, inherited = rules.get("persistent") or [], rules.get("inherited") or []
-    uniform, impure = rules.get("uniform"), set(rules.get("impure") or [])
+    uniform, impure, recurs = rules.get("uniform"), set(rules.get("impure") or []), rules.get("recurs")
     linked = list({m["id"]: m for a, b, _ in links for m in (a, b)}.values())
     proved = [r for r in results if r.get("status") == "proved"]
     source = {s.get("id"): s for s in sources}
@@ -792,11 +793,13 @@ def apply_sees(models: list, sources: list, results: list, principles: list, rul
             there = [(p, b) for p, b in boxed if b not in fm and (p in fn or b in fn)]
             fails = [p for p in persistent if p in fn and p not in fm]
             holds = [p for p in inherited if p in hn and p not in hm]
-            differ = []
+            differ, lost, two = [], [], sorted(p for p in known - impure if (p in hm and p in fn) or (p in fm and p in hn))[:1]
             if uniform in known and uniform not in fm and uniform not in fails:
-                differ = sorted(p for p in known - impure if (p in hm and p in fn) or (p in fm and p in hn))[:1]
-            changed |= give(m, n, e, True, {"box-fails": [p for p, _ in there], "holds": holds, "fails": fails, "differ": differ},
-                            holds, [b for _, b in there] + fails + ([uniform] if differ else []))
+                differ = two
+            if recurs in known and recurs not in fm and recurs not in fails and uniform in hn:
+                lost = two
+            changed |= give(m, n, e, True, {"box-fails": [p for p, _ in there], "holds": holds, "fails": fails, "differ": differ, "lost": lost},
+                            holds, [b for _, b in there] + fails + ([uniform] if differ else []) + ([recurs] if lost else []))
             if E.model_conflicts:
                 break
             if e.get("all_others"):
@@ -6930,6 +6933,12 @@ def _selftest_sees():
     assert "necessary-p" in got[0][0], "true here and necessary everywhere else is necessary here"
     got, _ = run(["p"], [], ["necessary-p"], [])
     assert "necessary-p" not in got[0][0], "not unless the link says it leads to every other object"
+    rules.update(uniform="free", recurs="back")
+    got, _ = run(["p"], [], ["free"], ["p"])
+    assert "back" in got[0][1] and "free" in got[0][1], "a pure truth lost where every pure truth is necessary"
+    got, _ = run(["p"], [], [], ["p"])
+    assert "back" not in got[0][1], "not unless every pure truth is necessary there"
+    del rules["uniform"], rules["recurs"]
     got, made = run(["p", "sig"], ["q"], ["back", "free"], ["sig"], same_pure_theory=True)
     assert got[0] == (["back", "free", "p", "sig"], ["q"]) and got[3] == (["back", "free", "p"], ["q", "sig"]), got
     assert made[0]["id"] == "same-pure-theory-as-n" and made[0]["text"].endswith("and so here: [[back]], [[free]].")

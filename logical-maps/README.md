@@ -585,6 +585,7 @@ holds here. `persistent` principles are such that C proves they are necessary if
 pass from here to there when they hold, and from there to here when they fail; `inherited`
 principles pass the other way. `impure` principles contain constants of Σ and never pass.
 `uniform` names a principle on which, if it holds here, the two models agree about every pure
+principle; `recurs` names one that fails here if `uniform` holds there and the two models differ on a pure
 principle. A link reaches the variants of this model that differ from it only in
 `ignored_settings`. The loader (`apply_sees`) turns each link into arguments that give only
 verdicts not already recorded or derivable, repeating until nothing is added; so do not write

@@ -39,6 +39,22 @@ settings:
   sigma: top
 meets:
   # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  pure-truths-recur: >-
+    There are arrows from each of the two objects to the other.
+  some-truth-lost-within-every-truth: >-
+    Let $p$ be true at the identity and pinned down by the finite set $N$, let $a$ be a point, and
+    let $c$ be a point of a block that contains neither $a$ nor a member of $N$. The arrow that
+    sends the block of $c$ to $a$ and fixes the other points is in $p$. No later arrow separates $a$
+    and $c$, so there the truth that they have different images is impossible.
+  no-atoms-anywhere: >-
+    Let a proposition at either object be true at $h$ and pinned down by the finite set $N$, let $a$
+    be a point, and let $c$ be a point of a block that contains neither $a$ nor a member of $N$. The
+    arrows that agree with $h$ outside the block of $c$ and send that block to a single point agree
+    with $h$ on $N$, so the proposition is true at them; and some of them give $a$ and $c$ the same
+    image while others do not.
+  infinitely-many-propositions-everywhere: >-
+    For points $a,b_0,b_1,\dots$ in different blocks of either object, the propositions that $a$ and
+    $b_n$ have the same image are different.
   infinitely-many-individuals-everywhere:
     when: {individuals: base}
     text: >-
