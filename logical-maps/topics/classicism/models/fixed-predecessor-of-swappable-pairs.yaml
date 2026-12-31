@@ -40,6 +40,7 @@ definition: >-
   and relational constants the top elements.
 sees:
   - model: coalesced-swappable-pairs-root
+    all_others: true
     by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
     date: '2026-12-27'
     text: >-

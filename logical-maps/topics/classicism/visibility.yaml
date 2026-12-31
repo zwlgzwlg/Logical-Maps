@@ -99,7 +99,9 @@ persistent:
 - second-order-analytic-necessitism
 
 # If P holds at N it holds at M; if it fails at M it fails at N.
+# (McKinsey: if □◇p here, then □◇p where the principle holds, so ◇□p there, and so here.)
 inherited:
+- mckinsey
 - distinctness-schema-r
 - possible-infinity-e
 - possible-infinity-t

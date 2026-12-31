@@ -595,6 +595,11 @@ one is made from the other by changing only the interpretation of Σ, or by a co
 preserves its complete pure theory. Every verdict on a principle not listed as `impure` then passes,
 both ways.
 
+Mark every link of a model `all_others: true` when each object it reaches, other than the evaluation
+object itself, belongs to one of the models so linked and is reached there from the evaluation point, as
+with a new root put before a known model. A `boxed` principle that holds here then has its necessitation
+here as soon as it has it at each of them.
+
 Two optional rules of `visibility.yaml` link the variants of one member of a group without any link in
 its record. `same_pure_reduct` names a setting, such as `sigma`, that changes only the interpretation of Σ, and the
 `groups` in which it does: variants that differ only there agree on every pure principle.

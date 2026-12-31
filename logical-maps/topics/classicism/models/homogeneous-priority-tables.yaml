@@ -133,6 +133,7 @@ purpose: >-
 sigma_scope: any Σ
 sees:
   - model: symmetric-qualitative-links
+    all_others: true
     by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
     date: '2026-12-26'
     when:
@@ -142,6 +143,7 @@ sees:
       unchanged by the letters, so whatever is necessary is true at that exit. Only components pinned
       down by $\{a\}$ are transported there, but the quantifiers of that model range over all its entities.
   - model: symmetric-integer-paired-stages
+    all_others: true
     by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
     date: '2026-12-26'
     when:

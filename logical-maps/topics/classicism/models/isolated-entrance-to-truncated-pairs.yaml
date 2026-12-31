@@ -50,12 +50,14 @@ meets:
     The entrance is such an arrow.
 sees:
 - model: truncated-paired-stages
+  all_others: true
   by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
   date: '2026-12-26'
   text: >-
     The single entrance leads to the designated point of the component, which is
     [[truncated-paired-stages]].
 - model: bounded-partial-injections
+  all_others: true
   when: {component: partial-injections}
   by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
   date: '2026-12-26'
@@ -63,6 +65,7 @@ sees:
     The single entrance leads to the designated point of the component, which is
     [[bounded-partial-injections]].
 - model: partial-class-isomorphisms-with-terminals
+  all_others: true
   when: {component: partial-class-isomorphisms}
   by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
   date: '2026-12-26'
@@ -70,6 +73,7 @@ sees:
     The single entrance leads to the designated point of the component, which is
     [[partial-class-isomorphisms-with-terminals]].
 - model: ultraproduct-finite-full-s5
+  all_others: true
   when: {component: finite-s5-ultraproduct}
   by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
   date: '2026-12-26'
@@ -77,6 +81,7 @@ sees:
     The single entrance leads to the designated point of the component, an action model that
     makes the same closed pure sentences true there as [[ultraproduct-finite-full-s5]] does.
 - model: ultraproduct-countable-full-s5-finite-individuals
+  all_others: true
   when: {component: countable-s5-ultraproduct}
   by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
   date: '2026-12-26'
@@ -85,6 +90,7 @@ sees:
     makes the same closed pure sentences true there as
     [[ultraproduct-countable-full-s5-finite-individuals]] does.
 - model: symmetric-integer-paired-stages
+  all_others: true
   when: {component: integer-pairs-catalogue}
   by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
   date: '2026-12-26'
@@ -93,6 +99,7 @@ sees:
     [[symmetric-integer-paired-stages]]. The entrances to the catalogue are further arrows and
     make no difference.
 - model: symmetric-qualitative-links
+  all_others: true
   when: {component: qualitative-links-catalogue}
   by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
   date: '2026-12-26'
@@ -101,6 +108,7 @@ sees:
     [[symmetric-qualitative-links]]. The entrances to the catalogue are further arrows and make
     no difference.
 - model: symmetry-constrained-full-point-and-three-forward
+  all_others: true
   when: {component: three-point-catalogue}
   by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
   date: '2026-12-26'
@@ -109,6 +117,7 @@ sees:
     [[symmetry-constrained-full-point-and-three-forward]]. The entrances to the catalogue are
     further arrows and make no difference.
 - model: symmetric-integer-paired-stages
+  all_others: true
   when: {component: integer-pairs}
   by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
   date: '2026-12-26'
@@ -116,6 +125,7 @@ sees:
     The single entrance leads to the designated point of the component, which is
     [[symmetric-integer-paired-stages]].
 - model: truncation-words
+  all_others: true
   when: {component: truncation-words}
   by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
   date: '2026-12-26'

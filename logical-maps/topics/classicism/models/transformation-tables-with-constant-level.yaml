@@ -70,6 +70,7 @@ purpose: >-
 definition: '{{root}}'
 sees:
   - model: transformation-tables-with-constant-level
+    all_others: true
     when:
       root: isolated
     by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr

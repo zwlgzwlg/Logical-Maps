@@ -691,6 +691,7 @@ def _sees_text(why: str, target: str, forward: bool, got: dict, same: bool = Fal
            "So every pure sentence necessary here is true there." if forward else "So every pure sentence necessary there is true here."]
     say = {"box-fails": "Not necessary here, since they or their necessitations fail there: {}.",
            "box-holds": "True here, and necessarily so, since they are necessary there: {}.",
+           "all-others": "Necessary here, since they are true here and necessary at the evaluation point of each model this one is recorded as seeing, and every other object here belongs to one of those: {}.",
            "holds": "These hold there, and pass from the one model to the other: {}.",
            "fails": "These fail there, and so fail here: {}.",
            "differ": "The two models differ on a pure principle ({}), so not every pure truth here is necessary."}
@@ -702,7 +703,9 @@ def apply_sees(models: list, sources: list, results: list, principles: list, rul
     """The verdicts that pass along the links `sees` of the model records, as arguments of the
     records they reach, marked `sees`. A link stands for the record at its own settings, with those
     its `when` names, and for the variants that differ from it only in the settings the rules
-    ignore. A link marked `same_pure_theory` passes every verdict on a pure principle, both ways. The
+    ignore. A link marked `same_pure_theory` passes every verdict on a pure principle, both ways. Where
+    the links marked `all_others` lead to every other object, a boxed principle true here is necessary
+    here once its necessitation holds at each. The
     rules `same_pure_reduct` and `single_individual` link variants of one member (`_family_links`).
     Verdicts are closed under the proved results, passed, and closed again until nothing is
     new; each is given by the first link to reach it, so no explanation is circular."""
@@ -796,6 +799,12 @@ def apply_sees(models: list, sources: list, results: list, principles: list, rul
                             holds, [b for _, b in there] + fails + ([uniform] if differ else []))
             if E.model_conflicts:
                 break
+            if e.get("all_others"):
+                rest = [E.holds[o["id"]] for a, o, x in links if a is m and x.get("all_others")]
+                got = [b for p, b in boxed if p in E.holds[m["id"]] and b not in E.holds[m["id"]] and all(b in h for h in rest)]
+                changed |= give(m, n, e, True, {"all-others": got}, got, [])
+                if E.model_conflicts:
+                    break
             hm, fm = E.holds[m["id"]], E.fails[m["id"]]
             here = [(p, b) for p, b in boxed if b in hm and (p not in hn or b not in hn)]
             holds = [p for p in persistent if p in hm and p not in hn]
@@ -6917,6 +6926,10 @@ def _selftest_sees():
     assert got[3] == (["necessary-p", "p", "q"], ["back"]), got
     got, _ = run([], [], [], ["p"], when={"size": "two"})
     assert got == [([], []), ([], []), ([], ["necessary-p"]), ([], ["p"])], got
+    got, _ = run(["p"], [], ["necessary-p"], [], all_others=True)
+    assert "necessary-p" in got[0][0], "true here and necessary everywhere else is necessary here"
+    got, _ = run(["p"], [], ["necessary-p"], [])
+    assert "necessary-p" not in got[0][0], "not unless the link says it leads to every other object"
     got, made = run(["p", "sig"], ["q"], ["back", "free"], ["sig"], same_pure_theory=True)
     assert got[0] == (["back", "free", "p", "sig"], ["q"]) and got[3] == (["back", "free", "p"], ["q", "sig"]), got
     assert made[0]["id"] == "same-pure-theory-as-n" and made[0]["text"].endswith("and so here: [[back]], [[free]].")

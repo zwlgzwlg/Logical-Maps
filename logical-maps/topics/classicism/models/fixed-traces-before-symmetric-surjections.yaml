@@ -141,6 +141,7 @@ arguments:
     finite union of word atoms supplies every finite Boolean interval.
 sees:
 - model: symmetric-surjections-free-words-glued
+  all_others: true
   by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
   date: '2026-12-26'
   text: >-

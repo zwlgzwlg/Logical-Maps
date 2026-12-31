@@ -70,6 +70,7 @@ arguments:
     the old initial point, and top is a true strong atom at the terminal.
 sees:
 - model: full-two-object-chain-new-individual
+  all_others: true
   by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
   date: '2026-12-26'
   text: >-

@@ -65,6 +65,7 @@ arguments:
     roots, and top does so at the terminal.
 sees:
 - model: periodic-integer-entrance
+  all_others: true
   by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
   date: '2026-12-26'
   text: >-
