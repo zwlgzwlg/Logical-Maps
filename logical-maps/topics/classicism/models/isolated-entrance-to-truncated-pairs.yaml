@@ -39,6 +39,19 @@ purpose: >-
   other old components after the same entrance.
 arguments: []
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  finitely-many-actual-individuals:
+    when: {component: [truncated-pairs, partial-class-isomorphisms, truncation-words]}
+    text: >-
+      The individuals at the root are those of the component, which has one.
+  finitely-many-individuals-somewhere:
+    when: {component: [integer-pairs-catalogue, qualitative-links-catalogue, three-point-catalogue]}
+    text: >-
+      Each point of the catalogue has one individual.
+  finitely-many-propositions-somewhere:
+    when: {component: [integer-pairs-catalogue, qualitative-links-catalogue, three-point-catalogue]}
+    text: >-
+      Each point of the catalogue has a single world, and so two propositions.
   full-actual-extensions: >-
     The actual extension of an entity at the root is an arbitrary set of tuples, whatever its
     transport along the entrance.
@@ -50,12 +63,14 @@ meets:
     The entrance is such an arrow.
 sees:
 - model: truncated-paired-stages
+  all_others: true
   by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
   date: '2026-12-26'
   text: >-
     The single entrance leads to the designated point of the component, which is
     [[truncated-paired-stages]].
 - model: bounded-partial-injections
+  all_others: true
   when: {component: partial-injections}
   by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
   date: '2026-12-26'
@@ -63,6 +78,7 @@ sees:
     The single entrance leads to the designated point of the component, which is
     [[bounded-partial-injections]].
 - model: partial-class-isomorphisms-with-terminals
+  all_others: true
   when: {component: partial-class-isomorphisms}
   by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
   date: '2026-12-26'
@@ -70,6 +86,7 @@ sees:
     The single entrance leads to the designated point of the component, which is
     [[partial-class-isomorphisms-with-terminals]].
 - model: ultraproduct-finite-full-s5
+  all_others: true
   when: {component: finite-s5-ultraproduct}
   by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
   date: '2026-12-26'
@@ -77,6 +94,7 @@ sees:
     The single entrance leads to the designated point of the component, an action model that
     makes the same closed pure sentences true there as [[ultraproduct-finite-full-s5]] does.
 - model: ultraproduct-countable-full-s5-finite-individuals
+  all_others: true
   when: {component: countable-s5-ultraproduct}
   by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
   date: '2026-12-26'
@@ -109,6 +127,7 @@ sees:
     [[symmetry-constrained-full-point-and-three-forward]]. The entrances to the catalogue are
     further arrows and make no difference.
 - model: symmetric-integer-paired-stages
+  all_others: true
   when: {component: integer-pairs}
   by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
   date: '2026-12-26'
@@ -116,6 +135,7 @@ sees:
     The single entrance leads to the designated point of the component, which is
     [[symmetric-integer-paired-stages]].
 - model: truncation-words
+  all_others: true
   when: {component: truncation-words}
   by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
   date: '2026-12-26'

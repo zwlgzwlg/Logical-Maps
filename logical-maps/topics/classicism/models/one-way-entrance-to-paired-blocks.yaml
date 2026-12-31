@@ -63,6 +63,12 @@ definition: >-
   {{arrows}} Individual constants denote the one individual and relational constants the empty
   relations.
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  no-actuality-anywhere:
+    when: {arrows: returning}
+    text: >-
+      Every closed pure sentence that is true here is necessary, and Actuality is a closed pure
+      sentence and false here, so it is false at every world.
   one-individual: There is a single individual at each object, by definition.
   dead-end-arrows-everywhere: >-
     From $D$ the arrow $0$, which any further arrow leaves unchanged; from $O$ its one arrow to $D$, which

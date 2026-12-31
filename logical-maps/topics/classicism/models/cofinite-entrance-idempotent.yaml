@@ -162,6 +162,7 @@ notes: >-
   since each agrees with its transport along $b$ along all but finitely many of the onto arrows $h_n$.
 sees:
 - model: full-idempotent-monoid
+  all_others: true
   by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
   date: '2026-12-26'
   text: >-

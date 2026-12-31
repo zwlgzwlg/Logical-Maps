@@ -77,6 +77,9 @@ arguments:
     terminal scalar bits have intervals of every finite Boolean-algebra
     size.
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  one-individual: >-
+    There is a single individual everywhere, the terminals included.
   exchangeable-classes: >-
     $E$ consists of the propositions that $a$ survives, for $a$ in a class $K$ disjoint from
     $P$. $g$ moves the members of $S$ outside $P$ out of $S$ within their classes; $f$ is the

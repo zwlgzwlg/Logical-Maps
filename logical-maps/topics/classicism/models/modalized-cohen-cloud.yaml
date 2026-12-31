@@ -22,6 +22,10 @@ purpose: >-
   type $t$.
 group: modalized-atomless-cloud
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  dedekind-infinite-individuals-everywhere: >-
+    The individuals at every point are the natural numbers, with literal identity, and the domains
+    are full, so they hold the relation of $n$ to $n+1$.
   cohen-factor: Its one factor is the Cohen algebra.
   pure-named-constant: >-
     Every relational constant denotes the top element of its type.

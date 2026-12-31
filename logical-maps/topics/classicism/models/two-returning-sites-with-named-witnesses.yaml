@@ -38,6 +38,9 @@ purpose: >-
   closed pure sentence is true.
 sigma_scope: "any set-sized Σ"
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  infinitely-many-individuals-everywhere: >-
+    Both objects have the infinite set $I$ of individuals.
   undirected-arrows: >-
     Two distinct generators $g,g^{\prime}:r\to r$: in a free category $m\circ g\ne m^{\prime}\circ g^{\prime}$.
   undirected-arrows-somewhere: >-

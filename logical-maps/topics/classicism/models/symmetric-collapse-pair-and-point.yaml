@@ -39,6 +39,18 @@ settings:
     [[symmetric-collapse-pair]], with a point added as in [[symmetric-two-object-all-maps]].
   sigma: top
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  truth-regained-after-losses: >-
+    Let $p$ be true at the arrows into $W_0$. From any of these go on to a constant map. There the
+    proposition that two chosen points have different images, which is true at the identity of
+    $W_0$, is impossible; and from there $!$ leads to $W_1$, where $p$ is false, and then any $c_n$
+    leads back to $W_0$.
+  pure-truths-recur: >-
+    There are arrows from each of the two objects to the other.
+  pair-combination-lost:
+    when: {sigma: independent-pair}
+    text: >-
+      After $h\in p$, which identifies $a$ and $b$, every arrow identifies them, and $q$ is false.
   crossing-persistent-propositions: >-
     $p=\{k:k(1)=k(2)\}$ and $q=\{k:k(2)=k(3)\}$, symmetric, pinned down by finite sets, and persistent, since a later arrow keeps identified points identified; a surjection collapsing $\{0,1,2\}$ and nothing else is in $p\setminus q$, one collapsing $\{0,1\}$ and $\{2,3\}$ in $q\setminus p$.
   crossing-persistent-propositions-somewhere: >-
@@ -207,6 +219,21 @@ arguments:
     collapsers differing on a fresh merge. Mathematical Possibilism would
     require arbitrarily many propositional atoms by representing the finite
     power algebras.
+- id: truths-at-the-point
+  holds: [necessary-truth-implies-two-hat-necessity]
+  fails: [necessary-two-hat-implies-nd-necessity]
+  choice: free
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    Let $p$ be true at $1_{W_0}$ and pinned down by the finite set $N$, which we may take to include
+    the fixed pair. The proposition true at the maps into $W_0$ that are one-to-one on $N$ is true
+    at $1_{W_0}$, and possible only where it is true; these maps are symmetries, so $p$ is true at
+    them. So every truth at $W_0$ is ND-necessary. At $W_1$ the proposition $a:=\{1_{W_1}\}$ is true
+    and entails every truth. It is possible at every world, since $!\circ c_n=1_{W_1}$, so only what
+    is necessary is ND-necessary there, and $a$ is not. At $c_n$, $a$ becomes $\{!\}$, which is
+    false at $1_{W_0}$, so that its negation is ND-necessary there. So $a$ is ND-possible only at
+    $1_{W_1}$, and it witnesses that every truth at $W_1$ is two-hat necessary.
 notes: >-
   Cian Dorr's suggestion of 29 October 2026: the one-object model symmetric-collapse-pair as $W_0$, with a
   point $W_1$ added as in symmetric-two-object-all-maps. The constant maps forced by composition do not spoil

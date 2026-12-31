@@ -28,6 +28,16 @@ purpose: >-
 # Joined the group periodic-integer-entrances on 1 December 2026 (Claude Opus 5.5, prompted by
 # Cian Dorr); its definition is the group's at this setting.
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  finite-extension-properties-everywhere: >-
+    At either object the integers preserve the finiteness of an extension, so the set of entities of
+    type $\sigma t$ with finite actual extension is invariant, and with any invariant extension at
+    $s$ it gives an entity. Each entity is fixed by a subgroup of finite index, so its haecceity is
+    in the domain and identity is literal.
+  infinitely-many-individuals-eventually-everywhere: >-
+    $r$ has an arrow to $s$, whose individuals are the integers and $*$.
+  finitely-many-actual-individuals: >-
+    At $r$ there is one individual.
   comparable-arrows: >-
     Out of $r$, $m=(m-n)\circ n$ for loops, and $k\circ h=(k\circ h\circ(-n))\circ n$ for an entrance and a loop; two entrances differ by a loop at $s$.
   comparable-arrows-everywhere: >-

@@ -99,7 +99,9 @@ persistent:
 - second-order-analytic-necessitism
 
 # If P holds at N it holds at M; if it fails at M it fails at N.
+# (McKinsey: if □◇p here, then □◇p where the principle holds, so ◇□p there, and so here.)
 inherited:
+- mckinsey
 - distinctness-schema-r
 - possible-infinity-e
 - possible-infinity-t
@@ -109,6 +111,10 @@ inherited:
 # If this principle holds at M, then M and N agree on every pure principle; so if they differ on one,
 # it fails at M.
 uniform: no-pure-contingency-r
+
+# This principle says that every pure truth is necessarily possible. If every pure truth is necessary at
+# N, and M and N differ on a pure principle, some pure truth of M is false at N for good, and it fails at M.
+recurs: pure-b-r
 
 # The principles about Σ, to which no rule applies.
 impure:
@@ -124,3 +130,120 @@ impure:
 - signature-b-r
 - strong-possibility-signature-r
 - witnessed-possibility-r
+
+# Rules between the variants of one member of a group (Background, Models, single-individual-variants).
+# Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+
+# Variants that differ only in this setting have the same category, domains and evaluation point, so
+# they agree on every principle not listed as impure. Only groups whose values for it say nothing else.
+same_pure_reduct:
+  setting: sigma
+  groups: [coalesced-sums, finite-support-one-object, full-action-models, generic-labelled-classes, glued-free-monoid,
+    integer-stages, pinned-coefficients-with-free-words, symmetric-ideally-full, symmetry-constrained-full]
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    This model and {model} differ only in how Σ is interpreted, so every closed pure term denotes the
+    same in both.
+
+# The variant with this value has a single individual at every object, and is otherwise the same: the
+# category, the points the arrows act on, the pinning sets and the symmetries. `free` principles
+# quantify over types built from t alone, and the two agree on them. `schematic` principles hold with
+# the single individual if they hold otherwise. Each list covers the necessitations of its members.
+single_individual:
+  setting: individuals
+  value: singleton
+  groups: [finite-support-one-object, full-action-models, symmetric-ideally-full, symmetry-constrained-full]
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    This model and {model} differ only in their individuals, and one of the two has a single individual.
+    By [[single-individual-variants]], they agree on the principles about types built from $t$ alone, and
+    a schema that holds in the other holds in the one with a single individual.
+  free:
+  - actuality
+  - atomicity-t
+  - atomlessness
+  - atoms-are-self-atoms-t
+  - atoms-are-strong-atoms-t
+  - axiom-of-infinity-t
+  - barcan-t
+  - boolean-completeness-t
+  - distinctness-necessary-t
+  - everything-entails-its-nd-necessity
+  - five-implies-nd-necessity
+  - five-implies-two-hat-necessity
+  - fregean-axiom
+  - grz
+  - infinity-t
+  - irrecoverability
+  - mckinsey
+  - modal-b
+  - modal-dot-three
+  - modal-dot-two
+  - modal-five
+  - possible-infinity-t
+  - potential-infinity-t
+  - self-atomicity-t
+  - self-atoms-are-atoms-t
+  - self-atoms-are-strong-atoms-t
+  - strong-actuality
+  - strong-atomicity-t
+  - truth-implies-five-necessity
+  - truth-implies-two-hat-necessity
+  - truths-are-nd-necessary
+  - two-hat-implies-nd-necessity
+  - vanishing-actuality
+  - vicinity
+  schematic:
+  - analytic-necessitism
+  - arithmetic-necessitism
+  - atomicity-r
+  - atoms-are-self-atoms-r
+  - atoms-are-strong-atoms-r
+  - barcan-r
+  - barcan-relational
+  - boolean-completeness-r
+  - countable-boolean-completeness-r
+  - countable-boolean-completeness-t
+  - distinctness-necessary-r
+  - extensionality-r
+  - finite-inextensibility-r
+  - finite-rigidity-r
+  - finite-weak-inextensibility-r
+  - finite-weak-rigidity-r
+  - finitude-r
+  - functional-choice-r
+  - functionality-r
+  - gallin-extensional-comprehension-r
+  - inextensible-comprehension-r
+  - intensional-choice-r
+  - modal-well-ordering-r
+  - modalized-relational-choice-r
+  - necessity-of-analysis
+  - necessity-of-arithmetic
+  - necessity-of-second-order-analysis
+  - no-pure-contingency-r
+  - non-contingency-of-ch
+  - persistent-comprehension-r
+  - plenitude-r
+  - pure-b-r
+  - relational-choice-r
+  - rigid-comprehension-r
+  - rigid-power-r
+  - rigid-rigidity-r
+  - second-order-analytic-necessitism
+  - self-atomicity-r
+  - self-atoms-are-atoms-r
+  - self-atoms-are-strong-atoms-r
+  - strong-atomicity-r
+  - tame-rigidity-r
+  - tractarianism-r
+  - transversal-choice-r
+  - transversal-r
+  - weak-rigid-comprehension-r
+  - weakly-inextensible-comprehension-r
+  - weakly-rigid-power-r
+  - weakly-rigid-weak-rigidity-r
+  - well-ordering-r
+  - zorn-r

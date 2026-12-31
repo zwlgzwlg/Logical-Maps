@@ -39,6 +39,16 @@ purpose: >-
   at $t$), replacing GPT-6 Astra's Ω-valued model with current distinctness, which witnessed the
   same separations.
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  countable-family-without-join: >-
+    Let $p_n$ be true at the permutations $h$ of $\mathbb N$ with $h0=n$ and $hn=0$, for $n\ge1$;
+    they are pairwise incompatible. Let $z$ be entailed by every $p_n$ and pinned down by a finite
+    set $N$, and take $n\ne c$ outside $N\cup\{0\}$. The permutation taking $0$ to $n$, $n$ to $c$
+    and $c$ to $0$, and fixing the rest, agrees on $N$ with the exchange of $0$ and $n$, at which
+    $p_n$ is true, so $z$ is true at it. Let $r$ be true at the permutations $h$ with $h0=n$ and
+    $hn=c$. The domains hold every intension that depends only on the target of an arrow, so any set
+    of propositions, and any pairing of them with the numerals of type $t$, which are pairwise
+    distinct, is an actual extension.
   crossing-persistent-propositions-somewhere: >-
     At $W_1$, $p=\{k:k(0,0)=k(0,1)\}$ and $q=\{k:k(1,0)=k(1,1)\}$, persistent since a later arrow keeps identified points identified; the maps $f$ with $\pi_0\circ f=\pi_0$ identifying $(0,0),(0,1)$ but not $(1,0),(1,1)$, and the other way round, separate them.
   directed-arrows-everywhere: >-

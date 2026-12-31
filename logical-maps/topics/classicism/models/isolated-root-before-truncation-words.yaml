@@ -35,6 +35,9 @@ purpose: >-
   Actuality, while necessary Atomicity, ND-necessity of every truth and both rigid powers are kept
   from the old truncations.
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  finitely-many-actual-individuals: >-
+    The individuals at the root are those of the component, which has one.
   operator-name-or-recorded-cell:
     when: {component: truncation-words}
     text: This is the component at which the model is recorded.
@@ -53,6 +56,7 @@ meets:
 arguments: []
 sees:
 - model: truncation-words
+  all_others: true
   by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
   date: '2026-12-26'
   text: >-

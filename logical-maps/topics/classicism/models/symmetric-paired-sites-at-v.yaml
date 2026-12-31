@@ -38,6 +38,36 @@ settings:
   individuals: base
   sigma: top
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  pure-truths-recur: >-
+    There are arrows from each of the two objects to the other.
+  some-truth-lost-within-every-truth: >-
+    Let $p$ be true at the identity and pinned down by the finite set $N$, let $a$ be a point, and
+    let $c$ be a point of a block that contains neither $a$ nor a member of $N$. The arrow that
+    sends the block of $c$ to $a$ and fixes the other points is in $p$. No later arrow separates $a$
+    and $c$, so there the truth that they have different images is impossible.
+  no-atoms-anywhere: >-
+    Let a proposition at either object be true at $h$ and pinned down by the finite set $N$, let $a$
+    be a point, and let $c$ be a point of a block that contains neither $a$ nor a member of $N$. The
+    arrows that agree with $h$ outside the block of $c$ and send that block to a single point agree
+    with $h$ on $N$, so the proposition is true at them; and some of them give $a$ and $c$ the same
+    image while others do not.
+  infinitely-many-propositions-everywhere: >-
+    For points $a,b_0,b_1,\dots$ in different blocks of either object, the propositions that $a$ and
+    $b_n$ have the same image are different.
+  infinitely-many-individuals-everywhere:
+    when: {individuals: base}
+    text: >-
+      Both objects have infinitely many points, which are the individuals.
+  finite-extension-properties-everywhere: >-
+    The profile that holds at each arrow of the entities of type $\sigma t$ with finite extension at
+    its target depends only on the target, so it is pinned down by $\emptyset$, and it is symmetric,
+    since symmetries preserve finiteness. The haecceity of an entity is symmetric and pinned down by
+    a set pinning the entity, so identity is literal.
+  pair-combination-lost:
+    when: {sigma: independent-pair}
+    text: >-
+      After $h\in p$, which identifies $a$ and $b$, every arrow identifies them, and $q$ is false.
   crossing-persistent-propositions: >-
     $p=\{k:k(0)=k(2)\}$ and $q=\{k:k(2)=k(4)\}$, points of $W$ in different blocks, symmetric, pinned down by finite sets, and persistent, since a later arrow keeps identified points identified; an arrow mapping the blocks of $0$ and $2$ identically onto one block and the other blocks onto distinct blocks is in $p\setminus q$, one doing so for the blocks of $2$ and $4$ in $q\setminus p$.
   crossing-persistent-propositions-somewhere: >-

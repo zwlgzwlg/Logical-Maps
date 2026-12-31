@@ -44,6 +44,21 @@ purpose: >-
   $\Box_5$ is equivalent to $\hat{\hat\Box}$ without the rigidity axioms: it is not, here
   [[five-implies-two-hat-necessity]] failing.
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  countable-family-without-join: >-
+    Let $p_n$ be true at the arrows $W_0\to W_0$ that are constant on $\{0,\dots,2n-1\}$ and first
+    change value at $2n$, for $n\ge1$. A proposition $z$ entailed by every $p_n$ is pinned down by a
+    finite set $N$. Take $m\ge1$ such that every number in $N$ is less than $2m$. Then $z$ is true
+    at every arrow $W_0\to W_0$ constant on $\{0,\dots,2m-1\}$, since it agrees on $N$ with one at
+    which $p_m$ is true. Let $r$ be true at the arrows that first change value at $2m+1$, which send
+    the block $\{2m,2m+1\}$ one to one onto another. The domains hold every intension that depends
+    only on the target of an arrow, so any set of propositions, and any pairing of them with the
+    numerals of type $t$, which are pairwise distinct, is an actual extension.
+  pair-combination-lost:
+    when: {sigma: independent-pair}
+    text: >-
+      After an arrow collapsing the block $\{0,1\}$ to a point, every arrow identifies $0$ and
+      $1$, and $p$ is false.
   crossing-persistent-propositions: >-
     $p=\{k:k(0)=k(2)\}$ and $q=\{k:k(2)=k(4)\}$, persistent since a later arrow keeps identified points identified; an arrow mapping the blocks $\{0,1\},\{2,3\}$ identically onto one block and the others onto distinct blocks is in $p\setminus q$, and the one doing so for the blocks of $2$ and $4$ is in $q\setminus p$.
   crossing-persistent-propositions-somewhere: >-

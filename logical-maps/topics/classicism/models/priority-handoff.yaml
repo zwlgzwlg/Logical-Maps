@@ -73,12 +73,14 @@ purpose: >-
 sigma_scope: any Σ
 sees:
   - model: stationary-entrance-successor
+    all_others: true
     by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
     date: '2026-12-26'
     text: >-
       Every entity has a component at the exit, compared exactly and unchanged by the letters, so whatever
       is necessary is true at the exit. The exit leads to the evaluation point of [[stationary-entrance-successor]].
   - model: one-new-individual-upper-point
+    all_others: true
     when:
       target: new-individual
     by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
@@ -87,6 +89,7 @@ sees:
       Every entity has a component at the exit, compared exactly and unchanged by the letters, so whatever
       is necessary is true at the exit. The exit leads to the evaluation point of [[one-new-individual-upper-point]].
   - model: symmetric-range-gap-individuals-singleton
+    all_others: true
     when:
       target: range-gap
     by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
@@ -96,6 +99,7 @@ sees:
       is necessary is true at the exit. The exit leads to the evaluation point of [[symmetric-range-gap]]
       with one individual.
   - model: symmetric-finite-image-target-individuals-singleton
+    all_others: true
     when:
       target: finite-image
     by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr

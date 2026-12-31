@@ -104,6 +104,9 @@ arguments:
     singleton. The closed standard numeral values give a transported
     inductive cut; scalar carriers are everywhere infinite.
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  one-individual: >-
+    There is a single individual at every object.
   movable-outputs-somewhere: >-
     At any stage: let the countable set $N$ of points pin the ordinary profile of $S$ down, let
     $\{a,a'\}$ be a pair disjoint from it and $c$ a further point in the same coordinate, and

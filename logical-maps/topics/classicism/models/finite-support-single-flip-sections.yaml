@@ -42,6 +42,17 @@ purpose: >-
   algebra at $W_0$ atomic while [[boolean-completeness-t]] still fails: with current ND and □Strong
   Actuality, it separates [[atomicity-t]] from Boolean Completeness at type $t$.
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  countable-family-without-join: >-
+    Let $p_n$ be true at $f_{2n}$ alone; it is pinned down by $\{2n\}$. A proposition $z$ entailed
+    by every $p_n$ is pinned down by a finite set $N$, so it is true at $f_{2m+1}$ whenever $2m+1$
+    is outside $N$, since $f_{2m+1}$ agrees on $N$ with some $f_{2n}$. Let $r$ be true at $f_{2m+1}$
+    alone. The domains hold every intension that depends only on the target of an arrow, so any set
+    of propositions, and any pairing of them with the numerals of type $t$, which are pairwise
+    distinct, is an actual extension.
+  arrows-back-fixing-names: >-
+    Every arrow out of $W_0$ has a retraction, and the composite of the two, the identity, fixes
+    every entity.
   comparable-arrows: >-
     The arrows out of $W_0$ are $1$ and the $f_j$, with $f_i=e_i\circ f_j$.
   comparable-arrows-everywhere: >-

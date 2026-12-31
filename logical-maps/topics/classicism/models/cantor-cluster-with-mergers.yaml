@@ -59,6 +59,15 @@ definition: >-
   constants of Σ denote top, and individual constants the one individual of the cluster. Evaluate at
   any point of $K$.
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  finitely-many-actual-individuals:
+    when: {exit: switch}
+    text: >-
+      There is one individual at the cluster.
+  boundedly-many-individuals:
+    when: {exit: switch}
+    text: >-
+      There are three individuals at $F$ and one elsewhere.
   one-individual:
     when:
       exit: merger

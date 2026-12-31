@@ -1,0 +1,13 @@
+id: pair-combination-lost
+requires:
+- sigma-independent-pair
+- pair-combination-lost
+choice: free
+fails:
+- signature-b-r
+by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+date: '2026-12-31'
+text: >-
+  The combination $r$ is denoted by a closed sentence $R$ of the language of Σ. $\Diamond R$ is true
+  at the evaluation point. It is false at $h$ and at every later world, so $\Box\Diamond\Diamond R$ is
+  false at the evaluation point. So B fails for $\Diamond R$.

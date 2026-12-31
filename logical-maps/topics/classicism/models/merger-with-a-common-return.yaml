@@ -38,6 +38,13 @@ definition: >-
   way, extensions at the arrows to $U$, $L$ and $V$. Relational constants of Σ denote top, and individual
   constants the one individual.
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  countably-many-propositions-everywhere: >-
+    A proposition at $R$ is a truth value at $1_R$ with a locally constant function from Cantor
+    space to the sets of diagram arrows out of $U$, $L$ and $V$, of which there are finitely many;
+    and one at $U$, $L$ or $V$ is a set of diagram arrows with a proposition at $R$. The clopen
+    subsets of Cantor space are countably many, and are enumerated by the finite sets of finite
+    binary words.
   one-individual: There is one individual at every object.
   sigma-top: >-
     Every relational constant denotes top. An individual constant, if Σ has one, can only denote the one

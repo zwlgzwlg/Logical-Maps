@@ -41,6 +41,9 @@ purpose: >-
   Second-Order Analytic Necessitism, and Mathematical Possibilism holds too. B for pure sentences fails,
   since only the root has exactly one individual.
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  finitely-many-actual-individuals: >-
+    There is one individual at $r$.
   infinitely-many-propositions: >-
     At both objects the propositions are all sets of arrows out, and these arrows are infinitely many.
   infinitely-many-propositions-everywhere: >-

@@ -31,6 +31,13 @@ purpose: >-
   Built to separate Self-Atomicity from Strong Atomicity: every singleton is a self-atom, but $h$ is
   not epic, so [[self-atomicity-t]] holds and [[strong-atomicity-t]] fails.  □Strong Actuality and Rigid Power hold.
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  actual-world-isolated-everywhere: >-
+    Every object has unrestricted domains, and no arrow but an identity has a left inverse, so the
+    proposition true at the identity alone is false for good once it is false.
+  maximal-partial-order-everywhere: >-
+    There are finitely many arrows, and no two different ones out of the same object are each later
+    than the other.
   comparable-arrows: >-
     The arrows out of $W_0$ are $1$, $h=h\circ1$ and $d=g_1\circ h$.
   incomparable-arrows-somewhere: >-

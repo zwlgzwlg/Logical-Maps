@@ -215,6 +215,11 @@ arguments:
     individuals play no part, so this holds in both variants. The same $F$ refutes Finite Weak
     Rigidity (derived). Contrast argument sink-finite-rigidity, which left the source open.
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  one-individual:
+    when: {individuals: singleton}
+    text: >-
+      There is a single individual at every object.
   moved-instances: >-
     Let $p_a$ be the proposition whose Boolean value at the source is that the first bit of the
     class of $a$ is one, and let $F$ hold of $p_a$ with that same value, and at every entrance

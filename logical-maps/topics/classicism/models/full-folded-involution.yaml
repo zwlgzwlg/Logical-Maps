@@ -33,6 +33,10 @@ purpose: >-
   point the worlds form a two-element chain, but at the second world new propositions separate two
   worlds, swapped by the involution, that the evaluation point's propositions cannot tell apart.
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  maximal-partial-order: >-
+    The arrows out of $W_0$ are its identity and $f$; $f$ is later than the identity, and only $f$
+    is later than $f$.
   comparable-arrows: >-
     The arrows out of $W_0$ are $1$ and $f=f\circ1$.
   comparable-arrows-everywhere: >-

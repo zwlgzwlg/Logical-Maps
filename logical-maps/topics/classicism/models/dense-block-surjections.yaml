@@ -79,6 +79,26 @@ purpose: >-
   after it.
 definition: '{{construction}}'
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  countable-joins-everywhere:
+    when: {construction: dense}
+    text: >-
+      There is one object. The set of numerals of any type is the actual extension of a property
+      that is the same at every arrow. The union, arrow by arrow, of countably many entities each
+      pinned down by at most $\kappa$ data is pinned down by at most $\kappa$ data.
+  countable-family-without-join:
+    when: {construction: split}
+    text: >-
+      Let $p_n$ be true at the arrows whose sequence begins with exactly $2n$ zeros. A proposition
+      $z$ entailed by every $p_n$ depends, as far as the sequence goes, on its first $2m$ places
+      for some $m$, so it is true at arrows whose sequence begins with exactly $2m+1$ zeros, as it
+      is where the sequence begins with exactly $2m$. Let $r$ be true at the arrows whose sequence
+      begins with exactly $2m+1$ zeros. Every set of tuples is an actual extension, that of an
+      entity that is the same at every arrow into a given object.
+  infinitely-many-individuals-eventually-everywhere:
+    when: {construction: split}
+    text: >-
+      $R$ and $C$ both have arrows to $C$, which has infinitely many individuals.
   codomain-intensions: >-
     An intension whose extension at an arrow depends only on the arrow's target is pinned down by the
     empty set, and no symmetry is required.

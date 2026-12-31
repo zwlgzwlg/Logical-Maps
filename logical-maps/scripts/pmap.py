@@ -656,16 +656,46 @@ def expand_member(rec: dict, groups: dict, settings: dict | None = None, library
     return out
 
 
-def _sees_text(why: str, target: str, forward: bool, got: dict) -> str:
+def _family_links(family: dict, rules: dict) -> list:
+    """Links between the variants of one member that the rules' `same_pure_reduct` and
+    `single_individual` say share verdicts: (model, other, entry), the entry's `rule` naming which."""
+    pure, single = rules.get("same_pure_reduct") or {}, rules.get("single_individual") or {}
+    links = []
+
+    def joined(models, rule, setting):
+        groups: dict = {}
+        for m in models:
+            settings = m.get("settings") or {}
+            if m.get("group") in (rule.get("groups") or []) and setting in settings and m.get("status") == "proved":
+                rest = tuple(sorted((k, str(v)) for k, v in settings.items() if k != setting))
+                groups.setdefault(rest, []).append(m)
+        return [g for g in groups.values() if len(g) > 1]
+
+    for models in family.values():
+        for alike in joined(models, pure, pure.get("setting")):
+            links += [(m, alike[0], {**pure, "rule": "same_pure_reduct"}) for m in alike[1:]]
+        for alike in joined(models, single, single.get("setting")):
+            ones = [m for m in alike if m["settings"][single["setting"]] == single.get("value")]
+            links += [(m, one, {**single, "rule": "single_individual"}) for one in ones[:1] for m in alike if m is not one]
+    return links
+
+
+def _sees_text(why: str, target: str, forward: bool, got: dict, same: bool = False) -> str:
     """The text of the argument a link gives: why the one model sees the other, then what passes."""
     both = lambda xs: ", ".join(f"[[{x}]]" for x in xs)
+    if same:
+        out = [why.strip()]
+        say = {"same-holds": "These hold there, and so here: {}.", "same-fails": "These fail there, and so here: {}."}
+        return " ".join(out + [say[k].format(both(v)) for k, v in got.items() if v])
     out = [(f"[[{target}]] is seen from this model: " if forward else f"This model is seen from [[{target}]]: ") + why.strip(),
            "So every pure sentence necessary here is true there." if forward else "So every pure sentence necessary there is true here."]
     say = {"box-fails": "Not necessary here, since they or their necessitations fail there: {}.",
            "box-holds": "True here, and necessarily so, since they are necessary there: {}.",
+           "all-others": "Necessary here, since they are true here and necessary at the evaluation point of each model this one is recorded as seeing, and every other object here belongs to one of those: {}.",
            "holds": "These hold there, and pass from the one model to the other: {}.",
            "fails": "These fail there, and so fail here: {}.",
-           "differ": "The two models differ on a pure principle ({}), so not every pure truth here is necessary."}
+           "differ": "The two models differ on a pure principle ({}), so not every pure truth here is necessary.",
+           "lost": "Every pure truth is necessary there, and the two models differ on a pure principle ({}), so some pure truth here is false there for good."}
     out += [say[k].format(both(v)) for k, v in got.items() if v]
     return " ".join(out)
 
@@ -674,7 +704,11 @@ def apply_sees(models: list, sources: list, results: list, principles: list, rul
     """The verdicts that pass along the links `sees` of the model records, as arguments of the
     records they reach, marked `sees`. A link stands for the record at its own settings, with those
     its `when` names, and for the variants that differ from it only in the settings the rules
-    ignore. Verdicts are closed under the proved results, passed, and closed again until nothing is
+    ignore. A link marked `same_pure_theory` passes every verdict on a pure principle, both ways. Where
+    the links marked `all_others` lead to every other object, a boxed principle true here is necessary
+    here once its necessitation holds at each. The
+    rules `same_pure_reduct` and `single_individual` link variants of one member (`_family_links`).
+    Verdicts are closed under the proved results, passed, and closed again until nothing is
     new; each is given by the first link to reach it, so no explanation is circular."""
     flat = {m["id"]: m for m in models}
     skip = set(rules.get("ignored_settings") or [])
@@ -692,12 +726,16 @@ def apply_sees(models: list, sources: list, results: list, principles: list, rul
             want = core({**(base.get("settings") or {}), **(e.get("when") or {})})
             links += [(m, flat[e["model"]], e) for m in family[base["id"]]
                       if core(m.get("settings")) == want and m["status"] == flat[e["model"]]["status"] == "proved"]
+    links += _family_links(family, rules)
     if not links:
         return []
     known = {p["id"] for p in principles}
+    single = rules.get("single_individual") or {}
+    boxes = lambda ps: {q for p in ps or [] for q in (p, f"necessary-{p}") if q in known}
+    free, schematic = boxes(single.get("free")), boxes(single.get("schematic"))
     boxed = [(p, f"necessary-{p}") for p in rules.get("boxed") or [] if p in known and f"necessary-{p}" in known]
     persistent, inherited = rules.get("persistent") or [], rules.get("inherited") or []
-    uniform, impure = rules.get("uniform"), set(rules.get("impure") or [])
+    uniform, impure, recurs = rules.get("uniform"), set(rules.get("impure") or []), rules.get("recurs")
     linked = list({m["id"]: m for a, b, _ in links for m in (a, b)}.values())
     proved = [r for r in results if r.get("status") == "proved"]
     source = {s.get("id"): s for s in sources}
@@ -707,9 +745,15 @@ def apply_sees(models: list, sources: list, results: list, principles: list, rul
         if not (holds or fails):
             return False
         key = (m["id"], other["id"], forward)
+        same = bool(e.get("same_pure_theory") or e.get("rule"))
+        why = str(e.get("text", ""))
+        if e.get("rule"):
+            why = why.replace("{model}", f"[[{other['id']}]]")
+        elif same:
+            why = f"The same closed pure sentences are true here as at [[{other['id']}]]: {why.strip()}"
         a = made.get(key)
         if a is None:
-            a = made[key] = {"id": ("sees-" if forward else "seen-from-") + other["id"], "sees": other["id"], "by": e.get("by"),
+            a = made[key] = {"id": ("single-individual-" if e.get("rule") == "single_individual" else "same-pure-theory-as-" if same else "sees-" if forward else "seen-from-") + other["id"], "sees": other["id"], "by": e.get("by"),
                              "date": e.get("date"), "holds": [], "fails": [], "_got": {}}
             a = {k: v for k, v in a.items() if v is not None}
             made[key] = a
@@ -720,7 +764,7 @@ def apply_sees(models: list, sources: list, results: list, principles: list, rul
             a["_got"].setdefault(k, []).extend(x for x in v if x not in a["_got"].get(k, []))
         a["holds"] += holds
         a["fails"] += fails
-        a["text"] = _sees_text(e.get("text", ""), other["id"], forward, a["_got"])
+        a["text"] = _sees_text(why, other["id"], forward, a["_got"], same)
         m["satisfies"] = m["satisfies"] + holds
         m["violates"] = m["violates"] + fails
         one = Engine(E.ids, proved, [m], background)  # close it again, so that what is given next is new
@@ -732,17 +776,38 @@ def apply_sees(models: list, sources: list, results: list, principles: list, rul
     while not E.model_conflicts:  # validation reports a contradiction
         changed = False
         for m, n, e in links:
+            if e.get("same_pure_theory") or e.get("rule"):
+                one = e.get("rule") == "single_individual"  # n has a single individual; m need not
+                for a, b, forward in ((m, n, True), (n, m, False)):
+                    ha, fa, hb, fb = E.holds[a["id"]], E.fails[a["id"]], E.holds[b["id"]], E.fails[b["id"]]
+                    passes = lambda p, held: (p in free or p in schematic and held != forward) if one else p not in impure
+                    holds = [p for p in E.ids if p in hb and p not in ha and passes(p, True)]
+                    fails = [p for p in E.ids if p in fb and p not in fa and passes(p, False)]
+                    changed |= give(a, b, e, forward, {"same-holds": holds, "same-fails": fails}, holds, fails)
+                    if E.model_conflicts:
+                        break
+                if E.model_conflicts:
+                    break
+                continue
             hm, fm, hn, fn = E.holds[m["id"]], E.fails[m["id"]], E.holds[n["id"]], E.fails[n["id"]]
             there = [(p, b) for p, b in boxed if b not in fm and (p in fn or b in fn)]
             fails = [p for p in persistent if p in fn and p not in fm]
             holds = [p for p in inherited if p in hn and p not in hm]
-            differ = []
+            differ, lost, two = [], [], sorted(p for p in known - impure if (p in hm and p in fn) or (p in fm and p in hn))[:1]
             if uniform in known and uniform not in fm and uniform not in fails:
-                differ = sorted(p for p in known - impure if (p in hm and p in fn) or (p in fm and p in hn))[:1]
-            changed |= give(m, n, e, True, {"box-fails": [p for p, _ in there], "holds": holds, "fails": fails, "differ": differ},
-                            holds, [b for _, b in there] + fails + ([uniform] if differ else []))
+                differ = two
+            if recurs in known and recurs not in fm and recurs not in fails and uniform in hn:
+                lost = two
+            changed |= give(m, n, e, True, {"box-fails": [p for p, _ in there], "holds": holds, "fails": fails, "differ": differ, "lost": lost},
+                            holds, [b for _, b in there] + fails + ([uniform] if differ else []) + ([recurs] if lost else []))
             if E.model_conflicts:
                 break
+            if e.get("all_others"):
+                rest = [E.holds[o["id"]] for a, o, x in links if a is m and x.get("all_others")]
+                got = [b for p, b in boxed if p in E.holds[m["id"]] and b not in E.holds[m["id"]] and all(b in h for h in rest)]
+                changed |= give(m, n, e, True, {"all-others": got}, got, [])
+                if E.model_conflicts:
+                    break
             hm, fm = E.holds[m["id"]], E.fails[m["id"]]
             here = [(p, b) for p, b in boxed if b in hm and (p not in hn or b not in hn)]
             holds = [p for p in persistent if p in hm and p not in hn]
@@ -3284,6 +3349,9 @@ def visibility_errors(data: dict, ids) -> list[str]:
                     errors.append(f"visibility.yaml: {key} names unknown principle '{x}'")
             if key != "impure" and p in lists["impure"]:
                 errors.append(f"visibility.yaml: '{p}' is listed both as {key} and as impure")
+    single = rules.get("single_individual") or {}
+    for key in ("free", "schematic"):
+        errors += [f"visibility.yaml: single_individual names unknown principle '{p}'" for p in single.get(key) or [] if p not in ids]
     flat = {m["id"]: m for m in data["models"]}
     for rec in data.get("model_sources", []):
         for e in rec.get("sees") or []:
@@ -6876,6 +6944,27 @@ def _selftest_sees():
     assert got[3] == (["necessary-p", "p", "q"], ["back"]), got
     got, _ = run([], [], [], ["p"], when={"size": "two"})
     assert got == [([], []), ([], []), ([], ["necessary-p"]), ([], ["p"])], got
+    got, _ = run(["p"], [], ["necessary-p"], [], all_others=True)
+    assert "necessary-p" in got[0][0], "true here and necessary everywhere else is necessary here"
+    got, _ = run(["p"], [], ["necessary-p"], [])
+    assert "necessary-p" not in got[0][0], "not unless the link says it leads to every other object"
+    rules.update(uniform="free", recurs="back")
+    got, _ = run(["p"], [], ["free"], ["p"])
+    assert "back" in got[0][1] and "free" in got[0][1], "a pure truth lost where every pure truth is necessary"
+    got, _ = run(["p"], [], [], ["p"])
+    assert "back" not in got[0][1], "not unless every pure truth is necessary there"
+    del rules["uniform"], rules["recurs"]
+    got, made = run(["p", "sig"], ["q"], ["back", "free"], ["sig"], same_pure_theory=True)
+    assert got[0] == (["back", "free", "p", "sig"], ["q"]) and got[3] == (["back", "free", "p"], ["q", "sig"]), got
+    assert made[0]["id"] == "same-pure-theory-as-n" and made[0]["text"].endswith("and so here: [[back]], [[free]].")
+    V = lambda i, s, v, ind, sig: {"id": i, "satisfies": s, "violates": v, "status": "proved", "arguments": [], "group": "g",
+                                   "settings": {"people": ind, "sigma": sig}, **({} if i == "a" else {"variant_of": "a"})}
+    ms = [V("a", ["free"], ["q"], "many", "top"), V("a-1", [], ["back"], "one", "top"), V("a-1s", ["p"], ["sig"], "one", "atom")]
+    more = {"same_pure_reduct": {"groups": ["g"], "setting": "sigma", "text": "As {model}."},
+            "single_individual": {"groups": ["g"], "setting": "people", "value": "one", "free": ["q"], "schematic": ["p", "back", "free"], "text": "One."}}
+    apply_sees(ms, [], results, P, {**rules, **more}, {})
+    got = [(sorted(x["satisfies"]), sorted(x["violates"])) for x in ms]
+    assert got == [(["free"], ["back", "q"]), (["free", "p"], ["back", "q"]), (["free", "p"], ["back", "q", "sig"])], got
     data = {"visibility": {"boxed": ["q"]}, "models": [{"id": "m", "settings": {}}], "model_sources": [{"id": "m", "_file": "m", "sees": [{**link, "model": "x"}]}]}
     assert len(visibility_errors(data, {"q"})) == 2, "a rule without its box and a link to no model"
 

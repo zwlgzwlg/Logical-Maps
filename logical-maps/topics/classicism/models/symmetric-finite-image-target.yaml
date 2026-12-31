@@ -37,6 +37,36 @@ settings:
   individuals: base
   sigma: top
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  atom-divided-where-true-somewhere: >-
+    At the second object let $p$ be true at the constant maps; they are all images of one another
+    under permutations, so $p$ is an atom. For $k$ constant, $m\circ k$ is constant for every $m$,
+    while the proposition true at the permutations separates the identity from the constant maps.
+  atom-divided-after-an-arrow-somewhere: >-
+    At the second object let $p$ be true at the constant maps; they are all images of one another
+    under permutations, so $p$ is an atom. For $k$ constant, $m\circ k$ is constant for every $m$,
+    while the proposition true at the permutations separates the identity from the constant maps.
+  pure-truth-lost-for-good: >-
+    Atomicity (type $t$) is false at the first object, by the argument atomless-interval. At the
+    second object, from which no arrow leads elsewhere, every set of arrows that respects the
+    symmetries is a proposition, so it is true there and at every later world.
+  atomless-interval: >-
+    Let $p$ be true at the entrances. Let $q$ entail it, be true at the entrance $h$ and be pinned
+    down by the finite set $N$; let $a\ne c$ be points, $c$ outside $N$. Every function is an
+    entrance, so $q$ is true at entrances that agree with $h$ on $N$ and give $a$ and $c$ the same
+    image, and at others that do not.
+  infinitely-many-propositions-everywhere: >-
+    For points $a,b_0,b_1,\dots$ of either object, the propositions that $a$ and $b_n$ have the same
+    image are different.
+  infinitely-many-individuals-everywhere:
+    when: {individuals: base}
+    text: >-
+      The individuals at each object are the natural numbers.
+  finite-extension-properties-everywhere: >-
+    The profile that holds at each arrow of the entities of type $\sigma t$ with finite extension at
+    its target depends only on the target, so it is pinned down by $\emptyset$, and it is symmetric,
+    since symmetries preserve finiteness. The haecceity of an entity is symmetric and pinned down by
+    a set pinning the entity, so identity is literal.
   bounded-rank-on-finite-sets: >-
     $r_N(h)$, the number of pairs from $N$ that $h$ identifies, plus one if $h$ leads to the second object: no arrow leads back, a later arrow identifies at least those pairs, and arrows into the same object identifying the same pairs from $N$ differ on $N$ by a permutation.
   crossing-persistent-propositions: >-
@@ -162,6 +192,18 @@ arguments:
     on equality of two fresh images, regardless of subsequent target loops.
     Mathematical Possibilism would require arbitrarily many propositional
     atoms by representing the finite power algebras.
+- id: atoms-at-the-first-object
+  holds: [atoms-are-strong-atoms-r, atoms-are-self-atoms-r]
+  choice: free
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    Let $X$ be an atom of a relational type at the first object. It has no instances at an entrance:
+    if it has the tuple $\bar y$ at the entrance $h$, let the finite set $N$ pin it down, and let
+    $a\ne c$ be points with $c$ outside $N$; there are entrances that agree with $h$ on $N$ and give
+    $a$ and $c$ the same image, and others that do not, and $\bar y$ is an instance of $X$ at all of
+    them, so the proposition that $a$ and $c$ have the same image divides $X$. So $X$ becomes $\bot$
+    at every entrance. The other arrows are invertible, so it is an atom at each of them.
 notes: >-
   The original [[symmetric-two-object-unpinned]] allows every target
   endomap and fails the necessary self-atom bridge. This model changes

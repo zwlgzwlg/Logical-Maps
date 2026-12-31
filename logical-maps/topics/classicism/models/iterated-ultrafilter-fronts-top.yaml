@@ -29,6 +29,13 @@ group: expansions-of-pure-reducts
 settings:
   source: {text: 'Start with [[iterated-ultrafilter-fronts]].'}
   expansion: top-constant
+sees:
+- model: iterated-ultrafilter-fronts
+  same_pure_theory: true
+  by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-31'
+  text: >-
+    Only the interpretation of Σ differs, so every closed pure term denotes the same in both.
 arguments:
 - id: pure-reduct
   holds: [modal-well-ordering-r, necessary-axiom-of-infinity-e, necessary-axiom-of-infinity-t, necessary-barcan-relational,

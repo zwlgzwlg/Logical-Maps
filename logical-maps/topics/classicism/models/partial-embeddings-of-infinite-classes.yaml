@@ -43,6 +43,25 @@ arguments:
 # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026 (agent M6), for the general
 # argument finite-rigidity-invariant-proposition-classes; true at every observation value.
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  no-actuality-anywhere: >-
+    There is one object, so Actuality, a closed pure sentence, is false at every world if it is
+    false at the identity, where it is.
+  finite-extension-properties-everywhere:
+    when: {observations: cutoff-moving}
+    text: >-
+      There is one object. The profile with constant value the set of entities of type $\sigma t$
+      whose actual extensions are finite is pinned down by $\emptyset$, and it is equivariant
+      since the class automorphisms preserve finiteness. The haecceity of an entity is pinned down
+      by a pin of the entity, so identity is literal.
+  infinitely-many-individuals-everywhere:
+    when: {observations: cutoff-moving}
+    text: >-
+      There is one object, whose individuals are the index points and the default point.
+  one-individual:
+    when: {observations: [cutoff, countable-cutoff, exact]}
+    text: >-
+      There is a single individual at every object.
   invariant-codomain-intensions: >-
     There is one object, and the symmetries are the units with the empty word and a class automorphism
     as coefficient (and, where tags are kept, tag $\infty$). The domains hold exactly the extensions

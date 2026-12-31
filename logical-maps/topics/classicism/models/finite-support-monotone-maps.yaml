@@ -28,6 +28,12 @@ settings:
       fixes $0$, pinned down by $\{0\}$; every other constant of Σ is relational and denotes the top element
       of its type.'
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  pair-combination-lost:
+    when: {sigma: independent-pair}
+    text: >-
+      $\neg p\land\neg q$ is true at the identity. After a constant map $h$, $(m\circ
+      h)(0)=(m\circ h)(1)$, so $p$ or $q$ is true.
   crossing-persistent-propositions: >-
     $p=\{k:k(1)=k(2)\}$ and $q=\{k:k(2)=k(3)\}$, pinned down by finite sets, persistent since a later arrow keeps identified points identified; the monotone surjection merging $\{0,1,2\}$ is in $p\setminus q$, and the one merging $\{0,1\}$ and $\{2,3\}$ in $q\setminus p$.
   crossing-persistent-propositions-somewhere: >-

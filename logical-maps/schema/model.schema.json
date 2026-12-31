@@ -84,6 +84,14 @@
             "type": "string"
           }
         },
+        "same_pure_theory": {
+          "type": "boolean",
+          "description": "The same closed pure sentences are true at both evaluation points, so every verdict on a pure principle passes, both ways."
+        },
+        "all_others": {
+          "type": "boolean",
+          "description": "Every object reached from the evaluation point of this model, other than the evaluation object, belongs to a model so linked and is reached from its evaluation point there. A principle true here whose necessitation holds at each of those models is then necessary here."
+        },
         "by": {
           "type": "string",
           "minLength": 1

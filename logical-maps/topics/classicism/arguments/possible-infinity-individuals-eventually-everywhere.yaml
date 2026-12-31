@@ -1,0 +1,14 @@
+id: possible-infinity-individuals-eventually-everywhere
+requires:
+- finite-extension-properties-everywhere
+- infinitely-many-individuals-eventually-everywhere
+choice: free
+holds:
+- possible-infinity-e
+by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
+date: '2026-12-31'
+text: >-
+  The evaluation object has an arrow to an object $u$ with infinitely many individuals. By the
+  argument necessary-axiom-of-infinity-individuals, applied at $u$ alone, the Axiom of Infinity at
+  type $e$ holds at the identity arrow of $u$, and with it the Infinity schema. So it is possible at
+  the evaluation point that they hold.

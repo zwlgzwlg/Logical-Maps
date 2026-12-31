@@ -87,6 +87,9 @@ purpose: >-
   make an infinite domain accessible. A hyperfinite exit realizes every standard
   numeral while still counting all its propositions as finite.
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  finitely-many-actual-individuals: >-
+    The root of the tree has one individual in every factor.
   supported-extensions-in-agreeing-universes:
     when: {exits: periodic}
     text: >-

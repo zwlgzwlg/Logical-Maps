@@ -47,6 +47,11 @@ arguments:
     an upper bound and strictly lowers it on an infinite set. Hence the
     ordinary entrance witnesses failure of the boxed principle.
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  one-individual:
+    when: {setting: [sequence, cohen]}
+    text: >-
+      There is a single individual at every object.
   pure-named-constant:
     when: {setting: single}
     text: >-

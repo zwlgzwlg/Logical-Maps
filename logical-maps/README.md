@@ -585,10 +585,29 @@ holds here. `persistent` principles are such that C proves they are necessary if
 pass from here to there when they hold, and from there to here when they fail; `inherited`
 principles pass the other way. `impure` principles contain constants of Σ and never pass.
 `uniform` names a principle on which, if it holds here, the two models agree about every pure
+principle; `recurs` names one that fails here if `uniform` holds there and the two models differ on a pure
 principle. A link reaches the variants of this model that differ from it only in
 `ignored_settings`. The loader (`apply_sees`) turns each link into arguments that give only
 verdicts not already recorded or derivable, repeating until nothing is added; so do not write
 those arguments by hand, and do not record a link whose reason has not been checked.
+
+Mark a link `same_pure_theory: true` when the two models agree on every closed pure sentence, as when
+one is made from the other by changing only the interpretation of Σ, or by a construction that
+preserves its complete pure theory. Every verdict on a principle not listed as `impure` then passes,
+both ways.
+
+Mark every link of a model `all_others: true` when each object it reaches, other than the evaluation
+object itself, belongs to one of the models so linked and is reached there from the evaluation point, as
+with a new root put before a known model. A `boxed` principle that holds here then has its necessitation
+here as soon as it has it at each of them.
+
+Two optional rules of `visibility.yaml` link the variants of one member of a group without any link in
+its record. `same_pure_reduct` names a setting, such as `sigma`, that changes only the interpretation of Σ, and the
+`groups` in which it does: variants that differ only there agree on every pure principle.
+`single_individual` names the setting and `value` that put a single individual at every object and
+change nothing else: the variant with that value agrees with the others on the `free` principles, and what
+holds of the `schematic` ones in another variant holds in it. When you add a principle about types built from $t$ alone, or a
+schema that Background, [[single-individual-variants]] covers, add it to the right list.
 
 ## Viewer
 

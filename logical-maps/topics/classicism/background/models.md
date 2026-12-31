@@ -265,6 +265,43 @@ others denote top. *Glued* constants are described under [[gluing]]. A group usu
 each member at one interpretation and generates its variants at the others.
 :::
 
+## Variants with a single individual
+
+::: lemma {#single-individual-variants}
+title: replacing the individuals by a single one
+credit: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026
+---
+Let $\mathfrak M$ be a [[action-model|full]], [[pinning|ideally full]], symmetry-constrained or
+[[symmetry-constraint|symmetric ideally full]] model, and let $\mathfrak M_1$ have the same category,
+points, pinning sets and symmetries but a single individual at every object. Then
+
+1. a closed pure sentence all of whose types are built from $t$ alone is true at an object in both or in neither;
+2. if every instance of one of the schemata listed below holds in $\mathfrak M$, then every instance
+   holds in $\mathfrak M_1$.
+
+The schemata are the schematic principles of the map about Boolean structure, comprehension, rigidity, choice, functionality, BF, ND, finiteness, arithmetic and
+analysis, No Pure Contingency and B for pure sentences, and their necessitations; not Mathematical
+Possibilism, the principles of infinity about individuals, or the forms of Maximalism.
+
+*Proof.* (1) The domain of a relational type at an object is determined by the arrows out of it, the pinning sets, the
+symmetries, and the domains of the argument types. By induction, the domains of the types built from
+$t$ alone are the same in the two models, with the same transport and application.
+
+(2) In $\mathfrak M_1$ let $\tau^-$ be the result of deleting from a relational type $\tau$ every
+argument place of type $e$, at any depth. The single individual is fixed by every arrow, so applying an entity to it gives, by
+induction, a bijection from the domain of $\tau$ to that of $\tau^-$ which commutes with transport and
+application. So an instance of a schema at relational types is equivalent in
+$\mathfrak M_1$ to the instance at the types with $e$ deleted, and a closed pure sentence to a
+sentence whose types are built from $t$ alone; by (1) these are true in $\mathfrak M_1$ if they are true in
+$\mathfrak M$. There remain the instances in which a type parameter is $e$ itself, or a tuple of types is
+$e\ldots e$. They hold in $\mathfrak M_1$ whatever
+$\mathfrak M$ is like, with one exception: quantification over individuals is vacuous, relations among individuals are in effect
+propositions, of which the rigid and the weakly rigid ones are $\top$ and $\bot$, there are not infinitely many individuals at any object, and no real number
+structure at type $e$. The exception is Modalized Relational Choice from $e$ to $\tau$, which follows from its instance from
+$t$ to $\tau$ for the relation $\lambda p\, .\,\lambda y\, .\,Ry$. All this holds at every object, so it extends to
+the necessitations. $\square$
+:::
+
 ## Construction vocabulary
 
 The following terms recur in the descriptions of models and groups. Where older records use

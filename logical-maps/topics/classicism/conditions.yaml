@@ -1556,3 +1556,16 @@ conditions:
     loops that has a period is that of an entity in the domain at $v$ whose extensions at the arrows to
     other objects are all empty, and of one whose extensions there are full. If the model is an
     ultraproduct, this is asked of each factor.
+- id: real-number-structures-from-the-start
+  text: >-
+    For each type, if there is a real number structure at that type at some object reachable from
+    the evaluation point (Background, Analysis), there is one at the evaluation object. In a model
+    that is extensionally full at every object: if the sets of natural numbers inject into the
+    entities of a type at a reachable object, they inject into its entities at the evaluation
+    object.
+- id: pair-combination-lost
+  text: >-
+    Σ consists of two propositional constants denoting propositions $p$ and $q$ at the evaluation
+    object. For some Boolean combination $r$ of $p$ and $q$, $r$ is true at some arrow out of the
+    evaluation object, and for some arrow $h$ out of it, $r$ is false at $m\circ h$ for every arrow
+    $m$.

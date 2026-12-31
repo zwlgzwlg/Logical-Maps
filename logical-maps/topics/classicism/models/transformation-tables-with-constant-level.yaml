@@ -70,6 +70,7 @@ purpose: >-
 definition: '{{root}}'
 sees:
   - model: transformation-tables-with-constant-level
+    all_others: true
     when:
       root: isolated
     by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
@@ -77,6 +78,12 @@ sees:
     text: >-
       The entrance $i$ leads to the object $v$, which with its arrows and domains is [[transformation-tables-with-constant-level]].
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  no-actuality-anywhere:
+    when: {root: none}
+    text: >-
+      Every closed pure sentence that is true here is necessary, and Actuality is a closed pure
+      sentence and false here, so it is false at every world.
   ideally-full-action-model: >-
     By definition, the level and the integer of an arrow counting as further points, on which arrows act;
     a root in front has no symmetry but the identity.

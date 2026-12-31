@@ -44,6 +44,12 @@ purpose: >-
 # its definition is the group's at these settings; its Logical Necessity argument and its two
 # singleton tests are now the group's shared arguments logical-necessity and modal-separations.
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  no-actuality-anywhere: >-
+    Every closed pure sentence that is true here is necessary, and Actuality is a closed pure
+    sentence and false here, so it is false at every world.
+  one-individual: >-
+    There is a single individual at every object.
   pure-reduct-top-recorded: >-
     Recorded as paired-stages-with-zero-arrows-top by OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 26 November 2026.
   unrestricted-block-maps-at-paired-stages: >-

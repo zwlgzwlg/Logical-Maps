@@ -70,6 +70,7 @@ meets:
 arguments: []
 sees:
 - model: symmetric-integer-paired-stages
+  all_others: true
   by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
   date: '2026-12-26'
   text: >-

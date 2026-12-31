@@ -47,6 +47,11 @@ settings:
   individuals: base
   sigma: top
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  pair-combination-lost:
+    when: {sigma: independent-pair}
+    text: >-
+      After $h\in p$, which identifies $a$ and $b$, every arrow identifies them, and $q$ is false.
   crossing-persistent-propositions: >-
     $p=\{k:k(1)=k(2)\}$ and $q=\{k:k(2)=k(3)\}$, symmetric, pinned down by finite sets, and persistent, since a later arrow keeps identified points identified; a surjection collapsing $\{0,1,2\}$ and nothing else is in $p\setminus q$, one collapsing $\{0,1\}$ and $\{2,3\}$ in $q\setminus p$.
   crossing-persistent-propositions-somewhere: >-

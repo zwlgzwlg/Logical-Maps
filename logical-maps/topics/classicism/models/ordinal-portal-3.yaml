@@ -44,12 +44,14 @@ purpose: >-
   Power with pair injections or collapses, and □Tame Rigidity, even with □Grz, with the hidden limit.
 sees:
   - model: finite-support-permutations-individuals-singleton
+    all_others: true
     by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
     date: '2026-12-26'
     text: >-
       What is necessary is necessary at the exit from the empty word, since every tree used in comparing
       entities contains that word. The exit leads to [[finite-support-permutations]] with one individual.
   - model: finite-support-pair-injections-or-collapses
+    all_others: true
     when:
       exit: collapse
     by: Claude Opus 5.6 (Anthropic), prompted by Cian Dorr
