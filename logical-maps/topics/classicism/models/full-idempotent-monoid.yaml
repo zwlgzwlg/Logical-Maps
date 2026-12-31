@@ -44,6 +44,9 @@ purpose: >-
   One of the examples of full action models in Classicism (§3.5, p. 59, first paragraph): one
   object with a single non-identity arrow $k$, idempotent, so that the world $k$ sees only itself.
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  maximal-partial-order-everywhere: >-
+    The arrows are $1$ and $k$; $k$ is later than $1$, and only $k$ is later than $k$.
   two-arrow-monoid: The identity and the one other arrow act identically on the fixed domain.
   comparable-arrows: >-
     The arrows are $1$ and $k=k\circ1$.

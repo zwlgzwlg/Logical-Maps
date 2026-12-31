@@ -33,6 +33,10 @@ purpose: >-
   has four propositions but sees one with infinitely many, so [[possible-infinity-t]] holds and
   [[axiom-of-infinity-t]] fails.
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  actual-world-isolated-everywhere: >-
+    Every object has unrestricted domains, and no arrow but an identity has a left inverse, so the
+    proposition true at the identity alone is false for good once it is false.
   comparable-arrows: >-
     The arrows out of $W_0$ are $1$ and $h=h\circ1$.
   comparable-arrows-everywhere: >-

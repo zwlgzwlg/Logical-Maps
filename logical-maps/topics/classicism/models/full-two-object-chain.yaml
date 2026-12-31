@@ -25,6 +25,10 @@ purpose: >-
   One of the examples of full action models in Classicism (§3.5, p. 59, fourth paragraph): the
   simplest category in which a world sees a world that cannot see it back.
 meets:
+  # Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 31 December 2026.
+  maximal-partial-order-everywhere: >-
+    There are finitely many arrows, and no two different ones out of the same object are each later
+    than the other.
   comparable-arrows: >-
     The arrows out of $W_0$ are $1$ and $h=h\circ1$.
   comparable-arrows-everywhere: >-
