@@ -1,0 +1,66 @@
+id: necessity-of-second-order-arithmetic
+name: Necessity of Second-Order Arithmetic
+category: mathematical-contingency
+statement: >-
+  At each type, all possible Peano structures agree on each sentence of second-order
+  arithmetic, with sets of numbers read directly as properties.
+formal: >-
+  $\Box\forall\mathfrak N\, .\,(\operatorname{Peano}_\sigma(\mathfrak N)\to A(\mathfrak N))
+  \;\lor\;
+  \Box\forall\mathfrak N\, .\,(\operatorname{Peano}_\sigma(\mathfrak N)\to\neg A(\mathfrak N))$
+definitions: >-
+  One instance for each type $\sigma$ and each sentence $A$ of
+  [[direct-second-order-arithmetic|second-order arithmetic]]. A Peano structure
+  consists of a number domain, zero and a successor relation. Set variables range
+  over properties of type $\sigma t$, identified for purposes of $A$ by agreement
+  on the numbers.
+about: >-
+  [[necessity-of-analysis]] compares structures that also have one object for
+  each set of numbers. The present schema compares Peano structures even when
+  those objects are unavailable. [[necessity-of-second-order-analysis]] goes
+  further in a different direction, by allowing quantification over relations
+  among the representing objects themselves.
+notes: >-
+  The schema implies both [[necessity-of-arithmetic]] and [[necessity-of-analysis]].
+  Given [[necessary-transversal-r|□Transversal]], the latter suffices in return.
+  The schema requires no Peano structure to exist.
+date: '2026-12-26'
+sources:
+- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, direct reading of the set quantifiers,
+  26 December 2026.
+source_names:
+- Codex via Kodsi, 26 Dec
+references:
+- paper: goodsell-arithmetic-necessary
+  role: background
+  locator: Definitions 3–8
+  note: The number language in the finite-cardinality form.
+- paper: bacon-mathematical-contingency
+  role: related
+  locator: §5, p. 20 and n. 49
+  note: Necessity of Analysis, which uses real number structures.
+variants:
+- id: finite-cardinalities
+  name: Finite cardinalities as numbers
+  statement: >-
+    For each counting type, wherever its finite cardinalities satisfy the Peano
+    conditions, they agree on each sentence of second-order arithmetic.
+  formal: >-
+    $\Box(I_\sigma\to A_\sigma)\lor\Box(I_\sigma\to\neg A_\sigma)$
+  definitions: >-
+    $A_\sigma$ reads $A$ on the Frege numbers $\mathbb N_\sigma$ of type
+    $\nu_\sigma=(\sigma t)t$, with set variables of type $\nu_\sigma t$.
+    The guard $I_\sigma$ is [[potential-infinity-forms|Potential Infinity]].
+  equivalence: >-
+    Given $I_\sigma$, the Frege numbers form a Peano structure at $\nu_\sigma$,
+    using the graph of successor on numbers. The official schema at that type
+    therefore gives this instance. Conversely, a Peano structure on entities of
+    type $\sigma$ makes that type infinite. Extend its successor by the identity
+    off the numbers to get the graph of an injection of the type into itself missing zero.
+    A finite domain cannot admit this injection. Its range would have the same
+    finite cardinality (by induction, adding one point and its image at a time),
+    contrary to [[finite-cardinality-arithmetic|part 4 of the finite cardinality lemma]].
+    Thus $I_\sigma$ holds by [[potential-infinity-forms]].
+    The given structure agrees with the Frege numbers by [[peano-property-invariance]].
+    These comparisons are theorems of C, so they hold inside each box.
+    The equivalence is between the schemata, with the indicated change of type.

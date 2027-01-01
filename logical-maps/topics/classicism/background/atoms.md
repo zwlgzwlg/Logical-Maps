@@ -28,6 +28,13 @@ Atomicity]] requires a strong atom. Each is one direction of a biconditional tha
 calls the Weak and the Strong Leibniz Biconditionals; the other direction is a theorem of C.
 The type-$t$ instance of each is recorded separately.
 
+At type $t$, a *stable atom* $w$ satisfies $\Box\operatorname{Atom}_t(w)$.
+A strong atom can become impossible, in which case it entails both $q$ and $\neg q$
+for every $q$. A stable atom always entails exactly one of the two.
+[[stable-atomicity-t|Stable Atomicity]] asks for a stable atom below every possible
+proposition. This is equivalent to [[strong-atomicity-t|Strong Atomicity at $t$]]
+together with [[modal-five|5]], and hence to [[necessary-plenitude-r|□Plenitude]].
+
 ## Self-atoms
 
 ::: definition {#self-atoms}
@@ -47,7 +54,7 @@ $$
 
 At type $t$, since $p\land\operatorname{Atom}_t(p)$ is equivalent in C to
 $p\land\forall q\, .\,q\to p\le q$, a self-atom is a possible proposition that
-entails that it is the actual world. A strong atom is an atom at every world,
+entails that it is the actual world. A strong atom is an atom wherever it remains possible,
 a self-atom an atom at every world where it holds, an atom an atom at the
 evaluation point; a strong atom is a self-atom and a true atom is a
 self-atom, but a self-atom need not be an atom. [[self-atomicity-r|Self-Atomicity]] replaces

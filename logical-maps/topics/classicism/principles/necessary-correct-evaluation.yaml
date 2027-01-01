@@ -1,0 +1,60 @@
+id: necessary-correct-evaluation
+name: □Actuality Operator
+aliases:
+- □Correct Evaluation
+category: more-boolean-structure
+statement: >-
+  Every possible world has an actuality operator of its own. For each
+  proposition $p$, ‘actually $p$’ is necessarily true if $p$ is true at
+  that world and necessarily false otherwise.
+formal: >-
+  $\Box\exists A^{tt}\, .\,\forall p^t\, .\,
+  (p\to\Box(Ap))\land(\neg p\to\Box\neg(Ap))$
+definitions: >-
+  The operator $A$ may vary from world to world.
+about: >-
+  This single sentence is equivalent to the entire schema [[necessary-plenitude-r|□Plenitude]].
+  It is also equivalent to [[necessary-actuality|□Actuality]] and
+  [[necessary-distinctness-necessary-r|□ND]] together.
+notes: >-
+  Requiring a single operator to work at every world is equivalent to
+  [[extensionality-r|Extensionality]]. For each truth $q$ the identity
+  $Aq=\top$ persists by [[identity-necessary-r|NI]], so continuing correctness
+  forces $q$ to persist too. Apply this to coextension and use
+  [[intensionality-r|Intensionality]]. Conversely, under Extensionality the
+  identity operation works necessarily, since
+  [[extensionality-r-implies-necessary-extensionality-r|Extensionality itself persists]].
+  In [[full-involution-group]] every world has an actuality operator, but
+  no one operator works at every world.
+date: '2026-12-26'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, A strict hierarchy of actual-truth evaluators,
+  22 October 2026. Recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi.
+source_names:
+- Codex via Kodsi, 22 Oct
+references: []
+changes:
+- date: '2027-01-01'
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  summary: Renamed □Correct Evaluation to □Actuality Operator and added the boxed finite-range characterization.
+variants:
+- id: finite-range-plenitude
+  name: □Finite-range Plenitude
+  statement: >-
+    Necessarily, every total single-valued relation whose outputs all
+    come from a finite list is represented by an operation.
+  formal: >-
+    $\Box\forall U^{\sigma\tau t}\, .\,
+    (\operatorname{Functional}(U)\land\operatorname{Range}_n(U))
+    \to\exists f^{\sigma\tau}\, .\,\forall x^\sigma\, .\,(Ux)(fx)
+    \qquad(\tau\ne e)$
+  definitions: >-
+    $\operatorname{Range}_n(U):=\exists y_1\ldots y_n^\tau\, .\,
+    \forall x^\sigma\, .\,\bigvee_{i=1}^n(Ux)y_i$.
+    For each ordinary positive integer $n$, the list may vary with the world
+    and the relation.
+  equivalence: >-
+    Necessitate the implications proved for [[correct-evaluation|Actuality Operator]]
+    and apply K. The two-output instance on propositions still suffices for
+    the converse. By [[necessary-correct-evaluation-implies-necessary-plenitude]],
+    the boxed finite-range schema therefore gives unrestricted [[necessary-plenitude-r|□Plenitude]].

@@ -1,0 +1,26 @@
+id: five-and-strong-atomicity-t-imply-stable-atomicity
+premises:
+- modal-five
+- strong-atomicity-t
+conclusion: stable-atomicity-t
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-26'
+  lean: none
+sources:
+- Keeping the witness to Strong Atomicity possible, OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 December 2026.
+source_names:
+- Codex via Kodsi, 26 Dec
+proof: >-
+  Given a possible $p$, take a strong atom $w\le p$. By 5, $\Diamond w$
+  gives $\Box\Diamond w$. The other clause of [[strong-atoms|strong atomicity]]
+  already says that $w$ necessarily decides every proposition. Thus necessarily
+  $w$ is possible and decides every proposition, which gives $\Box\operatorname{Atom}_t(w)$.
+  Only the witness's own instance of 5 is used.
+notes: >-
+  Related argument in [[five-and-strong-atomicity-t-imply-necessary-b]], from
+  Cian Dorr's observation that 5 preserves the possibility of the strong atom.

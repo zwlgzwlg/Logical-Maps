@@ -82,6 +82,113 @@ instance of $F$ is an instance of $G$ and so, by weak persistence of $G$, necess
 and $G\le F$ likewise. Since $\le$ is antisymmetric, $F=G$. $\square$
 :::
 
+::: proposition {#uniform-rigid-comprehension}
+title: Uniform Rigid Comprehension
+credit: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 December 2026
+---
+[[uniform-rigid-comprehension-r]] asks for one operation at each relational type
+to send every relation to its rigid representative. Write $\tau=\bar\sigma t$, allowing the empty tuple. The schema
+
+$$
+\exists R^{\tau\tau}\, .\,\forall X^\tau\, .\,
+  \operatorname{Rigid}(RX)\land(RX\equiv X)
+$$
+
+is equivalent over C to [[rigid-comprehension-r|Rigid Comprehension]] together
+with [[distinctness-necessary-r|ND]]. Its [[necessary-uniform-rigid-comprehension-r|necessitation]] is equivalent to
+[[necessary-plenitude-r|□Plenitude]].
+
+*Proof.* The schema gives Rigid Comprehension immediately. For ND take just the
+operation at $t$. The only rigid propositions are $\top$ and $\bot$. A true rigid
+proposition is necessary by persistence, and a false one entails $\bot$ by
+inextensibility. Thus $R$ sends each truth to $\top$ and each falsehood to $\bot$.
+If $a\ne b$, put $p=(a\ne b)$. Then $Rp=\top$ and $R\bot=\bot$, necessarily
+by [[identity-necessary-r|NI]]. If $a$ and $b$ were identical anywhere accessible,
+they would there be necessarily identical, hence $p=\bot$ there. This would give
+$\top=\bot$ there. So $\Box(a\ne b)$.
+
+Conversely, Rigid Comprehension gives a representative of each extension, unique
+by [[coextensive-weakly-rigid-identical]]. The relation pairing each input with
+its rigid representative is therefore functional. Rigid Comprehension and ND
+give [[weak-rigid-comprehension-and-nd-imply-plenitude|Plenitude]], so an operation
+represents this relation.
+
+These derivations use finitely many instances for each conclusion. Necessitate the
+discharged implications and apply K. This gives □Plenitude from the boxed schema.
+In the other direction □Plenitude gives □ND and □Actuality, hence
+[[c5-and-necessary-actuality-imply-necessary-rigid-comprehension|□Rigid Comprehension]].
+The boxed schema permits a different operation at each world.
+
+Requiring **one operation to work necessarily** is equivalent to
+[[extensionality-r|Extensionality]]. The stronger requirement is
+
+$$
+\exists R^{\tau\tau}\, .\,\Box\forall X^\tau\, .\,
+  \operatorname{Rigid}(RX)\land(RX\equiv X).
+$$
+
+For each $X$, necessary coextension gives $RX=X$ by [[intensionality-r|Intensionality]].
+Thus every relation is rigid, and coextensive rigid relations are identical.
+Conversely, Extensionality gives [[extensionality-r-implies-necessary-extensionality-r|□Extensionality]],
+under which the identity operation works everywhere, since
+[[extensionality-r-implies-rigid-comprehension-r|every relation is then rigid]]. $\square$
+:::
+
+::: proposition {#uniform-weak-comprehension}
+title: operations for weak comprehension and Boolean joins
+credit: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 December 2026
+---
+Call comprehension *uniform* if one operation at each relational type supplies
+the required coextension of every input, as in [[uniform-rigid-comprehension]].
+Two different operations can do strictly less than one operation meeting both
+requirements.
+
+1. Uniform Persistent Comprehension and uniform Weakly Inextensible Comprehension
+   are each equivalent to [[actuality|Actuality]].
+2. Uniform Weak Rigid Comprehension is equivalent to [[boolean-completeness-r|Boolean Completeness]]
+   together with [[distinctness-necessary-r|ND]]. Equivalently, one operation at each
+   relational type takes arbitrary joins.
+
+$$
+\exists J^{(\tau t)\tau}\, .\,\forall P^{\tau t}\, .\,
+   \operatorname{LUB}_\tau(JP,P)\qquad(\tau\ne e).
+$$
+
+*Proof.* For (1), given a true $w$ entailing every truth, take respectively
+
+$$
+X\mapsto\lambda\bar x\, .\,\Box(w\to X[\bar x]),
+\qquad
+X\mapsto\lambda\bar x\, .\,w\land X[\bar x].
+$$
+
+Both preserve current extensions. The first is persistent by 4. For the second,
+if every current $X$ necessarily satisfies $Z$, then $w$ entails that very
+universal statement. Thus $w\land X[\bar x]$ entails $Z[\bar x]$ with the tuple
+quantified inside the box. This gives weak inextensibility.
+Conversely, [[persistent-comprehension-r-implies-actuality|Persistent Comprehension]]
+already gives Actuality. For uniform weak inextensibility take just the operation $R$
+at $t$. For false $p$, weak inextensibility gives $Rp=\bot$. Now
+$\forall p\, .\,Rp\leftrightarrow p$ is true and entails each truth $q$,
+since $R(\neg q)=\bot$ necessarily by NI.
+
+For (2), the argument at $t$ in [[uniform-rigid-comprehension]] uses only weak
+rigidity. It gives ND, and [[weak-rigid-comprehension-r-implies-boolean-completeness-r|Dorr's argument]]
+gives Boolean Completeness. Conversely, given Boolean Completeness and ND we have
+[[distinctness-necessary-t-implies-vicinity|Vicinity]] and
+[[boolean-completeness-r-implies-weakly-inextensible-comprehension-r|Weakly Inextensible Comprehension]],
+hence [[vicinity-and-weakly-inextensible-comprehension-imply-actuality|Actuality]].
+This yields [[completeness-and-actuality-imply-weak-rigid-comprehension|Weak Rigid Comprehension]]
+and with ND gives [[weak-rigid-comprehension-and-nd-imply-plenitude|Plenitude]].
+Apply Plenitude to the functional relations giving weakly rigid coextensions
+and least upper bounds, respectively. Finally a join operation gives Boolean
+Completeness and, just on singleton families, [[plenitude-r|definite description]],
+hence [[plenitude-r-implies-distinctness-necessary-r|ND]].
+
+In [[full-idempotent-monoid]] Actuality holds but ND fails. Thus even when both
+operations in (1) exist, there need be no one operation doing both jobs. $\square$
+:::
+
 ## Closure properties
 
 The lemmas below use no BF, choice, ND or comprehension. That BF at $\sigma$ makes

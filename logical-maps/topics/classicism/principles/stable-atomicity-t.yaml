@@ -1,0 +1,47 @@
+id: stable-atomicity-t
+name: Stable Atomicity
+category: more-boolean-structure
+statement: Every possible proposition is entailed by a proposition that is necessarily an atom.
+formal: >-
+  $\forall p^t\, .\,\Diamond p\to\exists w^t\, .\,
+  w\le p\land\Box\operatorname{Atom}_t(w)$
+definitions: >-
+  An [[lattice-predicates|atom]] at $t$ is a possible proposition that entails each
+  proposition or its negation. A stable atom necessarily remains possible and atomic.
+about: >-
+  [[strong-atomicity-t|Strong Atomicity at $t$]] allows its witnesses to become impossible.
+  Requiring them to remain possible adds exactly [[modal-five|5]].
+  In [[full-surjection-monoid]] even necessary Strong Atomicity at all types holds
+  while 5 fails.
+notes: >-
+  This single sentence about propositions is equivalent over C to the entire schema
+  [[necessary-plenitude-r|□Plenitude]]. For the forward direction, Strong Atomicity at $t$
+  gives [[strong-atomicity-t-implies-necessary-actuality|□Actuality]] and with 5 gives
+  [[five-and-strong-atomicity-t-imply-necessary-b|□B]], hence □ND. Together these yield
+  [[c5-and-necessary-actuality-imply-necessary-rigid-comprehension|□Rigid Comprehension]]
+  and hence □Boolean Completeness, which with □ND gives
+  [[c5-and-necessary-completeness-imply-necessary-plenitude|□Plenitude]]. Conversely, □Plenitude gives
+  □ND and □Actuality, hence 5 and Strong Atomicity at $t$.
+date: '2026-12-26'
+sources:
+- Daniel Kodsi and OpenAI Codex (GPT-6), prompted by Daniel Kodsi, propositional formulation
+  of necessary Plenitude, 26 December 2026.
+source_names:
+- Kodsi and Codex, 26 Dec
+references:
+- paper: bacon-2024-book
+  role: related
+  locator: §8.2, pp. 165–166
+  note: The strong atoms of Strong Atomicity. Stability also requires necessary possibility.
+variants:
+- id: exclusive
+  name: Deciding each question in exactly one way
+  statement: Every possible proposition is entailed by a proposition that necessarily
+    settles each question in exactly one way.
+  formal: >-
+    $\forall p^t\, .\,\Diamond p\to\exists w^t\, .\,w\le p\land
+    \Box\forall q^t\, .\,((w\le q)\leftrightarrow\neg(w\le\neg q))$
+  equivalence: >-
+    An atom decides each question and cannot entail both answers, since it is possible.
+    Conversely, an impossible proposition entails both answers, so exclusive decision
+    gives possibility as well as decision. This characterization holds necessarily in C.

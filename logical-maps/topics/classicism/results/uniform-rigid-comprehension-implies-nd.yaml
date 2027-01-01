@@ -1,0 +1,25 @@
+id: uniform-rigid-comprehension-implies-nd
+premises:
+- uniform-rigid-comprehension-r
+conclusion: distinctness-necessary-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-26'
+  lean: none
+sources:
+- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, uniform version of Rigid
+  Comprehension, 26 December 2026.
+source_names:
+- Codex via Kodsi, 26 Dec
+proof: >-
+  Take the operation $R$ just at $t$. By [[rigidity-predicates|persistence]],
+  a true rigid proposition is necessary. By inextensibility a false rigid
+  proposition entails $\bot$. Hence $R$ sends truths to $\top$ and falsehoods
+  to $\bot$. For distinct $a,b$ of any type put $p=(a=b)$. The identities
+  $Rp=\bot$ and $R\top=\top$ persist by [[identity-necessary-r|NI]]. If
+  $a=b$ ever held, it would be necessary there by NI, making $p=\top$
+  there by Intensionality. This would give $\bot=\top$. Thus $\Box(a\ne b)$.

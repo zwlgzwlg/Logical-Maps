@@ -1,0 +1,34 @@
+id: necessary-transversal-and-necessity-of-analysis-imply-necessity-of-second-order-arithmetic
+premises:
+- necessary-transversal-r
+- necessity-of-analysis
+conclusion: necessity-of-second-order-arithmetic
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-26'
+  lean: none
+sources:
+- Representing sets of numbers by a transversal, OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 December 2026.
+source_names:
+- Codex via Kodsi, 26 Dec
+proof: >-
+  At a world with Transversal, let $\mathfrak N$ be a Peano structure at $\sigma$.
+  Build a real number structure at $\sigma t$. Take the singleton properties of
+  the numbers as numbers, carrying zero and successor across by the singleton map.
+  Induction holds by pulling back each property of the copies. As reals take those
+  members of the transversal whose current instances are all numbers of $\mathfrak N$.
+  Let the copy of $n$ belong to $P$ just when $Pn$. Each property on the copies
+  pulls back to a property of the original numbers, extended by false elsewhere,
+  so has just one representative. Thus fullness and extensionality hold. By
+  [[peano-property-invariance]], each second-order arithmetical sentence agrees with
+  the first-order analytical sentence reading its set variables as reals. This local
+  comparison uses just Transversal at $\sigma$. Necessitate the discharged implication
+  and apply K with □Transversal. Necessity of Analysis at the fixed type $\sigma t$
+  now gives the required disjunction at $\sigma$.
+notes: >-
+  This extends [[necessary-transversal-and-necessity-of-analysis-imply-necessity-of-arithmetic]]
+  to the set quantifiers. The representative need only work at the world in question.

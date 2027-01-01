@@ -1,0 +1,65 @@
+id: correct-evaluation
+name: Actuality Operator
+aliases:
+- Correct Evaluation
+category: more-boolean-structure
+statement: >-
+  There is an operator ‘actually’ such that ‘actually $p$’ is necessarily
+  true if $p$ is true here and necessarily false if $p$ is false here.
+formal: >-
+  $\exists A^{tt}\, .\,\forall p^t\, .\,
+  (p\to\Box(Ap))\land(\neg p\to\Box\neg(Ap))$
+definitions: >-
+  Read $Ap$ as ‘actually $p$’. Even if $p$ is contingent, $Ap$ is identical
+  to $\top$ if $p$ is true here and to $\bot$ otherwise.
+about: >-
+  Equivalent over C to [[actuality|Actuality]] together with
+  [[distinctness-necessary-r|ND]]. If $w$ is a truth entailing every truth,
+  take $Ap$ to say that $w$ entails $p$. ND keeps $w$ possible.
+notes: >-
+  [[gallin-extensional-comprehension-r|Gallin Extensional Comprehension]]
+  gives the stronger requirement that the operator always return one of
+  the two constant propositions, even on new inputs. Apply it to
+  $\lambda p^t\, .\,p$. Conversely, given an actuality operator with this
+  additional requirement, $\lambda\bar x\, .\,A(X[\bar x])$ gives a
+  coextension of $X$ whose positive and negative instances both persist.
+  In [[full-two-object-double-retraction]] an actuality operator exists
+  and Gallin Extensional Comprehension fails.
+date: '2026-12-26'
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, A strict hierarchy of actual-truth evaluators,
+  22 October 2026. Recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi.
+source_names:
+- Codex via Kodsi, 22 Oct
+references: []
+changes:
+- date: '2027-01-01'
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  summary: Renamed Correct Evaluation to Actuality Operator and added finite-range Plenitude as an equivalent form.
+variants:
+- id: finite-range-plenitude
+  name: Finite-range Plenitude
+  statement: >-
+    Every total single-valued relation whose outputs all come from a finite
+    list is represented by an operation.
+  formal: >-
+    $\forall U^{\sigma\tau t}\, .\,
+    (\operatorname{Functional}(U)\land\operatorname{Range}_n(U))
+    \to\exists f^{\sigma\tau}\, .\,\forall x^\sigma\, .\,(Ux)(fx)
+    \qquad(\tau\ne e)$
+  definitions: >-
+    $\operatorname{Range}_n(U):=\exists y_1\ldots y_n^\tau\, .\,
+    \forall x^\sigma\, .\,\bigvee_{i=1}^n(Ux)y_i$.
+    This restricts [[plenitude-r|Plenitude]] to relations whose outputs
+    here are among $n$ listed values, for each ordinary positive integer $n$.
+    The inputs can be infinite in number.
+  equivalence: >-
+    Given an actuality operator $A$, write $\tau=\bar\rho t$ and put
+    $f=\lambda x\bar z\, .\,\bigvee_{i=1}^n
+    (A((Ux)y_i)\land y_i[\bar z])$, with $\bar z$ empty for propositions.
+    For each $x$, the tests $A((Ux)y_i)$ are $\top$ exactly at the indices
+    listing the unique output and $\bot$ elsewhere. Thus $fx$ is identical
+    to that output, even if it occurs more than once on the list.
+    Conversely, just two outputs at type $t$ suffice. Represent the relation
+    pairing each true proposition with $\top$ and each false one with $\bot$.
+    The representing operation is an actuality operator.

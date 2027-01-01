@@ -1,0 +1,24 @@
+id: gch-implies-ch
+premises:
+- gch
+conclusion: ch
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-26'
+  lean: none
+sources:
+- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, Continuum hypotheses and their modal scope, 26 December 2026.
+source_names:
+- Codex via Kodsi, 26 Dec
+proof: >-
+  Let $N,X,E$ be the numbers, reals and membership relation of any current real
+  number structure at $\sigma$. The Peano successor injects $N$ into itself
+  missing zero, so $N$ is infinite by [[finite-subrelations-and-minimal-instances]].
+  Fullness and extensionality give $\operatorname{Pow}(N,X,E)$ by the [[structural-power-set|power set definition]].
+  The $(\sigma,\sigma)$ instance of GCH gives exactly the required comparison
+  for each $Y\subseteq X$.
+references: []

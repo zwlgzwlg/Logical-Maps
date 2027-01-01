@@ -1,0 +1,21 @@
+id: no-pure-contingency-implies-necessity-of-second-order-arithmetic
+premises:
+- no-pure-contingency-r
+conclusion: necessity-of-second-order-arithmetic
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-26'
+  lean: none
+sources:
+- Pure sentences about Peano structures, OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 December 2026.
+source_names:
+- Codex via Kodsi, 26 Dec
+proof: >-
+  Fix $\sigma$ and a sentence $A$. All current Peano structures at $\sigma$
+  agree on $A$ by [[peano-property-invariance]]. Thus either all satisfy $A$ or
+  all satisfy $\neg A$, including the vacuous case. Each universal statement is closed
+  and pure. Apply No Pure Contingency to whichever is true.

@@ -1,0 +1,35 @@
+id: ch
+name: CH
+aliases: [Continuum Hypothesis]
+category: mathematical-contingency
+statement: In every real number structure, each collection of reals injects into
+  the natural numbers or is in bijection with all the reals.
+formal: >-
+  $\forall\mathfrak R\,(\operatorname{Real}_\sigma(\mathfrak R)\to
+  \operatorname{CH}(\mathfrak R))$
+definitions: >-
+  For numbers $N$ and reals $X$ the comparison is
+  $\forall Y^{\sigma t}\,(Y\subseteq X\to(Y\precsim N\lor Y\approx X))$.
+  Use the membership structures of [[real-structures-isomorphic|Analysis]].
+  Injections and bijections are relations. This is a schema in $\sigma$,
+  with no existence requirement.
+about: >-
+  [[non-contingency-of-ch]] allows either answer provided it is necessary
+  at the given type. CH gives the affirmative answer here.
+notes: >-
+  The reals represent the power set of the numbers, so [[gch]] implies CH.
+  In the [[stitched-countably-closed-collapse|bare collapse example]],
+  the ground has a set of reals of size $\aleph_1$ strictly between the
+  countable sets and the continuum. All comparisons at the root are in
+  that ground, so CH fails there. The extension makes CH true without
+  adding reals.
+date: '2026-12-26'
+sources:
+- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 December 2026.
+source_names:
+- Codex via Kodsi, 26 Dec
+references:
+- paper: barton-goodsell-continuum-contingency
+  role: related
+  locator: §5.6, equation (27)
+  note: The continuum comparison, read here in the map's real number structures.

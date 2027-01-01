@@ -1,0 +1,23 @@
+id: necessary-plenitude-implies-necessary-uniform-rigid-comprehension
+premises:
+- necessary-plenitude-r
+conclusion: necessary-uniform-rigid-comprehension-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-26'
+  lean: none
+sources:
+- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, uniform version of Rigid
+  Comprehension, 26 December 2026.
+source_names:
+- Codex via Kodsi, 26 Dec
+proof: >-
+  By [[necessary-plenitude-r-implies-necessary-distinctness-necessary-r]] and
+  [[necessary-plenitude-r-implies-necessary-actuality]] we have □ND and □Actuality.
+  These give [[c5-and-necessary-actuality-imply-necessary-rigid-comprehension|□Rigid Comprehension]].
+  Necessitate the discharged implication in [[rigid-comprehension-and-nd-imply-uniform-rigid-comprehension]]
+  for each output type, then apply K to its finitely many boxed premises.

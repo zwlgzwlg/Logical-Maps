@@ -347,6 +347,12 @@ When you (an AI) add or edit a result or model:
   opens on (Classicism: `lattice`). The theory explorer's assumptions are kept
   apart from the graph's background (URL `theory` / `theory-deny` versus
   `assume` / `deny`).
+- A graph view may supply a Principles tab by listing
+  `index_sections: [{name, categories: [id, ...]}, ...]` in that view. Its
+  principles make up the optional overview. Other entries stay searchable
+  and available separately. Other categories keep their own headings. A matching
+  `necessary-` record with a □ name has its own link on the same line.
+  This display grouping has no effect on inference or assumptions.
 - Use `background_presets` for named viewer assumption packages, with `id`,
   `name`, `category`, `principles`, and optional `default: true`. Defaults are
   removable and overridden by explicit URL selections; do not promote them

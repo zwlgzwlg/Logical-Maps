@@ -12,5 +12,13 @@ references:
 - paper: bacon-dorr-classicism
   role: formulation
   locator: §2.3, pp. 28–30
-notes: ''
+notes: >-
+  The rigid representative of a given extension is [[coextensive-weakly-rigid-identical|unique]].
+  [[uniform-rigid-comprehension-r]] asks for one operation to supply all of them
+  at each type. This adds exactly [[distinctness-necessary-r|ND]].
+changes:
+- date: '2026-12-26'
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  minor: true
+  summary: Linked the uniform version and the uniqueness lemma.
 lean_def: Classicism.P.RigidComprehension.schemaIn

@@ -1,0 +1,36 @@
+id: gch
+name: GCH
+aliases: [Generalized Continuum Hypothesis, Structural GCH]
+category: mathematical-contingency
+statement: For every infinite collection with a represented power set, each
+  subcollection of that power set injects into the original collection or
+  is in bijection with the entire power set.
+formal: >-
+  $\forall X^{\sigma t}P^{\rho t}E^{\sigma\rho t}\,
+  ((\neg\operatorname{Finite}(X)\land\operatorname{Pow}(X,P,E))\to \operatorname{Gap}(X,P))$
+definitions: >-
+  In [[structural-power-set|a current power set]] $P$ of $X$, each admitted
+  subset of $X$ has exactly one code in $P$ under membership $E$.
+  Write $\operatorname{Gap}(X,P):=\forall Y^{\rho t}\,(Y\subseteq P\to(Y\precsim X\lor Y\approx P))$.
+  The comparison uses injections $\precsim$ and bijections $\approx$ given by
+  relations. The schema ranges over all pairs of types $\sigma,\rho$,
+  including $e$. It does not assert that a power set exists.
+about: >-
+  [[transversal-r]] supplies power sets. Given GCH, it is equivalent to
+  [[transversal-choice-r]] by the [[gch-and-transversal-imply-transversal-choice|Hartogs argument]].
+  In particular [[actuality]] suffices in place of Transversal.
+notes: >-
+  GCH implies [[ch]], but CH can still be contingent. In the
+  [[stitched-ch-reversing-universe-constructible|CH-reversing model over the constructible universe]],
+  every set of root tuples in $L$ occurs as the current extension of a
+  relation. Each power set presentation therefore codes all subsets of its
+  field in $L$. Gödel's GCH in $L$ gives the required comparisons, and
+  the graphs witnessing them are available at the root. The extension
+  falsifies CH. Even [[necessary-gch]] can coexist with failure of
+  [[relational-choice-r]] in the [[symmetric-prefix-tree|prefix tree model]].
+date: '2026-12-26'
+sources:
+- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 December 2026.
+source_names:
+- Codex via Kodsi, 26 Dec
+references: []

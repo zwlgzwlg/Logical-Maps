@@ -14,6 +14,9 @@ references:
   locator: §2.2, p. 25
 notes: ''
 changes:
+- date: '2026-12-26'
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  summary: Added Functional Transversal as an equivalent form.
 - date: '2026-10-28'
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
   summary: 'At Cian Dorr’s request: Actual Profile, formerly its own principle, is now this principle’s form
@@ -39,4 +42,24 @@ variants:
     $\lambda\bar y\, .\,w\land\bar y=\bar x$. It holds at $\bar x$. If $Z[\bar x]$ is true, $w$ entails that
     truth, and NI preserves the tuple identities, so the relation entails $Z$. This gives the profile at
     every tuple of types.'
+- id: functional-transversal
+  name: Functional Transversal
+  statement: An operation assigns each property a coextensive property, assigning identical
+    properties to coextensive inputs.
+  formal: >-
+    $\exists F^{(\sigma t)(\sigma t)}\, .\,\forall X,Y^{\sigma t}\, .\,
+    (FX\equiv X)\land((X\equiv Y)\to FX=FY)$
+  definitions: >-
+    $X\equiv Y$ means that $X$ and $Y$ have the same instances here.
+    [[transversal-r|Transversal]] asks for a property picking out the representatives.
+    This form asks for an operation returning them.
+  equivalence: >-
+    Given a witness $w$ to Actuality, put $F=\lambda X x\, .\,w\land Xx$.
+    It preserves extensions since $w$ is true. If $X\equiv Y$, then $w$ entails that very
+    proposition, so $FX$ and $FY$ are necessarily coextensive and hence identical.
+    Conversely, take $F$ at any one type and put $w=\forall X\, .\,FX\equiv X$.
+    This is true. For each true $p$, the constant properties $P=\lambda x\, .\,p$
+    and $\top_{\sigma t}$ are coextensive, so $FP=F\top_{\sigma t}$.
+    This identity is necessary. Wherever $w$ holds, the two inputs must therefore be
+    coextensive, which gives $p$ by [[existence-r|inhabitedness]]. Thus $w\le p$.
 lean_def: Classicism.P.Actuality.schemaIn

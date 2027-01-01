@@ -1,0 +1,32 @@
+id: necessary-uniform-rigid-comprehension-r
+name: □Uniform Rigid Comprehension
+category: comprehension
+statement: Necessarily, at each relational type, one operation assigns to
+  every relation a rigid relation with the same current extension.
+formal: >-
+  $\Box\exists R^{\tau\tau}\, .\,\forall X^\tau\, .\,
+  (\operatorname{Rigid}(RX)\land RX\equiv X)\qquad(\tau\ne e)$
+definitions: >-
+  Each instance of [[uniform-rigid-comprehension-r]] is boxed separately.
+  At any world the operation for that type must serve all its inputs.
+  Different worlds may have different operations.
+about: >-
+  Equivalent over C to [[necessary-plenitude-r|□Plenitude]].
+  Equivalently, add [[necessary-distinctness-necessary-r|□ND]] to
+  [[necessary-rigid-comprehension-r|□Rigid Comprehension]].
+notes: >-
+  The [[uniform-rigid-comprehension|stronger scope reading]] requiring the
+  same operation to work necessarily is equivalent to
+  [[extensionality-r|Extensionality]]. The two readings come apart in
+  [[full-involution-group]], where □Plenitude holds and Extensionality fails.
+date: '2026-12-26'
+sources:
+- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, uniform version of Rigid
+  Comprehension, 26 December 2026.
+source_names:
+- Codex via Kodsi, 26 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: related
+  locator: §2.3, pp. 28–30 and Proposition 2.16
+  note: Rigid Comprehension and the derivation of Plenitude from Weak Rigid Comprehension and ND.

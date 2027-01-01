@@ -1,0 +1,28 @@
+id: necessary-plenitude-implies-necessary-correct-evaluation
+premises:
+- necessary-plenitude-r
+conclusion: necessary-correct-evaluation
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex, prompted by Daniel Kodsi, 22 October 2026
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-26'
+  lean: none
+sources:
+- OpenAI Codex, prompted by Daniel Kodsi, A strict hierarchy of actual-truth evaluators,
+  22 October 2026.
+source_names:
+- Codex via Kodsi, 22 Oct
+proof: >-
+  By [[necessary-plenitude-r-implies-necessary-actuality]] and
+  [[necessary-plenitude-r-implies-necessary-distinctness-necessary-r]] we have
+  □Actuality and □ND. The proof of [[actuality-and-nd-imply-correct-evaluation]]
+  uses only ND at $t$. Discharge its two premises, necessitate the resulting
+  theorem of C and apply K twice. This supplies an actuality operator at each world.
+changes:
+- date: '2027-01-01'
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  minor: true
+  summary: Matched the notation and terminology of Actuality Operator.

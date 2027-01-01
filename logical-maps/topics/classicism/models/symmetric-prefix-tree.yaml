@@ -1,0 +1,51 @@
+id: symmetric-prefix-tree
+name: 'Finite support: the tree of finite prefixes'
+purpose: >-
+  Even [[necessary-gch]] need not give [[relational-choice-r]]. The subsets
+  of any field with a represented power can all be compared, but a moving
+  field of individuals has no such power.
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-26'
+  lean: none
+sources:
+- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, the prefix tree construction
+  for structural GCH, recorded 26 December 2026.
+source_names:
+- Codex via Kodsi, 26 Dec
+references: []
+definition: >-
+  Work in ZFC with GCH. Individuals are the eventually zero sequences of
+  natural numbers. The distinguished world records agreement on the first
+  $n$ entries for every $n$. Worlds are its relabellings by all permutations
+  of the individuals, with universal accessibility. Each relational domain
+  consists of all extension tables on worlds and tuples supported by finitely
+  many individuals under simultaneous relabelling. Domains are constant.
+  Take a signature with one propositional constant interpreted as $\top$.
+checks:
+- checks/prefix_tree.py
+arguments:
+- holds: [necessary-distinctness-necessary-r]
+  choice: free
+  text: >-
+    Every world sees every world and transport is the identity on each
+    fixed domain. The write-up verifies closure under abstraction.
+- holds: [necessary-gch]
+  choice: uses
+  text: >-
+    Every field admitting a power set presentation is fixed pointwise by
+    the stabilizer of the finite parameters in the full symmetric group.
+    The same holds for the codes. All subsets and comparison graphs on
+    those fields are available, so ambient GCH applies at every world.
+  writeup: symmetric-prefix-tree
+- fails: [relational-choice-r]
+  choice: free
+  text: >-
+    Ask each individual for a different sequence with the same first entry.
+    In a first-entry class disjoint from the finite support of a proposed
+    choice graph, the tree automorphisms fixing the input move every possible
+    answer.
+  writeup: symmetric-prefix-tree

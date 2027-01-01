@@ -1,0 +1,25 @@
+id: gch-analytic-necessitism-and-boolean-completeness-imply-necessary-ch
+premises:
+- gch
+- analytic-necessitism
+- boolean-completeness-r
+conclusion: necessary-ch
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-26'
+  lean: none
+sources:
+- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, Structural GCH and the necessity of CH, 26 December 2026.
+source_names:
+- Codex via Kodsi, 26 Dec
+proof: >-
+  In a rigid real number structure, Boolean Completeness represents sets of
+  reals by joins of singleton properties. Two comparisons by GCH then well-order
+  the reals with countable proper initial segments. Transfer each such segment
+  by testing its subsets with real codes. This also covers new subsets at later
+  worlds, as detailed in the write-up.
+references: []

@@ -1,0 +1,24 @@
+id: necessary-uniform-rigid-comprehension-implies-necessary-plenitude
+premises:
+- necessary-uniform-rigid-comprehension-r
+conclusion: necessary-plenitude-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-26'
+  lean: none
+sources:
+- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, uniform version of Rigid
+  Comprehension, 26 December 2026.
+source_names:
+- Codex via Kodsi, 26 Dec
+proof: >-
+  By [[uniform-rigid-comprehension-implies-rigid-comprehension]] and
+  [[uniform-rigid-comprehension-implies-nd]] the unboxed schema gives Rigid
+  Comprehension and ND, hence [[weak-rigid-comprehension-and-nd-imply-plenitude|Plenitude]]
+  since rigid relations are weakly rigid. For each instance of Plenitude
+  discharge the finitely many instances used in that proof. Necessitate
+  the resulting theorem of C and apply K with the boxed instances.

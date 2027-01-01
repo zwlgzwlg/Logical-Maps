@@ -1,0 +1,22 @@
+id: finitude-implies-necessary-gch
+premises:
+- finitude-r
+conclusion: necessary-gch
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-26'
+  lean: none
+sources:
+- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, Continuum hypotheses and their modal scope, 26 December 2026.
+source_names:
+- Codex via Kodsi, 26 Dec
+proof: >-
+  By the necessitated form of [[finitude-r]], every type is finite at every
+  possible world. At each such world every field is a subfield of a finite
+  type, hence finite by [[finite-subrelations-and-minimal-instances]].
+  Thus the infinity condition in [[gch]] is nowhere met.
+references: []

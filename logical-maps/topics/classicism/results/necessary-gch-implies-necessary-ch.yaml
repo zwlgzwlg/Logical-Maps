@@ -1,0 +1,20 @@
+id: necessary-gch-implies-necessary-ch
+premises:
+- necessary-gch
+conclusion: necessary-ch
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-26'
+  lean: none
+sources:
+- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, Continuum hypotheses and their modal scope, 26 December 2026.
+source_names:
+- Codex via Kodsi, 26 Dec
+proof: >-
+  The implication from GCH at $(\sigma,\sigma)$ to CH at $\sigma$ is a theorem
+  of C by [[gch-implies-ch]]. Necessitate that closed implication and apply K.
+references: []

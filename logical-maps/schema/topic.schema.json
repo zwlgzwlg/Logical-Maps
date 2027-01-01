@@ -181,6 +181,20 @@
             "type": "boolean",
             "description": "Open the graph on this view when the URL names none."
           },
+          "index_sections": {
+            "description": "Offer a Principles tab using this graph view as its overview. Group the full index by category IDs. At most one graph view can supply this index.",
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["name", "categories"],
+              "properties": {
+                "name": {"type": "string", "minLength": 1},
+                "categories": {"type": "array", "items": {"type": "string"}, "minItems": 1, "uniqueItems": true}
+              }
+            }
+          },
           "principles": {
             "type": "array",
             "minItems": 1,

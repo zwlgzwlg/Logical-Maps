@@ -15,8 +15,21 @@ references:
 - paper: bacon-dorr-classicism
   role: formulation
   locator: §2.1, pp. 21–23; §§2.2–2.3, pp. 25–34
-notes: The necessitated form of [[plenitude-r]].
+notes: >-
+  The necessitated form of [[plenitude-r]]. Three characterizations are
+  [[stable-atomicity-t|Stable Atomicity]], [[necessary-correct-evaluation|□Actuality Operator]]
+  and [[necessary-uniform-rigid-comprehension-r|□Uniform Rigid Comprehension]].
+  By the finite-range form of □Actuality Operator, it suffices that
+  Plenitude hold necessarily for relations with just two outputs at type $t$.
 changes:
+- date: '2027-01-01'
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  minor: true
+  summary: Linked □Actuality Operator and its two-output characterization.
+- date: '2026-12-26'
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  minor: true
+  summary: Linked the atomicity, evaluation and rigid comprehension characterizations.
 - date: '2026-10-03'
   by: Claude Opus 5.5 (Anthropic), prompted by Zachary Goodsell
   summary: Restated the statement as the necessitation of the base principle's statement, in place of

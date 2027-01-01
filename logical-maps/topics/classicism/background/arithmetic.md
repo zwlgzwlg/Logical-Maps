@@ -93,6 +93,24 @@ successors of terms, by $\neg$, $\lor$, $\land$ and quantifiers
 $\forall v\in\mathbb N_\sigma$. These are Definitions 3–8 of Goodsell's
 draft. Where the type is fixed by context the subscript $\sigma$ is dropped.
 
+::: definition {#direct-second-order-arithmetic}
+title: second-order arithmetic with property variables
+credit: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 December 2026
+---
+Write $\operatorname{Peano}_\sigma(\mathfrak N)$ for the *numbers* clause of
+a real number structure below, with $\mathfrak N=(N^{\sigma t},0^\sigma,S^{\sigma\sigma t})$.
+Use the number language of a first-order analytical sentence, with sum and product
+defined by the same recursions. Allow also variables $P,Q$ of type $\sigma t$,
+quantification over them, and formulas $Pn$ for number terms $n$. Equality of
+sets abbreviates $\forall n\in N\, .\,Pn\leftrightarrow Qn$. All sentences are
+non-modal. In particular, changing a property off the numbers cannot affect a sentence.
+
+Here a quantifier over sets of numbers ranges over properties directly.
+In a real number structure the corresponding quantifier ranges over the objects
+representing those extensions. [[necessity-of-second-order-arithmetic]] uses the
+first reading and [[necessity-of-analysis]] the second.
+:::
+
 **Analysis.** A *real number structure* at a type $\sigma$ is a natural-number
 structure on entities of type $\sigma$ together with entities of type $\sigma$
 that stand for the sets of its numbers, one for each. It is a tuple
@@ -183,6 +201,45 @@ whatever the size of a given type. Where $\sigma$ necessarily has only
 finitely many members, $\mathbb N_\sigma$ is finite, a property countable
 relative to $\sigma$ is finite and so has a least upper bound in C, and
 $I_\sigma$ is necessarily false; those instances are trivial.
+
+::: definition {#structural-power-set}
+title: current power sets and structural GCH
+credit: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 December 2026
+---
+Given $X^{\sigma t}$, $P^{\rho t}$ and $E^{\sigma\rho t}$, write
+
+$$
+\operatorname{Pow}(X,P,E):=\forall A^{\sigma t}\,\exists!c^\rho\,
+  (Pc\land\forall x\in X\,((Ex)c\leftrightarrow Ax)).
+$$
+
+Thus each current subset of $X$ has exactly one code in $P$. What $E$ does
+off $X$ is immaterial. Each $c$ in $P$ codes a subset by abstraction.
+Membership is assessed here, with no rigidity requirement. This differs from
+the rigid powers of real number structures used in Analytic Necessitism at
+higher order.
+
+[[gch]] compares subcollections of any such $P$ when $X$ is
+[[finite-relations|infinite]]. The two alternatives are an injection into $X$
+and a bijection with $P$. No injection of $X$ into the subcollection is
+assumed. For example, the membership relation of a real number structure
+makes its reals a power set of its numbers, yielding [[ch]].
+
+**Where Transversal enters.** Given [[transversal-r]], take as $P$ those
+selected properties of type $\sigma t$ whose current extensions are contained
+in $X$, with application for membership. To represent $A$, use the selected
+representative of $A\cap X$. Conversely, if the whole type $\sigma$ has
+a power set even at some other code type, the property
+
+$$
+\lambda F^{\sigma t}\,.\,\exists c^\rho\,(Pc\land F=(\lambda x^\sigma\,.\,(Ex)c))
+$$
+
+picks exactly one property per current extension. Coextensive outputs come
+from the same code and so are identical. Thus the existence of such powers
+at every type is equivalent to Transversal. [[gch]] itself asserts only
+the comparisons.
+:::
 
 ::: lemma {#necessary-infinity-injective-successor}
 title: necessary infinity makes successor injective
@@ -538,6 +595,29 @@ $fnn':=\forall F^{\sigma\sigma' t}\, .\,(F00'\land\forall m\,m'\,k\,k'\, .\,Fmm'
   numbers and reals of one structure is carried to one among those of the other by
   $\lambda$-abstraction, along $f$ in its places for numbers and along $g$ in its places for
   reals, and back. $\square$
+:::
+
+::: lemma {#peano-property-invariance}
+title: reading second-order arithmetic in a Peano structure
+credit: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 December 2026
+---
+At any one world all Peano structures, even at different types, agree on
+[[direct-second-order-arithmetic|second-order arithmetic]]. Where a structure
+also carries reals, the corresponding first-order analytical sentences give the
+same answers.
+
+*Proof.* The number part of [[real-structures-isomorphic]] uses only the Peano
+conditions. Given its isomorphism $f$, transport $P$ to
+$\lambda n'\, .\,\exists n\in N\, .\,(fn)n'\land Pn$ and use the converse
+relation to go back. These transfers preserve membership and recover the same
+extension on the numbers, which suffices for set equality. Induction on formulas
+therefore includes the set quantifiers in both directions.
+
+For a real number structure, read each real $x$ by the property
+$\lambda n\, .\,(En)x$. Fullness supplies a real for each extension on the
+numbers, and extensionality makes equality of reals exactly equality of those
+extensions. The same induction applies. Neither argument selects one property
+from each coextension class. $\square$
 :::
 
 ::: lemma {#real-structures-and-fields}

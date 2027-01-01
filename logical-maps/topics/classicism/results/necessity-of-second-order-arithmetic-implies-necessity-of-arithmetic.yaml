@@ -1,0 +1,23 @@
+id: necessity-of-second-order-arithmetic-implies-necessity-of-arithmetic
+premises:
+- necessity-of-second-order-arithmetic
+conclusion: necessity-of-arithmetic
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-26'
+  lean: none
+sources:
+- First-order fragment on the Frege numbers, OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 December 2026.
+source_names:
+- Codex via Kodsi, 26 Dec
+proof: >-
+  Take the finite-cardinality form of [[necessity-of-second-order-arithmetic]].
+  Omit the set variables. Each number term using successor can be read with a bound
+  variable for its value under the successor graph, total and single-valued on numbers
+  under $I_\sigma$. The number predicate on such terms is then automatic. Thus the
+  translation agrees with the given arithmetical sentence wherever $I_\sigma$ holds.
+  The comparison is a theorem of C and so holds necessarily.

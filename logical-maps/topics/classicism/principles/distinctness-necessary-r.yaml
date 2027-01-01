@@ -15,6 +15,10 @@ references:
 notes: ''
 aliases:
 - Necessity of distinctness
+changes:
+- date: '2026-12-26'
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  summary: Added the equivalent form concerning disjoint rigid properties.
 variants:
 - id: polyadic
   lean:
@@ -46,4 +50,19 @@ variants:
   formal: $\forall\bar x\,\bar y^{\bar\sigma}\, .\,\Diamond(\bar x=\bar y)\to\bar x=\bar y$
   equivalence: Each instance of one form is the contrapositive of the corresponding instance of the other.
     Combined with the polyadic form, this gives the equivalence with the official form.
+- id: rigid-disjointness
+  name: Disjointness of rigid properties
+  statement: Disjoint rigid properties are necessarily disjoint.
+  formal: >-
+    $\forall X,Y^{\sigma t}\, .\,
+    (\operatorname{Rigid}(X)\land\operatorname{Rigid}(Y)\land\neg\exists z\, .\,Xz\land Yz)
+    \to\Box\neg\exists z\, .\,Xz\land Yz$
+  equivalence: >-
+    Assume ND at $\sigma$. Fix a current instance $y$ of $Y$.
+    Every current instance of $X$ is necessarily distinct from $y$, so by
+    [[rigidity-predicates|inextensibility]] $X\le\lambda z\, .\,z\ne y$.
+    Thus every current instance $y$ of $Y$ satisfies $\Box\neg Xy$.
+    Inextensibility again gives $Y\le\neg X$. Conversely, apply disjointness to the
+    [[haecceities-rigid|rigid singleton properties]] of two distinct entities.
+    This uses no comprehension principle.
 lean_def: Classicism.P.NecessityOfDistinctness.schemaIn

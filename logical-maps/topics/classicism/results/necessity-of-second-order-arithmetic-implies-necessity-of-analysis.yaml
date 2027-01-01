@@ -1,0 +1,24 @@
+id: necessity-of-second-order-arithmetic-implies-necessity-of-analysis
+premises:
+- necessity-of-second-order-arithmetic
+conclusion: necessity-of-analysis
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-26'
+  lean: none
+sources:
+- Reading a real as its membership predicate, OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 December 2026.
+source_names:
+- Codex via Kodsi, 26 Dec
+proof: >-
+  Fix a first-order analytical sentence at $\sigma$. Replace real variables by
+  property variables, membership by application, and equality of reals by agreement
+  on the numbers. In every real number structure this translation on its Peano
+  part preserves truth by [[peano-property-invariance]]. The comparison is necessary
+  since it is a theorem of C. Apply the premise to the translated sentence at the
+  same type. Each side of its disjunction gives the corresponding side for the
+  original sentence.

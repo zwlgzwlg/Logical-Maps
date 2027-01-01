@@ -1,0 +1,26 @@
+id: necessary-ch
+name: □CH
+aliases: [Necessary Continuum Hypothesis]
+category: mathematical-contingency
+statement: Necessarily, in every real number structure each collection of reals
+  injects into the natural numbers or is in bijection with all the reals.
+formal: >-
+  $\Box\forall\mathfrak R\,(\operatorname{Real}_\sigma(\mathfrak R)\to
+  \operatorname{CH}(\mathfrak R))$
+definitions: >-
+  Box each closed instance of [[ch]] separately. Structures quantified over
+  at another world need not be available here.
+about: >-
+  This gives the affirmative disjunct of [[non-contingency-of-ch]] at each type.
+  It follows from [[necessary-gch]] and also from local [[gch]] given
+  [[analytic-necessitism]] and [[boolean-completeness-r]].
+date: '2026-12-26'
+sources:
+- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 December 2026.
+source_names:
+- Codex via Kodsi, 26 Dec
+references:
+- paper: barton-goodsell-continuum-contingency
+  role: related
+  locator: §5.6, equation (27)
+  note: The continuum comparison, read here in the map's real number structures.

@@ -1,0 +1,28 @@
+id: necessary-gch
+name: □GCH
+aliases: [Necessary Generalized Continuum Hypothesis, Necessary Structural GCH]
+category: mathematical-contingency
+statement: At every possible world, for each infinite collection with a represented
+  power set there, every part of that power set injects into the collection or
+  is in bijection with the power set.
+formal: >-
+  $\Box\forall X^{\sigma t}P^{\rho t}E^{\sigma\rho t}\,
+  ((\neg\operatorname{Finite}(X)\land\operatorname{Pow}(X,P,E))\to \operatorname{Gap}(X,P))$
+definitions: >-
+  In [[structural-power-set|a current power set]] $P$ of $X$, each admitted
+  subset of $X$ has exactly one code in $P$ under membership $E$.
+  Write $\operatorname{Gap}(X,P):=\forall Y^{\rho t}\,(Y\subseteq P\to(Y\precsim X\lor Y\approx P))$.
+  The comparison uses injections $\precsim$ and bijections $\approx$ given by
+  relations. The schema ranges over all pairs of types $\sigma,\rho$,
+  including $e$. It does not assert that a power set exists.
+about: >-
+  Necessitating each instance of [[gch]] gives [[necessary-ch]] and hence
+  [[non-contingency-of-ch]]. With [[necessary-transversal-r]] it gives
+  [[necessary-transversal-choice-r]]. The [[symmetric-prefix-tree|prefix tree model]]
+  separates it from [[relational-choice-r]].
+date: '2026-12-26'
+sources:
+- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 December 2026.
+source_names:
+- Codex via Kodsi, 26 Dec
+references: []

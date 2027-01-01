@@ -140,6 +140,21 @@
   .tab .n { color: var(--ink-3); font-size: 12px; margin-left: 4px; font-variant-numeric: tabular-nums; }
   .pane { display: none; min-height: 0; overflow: auto; }
   .pane[data-active="true"] { display: block; }
+  .index-wrap { max-width: 1160px; margin: auto; padding: 18px clamp(14px, 3vw, 36px) 36px; }
+  .index-tools { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+  .index-tools .search { width: min(100%, 350px); margin: 0 0 0 auto; }
+  .index-tools .btn[aria-pressed="true"] { color: var(--panel); background: var(--accent); }
+  .index-wrap p { color: var(--ink-2); margin: 10px 0; font-size: 14px; overflow-wrap: anywhere; }
+  .index-grid { display: grid; gap: 22px 30px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); }
+  .index-grid section { border-top: 2px solid var(--accent); }
+  .index-grid h2 { text-transform: none; letter-spacing: normal; font: 500 20px/1.25 Georgia, serif; color: var(--ink); margin: 12px 0 8px; }
+  .index-grid ul { list-style: none; margin: 0; padding: 0; }
+  .index-grid li { display: flex; gap: 6px; align-items: center; border-bottom: 1px solid var(--line); }
+  .index-grid a { flex: 1; padding: 8px 0; font-size: 15px; overflow-wrap: anywhere; text-decoration: none; }
+  .index-grid a:hover { text-decoration: underline; }
+  .index-grid .index-box { flex: none; background: var(--panel-2); border-radius: 4px; font: 19px/28px var(--sans); text-align: center; width: 30px; padding: 0; }
+
+  .index-wrap [hidden] { display: none; }
   #pane-graph[data-active="true"], #pane-open[data-active="true"], #pane-theorems[data-active="true"] { display: grid; grid-template-columns: var(--sidebar-width, 250px) 9px minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); overflow: hidden; }
   #pane-theorems #graph-options, #pane-theorems .graph-hint, #pane-theorems #graph-views, #pane-theorems #graph-principles .heading-note { display: none; }
   /* The Results tab: its controls, then the results grouped by what they conclude. */
@@ -982,6 +997,7 @@
     <main>
       <div class="tabs" role="tablist">
         <button class="tab" role="tab" data-tab="background" aria-selected="false">Background</button>
+        <button class="tab" role="tab" data-tab="principles" aria-selected="false" hidden>Principles</button>
         <button class="tab" role="tab" data-tab="lattice" aria-selected="false">Lattice</button>
         <button class="tab" role="tab" data-tab="graph" aria-selected="true">Graph</button>
         <button class="tab" role="tab" data-tab="models" aria-selected="false">Theory explorer</button>
@@ -990,6 +1006,7 @@
         <button class="tab" role="tab" data-tab="results" aria-selected="false">Changes <span class="n" id="n-results"></span></button>
         <button class="tab" role="tab" data-tab="contribute" aria-selected="false" hidden>Contribute</button>
       </div>
+      <section class="pane" id="pane-principles" data-active="false"></section>
       <section class="pane" id="pane-graph" data-active="true">
     <aside class="controls" id="graph-sidebar">
       <div class="controls-scroll" id="principle-controls">
@@ -5419,6 +5436,10 @@ function showTab(tab) {
   if (tab === 'lattice') { renderLattice(); latticeFitInitial(); }
   if (tab === 'open') renderLynchpins();
   if (tab === 'theorems') renderTheorems();
+  if (tab === 'principles') {
+    if (!document.getElementById('index-find')) setupPrincipleIndex(indexView);
+    refreshIndexContext();
+  }
 }
 
 // ---------------------------------------------------------------- detail
@@ -7276,6 +7297,91 @@ function renderLatticeFilters() {
 // have their own list of views; neither changes the background. Editing what is
 // shown afterwards marks the view as modified, and reset restores it.
 const graphViews = T.views || [], latticeViews = T.lattice_views || [];
+// Optional reading index. Its filters are independent of the graph, the theory
+// explorer and the lattice. Each link still opens the original principle record.
+function refreshIndexContext() {
+  const host = document.getElementById('index-context');
+  if (!host) return;
+  const links = (label, pos, neg) => {
+    const list = ids.filter(id => pos.has(id) || neg.has(id)).map(id =>
+      `<a data-index-id="${id}" href="#principle/${id}">${neg.has(id) ? '¬' : ''}${esc(name(id))}</a>`);
+    return list.length ? `<p><b>${label}</b> · ${list.join(', ')}</p>` : '';
+  };
+  host.innerHTML = links('Graph and lattice background', background, negativeBackground)
+    + links('Theory explorer assumptions', theory.positive, theory.negative);
+}
+function setupPrincipleIndex(view) {
+  const pane = document.getElementById('pane-principles');
+  const sections = view.index_sections.slice(), seen = new Set(sections.flatMap(s => s.categories));
+  for (const g of principleGroups()) {
+    if (!seen.has(g.id)) sections.push({name: g.name, categories: [g.id]});
+  }
+  const boxes = new Map(), paired = new Set();
+  for (const p of P) {
+    const box = byPid.get('necessary-' + p.id);
+    if (box && box.name === '□' + p.name && !p.id.startsWith('necessary-')) {
+      boxes.set(p.id, box);
+      paired.add(box.id);
+    }
+  }
+  const order = new Map(view.principles.map((id, i) => [id, i]));
+  const rank = p => Math.min(order.get(p.id) ?? Infinity, order.get(boxes.get(p.id)?.id) ?? Infinity);
+  const fields = p => [p.name, p.id, ...(p.aliases || []), ...(p.variants || []).map(v => v.name), p.statement];
+  const row = p => {
+    const box = boxes.get(p.id);
+    const text = findText([...fields(p), ...(box ? fields(box) : [])].join(' '));
+    const link = box ? `<a class="index-box" data-index-id="${box.id}" href="#principle/${box.id}" title="${esc(box.name)}" aria-label="${esc(box.name)}">□</a>` : '';
+    return `<li data-query="${esc(text)}" data-overview="${Number.isFinite(rank(p))}"><a data-index-id="${p.id}" href="#principle/${p.id}">${esc(p.name)}</a>${link}</li>`;
+  };
+  const group = section => {
+    const entries = P.filter(p => !paired.has(p.id) && section.categories.includes(p.category));
+    if (!entries.length) return '';
+    entries.sort((a,b) => rank(a) - rank(b) || compareNames(a.name,b.name));
+    return `<section><h2>${esc(section.name)}</h2><ul>${entries.map(row).join('')}</ul></section>`;
+  };
+  pane.innerHTML = `<div class="index-wrap"><div class="index-tools">
+    <button class="btn" id="index-full" aria-pressed="false">Full index · ${P.length}</button>
+    <button class="btn" id="index-brief">${esc(view.name)} · ${view.principles.length}</button>
+    <button class="lnk" id="index-graph" title="Replace the graph selection with the selected view. Keep its background.">Show on graph</button>
+    <input class="search" type="search" id="index-find" placeholder="Search all principles and equivalent forms…" aria-label="Search all principles and equivalent forms">
+    </div><p id="index-hint" role="status"></p><div id="index-context"></div>
+    <div class="index-grid">${sections.map(group).join('')}</div></div>`;
+  const input = pane.querySelector('#index-find'), brief = pane.querySelector('#index-brief'), full = pane.querySelector('#index-full');
+  const hint = pane.querySelector('#index-hint');
+  const normal = 'Select a name for its statement and proofs.' + (boxes.size ? ' Select □ for the corresponding necessitation.' : '');
+  let mode = full;
+  function refresh() {
+    const query = findText(input.value), terms = query.split(' ');
+    let count = 0;
+    for (const section of pane.querySelectorAll('.index-grid section')) {
+      for (const li of section.querySelectorAll('li')) {
+        li.hidden = query ? !terms.every(t => li.dataset.query.includes(t)) : mode === brief && li.dataset.overview !== 'true';
+        if (!li.hidden) count++;
+      }
+      section.hidden = !section.querySelector('li:not([hidden])');
+    }
+    for (const button of pane.querySelectorAll('.index-tools .btn')) button.setAttribute('aria-pressed', String(!query && mode === button));
+    pane.querySelector('#index-graph').hidden = !!query;
+    hint.textContent = query ? (count ? `${count} matching ${count === 1 ? 'row' : 'rows'} in the full index. ${normal}` : 'No matching principles.') : normal;
+  }
+  input.oninput = refresh;
+  for (const button of pane.querySelectorAll('.index-tools .btn')) button.onclick = () => {
+    mode = button; input.value = ''; refresh();
+  };
+  pane.querySelector('#index-graph').onclick = () => {
+    showTab('graph');
+    applyGraphView(mode === brief ? view.id : '');
+  };
+  pane.addEventListener('click', e => {
+    const a = e.target.closest('a[data-index-id]');
+    if (!a || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    openPage({type: 'principle', id: a.dataset.indexId});
+  });
+  refresh();
+}
+const indexView = graphViews.find(v => v.index_sections);
+if (indexView) document.querySelector('[data-tab="principles"]').hidden = false;
 const viewChoice = { graph: null, lattice: null };
 function viewParam(key, value) {
   try {

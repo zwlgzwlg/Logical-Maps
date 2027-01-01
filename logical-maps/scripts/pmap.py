@@ -3573,6 +3573,21 @@ def validate_topic(topic_id: str, *, quiet=False) -> bool:
         if defaults > 1:
             errors.append(f"topic.yaml: more than one default {label}")
 
+    indices = [v for v in data["topic"].get("views", []) if isinstance(v, dict) and v.get("index_sections")]
+    if len(indices) > 1:
+        errors.append("topic.yaml: only one graph view can supply the principle index")
+    for view in indices:
+        grouped = set()
+        for section in view["index_sections"]:
+            if not isinstance(section, dict):
+                continue
+            for cid in section.get("categories", []):
+                if cid not in category_ids:
+                    errors.append(f"topic.yaml: unknown index category '{cid}'")
+                if cid in grouped:
+                    errors.append(f"topic.yaml: repeated index category '{cid}'")
+                grouped.add(cid)
+
     for b in data["topic"].get("background", []):
         if b not in ids:
             errors.append(f"topic.yaml: background principle '{b}' does not exist")

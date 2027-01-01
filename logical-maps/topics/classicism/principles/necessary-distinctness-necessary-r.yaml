@@ -12,8 +12,11 @@ references:
 - paper: bacon-dorr-classicism
   role: formulation
   locator: §2.1, pp. 21–23; §§2.2–2.3, pp. 25–34
-notes: The necessitated form of [[distinctness-necessary-r]].
+notes: The necessitated form of [[distinctness-necessary-r]]. This is the assumption in the C5 preset.
 changes:
+- date: '2027-01-01'
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  summary: Added the characterization of C5 by Boolean closure of rigid properties.
 - date: '2026-10-03'
   by: Claude Opus 5.5 (Anthropic), prompted by Zachary Goodsell
   summary: Restated the statement as the necessitation of the base principle's statement, in place of
@@ -24,6 +27,33 @@ changes:
     equivalent forms); the notes now name the base principle with a link, without the boilerplate about
     closed instances and the box; the equivalent forms are stated as necessitations of the base forms.'
 variants:
+- id: boolean-closure
+  name: Rigid properties form a Boolean algebra
+  statement: >-
+    At each type, the rigid properties form a Boolean subalgebra of all
+    properties under the ordinary pointwise operations.
+  formal: >-
+    $\forall F^{\sigma t}\, .\,\operatorname{Rigid}(F)\to
+    \operatorname{Rigid}(\lambda x^\sigma\, .\,\neg Fx)$
+  definitions: >-
+    Closure under negation suffices. The empty property is rigid, and the
+    union of two rigid properties is rigid. Persistence passes to the union,
+    and any test necessary on all its instances is necessary on the instances
+    of each property separately.
+  equivalence: >-
+    The property of being identical to $\bot$ is rigid by [[haecceities-rigid]].
+    Its complement is the property of being possible. Persistence of that
+    property is exactly [[necessary-modal-five|□5]], which gives
+    [[necessary-modal-five-implies-necessary-modal-b|□B]] and hence
+    [[necessary-modal-b-implies-necessary-distinctness-necessary-r|□ND]].
+    Conversely, □ND gives [[necessary-distinctness-necessary-r-implies-necessary-modal-five|□5]]
+    and [[necessary-distinctness-necessary-r-implies-necessary-barcan-r|□BF]].
+    Take a rigid $F$ and reason at any possible world. If $\neg Fx$, then
+    $\Box\Diamond\neg Fx$ by B. Since $Fx$ would persist, it follows that
+    $\Box\neg Fx$. For inextensibility, suppose every $x$ lacking $F$
+    necessarily has $G$. Then $\forall x\, .\,\Box(\neg Fx\to Gx)$, since
+    those with $F$ retain it. BF gives $\Box\forall x\, .\,\neg Fx\to Gx$,
+    as required.
 - id: polyadic
   lean:
     ref: Classicism.P.NecNecessityOfDistinctness.listSchemaIn

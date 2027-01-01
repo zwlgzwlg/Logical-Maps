@@ -18,10 +18,28 @@ references:
   locator: §2.3, pp. 31–33
 notes: ''
 changes:
+- date: '2026-12-26'
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  summary: Added the equivalent form using a single operation on singleton properties.
 - date: '2026-10-19'
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
   summary: 'At Cian Dorr’s request: definitions of its technical terms added.'
 variants:
+- id: singleton
+  name: Definite description
+  statement: At each relational type, one operation returns the unique instance
+    of each property that has exactly one instance.
+  formal: >-
+    $\exists D^{(\tau t)\tau}\, .\,\forall P^{\tau t}\, .\,
+    (\exists!y^\tau\, .\,Py)\to P(DP)\qquad(\tau\ne e)$
+  definitions: >-
+    Uniqueness is evaluated here. Distinct properties with the same sole instance
+    must return the same answer. There is no requirement on the other inputs.
+  equivalence: >-
+    By Plenitude, represent the total functional relation pairing a property with
+    its unique instance if it has one and with $\bot_\tau$ otherwise. Conversely,
+    for functional $U^{\sigma\tau t}$ use $\lambda x^\sigma\, .\,D(Ux)$.
+    The same $D$ serves all input types $\sigma$ at this output type.
 - id: polyadic
   lean:
     ref: Classicism.P.Plenitude.listSchemaIn
