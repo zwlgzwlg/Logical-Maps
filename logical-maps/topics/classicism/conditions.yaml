@@ -203,7 +203,7 @@ conditions:
 - id: socks-sets
   text: The construction is carried out in ZF with a countable family $(P_n)_{n\in\omega}$ of pairwise
     disjoint two-element sets that has no choice function, and every infinite set the construction leaves
-    unspecified is their union.
+    unspecified is their union; in particular, the individuals are when they are such a set.
 - id: arbitrary-infinite-set
   text: 'The construction uses an infinite set that it leaves unspecified: any infinite set will do.'
 - id: finitely-pinned-domains

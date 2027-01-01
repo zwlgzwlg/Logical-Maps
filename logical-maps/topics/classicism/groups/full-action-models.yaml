@@ -252,7 +252,8 @@ parameters:
           a countable family $(P_n)_{n\in\omega}$ of pairwise disjoint two-element sets that has no
           choice function (Russell's socks), which is consistent with ZF (Fraenkel's second
           permutation model, transferred to ZF by the Jech–Sochor theorem). Every infinite set the
-          construction leaves unspecified (the individuals, the worlds, a carrier) is their union.
+          construction leaves unspecified (the individuals, the worlds, a carrier) is their union,
+          unless the construction says otherwise.
           The verdicts of this record are relative-consistency claims of the same
           standing as those of a record with choice.
         label: ZF + socks

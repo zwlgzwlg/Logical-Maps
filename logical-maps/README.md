@@ -511,7 +511,7 @@ in ZF with a named hypothesis instead of with the axiom of choice (`metatheory` 
 `full-action-models`, whose values are `choice`, `no-countable-choice-reals`, ZF with a
 countable family of nonempty sets of reals that has no choice function, and `socks`, ZF with a
 countable family of pairs that has none, whose union is every infinite set the construction
-leaves unspecified). A value's `requires` is checked at each combination of settings, so it may
+leaves unspecified, unless it says otherwise). A value's `requires` is checked at each combination of settings, so it may
 require a condition another parameter's value meets; and a member may meet a condition at some
 settings only, giving the reason as `{text, when}`. The value's text
 states the hypothesis, which holds in some model of ZF, so its verdicts are relative-consistency
