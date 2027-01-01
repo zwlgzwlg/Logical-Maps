@@ -46,7 +46,7 @@ Individuals, fixed for this record: there is a single individual at every object
 
 Interpretation of Σ, fixed for this record: every constant of Σ is relational, and each denotes the top element of its type.
 
-Metatheory, fixed for this record: the construction is carried out in ZF together with a countable family $(P_n)_{n\in\omega}$ of pairwise disjoint two-element sets that has no choice function (Russell's socks), which is consistent with ZF (Fraenkel's second permutation model, transferred to ZF by the Jech–Sochor theorem). Every infinite set the construction leaves unspecified (the individuals, the worlds, a carrier) is their union. The verdicts of this record are relative-consistency claims of the same standing as those of a record with choice.
+Metatheory, fixed for this record: the construction is carried out in ZF together with a countable family $(P_n)_{n\in\omega}$ of pairwise disjoint two-element sets that has no choice function (Russell's socks), which is consistent with ZF (Fraenkel's second permutation model, transferred to ZF by the Jech–Sochor theorem). Every infinite set the construction leaves unspecified (the individuals, the worlds, a carrier) is their union, unless the construction says otherwise. The verdicts of this record are relative-consistency claims of the same standing as those of a record with choice.
 
 *A member of the group Full action models, which supplies this definition with the record's settings, and the arguments marked as shared.*
 

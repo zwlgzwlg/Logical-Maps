@@ -422,6 +422,9 @@ ND-necessary, that is, necessary under the distinctness-preserving
 modality.</li>
 <li><strong>¬ Fregean Axiom.</strong> Materially equivalent propositions
 are identical.</li>
+<li><strong>¬ Irrecoverability.</strong> Every truth could be true in
+such a way that, once it has been given up, it can be regained only at
+worlds from which everything now true is still possible.</li>
 <li><strong>¬ Witnessed Possibility.</strong> For pure-formulas P with
 free variables among a finite tuple x, and distinct matching nonlogical
 constants c, a witness to P entails that P at those constants is
@@ -443,7 +446,8 @@ necessarily distinct.</li>
 </ul>
 <h2 id="definition">Definition</h2>
 <p>Use the monoid of surjections of an infinite set, at its sole object.
-The model is the full
+(In the metatheory with Russell’s socks, the set consists of the natural
+numbers and the socks.) The model is the full
 <a class="xref" data-xref="action-model" href="../index.html#background/models/action-model">action
 model</a> on this category: every intension of every relational type is
 present at every object.</p>
@@ -460,8 +464,9 @@ two-element sets that has no choice function (Russell’s socks), which is
 consistent with ZF (Fraenkel’s second permutation model, transferred to
 ZF by the Jech–Sochor theorem). Every infinite set the construction
 leaves unspecified (the individuals, the worlds, a carrier) is their
-union. The verdicts of this record are relative-consistency claims of
-the same standing as those of a record with choice.</p>
+union, unless the construction says otherwise. The verdicts of this
+record are relative-consistency claims of the same standing as those of
+a record with choice.</p>
 <p><em>A member of the group Full action models, which supplies this
 definition with the record’s settings, and the arguments marked as
 shared.</em></p>
@@ -483,34 +488,40 @@ By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
 2026-12-09.</em></p>
 <h3 id="fails-intensional-choice-relational-choice.">Fails Intensional
 Choice, Relational Choice.</h3>
-<p>At type <span class="math inline">t</span>, with the monoid that of
-the surjections of the union <span class="math inline">X=\bigcup_n
-P_n</span> of the socks. For <span class="math inline">x\in X</span> let
-<span class="math inline">q_x:=\{k : k(x)=x\}</span>, a proposition
-since the model is full; <span class="math inline">x</span> is the one
-point fixed by every member of <span class="math inline">q_x</span>,
-since for <span class="math inline">y\ne x</span> the transposition of
-<span class="math inline">y</span> with a third point is a surjection
-fixing <span class="math inline">x</span> and moving <span
+<p>At type <span class="math inline">t</span>. The infinite set <span
+class="math inline">X</span> consists of <span
+class="math inline">\mathbb N</span> and the socks, the members of the
+pairs <span class="math inline">P_n</span>. For <span
+class="math inline">x\in X</span> let <span class="math inline">q_x:=\{k
+: k(x)=x\}</span>, a proposition since the model is full; <span
+class="math inline">x</span> is the one point fixed by every member of
+<span class="math inline">q_x</span>, since for <span
+class="math inline">y\ne x</span> the transposition of <span
+class="math inline">y</span> with a third point is a surjection fixing
+<span class="math inline">x</span> and moving <span
 class="math inline">y</span>. Relational Choice: let <span
-class="math inline">U</span> relate <span class="math inline">q_x</span>
-to each <span class="math inline">q_y</span> with <span
+class="math inline">U</span> relate <span
+class="math inline">q_x</span>, for <span class="math inline">x</span> a
+sock, to each <span class="math inline">q_y</span> with <span
 class="math inline">y</span> in the pair after <span
 class="math inline">x</span>’s, and every other proposition to every
 proposition. It is serial, and a functional subrelation would give <span
 class="math inline">f</span> with <span class="math inline">f(x)</span>
-in the pair after <span class="math inline">x</span>’s; iterated from a
-member <span class="math inline">s_0</span> of <span
-class="math inline">P_0</span> it would choose a sock from every pair.
-Intensional Choice: let <span class="math inline">F</span> hold at each
-arrow <span class="math inline">h</span> of the <span
-class="math inline">q_y</span> with <span class="math inline">y</span>
-in the pair after <span class="math inline">h(s_0)</span>’s. It is
-necessarily instantiated. A <span class="math inline">G\le F</span>
-necessarily uniquely instantiated holds at the transposition of <span
-class="math inline">s_0</span> and <span class="math inline">x</span>
-(the identity if <span class="math inline">x=s_0</span>), an arrow given
-by <span class="math inline">x</span> without choice, of a single <span
+in the pair after <span class="math inline">x</span>’s for every sock
+<span class="math inline">x</span>; iterated from a member <span
+class="math inline">s_0</span> of <span class="math inline">P_0</span>
+it would choose a sock from every pair. Intensional Choice: let <span
+class="math inline">F</span> hold at an arrow <span
+class="math inline">h</span> of the <span class="math inline">q_y</span>
+with <span class="math inline">y</span> in the pair after <span
+class="math inline">h(s_0)</span>’s if <span
+class="math inline">h(s_0)</span> is a sock, and of every proposition if
+not. It is necessarily instantiated. A <span class="math inline">G\le
+F</span> necessarily uniquely instantiated holds at the transposition of
+<span class="math inline">s_0</span> and a sock <span
+class="math inline">x</span> (the identity if <span
+class="math inline">x=s_0</span>), an arrow given by <span
+class="math inline">x</span> without choice, of a single <span
 class="math inline">q_y</span> with <span class="math inline">y</span>
 in the pair after <span class="math inline">x</span>’s, which gives the
 same <span class="math inline">f</span>. Both fail, with one individual
@@ -873,12 +884,10 @@ when <span class="math inline">c(k)</span> depends only on the values of
 Here: Write <span class="math inline">P</span> for the infinite set, and
 fix a point <span class="math inline">x_0</span> of it and a map <span
 class="math inline">\pi</span> of <span class="math inline">P</span>
-onto <span class="math inline">\mathbb N</span>: the identity when <span
-class="math inline">P</span> is <span class="math inline">\mathbb
-N</span>, the index of its pair when <span class="math inline">P</span>
-is a union of countably many disjoint pairs (the variants without
-choice), and some such map for any infinite set given choice. Colour a
-surjection <span class="math inline">k</span> by <span
+onto <span class="math inline">\mathbb N</span>: the identity on the
+natural numbers in <span class="math inline">P</span>, and <span
+class="math inline">0</span> elsewhere. Colour a surjection <span
+class="math inline">k</span> by <span
 class="math inline">\pi(k(x_0))</span>. After <span
 class="math inline">h</span> comes <span class="math inline">i\circ
 h</span> for <span class="math inline">i</span> the permutation
@@ -1173,14 +1182,14 @@ each fixed under post-composition only by the identity, and neither is a
 left multiple of the other: <span class="math inline">k^{\prime}\ne
 m\circ k</span> and <span class="math inline">k\ne m\circ
 k^{\prime}</span> for every <span class="math inline">m</span>. Here:
-Two surjections of <span class="math inline">\mathbb N</span> with
-incomparable kernels, say one identifying only <span
-class="math inline">0,1</span> and one identifying only <span
-class="math inline">2,3</span>: a surjection is fixed only by the
-identity, and <span class="math inline">k^{\prime}=m\circ k</span>
-requires the kernel of <span class="math inline">k</span> to lie inside
-that of <span class="math inline">k^{\prime}</span>. By Claude Fable 5.1
-(Anthropic), prompted by Cian Dorr, 25 October 2026.</em></p>
+Two surjections with incomparable kernels, say one identifying only
+<span class="math inline">0,1</span> and one identifying only <span
+class="math inline">2,3</span> (each fixing whatever is not a natural
+number): a surjection is fixed only by the identity, and <span
+class="math inline">k^{\prime}=m\circ k</span> requires the kernel of
+<span class="math inline">k</span> to lie inside that of <span
+class="math inline">k^{\prime}</span>. By Claude Fable 5.1 (Anthropic),
+prompted by Cian Dorr, 25 October 2026.</em></p>
 <h3 id="holds-rigid-comprehension.">Holds □Rigid Comprehension.</h3>
 <p>Given <span class="math inline">X</span> of type <span
 class="math inline">\tau</span> at an object <span
@@ -1498,8 +1507,62 @@ full: at each object, the domain of each relational type contains every
 intension of that type. Here: Every intension of every relational type
 is present at every object (Classicism, §3.5, p. 59). It requires that
 Some arrow out of the evaluation object is not its identity. Here:
-Halving. By Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction,
-2026-10-06.</em></p>
+Halving: <span class="math inline">2n</span> and <span
+class="math inline">2n+1</span> go to <span
+class="math inline">n</span>, and anything that is not a natural number
+stays where it is. By Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction, 2026-10-06.</em></p>
+<h3 id="fails-irrecoverability.">Fails Irrecoverability.</h3>
+<p>Irrecoverability says that if <span class="math inline">p</span> is
+true, then it is possible that <span class="math inline">p</span> is
+true and that every truth <span class="math inline">q</span> is such
+that, necessarily, if <span class="math inline">p</span> has become
+false then necessarily, if <span class="math inline">p</span> is true
+again, <span class="math inline">q</span> is still possible. Let <span
+class="math inline">w</span> be the evaluation point or any world seen
+from it at which <span class="math inline">p</span> is true, and let
+<span class="math inline">v</span> be as in the condition, and <span
+class="math inline">q</span> the proposition true at <span
+class="math inline">w</span> and impossible at <span
+class="math inline">v</span>. From <span class="math inline">v</span>
+one sees a world at which <span class="math inline">p</span> is false,
+and from this a world at which <span class="math inline">p</span> is
+true. At the latter <span class="math inline">q</span> is not possible,
+since it is impossible at <span class="math inline">v</span>. So at
+<span class="math inline">w</span> the truth <span
+class="math inline">q</span> is a counterexample to the generalization.
+As <span class="math inline">w</span> was any such world,
+Irrecoverability fails for <span class="math inline">p</span>.</p>
+<p><em>General argument
+<code>arguments/regained-truth-irrecoverability</code>. It requires that
+Some proposition <span class="math inline">p</span> of the evaluation
+object is true there, and the following holds of the evaluation point
+and of every world <span class="math inline">w</span> seen from it at
+which <span class="math inline">p</span> is true. From <span
+class="math inline">w</span> one sees a world <span
+class="math inline">v</span> such that (i) some proposition true at
+<span class="math inline">w</span>, which may be any proposition of the
+object at which <span class="math inline">w</span> is, is impossible at
+<span class="math inline">v</span>, and (ii) from <span
+class="math inline">v</span> one sees a world at which <span
+class="math inline">p</span> is false and from which one sees a world at
+which <span class="math inline">p</span> is true. (The model need not be
+an action model.) Where entities are compared up to a filter or on
+trees, worlds are counted as they count for necessity: a set of arrows
+that necessity disregards is left out. In a Boolean-valued model a world
+includes a generic filter. Here: Fix a point <span
+class="math inline">a</span>, and let <span class="math inline">p</span>
+be true at the surjections that fix <span class="math inline">a</span>.
+From a surjection <span class="math inline">w</span> in <span
+class="math inline">p</span> go on by a surjection <span
+class="math inline">v</span> that is not injective: the proposition true
+at <span class="math inline">w</span> alone is impossible from then on,
+since no <span class="math inline">m\circ v</span> is the identity. A
+permutation then takes <span class="math inline">v(w(a))</span> to a
+point other than <span class="math inline">a</span>, making <span
+class="math inline">p</span> false, and another takes it to <span
+class="math inline">a</span>. By Claude Opus 5.6 (Anthropic), prompted
+by Cian Dorr, 2026-12-26.</em></p>
 <h3 id="holds-rigid-power-rigid-power.">Holds Rigid Power, □Rigid
 Power.</h3>
 <p>Write <span class="math inline">X_0(E)</span> for the intension <span
@@ -1654,20 +1717,18 @@ class="math inline">h_n</span> out of the evaluation object, one for
 each natural number <span class="math inline">n</span>, each with a
 retraction <span class="math inline">r_n</span>, all given by the
 construction without choice. Here: <span class="math inline">h_0</span>
-the identity and <span class="math inline">h_n</span> a transposition, a
-surjection that is its own retraction: of <span
-class="math inline">0</span> and <span class="math inline">n</span> when
-the infinite set is <span class="math inline">\mathbb N</span> (with
-choice, or in the variant without countable choice), and of the two
-members of <span class="math inline">P_n</span> when it is the union of
-the socks. It requires that At every object the individuals are the same
-infinite set, and every arrow acts on them as the identity. Here: This
-is the choice of individuals. It requires that The construction is
-carried out in ZF with a countable family <span
+the identity and <span class="math inline">h_n</span> the transposition
+of <span class="math inline">0</span> and <span
+class="math inline">n</span>, a surjection that is its own retraction.
+It requires that At every object the individuals are the same infinite
+set, and every arrow acts on them as the identity. Here: This is the
+choice of individuals. It requires that The construction is carried out
+in ZF with a countable family <span
 class="math inline">(P_n)_{n\in\omega}</span> of pairwise disjoint
 two-element sets that has no choice function, and every infinite set the
-construction leaves unspecified is their union. Here: This is the
-hypothesis. By Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction,
+construction leaves unspecified is their union; in particular, the
+individuals are when they are such a set. Here: This is the hypothesis.
+By Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction,
 2026-10-08.</em></p>
 <h3 id="fails-relational-choice.">Fails Relational Choice.</h3>
 <p>At type <span class="math inline">e</span>. The individuals, which
@@ -1690,8 +1751,9 @@ the identity. Here: This is the choice of individuals. It requires that
 The construction is carried out in ZF with a countable family <span
 class="math inline">(P_n)_{n\in\omega}</span> of pairwise disjoint
 two-element sets that has no choice function, and every infinite set the
-construction leaves unspecified is their union. Here: This is the
-hypothesis. By Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction,
+construction leaves unspecified is their union; in particular, the
+individuals are when they are such a set. Here: This is the hypothesis.
+By Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction,
 2026-10-08.</em></p>
 <h3 id="fails-.2.">Fails .2.</h3>
 <p>Let <span class="math inline">h,h^{\prime}</span> have no common
@@ -1719,8 +1781,24 @@ class="math inline">h^{\prime}(0)=0</span>, <span
 class="math inline">h^{\prime}(2n+1)=h^{\prime}(2n+2)=n+1</span>. A
 common later world would be constant on the classes of the equivalence
 relation generated by both kernels, which is a single class, so it would
-be constant and not a surjection. By Claude Opus 5.5 (Anthropic),
-prompted by Cian Dorr, 2026-12-09.</em></p>
+be constant and not a surjection. With socks, where <span
+class="math inline">X</span> is <span class="math inline">\mathbb
+N</span> and the pairs <span class="math inline">P_n</span>, take the
+pairs as in Fraenkel’s second model, and let <span
+class="math inline">h</span> and <span
+class="math inline">h^{\prime}</span> fix every sock. A common later
+world <span class="math inline">g</span> would be constant on <span
+class="math inline">\mathbb N</span>. For all but finitely many <span
+class="math inline">n</span>, exchanging the members of <span
+class="math inline">P_n</span> leaves <span class="math inline">g</span>
+as it is; then only a member of <span class="math inline">P_n</span> can
+be sent into <span class="math inline">P_n</span>, so <span
+class="math inline">g</span> maps <span class="math inline">P_n</span>
+onto itself. That leaves the one value on <span
+class="math inline">\mathbb N</span> and the values at finitely many
+socks to cover <span class="math inline">\mathbb N</span>, which is
+impossible. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
+2026-12-09.</em></p>
 <h3 id="fails-nd-type-t.">Fails ND (type t).</h3>
 <p>Let <span class="math inline">k</span> out of the evaluation object
 have no retraction. The propositions <span
