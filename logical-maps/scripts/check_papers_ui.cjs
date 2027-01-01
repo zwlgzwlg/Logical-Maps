@@ -17,8 +17,6 @@ try {
   assert.equal(d.querySelector('[data-tab="papers"]'), null);
   assert.equal(d.querySelector('#background #paper-catalogue'), null, 'The hidden catalogue waits for its first visit');
   d.querySelector('[data-tab="background"]').click();
-  assert.equal(d.querySelector('#background #paper-catalogue'), null, 'Other chapters do not build the catalogue');
-  d.querySelector('#background [data-bg-nav="literature"]').click();
   assert.ok(d.querySelector('#background #paper-catalogue'));
   assert.ok(d.querySelector('#source-literature #paper-wilkinson-2025'));
   assert.ok(d.querySelector('#other-literature #paper-bartha-2016'));

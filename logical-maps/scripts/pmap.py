@@ -4733,8 +4733,8 @@ def _viewer_json(viewer_payload: dict) -> str:
 
 
 def split_model_details(page: dict) -> tuple[dict, dict]:
-    """Keep the verdicts, source and change history on the page. Defer model
-    prose and detailed Lean certificates until requested. Each group opens with
+    """Keep the verdicts, source and change history on the page. Defer the prose
+    used on model/group pages and by full-text search. Each group opens with
     one request, including its variants and their shared arguments."""
     import hashlib
     page = restore_repeats(page)
@@ -4770,18 +4770,11 @@ def split_model_details(page: dict) -> tuple[dict, dict]:
 
     def record(m, fields):
         row = defer(m, fields)
-        # Changes needs the count; the explorer needs to know which popups
-        # have links. Load the full certificates with the model's own prose.
-        if "lean" in fields and m.get("lean"):
-            verified = [v.get("holds") or v.get("fails") for v in m["lean"].get("verdicts", [])
-                        if v.get("status") == "verified"]
-            if verified:
-                row["$verified"] = verified
         if m.get("arguments"):
             row = {**row, "arguments": [argument(a) for a in m["arguments"]]}
         return row
 
-    model_fields = ("lean", "definition", "met", "meets", "purpose", "notes", "description", "sigma_scope")
+    model_fields = ("definition", "met", "meets", "purpose", "notes", "description", "sigma_scope")
     group_fields = ("definition", "meets", "about", "notes", "conditions")
     page["models"] = [record(m, model_fields) for m in page["models"]]
     if "groups" in page:
@@ -4808,8 +4801,7 @@ def split_model_details(page: dict) -> tuple[dict, dict]:
     for m in page["models"]:
         collect(m.get("group") or "", m)
     page["model_chunks"] = chunks
-    # Repeated principle ids are often shorter than a full sentence.
-    return share_repeats(page, shortest=18), {k: share_repeats({"model_details": v}) for k, v in batches.items()}
+    return share_repeats(page), {k: share_repeats({"model_details": v}) for k, v in batches.items()}
 
 
 def model_verdicts(engine: Engine) -> dict[str, str]:

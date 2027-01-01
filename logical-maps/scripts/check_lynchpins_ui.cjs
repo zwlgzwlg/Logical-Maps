@@ -31,17 +31,17 @@ function stmt(dom,key,id='lynchpins') { return dom.window.document.querySelector
 function keys(dom,id) { return [...dom.window.document.querySelectorAll(`#${id} table.lynchpin tbody tr`)].map(tr=>tr.dataset.lynchpin); }
 const cert=source_id=>({source_id,lean:'none',produced_by:'Fixture author',checked_by:[]});
 const rule=(id,premises,conclusion)=>({id,premises,conclusion,status:'proved',certificate:cert('paper'),proof:'Fixture proof.',sources:['Fixture source'],source_names:['Fixture source']});
-const conjecture=(id,premises,conclusion,notes,stars=1)=>({id,premises,conclusion,status:'conjectured',certificate:cert('paper'),proof:'',notes,stars,sources:['Fixture source'],source_names:['Fixture source']});
-const model=(id,satisfies,violates,status='proved',notes)=>({id,name:id.toUpperCase(),satisfies,violates,status,certificate:cert('paper'),description:'Fixture construction.',...(notes?{notes,stars:1}:{}),sources:['Fixture source'],source_names:['Fixture source']});
+const conjecture=(id,premises,conclusion,notes,tier)=>({id,premises,conclusion,status:'conjectured',certificate:cert('paper'),proof:'',notes,...(tier?{tier}:{}),sources:['Fixture source'],source_names:['Fixture source']});
+const model=(id,satisfies,violates,status='proved',notes)=>({id,name:id.toUpperCase(),satisfies,violates,status,certificate:cert('paper'),description:'Fixture construction.',...(notes?{notes}:{}),sources:['Fixture source'],source_names:['Fixture source']});
 const topic={id:'lynchpins-fixture',title:'Lynchpins fixture',background:[],
   principle_categories:[{id:'basic',name:'Basic principles'}],
   source_catalog:[{id:'paper',name:'A paper',kind:'published-paper'}]};
 const principles=['p','q','r','s'].map(id=>({id,name:id.toUpperCase(),statement:`Principle ${id}`,category:'basic'}));
 // The selftest topic: p ⇒ q proved, a model of p violating s, and six recorded conjectures: the results
-// q ⊢ r (notes), r ⊢ p (notes, rated three stars), p ⊢ s (already refuted) and p ∧ r ∧ s ⊢ q (more than
+// q ⊢ r (notes), r ⊢ p (notes, ranked gold by hand), p ⊢ s (already refuted) and p ∧ r ∧ s ⊢ q (more than
 // two premises), and the models m3 (q ∧ s; ¬p), claiming q ∧ s ⊬ p and q ∧ s ⊬ ⊥, and m5 (q; ¬s), whose
 // claims are already witnessed. The stored shares and rankings are what pmap.py computes for it.
-const conjectures=[conjecture('qr',['q'],'r','Try a two-point frame; see the *Notes* field.'),conjecture('rp',['r'],'p','A permutation model might do.',3),
+const conjectures=[conjecture('qr',['q'],'r','Try a two-point frame; see the *Notes* field.'),conjecture('rp',['r'],'p','A permutation model might do.','gold'),
   conjecture('ps',['p'],'s','Settled long ago.'),conjecture('prs',['p','r','s'],'q','Three premises.')];
 const share=(principles,questions,settled)=>({background:null,name:null,principles,negative:[],premises:2,questions,settled,open:questions-settled});
 // Stored statuses for the p ⇒ q / m1 fixture; p, q, r, s occupy bits 0–3.
@@ -55,15 +55,15 @@ const selection={principles:['p','q','r','s'],groups:[
 ]};
 const q=(premises,conclusion,yes,no)=>({kind:'question',premises,conclusion,yes,no});
 const check=(model,principle,yes,no)=>({kind:'check',model,principle,yes,no});
-const rec=(id,notes,kind='result')=>({id,kind,notes});
-const mrec=(id,notes)=>rec(id,notes,'model');
+const rec=(id,notes,tier,kind='result')=>({id,kind,notes,tier:tier||null});
+const mrec=(id,notes)=>rec(id,notes,null,'model');
 const report=(principles,classes,trivial,progress,rows,auto,recorded)=>({background:null,name:null,principles,negative:[],inconsistent_background:false,classes,trivial,fitting_models:['m1'],open:progress.open,progress,rows,auto,recorded});
 // pmap.py's stored rankings for this fixture: the central questions by the harmonic mean of
 // if yes and if no, the automatically generated conjectures by the larger side (each stated as
 // the answer to expect), and the recorded conjectures at their central rank.
 const row=(o)=>({kind:'question',...o});
 const chk=(model,principle,o)=>({kind:'check',model,principle,...o});
-const qr=[rec('qr','Try a two-point frame; see the *Notes* field.')], rp=[rec('rp','A permutation model might do.')], m3=[mrec('m3','A two-point model.')], m5=[mrec('m5','Two points.')];
+const qr=[rec('qr','Try a two-point frame; see the *Notes* field.')], rp=[rec('rp','A permutation model might do.','gold')], m3=[mrec('m3','A two-point model.')], m5=[mrec('m5','Two points.')];
 const rowsNone=[chk('m1','r',{yes:6,no:3,score:4,auto_rank:13,auto_claim:'not',rank:1}),
   row({premises:['p','r'],conclusion:'s',yes:3,no:5,score:3.8,auto_rank:15,auto_claim:'entails',rank:2}),
   row({premises:['q','r'],conclusion:'s',yes:4,no:3,score:3.4,auto_rank:21,auto_claim:'not',rank:3}),
@@ -86,20 +86,18 @@ const autoNone=[row({premises:['r'],conclusion:'false',yes:17,no:0,score:0,auto_
   row({premises:['p','s'],conclusion:'r',yes:0,no:8,score:0,auto_rank:11,auto_claim:'entails',rank:26}),rowsNone[5],rowsNone[0],rowsNone[13]];
 const recordedNone=[rowsNone[7],rowsNone[11],rowsNone[12],
   row({premises:['q','s'],conclusion:'p',yes:0,no:5,score:0,auto_rank:20,auto_claim:'entails',rank:28,conjectures:m3,claim:'not',tier:'bronze'}),
-  row({premises:['q'],conclusion:'false',rank:null,yes:null,no:null,status:'consistent',conjectures:m5,claim:'not',verdict:'proved'}),
+  row({premises:['q'],conclusion:'false',rank:null,yes:null,no:null,status:'consistent',conjectures:m5,claim:'not',tier:'bronze',verdict:'proved'}),
   row({premises:['p','r','s'],conclusion:'q',rank:null,yes:null,no:null,status:'outside',conjectures:[rec('prs','Three premises.')],claim:'entails',tier:'bronze'}),
-  row({premises:['p'],conclusion:'s',rank:null,yes:null,no:null,status:'refuted',conjectures:[rec('ps','Settled long ago.')],claim:'entails',verdict:'refuted'}),
-  row({premises:['q'],conclusion:'s',rank:null,yes:null,no:null,status:'refuted',conjectures:m5,claim:'not',verdict:'proved'})];
+  row({premises:['p'],conclusion:'s',rank:null,yes:null,no:null,status:'refuted',conjectures:[rec('ps','Settled long ago.')],claim:'entails',tier:'bronze',verdict:'refuted'}),
+  row({premises:['q'],conclusion:'s',rank:null,yes:null,no:null,status:'refuted',conjectures:m5,claim:'not',tier:'bronze',verdict:'proved'})];
 const rowsP=[row({premises:['r','s'],conclusion:'false',yes:2,no:2,score:2,auto_rank:4,auto_claim:'entails',rank:1}),chk('m1','r',{yes:2,no:1,score:1.3,auto_rank:5,auto_claim:'not',rank:2}),
   row({premises:['r'],conclusion:'s',yes:1,no:1,score:1,auto_rank:7,auto_claim:'entails',rank:3}),row({premises:['r'],conclusion:'false',yes:4,no:0,score:0,auto_rank:1,auto_claim:'not',rank:4}),
   row({premises:['s'],conclusion:'false',yes:3,no:0,score:0,auto_rank:2,auto_claim:'not',rank:5,conjectures:m3,claim:'not',tier:'bronze'}),
   row({premises:[],conclusion:'r',yes:3,no:0,score:0,auto_rank:3,auto_claim:'not',rank:6,conjectures:qr,claim:'entails',tier:'bronze'}),
   row({premises:['s'],conclusion:'r',yes:0,no:2,score:0,auto_rank:6,auto_claim:'entails',rank:7})];
 const autoP=[rowsP[3],rowsP[4],rowsP[5],rowsP[0],rowsP[1],rowsP[6],rowsP[2]];
-const recordedP=[rowsP[4],rowsP[5],row({premises:[],conclusion:'s',rank:null,yes:null,no:null,status:'refuted',conjectures:[rec('ps','Settled long ago.'),mrec('m5','Two points.')],claim:'entails',verdict:'refuted'})];
-const fixture={topic,principles,server_analysis:{conjectures:{
-  ps:{status:'refuted',models:['m1']},m5:{status:'proved',models:['m1']},
-}},results:[rule('pq',['p'],'q'),...conjectures],models:[model('m1',['p'],['s']),model('m3',['q','s'],['p'],'conjectured','A two-point model.'),model('m5',['q'],['s'],'conjectured','Two points.')],
+const recordedP=[rowsP[4],rowsP[5],row({premises:[],conclusion:'s',rank:null,yes:null,no:null,status:'refuted',conjectures:[rec('ps','Settled long ago.'),mrec('m5','Two points.')],claim:'entails',tier:'bronze',verdict:'refuted'})];
+const fixture={topic,principles,results:[rule('pq',['p'],'q'),...conjectures],models:[model('m1',['p'],['s']),model('m3',['q','s'],['p'],'conjectured','A two-point model.'),model('m5',['q'],['s'],'conjectured','Two points.')],
   progress:[{...share([],33,6),selection},share(['p'],7,1)],
   lynchpins:{skipped:null,reports:[
     report([],[['p'],['q'],['r'],['s']],[],share([],33,6),rowsNone,autoNone,recordedNone),
@@ -148,13 +146,13 @@ try {
   assert.ok(det().querySelector('[data-lynchpin="q|q+r|s"] button[data-principle="r"]'),'principles are clickable');
   // A row that a recorded conjecture asks about is starred here too, with a link to the record.
   const starred=det().querySelector('[data-lynchpin="q|q|r"]');
-  assert.equal(starred.querySelector('.stars').textContent,'★☆☆');
+  assert.equal(starred.dataset.starred,'bronze'); assert.ok(starred.querySelector('.star.iridescent.bronze'),'notes alone earn a bronze star');
   assert.equal(starred.querySelector('details'),null,'no dropdown of notes');
   assert.equal(starred.querySelector('.links button[data-open-result="qr"]').textContent,'details','just a link to the record');
-  assert.equal(det().querySelectorAll('tbody .stars[role=img]').length,3,'rows without a rated conjecture carry no star');
-  assert.ok(det().querySelector('[data-lynchpin="q|r|p"] .stars[title^=Crucial]'),'three stars for the highest rating');
-  assert.match(det().querySelector('[data-lynchpin="q|r|p"] .stars').title,/^Crucial /);
-  assert.equal(stmt(dom,'q|q+s|false'),'★☆☆Q ∧ S ⊢ ⊥ details','a central question reads as a question whatever a record claims');
+  assert.equal(det().querySelectorAll('[data-starred]').length,3,'rows without a noted conjecture carry no star');
+  assert.ok(det().querySelector('[data-lynchpin="q|r|p"] .star.iridescent.gold'),'a record ranked gold by hand shows a gold star');
+  assert.match(det().querySelector('[data-lynchpin="q|r|p"] .star').title,/^gold: /);
+  assert.equal(stmt(dom,'q|q+s|false'),'★Q ∧ S ⊢ ⊥ details','a central question reads as a question whatever a record claims');
   // The verdict is what the question is about, so there is nothing for a
   // verdict readout to say. The principle reads as it does in the tables above.
   assert.equal(det().querySelector('[data-lynchpin="check|m1|r"] button[data-verdict]'),null,'model checks do not offer an empty verdict');
@@ -185,7 +183,7 @@ try {
   assert.equal(stmt(dom,'q|r+s|q','open-auto'),'R ∧ S ⊢ Q','a refutation would settle 10, a proof none: expect the proof');
   assert.deepEqual(scores(dom,'q|r+s|q','open-auto'),[0,10]);
   assert.equal(auto().querySelector('th:nth-child(2)').textContent,'Conjecture');
-  assert.ok(auto().querySelector('[data-lynchpin="q|q|r"] .stars[title^=Interesting]'),'starred here too');
+  assert.ok(auto().querySelector('[data-lynchpin="q|q|r"] .star.iridescent.bronze'),'starred here too');
 
   // Conjectures: the questions the records ask, in the same table, at their central rank. Open
   // ones sit at their rank with scores; settled ones are hidden until Show resolved.
@@ -195,27 +193,28 @@ try {
   assert.deepEqual([...recorded().querySelectorAll('tbody tr td.rank')].map(td=>td.textContent),['8','12','13','28','—'],'central ranks, wherever they fall');
   assert.deepEqual(scores(dom,'q|r|p','open-recorded'),[4,2]);
   // A model conjectures against the entailment: it reads with ⊬ and its scores are what confirming or refuting it settles.
-  assert.equal(stmt(dom,'q|q+s|p','open-recorded'),'★☆☆Q ∧ S ⊬ P details');
+  assert.equal(stmt(dom,'q|q+s|p','open-recorded'),'★Q ∧ S ⊬ P details');
   assert.deepEqual(scores(dom,'q|q+s|p','open-recorded'),[5,0],'flipped from the question\'s 0 / 5');
   assert.equal(recorded().querySelector('[data-lynchpin="q|q+s|p"]').dataset.claim,'not');
-  assert.equal(stmt(dom,'q|q+s|false','open-recorded'),'★☆☆Q ∧ S ⊬ ⊥ details'); assert.deepEqual(scores(dom,'q|q+s|false','open-recorded'),[1,10]);
-  assert.equal(stmt(dom,'q|q|r','open-recorded'),'★☆☆Q ⊢ R details','a result claims the entailment');
+  assert.equal(stmt(dom,'q|q+s|false','open-recorded'),'★Q ∧ S ⊬ ⊥ details'); assert.deepEqual(scores(dom,'q|q+s|false','open-recorded'),[1,10]);
+  assert.equal(stmt(dom,'q|q|r','open-recorded'),'★Q ⊢ R details','a result claims the entailment');
   assert.equal(recorded().querySelector('th:nth-child(2)').textContent,'Conjecture');
-  assert.ok(recorded().querySelector('[data-lynchpin="q|r|p"] .stars[title^=Crucial]'),'three stars for the highest rating');
+  assert.ok(recorded().querySelector('[data-lynchpin="q|r|p"] .star.iridescent.gold'),'a record ranked gold by hand shows a gold star');
   assert.equal(recorded().querySelector('[data-lynchpin="q|r|p"] .links button[data-open-result="rp"]').title,'rp');
   const outside=recorded().querySelector('[data-lynchpin="q|p+r+s|q"]');
   assert.equal(outside.dataset.status,'outside'); assert.equal(outside.querySelector('td.rank').textContent,'—');
   assert.deepEqual(scores(dom,'q|p+r+s|q','open-recorded'),[null,null]);
   assert.equal(outside.querySelector('.status').textContent,'more than two premises');
-  assert.equal(stmt(dom,'q|p+r+s|q','open-recorded').replace(/\s+/g,' '),'★☆☆P ∧ R ∧ S ⊢ Q more than two premises details');
+  assert.equal(stmt(dom,'q|p+r+s|q','open-recorded').replace(/\s+/g,' '),'★P ∧ R ∧ S ⊢ Q more than two premises details');
   doc.getElementById('show-resolved').click();
-  assert.equal(recorded().querySelectorAll('.conj-catalogue tbody tr').length,6,'One row per record');
-  const settled=recorded().querySelector('.stmt[data-open-result="ps"]').closest('tr');
-  assert.equal(settled.querySelector('.fate').textContent,'refuted');
-  assert.ok(settled.querySelector('.settled [data-open-model="m1"]'));
-  const witnessed=recorded().querySelector('.stmt[data-open-model="m5"]').closest('tr');
-  assert.equal(witnessed.querySelector('.fate').textContent,'confirmed');
-  assert.ok(witnessed.querySelector('.settled [data-open-model="m1"]'));
+  assert.deepEqual(keys(dom,'open-recorded'),['q|r|p','q|q+s|false','q|q|r','q|q+s|p','q|q|false','q|p+r+s|q','q|p|s','q|q|s'],'Show resolved adds the settled conjectures');
+  const settled=recorded().querySelector('[data-lynchpin="q|p|s"]');
+  assert.equal(settled.dataset.status,'refuted'); assert.equal(settled.querySelector('.status').textContent,'refuted','a result conjecture whose entailment is refuted is refuted');
+  assert.deepEqual(scores(dom,'q|p|s','open-recorded'),[null,null]); assert.equal(settled.querySelector('td.rank').textContent,'—');
+  const witnessed=recorded().querySelector('[data-lynchpin="q|q|s"]');
+  assert.equal(witnessed.dataset.status,'refuted'); assert.equal(witnessed.querySelector('.status').textContent,'proved','a model conjecture whose entailment is refuted is proved');
+  assert.equal(stmt(dom,'q|q|s','open-recorded'),'★Q ⊬ S proved details');
+  assert.equal(recorded().querySelector('[data-lynchpin="q|q|false"] .status').textContent,'proved','a witnessed consistency claim is proved');
   doc.getElementById('show-resolved').click();
   assert.equal(recorded().querySelector('[data-lynchpin="q|p|s"]'),null);
   // Each dropdown remembers its state across a re-render.
@@ -257,15 +256,15 @@ try {
   assert.equal(doc2.getElementById('open-progress').textContent,'6 (85.7%) of 7 questions with up to two premises are open.','the stored share for the p background');
   assert.equal(det2.querySelectorAll('tbody tr').length,rowsP.length);
   assert.deepEqual(keys(dom2,'lynchpins').slice(0,2),['q|r+s|false','check|m1|r'],'r ∧ s ⊢ ⊥ at 2 / 2 leads under p');
-  assert.ok(stmt(dom2,'q||r').replace(/^★☆☆/,'').startsWith('⊤ ⊢ R'),'q ⊢ r reads as ⊤ ⊢ r under p, starred');
+  assert.ok(stmt(dom2,'q||r').replace(/^★/,'').startsWith('⊤ ⊢ R'),'q ⊢ r reads as ⊤ ⊢ r under p, starred');
   assert.equal(det2.querySelector('[data-lynchpin="q|q|r"]'),null,'q is in the True class and asks nothing');
   assert.deepEqual(scores(dom2,'q|r+s|false'),[2,2]);
-  assert.equal(stmt(dom2,'q||r','open-auto'),'★☆☆⊤ ⊬ R details','expected to fail: a proof would settle 3, a refutation none');
+  assert.equal(stmt(dom2,'q||r','open-auto'),'★⊤ ⊬ R details','expected to fail: a proof would settle 3, a refutation none');
   assert.deepEqual(keys(dom2,'open-recorded'),['q|s|false','q||r'],'q ⊢ r becomes ⊤ ⊢ r under p; p ⊢ s is settled');
-  assert.equal(stmt(dom2,'q|s|false','open-recorded'),'★☆☆S ⊬ ⊥ details'); assert.deepEqual(scores(dom2,'q|s|false','open-recorded'),[0,3]);
+  assert.equal(stmt(dom2,'q|s|false','open-recorded'),'★S ⊬ ⊥ details'); assert.deepEqual(scores(dom2,'q|s|false','open-recorded'),[0,3]);
 
   // A sparse map is not ranked, but its recorded conjectures are still listed and scored.
-  const sparseReport=report([],[['p'],['q'],['r'],['s']],[],share([],38,0),[],[],[row({premises:['q'],conclusion:'r',yes:2,no:2,rank:null,claim:'entails',conjectures:qr})]);
+  const sparseReport=report([],[['p'],['q'],['r'],['s']],[],share([],38,0),[],[],[row({premises:['q'],conclusion:'r',yes:2,no:2,rank:null,tier:'bronze',claim:'entails',conjectures:qr})]);
   const dom3=page({topic,principles,results:[conjectures[0]],models:[],progress:[share([],38,0)],lynchpins:{skipped:'100% of the questions are open',reports:[sparseReport]}}),doc3=dom3.window.document;
   show(dom3,'open'); open(dom3,true); open(dom3,true,'open-auto'); open(dom3,true,'open-recorded');
   const det3=doc3.getElementById('lynchpins');
@@ -340,9 +339,9 @@ try {
 
   positive('s').click();
   fd.getElementById('show-resolved').click();
-  assert.ok(fd.querySelector('.conj-catalogue .stmt[data-open-result="ps"]'),'The catalogue includes hidden principles');
+  assert.ok(!keys(filtered,'open-recorded').some(k=>k.split(/[|+]/).includes('s')),'Show resolved respects hidden principles too');
   positive('s').click();
-  assert.ok(fd.querySelector('.conj-catalogue .stmt[data-open-result="ps"]'));
+  assert.ok(keys(filtered,'open-recorded').includes('q|p|s'),'showing S restores its resolved conjecture');
 
   // More than 30 rows: hiding a principle that occupies the original top 30
   // must fill both rankings from later entries, in each list's own order.
@@ -373,8 +372,8 @@ try {
 
   // A grouped row lists interchangeable conclusions; hiding the first one must
   // not hide the whole question, and every alternative remains clickable.
-  const claims=[conjecture('claim-r',['p','q'],'r','First route.'),conjecture('claim-s',['p','q'],'s','Second route.',3)];
-  const alternatives={...q(['p','q'],'r',6,4),conclusions:['r','s'],rank:1,auto_rank:1,auto_claim:'not',conjectures:[rec('claim-r','First route.'),rec('claim-s','Second route.')]};
+  const claims=[conjecture('claim-r',['p','q'],'r','First route.'),conjecture('claim-s',['p','q'],'s','Second route.','gold')];
+  const alternatives={...q(['p','q'],'r',6,4),conclusions:['r','s'],rank:1,auto_rank:1,auto_claim:'not',tier:'gold',conjectures:[rec('claim-r','First route.'),rec('claim-s','Second route.','gold')]};
   const groupedData={topic,principles,results:[rule('prs',['p','r'],'s'),rule('qsr',['q','s'],'r'),...claims],models:[],
     lynchpins:{reports:[report([],principles.map(p=>[p.id]),[],share([],10,2),[alternatives],[alternatives],
       claims.map((c,i)=>({...q(c.premises,c.conclusion,6,4),rank:1,claim:'entails',conjectures:[alternatives.conjectures[i]]})))]}};
@@ -384,7 +383,7 @@ try {
   assert.match(groupRow('lynchpins').textContent,/P ∧ Q ⊢ R or S/);
   assert.match(groupRow('open-auto').textContent,/P ∧ Q ⊬ R or S/);
   assert.equal(groupRow('lynchpins').querySelectorAll('.links button').length,2,'both records keep their details links');
-  assert.ok(groupRow('lynchpins').querySelector('.stars[title^=Crucial]'));
+  assert.ok(groupRow('lynchpins').querySelector('.star.gold'));
   assert.match(groupRow('lynchpins').querySelector('.equivalent-conclusions').title,/Equivalent under these premises/);
   groupRow('lynchpins').querySelector('[data-principle="s"]').click();
   assert.equal(gd.querySelector('#pop .pop-t').textContent,'S','the second alternative opens its principle');
@@ -410,8 +409,8 @@ try {
   // Equivalent premise combinations remain whole when filtered, independently
   // of the equivalent conclusions. Original recorded claims stay separate.
   const ap=['p','q','r','s','u','c','d'].map(id=>({id,name:id.toUpperCase(),statement:`Principle ${id}`,category:'basic'}));
-  const ac=[conjecture('pqc',['p','q'],'c','Pair route.'),conjecture('ud',['u'],'d','Single route.',2)];
-  const ar={...q(['p','q'],'c',9,6),premise_sets:[['p','q'],['r','s'],['u']],conclusions:['c','d'],rank:1,auto_rank:1,auto_claim:'not',conjectures:[rec('pqc','Pair route.'),rec('ud','Single route.')]};
+  const ac=[conjecture('pqc',['p','q'],'c','Pair route.'),conjecture('ud',['u'],'d','Single route.','silver')];
+  const ar={...q(['p','q'],'c',9,6),premise_sets:[['p','q'],['r','s'],['u']],conclusions:['c','d'],rank:1,auto_rank:1,auto_claim:'not',tier:'silver',conjectures:[rec('pqc','Pair route.'),rec('ud','Single route.','silver')]};
   const adata={topic,principles:ap,results:[rule('pqu',['p','q'],'u'),rule('rsu',['r','s'],'u'),
     ...['p','q','r','s'].map(p=>rule('u'+p,['u'],p)),rule('ucd',['u','c'],'d'),rule('udc',['u','d'],'c'),...ac],models:[],
     lynchpins:{reports:[report([],ap.map(p=>[p.id]),[],share([],10,2),[ar],[ar],
@@ -452,7 +451,7 @@ try {
   // It runs on whichever such conjecture the classicism data currently records (the first, Base 1's
   // Transversal, was settled on 1 October 2026), and is skipped while there is none.
   const classicism=siteData('classicism');
-  const named=classicism.models.find(m=>m.status==='conjectured'&&m.model_check);
+  const named=classicism.models.find(m=>m.status==='conjectured'&&m.model_check&&m.tier);
   if(named) {
   const real=page(classicism),rd=real.window.document;
   show(real,'open');open(real,true,'lynchpins');open(real,true,'open-recorded');
@@ -462,7 +461,8 @@ try {
     for(const section of ['lynchpins','open-recorded']) {
       const tr=rd.querySelector(`#${section} [data-lynchpin="${key}"]`);
       assert.ok(tr,`${section}: Base 1 ${principle} is visible with default filters`);
-      if (Number.isInteger(named.stars)) assert.ok(tr.querySelector('.stars').textContent.startsWith('★'.repeat(named.stars)));
+      assert.equal(tr.dataset.starred,named.tier);
+      assert.ok(tr.querySelector(`.star.iridescent.${named.tier}`));
       assert.ok(tr.querySelector(`[data-open-model="${namedId}"]`));
     }
     assert.deepEqual(scores(real,key,'open-recorded'),scores(real,key,'lynchpins'));
@@ -472,11 +472,11 @@ try {
   }
 
   // Negative model-check conjectures state the failed property explicitly.
-  const negativeCheck={...chk('m1','r',{yes:6,no:3}),rank:1,claim:'not',conjectures:[mrec('negative-check','A proposed failure.')]};
+  const negativeCheck={...chk('m1','r',{yes:6,no:3}),rank:1,claim:'not',tier:'bronze',conjectures:[mrec('negative-check','A proposed failure.')]};
   const negativeData={...fixture,models:[...fixture.models,model('negative-check',['p'],['s','r'],'conjectured','A proposed failure.')],
     lynchpins:{reports:[report([],principles.map(p=>[p.id]),[],share([],33,6),[negativeCheck],[negativeCheck],[negativeCheck])]}};
   const negativeModelPage=page(negativeData);show(negativeModelPage,'open');open(negativeModelPage,true,'open-recorded');
-  assert.equal(stmt(negativeModelPage,'check|m1|r','open-recorded'),'★☆☆M1: ¬R details');
+  assert.equal(stmt(negativeModelPage,'check|m1|r','open-recorded'),'★M1: ¬R details');
   assert.deepEqual(scores(negativeModelPage,'check|m1|r','open-recorded'),[3,6]);
 
   // A cut ranking (truncate_rankings in scripts/pmap.py) is whole down to its cut and partial below.
@@ -493,7 +493,7 @@ try {
   const ctoggle=id=>cd.querySelector(`#pr-filters [data-show-positive="${id}"]`).click();
   // 27 questions are open and the 16 stored question rows stand for one each.
   assert.equal(listed('lynchpins'),17);
-  assert.equal(tail('lynchpins'),'Open questions truncated: 11 more among the shown principles, ranked after 14, are not stored on this page. The content bundle can write out the full ranking.');
+  assert.equal(tail('lynchpins'),'Open questions truncated: 11 more among the shown principles, ranked after 14, are not stored on this page. The content bundle has the full ranking.');
   assert.equal(cd.querySelector('#lynchpins tr.truncated a').getAttribute('href'),'fixture-map.zip');
   assert.equal(cd.querySelector('#lynchpins tbody').lastElementChild.className,'truncated','the message ends the list');
   assert.equal(tail('open-auto'),tail('lynchpins'),'both rankings leave out the same questions');
@@ -510,7 +510,7 @@ try {
   assert.match(tail('lynchpins'),/^Open questions truncated: 2 more /);
   ctoggle('p');   // q: ⊢ q alone is open, and no stored row is shown
   assert.equal(listed('lynchpins'),0);
-  assert.equal(tail('lynchpins'),'Open questions truncated: 1 more among the shown principles, ranked after 14, is not stored on this page. The content bundle can write out the full ranking.');
+  assert.equal(tail('lynchpins'),'Open questions truncated: 1 more among the shown principles, ranked after 14, is not stored on this page. The content bundle has the full ranking.');
   // Without the mark nothing changes: a short list is simply short.
   const wholePage=page({...cutData,lynchpins:{skipped:null,reports:[report([],[['p'],['q'],['r'],['s']],[],share([],33,6),cutRows,[...cutRows].sort((a,b)=>a.auto_rank-b.auto_rank),recordedNone)]}});
   show(wholePage,'open');open(wholePage,true,'lynchpins');
@@ -518,7 +518,7 @@ try {
   assert.equal(wholePage.window.document.querySelector('#lynchpins .truncated'),null);
 
   assert.deepEqual(errors,[]);
-  console.log('PASS: settled share, Central Questions by the harmonic mean, Automatically Generated Conjectures stated as the answer to expect, and Conjectures in their records\' direction at their central rank, all in one format with ratings and a details link, collapsed and lazy, True class under a stored background, none for an ad-hoc background, sparse maps, and inconsistent backgrounds.');
+  console.log('PASS: settled share, Central Questions by the harmonic mean, Automatically Generated Conjectures stated as the answer to expect, and Conjectures in their records\' direction at their central rank, all in one format with tiered stars and a details link, collapsed and lazy, True class under a stored background, none for an ad-hoc background, sparse maps, and inconsistent backgrounds.');
 } finally {
   for(const dom of pages) dom.window.close();
 }

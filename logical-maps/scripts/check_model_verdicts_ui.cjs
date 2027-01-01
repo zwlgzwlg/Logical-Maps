@@ -28,7 +28,7 @@ try{
   // Three columns, named and counted, in the order a reader asks about.
   const cols=[...page.querySelectorAll('.verdict-columns section.verdict-col')];
   const heads=cols.map(c=>c.querySelector('h3.verdict-group'));
-  assert.deepEqual(heads.map(h=>h.firstChild.textContent.trim()),['Satisfied','Violated','Unsettled'],'Three columns, verdict first');
+  assert.deepEqual(heads.map(h=>h.firstChild.textContent.trim()),['Satisfied','Violated','Unknown'],'Three columns, verdict first');
   assert.deepEqual(heads.map(h=>h.querySelector('.n').textContent),['2','2','1'],'Each counts everything it covers, shown or not');
   const named=el=>[...el.querySelectorAll(':scope > ul.verdict-list [data-principle]')].map(b=>b.dataset.principle);
   const groups=Object.fromEntries(cols.map((c,i)=>{const details=c.querySelector('details.derived-verdicts');
@@ -37,8 +37,8 @@ try{
   assert.deepEqual(groups.Satisfied.hidden,['c'],'The derived one waits behind the toggle');
   assert.deepEqual(groups.Violated.listed,['b']);
   assert.deepEqual(groups.Violated.hidden,['d']);
-  assert.deepEqual(groups.Unsettled.listed,['e'],'Nothing is derived about a principle the model leaves open');
-  assert.equal(groups.Unsettled.details,null,'So that column has no toggle');
+  assert.deepEqual(groups.Unknown.listed,['e'],'Nothing is derived about a principle the model leaves open');
+  assert.equal(groups.Unknown.details,null,'So that column has no toggle');
   assert.equal(page.querySelectorAll('.verdict-columns [data-principle]').length,data.principles.length,'Every principle appears exactly once');
   for (const key of ['Satisfied','Violated']) {
     assert.equal(groups[key].details.open,false,`The ${key.toLowerCase()} toggle starts closed`);
@@ -90,7 +90,7 @@ try{
   // The mark stays where no heading gives it: the theory explorer's own list.
   d.querySelector('.tab[data-tab="models"]').click();
   d.querySelector('#models [data-ex-inspect="model"][data-id="m"]').click();
-  const explorer=d.querySelector('#model-principles [data-assumption-row="a"] [data-open-arg="m"]');
+  const explorer=d.querySelector('#model-principles [data-assumption-row="a"] [data-verdict]');
   assert.equal(explorer.querySelector('.model-flag').textContent,'✓','The explorer still shows the verdict itself');
   const derivedRow=d.querySelector('#model-principles [data-assumption-row="c"]');
   assert.equal(derivedRow.querySelector('.model-flag').textContent,'✓ derived');

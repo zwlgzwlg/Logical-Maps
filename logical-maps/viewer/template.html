@@ -82,13 +82,7 @@
   .minor-toggle { color: var(--ink-2); font-size: 13px; white-space: nowrap; cursor: pointer; }
   .changes-summary { color: var(--ink-2); font-size: 13px; margin: 4px 0 8px; }
   table.changes tr.new td.mono { font-weight: 600; }
-  /* So is a model's list of verdicts. Its cell takes the width the other columns leave, not the text's. */
-  table.changes td.stmt { width: 100%; }
-  table.changes .one-line { contain: inline-size; min-width: 16em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .changes-more { margin: 10px 0; }
-  /* The credit is one clipped line, given in full on hover, so that it never sets a row's height. */
-  table.changes td.credit { width: 15em; }
-  table.changes td.credit div { width: 15em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   /* Progress over time, above the Changes list: one step chart, four views. */
   .history-box { margin: 0 0 14px; border: 1px solid var(--line); border-radius: 4px; background: var(--panel); }
   .history-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 8px 10px 0; }
@@ -156,13 +150,11 @@
   .theorems-count { font: 400 12px var(--mono); color: var(--ink-3); }
   .theorems-hint { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; white-space: nowrap; }
   .theorems-hint .lnk { font-size: 11px; }
-  .list-filters { display: none; }
   .theorems-group { margin: 10px 0; }
   .theorems-group > summary { cursor: pointer; font: 600 14px/1.5 var(--sans); padding: 4px 0; }
   .theorems-group > summary .n { font: 400 12px var(--mono); color: var(--ink-3); margin-left: 6px; }
   .theorems-group table.results { margin: 2px 0 6px; }
-  .theorems-group table.results td.stmt { overflow-wrap: anywhere; }
-  .theorems-group table.results td:last-child { text-align: right; }
+  .theorems-group table.results td:last-child { white-space: nowrap; text-align: right; }
   /* The list is of recorded results as they stand, so nothing here is assumed: the sidebar's
      background controls and dock stay out of the way. */
   #pane-theorems .pr-actions, #pane-theorems .background-dock, #pane-theorems #background-divider { display: none; }
@@ -202,13 +194,13 @@
   #graph-details-hint { flex: none; margin: 0; padding: 8px 12px; color: var(--ink-3); font-size: 13px; }
   #graph { grid-row: 2; width: 100%; height: 100%; min-height: 0; display: block; cursor: grab; touch-action: none; }
   #graph:active { cursor: grabbing; }
-  .graph-tools { grid-row: 1; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 6px; padding: 12px; pointer-events: none; }
+  .graph-tools { grid-row: 1; display: flex; align-items: flex-start; gap: 6px; padding: 12px; pointer-events: none; }
   .graph-tools > * { pointer-events: auto; }
   /* A warning panel is inset from the edges; the tools would show around it. */
   .graph-area.warned .graph-tools { visibility: hidden; }
   .graph-tools .graph-tool-buttons { margin-left: auto; display: flex; gap: 6px; }
   .graph-tools .btn[aria-pressed="true"] { background: var(--hl); border-color: var(--accent); }
-  .graph-search { flex: 1 1 125px; max-width: 280px; min-width: 0; }
+  .graph-search { width: 280px; max-width: calc(100% - 48px); min-width: 0; }
   .graph-search .search { width: 100%; margin: 0; }
   #graph-search-status, #lat-search-status { display: block; width: fit-content; max-width: 100%; background: var(--panel); color: var(--ink-2); font-size: 12px; }
   #graph-search-status:not(:empty), #lat-search-status:not(:empty) { padding: 2px 6px; }
@@ -375,8 +367,6 @@
   table.results tr { cursor: pointer; }
   table.results tr:hover td { background: var(--panel-2); }
   table.results tr.filtered td { opacity: .4; }
-  /* Only the five-column log may scroll sideways, not the chart or filters. */
-  #results { overflow-x: auto; }
   table.changes tr.revision td.stmt { padding-left: 20px; }
   .badge.revised { font-style: italic; }
   .revision-list { color: var(--ink-2); }
@@ -940,14 +930,6 @@
   @media (prefers-reduced-motion: reduce) { .iridescent { animation: none; } }
   @media (max-width: 1000px) { .ex { gap: 24px; } }
   @media (max-width: 760px) {
-    /* Let the ranked lists and their shared sidebar each use the full phone width. */
-    #pane-theorems[data-active="true"], #pane-open[data-active="true"] {
-      grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr);
-    }
-    .list-filters.lnk { display: block; padding: 10px 16px; text-align: left; border-bottom: 1px solid var(--line); }
-    .list-filters ~ #sidebar-divider, .list-filters[aria-expanded="false"] ~ #graph-sidebar,
-    .list-filters[aria-expanded="true"] ~ .open-content { display: none; }
-    .theorems-hint { white-space: normal; }
     .principle-line { font-size: 13px; line-height: 1.5; }
     .app { margin: 16px 0 0; height: calc(100vh - 16px); height: calc(100dvh - 16px); }
     header.top { gap: 8px 16px; padding: 0 16px 14px; }
@@ -1099,11 +1081,8 @@
 </div>
 <div id="floating-details"><div id="pop" class="pop" hidden></div></div>
 
-<script type="application/json" id="map-data">/*__PMAP_DATA__*/null</script>
 <script>
-// Parse the large map as data instead of compiling it as JavaScript.
-const DATA = JSON.parse(document.getElementById('map-data').textContent);
-document.getElementById('map-data').remove();
+const DATA = /*__PMAP_DATA__*/null;
 // Undo the build's size encoding (compact_viewer_payload in scripts/pmap.py), restoring the
 // payload exactly: lynchpin rows stored as tables with dictionary-encoded ids, the automatic
 // conjectures as the rows reordered by `auto_rank`, and repeated model arguments as references.
@@ -1183,8 +1162,7 @@ function restoreRepeats(D) {
     for (const m of D.models || []) {
       if (m.arguments) m.arguments = m.arguments.map(a => {
         if (!a || a.$ref === undefined) return a;
-        // Detail loads replace fields on each argument, never edit their contents.
-        const copy = {...shared[a.$ref]};
+        const copy = JSON.parse(JSON.stringify(shared[a.$ref]));
         SHARED_ARGUMENT.set(copy, a.$ref);
         return copy;
       });
@@ -1223,7 +1201,7 @@ function needChunk(name) {
         const fill = x => {
           if (!part.model_details[x.$detail]) return;
           Object.assign(x, part.model_details[x.$detail]);
-          delete x.$detail; delete x.$refs; delete x.$verified;
+          delete x.$detail; delete x.$refs;
         };
         for (const m of [...MODELS, ...GROUPS]) { fill(m); (m.arguments || []).forEach(fill); }
       } else Object.assign(DATA, part);
@@ -1238,24 +1216,22 @@ const modelChunks = new Map(Object.entries(DATA.model_chunks || {}));
 const allModelChunks = [...new Set(modelChunks.values())];
 function pageChunk(sel) {
   if (sel?.type === 'group') return modelChunks.get(sel.id);
-  if (sel?.type === 'model' || sel?.type === 'model-verdict') return modelChunks.get(byMid.get(sel.id)?.group || '');
+  if (sel?.type === 'model') return modelChunks.get(byMid.get(sel.id)?.group || '');
 }
 function onChunkLoaded(name) {
   if (name === 'conjectures' && state.tab === 'open') renderLynchpins();
   if (allModelChunks.includes(name)) {
     if (pageChunk(state.page) === name) renderPage(state.page);
-    const links = document.getElementById('pending-lean-links');
-    if (links && pageChunk(state.selected) === name) fillVerdictLinks(links, state.selected);
     if (state.search && !allModelChunks.some(k => chunkStatus[k] === 'loading')) renderResults();
   }
 }
-// Full records, verified popups and full-text searches can request model details.
+// Only full records and full-text searches need the longer model arguments.
 // If the reader leaves while loading, onChunkLoaded respects the new selection.
 function waitingForModels(el, sel = null) {
   const names = sel ? [pageChunk(sel)].filter(Boolean) : allModelChunks;
   const pending = names.map(needChunk).filter(Boolean);
   if (!pending.length) return false;
-  el.innerHTML = (sel && sel.type !== 'model-verdict' ? '<button class="btn small" id="page-back">← back</button>' : '')
+  el.innerHTML = (sel ? '<button class="btn small" id="page-back">← back</button>' : '')
     + (pending.includes('loading') ? '<p role="status">Loading model details…</p>'
       : '<p role="alert">Could not load model details. <button class="lnk" data-retry>Retry</button></p>');
   el.querySelector('#page-back')?.addEventListener('click', pageBack);
@@ -1378,7 +1354,7 @@ class Engine {
   constructor(ids, results, models, background = [], negativeBackground = [], verdicts = null) {
     this.negativeBackground = negativeBackground;
     this.ids = ids; this.background = background; this.rules = Object.freeze([...results]); this.byId = new Map(results.map(r => [r.id, r])); this.models = models;
-    this.cache = new Map(); this.across = new WeakMap(); this.holds = new Map(); this.fails = new Map(); this.failWhy = new Map(); this.modelConflicts = new Map();
+    this.cache = new Map(); this.across = new Map(); this.holds = new Map(); this.fails = new Map(); this.failWhy = new Map(); this.modelConflicts = new Map();
     // Preserve model order while indexing each sign for witness queries.
     this.heldBy = new Map(); this.failedBy = new Map();
     let failures;
@@ -1407,22 +1383,11 @@ class Engine {
       this.fails.set(m.id, f); this.failWhy.set(m.id, new FailChains(this, m, f));
     }
   }
-  // A premise id never contains a comma. Most queries have at most one.
-  key(P) { return P.length < 2 ? (P[0] ?? '') : [...new Set(P)].sort().join(','); }
+  key(P) { return JSON.stringify([...new Set(P)].sort()); }
   cl(P) {
     const key = this.key(P);
     if (!this.cache.has(key)) this.cache.set(key, closure(P, this.rules, this.background));
     return this.cache.get(key);
-  }
-  // If a union of two closed sets adds a fact, the first rule to do it
-  // must use premises from both sides and have a conclusion in neither.
-  crosses(F, G) {
-    const {byPrem} = ruleIndex(this.rules);
-    if (!this.across.has(F)) { // the rules F leaves unfired, with their missing premises
-      const touched = new Set(); for (const f of F) for (const i of byPrem.get(f) || []) touched.add(i);
-      this.across.set(F, [...touched].map(i => this.rules[i]).filter(r => !F.has(r.conclusion)).map(r => [r.premises.filter(p => !F.has(p)), r.conclusion]));
-    }
-    return this.across.get(F).some(([rest, concl]) => !G.has(concl) && rest.every(p => G.has(p)));
   }
   // Whether conflict([...P, c], violates) is non-null, without its proof. Usually no rule fires on
   // cl(P) ∪ cl({c}) that did not fire on either part, so that is the closure; otherwise cl(P) is
@@ -1431,8 +1396,12 @@ class Engine {
     const F = this.cl(P).facts, G = this.cl([c]).facts;
     const bad = new Set([FALSE, ...this.negativeBackground, ...violates]);
     for (const v of bad) if (F.has(v) || G.has(v)) return true;
-    if (!this.crosses(F, G)) return false;
-    const {byPrem} = ruleIndex(this.rules);
+    const {byPrem} = ruleIndex(this.rules), key = this.key(P);
+    if (!this.across.has(key)) { // the rules cl(P) leaves unfired, with their missing premises
+      const touched = new Set(); for (const f of F) for (const i of byPrem.get(f) || []) touched.add(i);
+      this.across.set(key, [...touched].map(i => this.rules[i]).filter(r => !F.has(r.conclusion)).map(r => [r.premises.filter(p => !F.has(p)), r.conclusion]));
+    }
+    if (!this.across.get(key).some(([rest, concl]) => !G.has(concl) && rest.every(p => G.has(p)))) return false;
     const facts = new Set([...F, ...G]), todo = [...G].filter(x => !F.has(x));
     while (todo.length) for (const i of byPrem.get(todo.pop()) || []) {
       const r = this.rules[i];
@@ -1648,7 +1617,7 @@ let theoryE = null, theoryExcluded = new Map(), theoryRedundant = new Map(), the
 const CATEGORY_COLLAPSE_MIN = 16;
 if (principleGroups().length > 1 && P.length > CATEGORY_COLLAPSE_MIN)
   for (const g of principleGroups()) state.collapsed.add(g.id);
-const graphSearch = { matches: new Set(), index: 0, drawn: null };
+const graphSearch = { matches: new Set(), index: 0 };
 // A principle the topic's own background already settles, one way or the
 // other, can only sit in the True or False box. It starts hidden; the sidebar
 // still offers it. The reader's own assumptions are not consulted here.
@@ -1877,26 +1846,20 @@ function literalPair(a, b) {
   graphRelations.set(key, result);
   return result;
 }
-function literalImplication(premises, b) { return implicationsFrom(premises)(b); }
-// A graph row tests the same premises against many possible conclusions.
-function implicationsFrom(premises) {
+function literalImplication(premises, b) {
   const positive = premises.filter(p => !isNegative(p)), negative = premises.filter(isNegative).map(baseId);
   const conflict = graphInferenceE.conflict(positive, negative);
   const conflictProof = proof => [...new Set([...proof.via, ...(graphBackgroundExcluded.get(proof.target)?.via || [])])];
-  if (conflict) {
-    const via = conflictProof(conflict);
-    return () => ({status: 'inconsistent', via});
+  let result = {status: 'open', via: []};
+  if (conflict) result = {status: 'inconsistent', via: conflictProof(conflict)};
+  else if (isNegative(b)) {
+    const proof = graphInferenceE.conflict([...positive, baseId(b)], negative);
+    if (proof) result = {status: 'implies', via: conflictProof(proof)};
+  } else {
+    const {facts, why} = graphInferenceE.cl(positive);
+    if (facts.has(b)) result = {status: 'implies', via: chain(b, why, graphInferenceE.byId)};
   }
-  const {facts, why} = graphInferenceE.cl(positive);
-  return b => {
-    if (isNegative(b)) {
-      const proof = graphInferenceE.conflict([...positive, baseId(b)], negative);
-      if (proof) return {status: 'implies', via: conflictProof(proof)};
-    } else if (facts.has(b)) {
-      return {status: 'implies', via: chain(b, why, graphInferenceE.byId)};
-    }
-    return {status: 'open', via: []};
-  };
+  return result;
 }
 function literalFollows(literal) {
   return isNegative(literal) ? graphBackgroundExcluded.has(baseId(literal)) : graphBackgroundE.cl([]).facts.has(literal);
@@ -1927,17 +1890,10 @@ function witnesses(literals) {
 function splitLiterals(literals) {
   return { positive: literals.filter(l => !isNegative(l)), negative: literals.filter(isNegative).map(baseId) };
 }
-// Shading tests many of the same premises for conflict. Look up model
-// witnesses only when the caller actually needs to distinguish open cases.
-function inconsistency(literals) {
+function consistencyStatus(literals) {
   const {positive, negative} = splitLiterals(literals);
   const conflict = graphInferenceE.conflict(positive, negative);
   if (conflict) return {status: 'inconsistent', via: [...new Set([...conflict.via, ...(graphBackgroundExcluded.get(conflict.target)?.via || [])])], models: []};
-  return null;
-}
-function consistencyStatus(literals) {
-  const conflict = inconsistency(literals);
-  if (conflict) return conflict;
   const found = witnesses(literals);
   return found.models.length ? {status: 'consistent', via: [], ...found} : {status: 'open', via: [], models: []};
 }
@@ -1951,8 +1907,8 @@ function implicationStatus(premises, conclusion) {
     if (known.status !== 'open') return {via: [], models: [], ...known};
   }
   if (conclusion === FALSE) return {status: 'open', via: [], models: []};
-  const excluded = inconsistency([...premises, conclusion]);
-  if (excluded) return {status: 'excludes', via: excluded.via, models: []};
+  const excluded = consistencyStatus([...premises, conclusion]);
+  if (excluded.status === 'inconsistent') return {status: 'excludes', via: excluded.via, models: []};
   const found = witnesses([...premises, negate(conclusion)]);
   if (found.models.length) return {status: 'independent', via: [], ...found};
   if (state.showConj && premises.length > 1 && premises.every(p => !isNegative(p)) && !isNegative(conclusion)) {
@@ -2030,46 +1986,42 @@ function buildGraph() {
   // whose premises the pair implies and which implies the same conclusion.
   {
     const positive = nodes.filter(n => n.kind === 'class' && !isNegative(n.members[0]) && !literalFollows(n.members[0]));
+    const targets = nodes.filter(n => n.kind === 'class' && !isNegative(n.members[0]) && !literalFollows(n.members[0]));
     const factsOf = premises => graphInferenceE.cl(premises.filter(p => !isNegative(p))).facts;
     const single = new Map(positive.map(n => [n.id, factsOf([n.members[0]])]));
     const drawn = [...junctionByPremises.values()].map(j => {
       const origin = edges.find(e => e.from === j.id);
-      if (!origin || origin.premises.some(isNegative)) return null;
-      return {premises: origin.premises, facts: factsOf(origin.premises),
-        conflict: !!graphInferenceE.conflict(origin.premises)};
+      return origin ? {premises: origin.premises, facts: factsOf(origin.premises)} : null;
     }).filter(Boolean);
-    // Follow drawn conjunctions first. A drawn conflict settles the pair
-    // immediately; otherwise return all facts the diagram already shows.
-    const reach = (left, right) => {
-      const facts = new Set([...left, ...right]), used = new Set();
-      let grown = true;
+    // What the pair reaches by following drawn arrows and drawn conjunctions, chained.
+    const reach = (pa, pb) => {
+      const facts = new Set([...single.get(nodeFor(pa)), ...single.get(nodeFor(pb))]);
+      let conflict = false, grown = true;
       while (grown) {
         grown = false;
         for (const j of drawn) {
-          if (used.has(j) || !j.premises.every(p => facts.has(p))) continue;
-          if (j.conflict) return null;
-          used.add(j); grown = true;
+          if (j.used || !j.premises.every(p => !isNegative(p) && facts.has(p))) continue;
+          j.used = true; grown = true;
           for (const f of j.facts) facts.add(f);
+          if (graphInferenceE.conflict(j.premises, [])) conflict = true;
         }
       }
-      return facts;
+      for (const j of drawn) j.used = false;
+      return {facts, conflict};
     };
+    const covered = (reached, conclusion) => conclusion === FALSE ? reached.conflict : reached.facts.has(conclusion);
     for (let i = 0; i < positive.length; i++) for (let k = i + 1; k < positive.length; k++) {
       const a = positive[i], b = positive[k], pa = a.members[0], pb = b.members[0];
       const premiseKey = [a.id, b.id].sort().join(',');
       if (junctionByPremises.has(premiseKey)) continue;
-      // No new fact means no joint implication or conflict to draw. Avoid
-      // retaining a full proof tree for every pair of unrelated principles.
-      const left = single.get(a.id), right = single.get(b.id);
-      if (!graphInferenceE.crosses(left, right)) continue;
-      const reached = reach(left, right);
-      if (!reached) continue;
-      let conclusion = null, to = null;
-      if (graphInferenceE.conflict([pa, pb])) {
-        if (!graphInferenceE.conflict([pa]) && !graphInferenceE.conflict([pb])) { conclusion = FALSE; to = 'falsity'; }
+      const alone = c => single.get(a.id).has(c) || single.get(b.id).has(c);
+      let conclusion = null, to = null, reached = null;
+      const reachedOnce = () => reached || (reached = reach(pa, pb));
+      if (graphInferenceE.conflict([pa, pb], [])) {
+        if (!graphInferenceE.conflict([pa], []) && !graphInferenceE.conflict([pb], []) && !covered(reachedOnce(), FALSE)) { conclusion = FALSE; to = 'falsity'; }
       } else {
         const facts = factsOf([pa, pb]);
-        const target = positive.find(c => facts.has(c.members[0]) && !reached.has(c.members[0]));
+        const target = targets.find(c => c !== a && c !== b && facts.has(c.members[0]) && !alone(c.members[0]) && !covered(reachedOnce(), c.members[0]));
         if (target) { conclusion = target.members[0]; to = target.id; }
       }
       if (!conclusion) continue;
@@ -2100,23 +2052,20 @@ function buildGraph() {
     }
     // Include the complete proved implication relation, even when an
     // intermediate principle is hidden. Do not apply transitive reduction.
-    for (const a of classes) {
-      const implied = implicationsFrom([a.members[0]]);
-      for (const b of classes) {
-        if (a === b || literalFollows(b.members[0]) || have.has(a.id + '>' + b.id)) continue;
-        const st = implied(b.members[0]);
-        if (st.status === 'implies') addTransitive(a.id, b.id, [a.members[0]], b.members[0], st.via);
-      }
+    for (const a of classes) for (const b of classes) {
+      if (a === b || literalFollows(b.members[0]) || have.has(a.id + '>' + b.id)) continue;
+      const st = literalPair(a.members[0], b.members[0]);
+      if (st.status !== 'implies') continue;
+      addTransitive(a.id, b.id, [a.members[0]], b.members[0], st.via);
     }
     // Later rules can need both an earlier conclusion and one of the original
     // conjuncts. Query the full premise set, never each conjunct separately.
     for (const j of nodes.filter(n => n.kind === 'junction')) {
       const origin = edges.find(e => e.from === j.id);
       const inputs = new Set(edges.filter(e => e.to === j.id).map(e => e.from));
-      const implied = implicationsFrom(origin.premises);
       for (const b of classes) {
         if (inputs.has(b.id) || literalFollows(b.members[0])) continue;
-        const st = implied(b.members[0]);
+        const st = literalImplication(origin.premises, b.members[0]);
         if (st.status === 'implies') addTransitive(j.id, b.id, origin.premises, b.members[0], st.via);
       }
     }
@@ -2190,15 +2139,10 @@ function impliedArrows(edges) {
   const arrows = edges.filter(e => !e.toJunction);
   const outOf = new Map();
   for (const e of arrows) { if (!outOf.has(e.from)) outOf.set(e.from, []); outOf.get(e.from).push(e); }
-  // Cycle checks revisit the same starting box for many arrows.
-  const reachable = new Map();
   const reaches = (from, to) => {
-    if (!reachable.has(from)) {
-      const seen = new Set([from]);
-      for (const id of seen) for (const edge of outOf.get(id) || []) seen.add(edge.to);
-      reachable.set(from, seen);
-    }
-    return reachable.get(from).has(to);
+    const seen = new Set([from]), queue = [from];
+    for (let i = 0; i < queue.length; i++) for (const e of outOf.get(queue[i]) || []) { if (e.to === to) return true; if (!seen.has(e.to)) { seen.add(e.to); queue.push(e.to); } }
+    return false;
   };
   const implied = new Set();
   for (const e of arrows) {
@@ -2291,22 +2235,19 @@ function groupGraph(g) {
     if (value) { const box = constant(value); box.members.push(...n.members); redirect.set(n.id, box.id); }
     else nodes.push(n);
   }
-  const implied = new Map();
   for (const j of nodes.filter(n => n.kind === 'junction')) {
-    const fromJ = implicationsFrom(j.premises);
-    implied.set(j, fromJ);
     j.consequences = g.edges.filter(e => e.from === j.id);
-    const conflict = fromJ(FALSE);
+    const conflict = consistencyStatus(j.premises);
     let parent;
     if (conflict.status === 'inconsistent') {
       parent = constant(FALSE);
       j.equivalence = [{label: 'Conjunction ⇒ ⊥', status: {status: 'implies', via: conflict.via}}];
     } else {
       parent = nodes.find(n => n.kind === 'class'
-        && fromJ(n.members[0]).status === 'implies'
+        && literalImplication(j.premises, n.members[0]).status === 'implies'
         && j.premises.every(p => literalPair(n.members[0], p).status === 'implies'));
       if (parent) j.equivalence = [
-        {label: j.premises.map(name).join(' ∧ ') + ' ⇒ ' + name(parent.members[0]), status: fromJ(parent.members[0])},
+        {label: j.premises.map(name).join(' ∧ ') + ' ⇒ ' + name(parent.members[0]), status: literalImplication(j.premises, parent.members[0])},
         ...j.premises.map(p => ({label: name(parent.members[0]) + ' ⇒ ' + name(p), status: literalPair(parent.members[0], p)}))
       ];
     }
@@ -2318,8 +2259,7 @@ function groupGraph(g) {
   for (const j of ungrouped) {
     if (j.parent) continue;
     const peers = ungrouped.filter(k => k !== j && !k.parent
-      && k.premises.every(p => implied.get(j)(p).status === 'implies')
-      && j.premises.every(p => implied.get(k)(p).status === 'implies'));
+      && conjunctionProof(j.premises, k.premises) && conjunctionProof(k.premises, j.premises));
     if (!peers.length) continue;
     const box = {id: 'equiv:' + j.id, kind: 'equivalence', members: [], premises: j.premises, junctions: [j, ...peers]};
     nodes.push(box);
@@ -2846,7 +2786,6 @@ function renderGraph() {
   }
   warning.innerHTML = '';
   const g = buildGraph(); layout = computeLayout(g);
-  graphSearch.drawn = graphSearch.matches;
   const L = layout;
   // Positions always come from the full arrow set, so the reduction only
   // hides arrows and never moves a node.
@@ -2999,63 +2938,16 @@ function fit() {
   applyView();
   viewFitted = true;
 }
-// Keep the point under the cursor or between the fingers anchored as the
-// diagram scales. Only a single, stationary pointer can select a node.
-function wireDiagram(diagram, camera, draw, selectTarget) {
-  const points = new Map();
-  let tap = null;
-  const point = e => ({x: e.clientX, y: e.clientY});
-  function zoom(x, y, factor, dx = 0, dy = 0) {
-    const rect = diagram.getBoundingClientRect();
-    x -= rect.left; y -= rect.top;
-    const scale = Math.min(64, Math.max(0.001, camera.k * factor));
-    const ratio = scale / camera.k;
-    camera.tx = x + dx - (x - camera.tx) * ratio;
-    camera.ty = y + dy - (y - camera.ty) * ratio;
-    camera.k = scale;
-    draw();
-  }
-  diagram.addEventListener('pointerdown', e => {
-    if (e.button !== 0 || points.size >= 2) return;
-    points.set(e.pointerId, point(e));
-    tap = points.size === 1 ? {target: e.target, extend: e.shiftKey || e.metaKey || e.ctrlKey} : null;
-    diagram.setPointerCapture?.(e.pointerId);
-  });
-  diagram.addEventListener('pointermove', e => {
-    const before = points.get(e.pointerId);
-    if (!before) return;
-    const after = point(e), dx = after.x - before.x, dy = after.y - before.y;
-    if (tap && Math.abs(dx) + Math.abs(dy) <= 3) return;
-    tap = null;
-    if (points.size === 1) {
-      camera.tx += dx; camera.ty += dy;
-      draw();
-    } else {
-      // One contact moves per event. Keep the other fixed and move the
-      // midpoint by half the displacement, even when the fingers cross.
-      const [a, b] = points.values(), other = a === before ? b : a;
-      const span = p => Math.max(1, Math.hypot(p.x - other.x, p.y - other.y));
-      zoom((before.x + other.x) / 2, (before.y + other.y) / 2, span(after) / span(before), dx / 2, dy / 2);
-    }
-    points.set(e.pointerId, after);
-  });
-  function release(e) {
-    if (!points.delete(e.pointerId)) return;
-    const click = tap;
-    tap = null;
-    if (click && e.type === 'pointerup') selectTarget(click.target, click.extend);
-  }
-  diagram.addEventListener('pointerup', release);
-  diagram.addEventListener('pointercancel', release);
-  diagram.addEventListener('lostpointercapture', release);
-  diagram.addEventListener('wheel', e => {
-    e.preventDefault();
-    zoom(e.clientX, e.clientY, Math.exp(-e.deltaY * 0.0015));
-  }, {passive: false});
-}
-wireDiagram(svg, view, applyView, handleGraphClick);
-svg.addEventListener('pointermove', ev => { const t = ev.target.closest('.node,.junction,.edge-g'); hoverSoon(t ? (t.dataset.falsity ? { node: 'falsity' } : t.dataset.junction ? { node: t.dataset.junction } : t.dataset.class ? { node: t.dataset.class } : { result: t.dataset.connection || t.dataset.edge }) : null); });
-svg.addEventListener('pointerleave', () => hoverSoon(null));
+// pan / zoom
+(function () {
+  let drag = null;
+  svg.addEventListener('pointerdown', ev => { if (ev.button !== 0) return; drag = { x: ev.clientX, y: ev.clientY, tx: view.tx, ty: view.ty, moved: false, target: ev.target, extend: ev.shiftKey || ev.metaKey || ev.ctrlKey }; svg.setPointerCapture(ev.pointerId); });
+  svg.addEventListener('pointermove', ev => { if (!drag) return; const dx = ev.clientX - drag.x, dy = ev.clientY - drag.y; if (Math.abs(dx) + Math.abs(dy) > 3) drag.moved = true; view.tx = drag.tx + dx; view.ty = drag.ty + dy; applyView(); });
+  svg.addEventListener('pointerup', () => { if (drag && !drag.moved) handleGraphClick(drag.target, drag.extend); drag = null; });
+  svg.addEventListener('wheel', ev => { ev.preventDefault(); const f = Math.exp(-ev.deltaY * 0.0015); const r = svg.getBoundingClientRect(); const mx = ev.clientX - r.left, my = ev.clientY - r.top; view.tx = mx - (mx - view.tx) * f; view.ty = my - (my - view.ty) * f; view.k *= f; applyView(); }, { passive: false });
+  svg.addEventListener('pointermove', ev => { const t = ev.target.closest('.node,.junction,.edge-g'); hoverSoon(t ? (t.dataset.falsity ? { node: 'falsity' } : t.dataset.junction ? { node: t.dataset.junction } : t.dataset.class ? { node: t.dataset.class } : { result: t.dataset.connection || t.dataset.edge }) : null); });
+  svg.addEventListener('pointerleave', () => hoverSoon(null));
+})();
 // The principle or conjunction whose relations are currently shaded. It
 // outlives the detail panel, so reading a proof does not drop the selection.
 function shadingBase() { return state.focus; }
@@ -3064,8 +2956,8 @@ const expressionName = value => Array.isArray(value) ? value.map(name).join(' �
 const sameExpression = (a, b) => a != null && b != null && JSON.stringify([...new Set(expressionLiterals(a))].sort()) === JSON.stringify([...new Set(expressionLiterals(b))].sort());
 function expressionStatus(a, b) {
   const premises = expressionLiterals(a), conclusions = expressionLiterals(b);
-  const conflict = inconsistency(premises);
-  if (conflict) return conflict;
+  const conflict = consistencyStatus(premises);
+  if (conflict.status === 'inconsistent') return {...conflict, status: 'inconsistent'};
   const results = conclusions.map(c => implicationStatus(premises, c));
   const failed = results.find(r => r.status === 'independent') || results.find(r => r.status === 'excludes') || results.find(r => r.status !== 'implies');
   return failed || {status: 'implies', via: [...new Set(results.flatMap(r => r.via || []))], models: []};
@@ -3169,7 +3061,7 @@ function selectionRelation(base, target) {
   if (status === 'implies') return {kind: 'entailed'};
   if (status === 'inconsistent') return {kind: 'inconsistent'};
   const premises = expressionLiterals(base), conclusions = expressionLiterals(target);
-  if (status === 'excludes' || inconsistency([...premises, ...conclusions])) return {kind: 'excluded'};
+  if (status === 'excludes' || consistencyStatus([...premises, ...conclusions]).status === 'inconsistent') return {kind: 'excluded'};
   // A countermodel proves only that the target can fail. Independence also
   // needs a model where it holds. Absence of a conflict is never a witness.
   const positive = witnesses([...premises, ...conclusions]);
@@ -3858,7 +3750,7 @@ function renderModels() {
 }
 
 function certBadges(r, menu = false) {
-  const c = r.certificate, n = r.$verified?.length ?? leanVerdicts(r).length;
+  const c = r.certificate, n = leanVerdicts(r).length;
   const lean = c.lean === 'verified' ? leanBadge({note: 'Proved in Lean, passing the check of a shallow proof', links: menu ? r.lean_links : []})
     : n ? `<span class="badge lean" title="${n} of its verdicts proved in Lean">Lean: ${n} verdict${n === 1 ? '' : 's'}</span>` : '';
   return `${sourceBadge(sourceOf(r))}${lean}${r.status === 'conjectured' ? '<span class="badge conj">conjecture</span>' + fateBadge(r) : ''}`;
@@ -3993,7 +3885,7 @@ function kindOf(x) { return x.satisfies ? 'model' : x.premises ? 'result' : 'pri
 // a record's text is computed once, and typing redraws the list when it pauses. A long list comes
 // in pages. The tab's number is what is new: the rows dated since the reader's previous visit,
 // remembered in this browser, or in the last seven days on a first visit or without storage.
-const changesView = { timer: null, limit: 0, text: new Map(), range: null, initialRows: null };
+const changesView = { timer: null, limit: 0, text: new Map(), range: null };
 const CHANGES_PAGE = 300;
 const isoDate = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 const longDate = iso => { const [y, m, d] = iso.split('-').map(Number); return `${d} ${['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'][m - 1]} ${y}`; };
@@ -4006,15 +3898,13 @@ const lastVisit = (() => {
   return { since: isoDate(weekAgo), label: 'in the last 7 days' };
 })();
 function changesRows() {
-  // After the initial display, rebuild on each render to include new revisions.
+  // Rebuilt at each render, since a record's revisions can grow while the page is open; it is
+  // the per-record search text and the drawing that cost, not this.
   return [...P, ...R, ...MODELS]
     .flatMap(x => [{ date: liveDate(x, dateOf(x)), x }, ...[...(x.changes || []), ...(x.history || []), ...laterArguments(x)]
       .map(change => ({ date: liveDate(change, change.date), x, change })).filter(row => !wentLiveWith(x, row.date))])
     .concat(sharedArgumentRows())
     .sort((a, b) => b.date.localeCompare(a.date));
-}
-function freshChanges(rows) {
-  return rows.filter(r => !r.change?.minor && !r.change?.shared && r.date >= lastVisit.since).length;
 }
 function changesText(x, words) {
   let text = changesView.text.get(x);
@@ -4060,12 +3950,8 @@ function sharedArgumentRowHtml({ date, argument: s }) {
   const stmt = `${conjectured}${verdicts || 'An argument applies'} in ${where}.${s.added ? '' : ` <span class="revision-list">Argument revised: ${esc(s.note || '')}</span>`}`;
   const badge = `<span class="badge indep${s.added ? '' : ' revised'}">model verdict${holds.length + fails.length > 1 ? 's' : ''}</span>`;
   const cls = [s.added ? '' : 'revision', date >= lastVisit.since ? 'new' : ''].join(' ').trim();
-  return `<tr data-kind="${general ? 'argument' : 'group'}" data-id="${esc(general || s.a.group)}" class="${cls}"><td class="mono nowrap">${esc(date)}</td><td>${badge}</td>${changeStars(null)}<td class="stmt">${stmt}</td><td></td>${creditCell(s.by)}</tr>`;
+  return `<tr data-kind="${general ? 'argument' : 'group'}" data-id="${esc(general || s.a.group)}" class="${cls}"><td class="mono nowrap">${esc(date)}</td><td>${badge}</td><td class="stmt">${stmt}</td><td></td><td class="mono">${esc(s.by || '')}</td></tr>`;
 }
-// A change's credit, clipped to one line.
-const creditCell = by => `<td class="mono credit">${by ? `<div title="${esc(by)}">${esc(by)}</div>` : ''}</td>`;
-// The interest stars of the result or model a row is about; the column is left out while nothing is rated.
-const changeStars = x => RATED.results || RATED.models ? `<td class="stars-cell">${starsHtml(x)}</td>` : '';
 function changesRowHtml(row) {
   if (row.argument) return sharedArgumentRowHtml(row);
   const { date, x, change } = row;
@@ -4074,16 +3960,11 @@ function changesRowHtml(row) {
   const stmt = change
     ? `${title} &nbsp; ${esc(change.summary || '')}${(change.satisfies || []).length ? ` <span class="revision-list">Now satisfies: ${change.satisfies.map(name).map(esc).join(', ')}.</span>` : ''}${(change.violates || []).length ? ` <span class="revision-list">Now violates: ${change.violates.map(name).map(esc).join(', ')}.</span>` : ''}`
     : k === 'principle' ? `${title} &nbsp; ${esc(x.statement)}` : k === 'result' ? title : `${title} &nbsp; ${modelStmt(x)}`;
-  const by = change ? change.by : k === 'principle' ? '' : x.certificate.produced_by;
+  const by = change ? esc(change.by || '') : k === 'principle' ? '' : esc(x.certificate.produced_by || '');
   const badge = change ? `<span class="badge ${k === 'model' ? 'indep' : 'kind'} revised">revised ${k}</span>` : `<span class="badge ${k === 'model' ? 'indep' : 'kind'}">${x.status === 'conjectured' ? 'conjecture' : k}</span>`;
   const cls = [k !== 'principle' && !passes(x) ? 'filtered' : '', change ? 'revision' : '', change?.minor ? 'minor' : '', date >= lastVisit.since ? 'new' : ''].join(' ').trim();
-  return `<tr data-kind="${k}" data-id="${x.id}" class="${cls}"><td class="mono nowrap">${esc(date)}</td><td>${badge}</td>${changeStars(k === 'principle' ? null : x)}<td class="stmt">${k === 'model' ? `<div class="one-line">${stmt}</div>` : stmt}</td><td>${k === 'principle' ? '' : certBadges(x)}</td>${creditCell(by)}</tr>`;
+  return `<tr data-kind="${k}" data-id="${x.id}" class="${cls}"><td class="mono nowrap">${esc(date)}</td><td>${badge}</td><td class="stmt">${stmt}</td><td>${k === 'principle' ? '' : certBadges(x)}</td><td class="mono">${by}</td></tr>`;
 }
-// A clipped line gives its whole text on hover.
-document.getElementById('results').addEventListener('mouseover', e => {
-  const line = e.target.closest('.one-line');
-  if (line && !line.title && line.scrollWidth > line.clientWidth) line.title = line.textContent.replace(/\s+/g, ' ').trim();
-});
 function scheduleChanges() { clearTimeout(changesView.timer); changesView.timer = setTimeout(flushChanges, 200); }
 function flushChanges() {
   if (changesView.timer === null) return;
@@ -4096,8 +3977,7 @@ function renderResults() {
     document.getElementById('changes-summary').textContent = '';
     return;
   }
-  const all = changesView.initialRows ?? changesRows();
-  changesView.initialRows = null;
+  const all = changesRows();
   const range = changesView.range;
   const dated = range ? all.filter(r => r.date > range.after && r.date <= range.through) : all;
   const words = new Map();
@@ -4105,7 +3985,7 @@ function renderResults() {
   const minor = matching.filter(r => r.change?.minor).length;
   const perModel = matching.filter(r => r.change?.shared).length;
   const rows = matching.filter(r => (state.showMinor || !r.change?.minor) && (state.showShared || !r.change?.shared));
-  const fresh = freshChanges(all);
+  const fresh = all.filter(r => !r.change?.minor && !r.change?.shared && r.date >= lastVisit.since).length;
   const shown = rows.slice(0, changesView.limit);
   let h = `<table class="results changes"><tbody>`;
   for (const row of shown) h += changesRowHtml(row);
@@ -4556,7 +4436,6 @@ function renderProgress() {
 }
 // The open share, with a decimal: the share left is small, and it moves in small steps.
 function openShare(c) {
-  if (!c.questions) return '–';
   const share = 100 * c.open / c.questions;
   return c.open && share < 0.1 ? '<0.1' : c.open < c.questions && share > 99.9 ? '>99.9' : share === 100 ? '100' : share.toFixed(1);
 }
@@ -4729,7 +4608,7 @@ function renderLynchpins() {
 // a non-implication) is listed too, confirmed when recorded models witness it. The fates come from the build's analysis on all the recorded evidence (CONJ_FATE), so
 // neither the background nor the shown principles filter this list.
 function conjectureCatalogue() {
-  const ORDER = { open: 0, 'since proved': 1, confirmed: 1, proved: 2, refuted: 3, incompatible: 4 };
+  const ORDER = { open: 0, 'since proved': 1, confirmed: 1, proved: 2, refuted: 3 };
   const modelConjectures = MODELS.filter(m => m.status === 'conjectured' && !m.model_check).map(m => {
     const a = CONJ_FATE[m.id] || {};
     return { r: m, a, model: true, fate: a.status === 'proved' ? 'confirmed' : a.status === 'refuted' ? 'refuted' : 'open' };
@@ -4753,16 +4632,15 @@ function conjectureCatalogue() {
   const settled = ({ r, a, fate }) =>
     fate === 'proved' ? `Proved in <button class="lnk" data-open-result="${esc(r.id)}">its own record</button>`
     : fate === 'since proved' ? `Follows from ${(a.via || []).map(resultLink).join('; ')}`
-    : fate === 'incompatible' || (fate === 'refuted' && !a.models?.length) ? (a.via || []).map(resultLink).join('; ') || '—'
-    : fate === 'refuted' ? refuters(a.models)
+    : fate === 'refuted' ? refuters(a.models || [])
     : fate === 'confirmed' ? refuters(a.models || [], 'Witnessed')
     : '—';
-  const label = { open: 'open', 'since proved': 'since proved', confirmed: 'confirmed', proved: 'proved', refuted: 'refuted', incompatible: 'incompatible premises' };
+  const label = { open: 'open', 'since proved': 'since proved', confirmed: 'confirmed', proved: 'proved', refuted: 'refuted' };
   // A model conjecture reads as the non-implication it claims: what holds ⇏ what fails.
   const stmtOf = x => x.model
     ? `<button class="lnk stmt" data-open-model="${esc(x.r.id)}">${conjunctionStmt(x.r.satisfies || [], [], false)} ⇏ ${(x.r.violates || []).map(v => esc(name(v))).join(' ∨ ')}</button>`
     : `<button class="lnk stmt" data-open-result="${esc(x.r.id)}">${resultStmt(x.r)}</button>`;
-  const counts = Object.keys(ORDER).map(f => [f, rows.filter(x => x.fate === f).length]).filter(([, n]) => n).map(([f, n]) => `${n} ${label[f]}`).join(', ');
+  const counts = ['open', 'since proved', 'confirmed', 'proved', 'refuted'].map(f => [f, rows.filter(x => x.fate === f).length]).filter(([, n]) => n).map(([f, n]) => `${n} ${label[f]}`).join(', ');
   return `<p class="hint">${rows.length} recorded conjectures: ${counts}. The list ignores the background and the shown principles.</p><table class="results conj-catalogue"><thead><tr>${RATED.results ? '<th></th>' : ''}<th>Conjecture</th><th>Fate</th><th>Proof or model</th></tr></thead><tbody>${
     rows.map(x => `<tr class="${x.fate === 'refuted' ? 'conj-refuted' : ''}">${starsCell(x.r)}<td>${stmtOf(x)}</td><td class="fate fate-${x.fate.replace(' ', '-')}">${label[x.fate]}</td><td class="settled">${settled(x)}</td></tr>`).join('')}</tbody></table>`;
 }
@@ -4814,14 +4692,7 @@ function sourceList(items) {
 function renderBackgroundPages(el) {
   el.innerHTML = `<div class="bg-layout"><nav class="bg-toc" aria-label="Background pages"><ol>${BG_PAGES.map(p =>
     `<li><a href="#background/${esc(p.id)}" data-bg-nav="${esc(p.id)}">${esc(p.title)}</a></li>`).join('')}</ol></nav>`
-    + `<div class="bg-pages"><button class="btn small" id="bg-back" hidden>← back</button>${BG_PAGES.map(p => `<article class="bg-page" id="bg-page-${esc(p.id)}" data-bg-page="${esc(p.id)}" hidden></article>`).join('')}</div></div>`;
-  el.querySelectorAll('a[data-bg-nav]').forEach(a => a.addEventListener('click', ev => { ev.preventDefault(); showBackgroundPage(a.dataset.bgNav); }));
-  el.querySelector('#bg-back')?.addEventListener('click', pageBack);
-}
-// Only typeset and wire a chapter when opened. Keep visited chapters so
-// back navigation restores open details and the literature search.
-function renderChapter(el, page) {
-  el.innerHTML = '<h1>' + esc(page.title) + '</h1>' + page.html;
+    + `<div class="bg-pages"><button class="btn small" id="bg-back" hidden>← back</button>${BG_PAGES.map(p => `<article class="bg-page" id="bg-page-${esc(p.id)}" data-bg-page="${esc(p.id)}" hidden><h1>${esc(p.title)}</h1>${p.html}</article>`).join('')}</div></div>`;
   el.querySelectorAll('section[data-bg-item]').forEach(s => {
     const i = byBgItem.get(s.dataset.bgItem);
     if (!i) return;
@@ -4842,11 +4713,12 @@ function renderChapter(el, page) {
     s.innerHTML = leanBadge({verified, code: true, links: found.filter(Boolean).map(d => d.link),
       note: verified ? 'Proved in Lean, passing the check of a shallow proof' : 'Stated in Lean; not every declaration passes the check'});
   });
+  el.querySelectorAll('a[data-bg-nav]').forEach(a => a.addEventListener('click', ev => { ev.preventDefault(); showBackgroundPage(a.dataset.bgNav); }));
+  el.querySelector('#bg-back')?.addEventListener('click', pageBack);
   wire(el);
   wireWriteupLinks(el);
 }
 // #background/<page>[/<item>] names what the Background shows.
-let backgroundHash = '#background';
 function bgRoute() {
   const m = /^#background(?:\/([a-z0-9-]+))?(?:\/([a-z0-9-]+))?$/.exec(window.location.hash || '');
   return m ? { page: m[1], item: m[2] } : {};
@@ -4854,15 +4726,9 @@ function bgRoute() {
 function showBackgroundPage(pageId, itemId, record = true) {
   if (!byBgPage.has(pageId)) pageId = BG_PAGES[0]?.id;
   if (!pageId) return;
-  const chapter = document.getElementById('bg-page-' + pageId);
-  if (!chapter.firstElementChild) {
-    renderChapter(chapter, byBgPage.get(pageId));
-    if (pageId === 'literature') mountPaperCatalogue();
-  }
-  document.querySelectorAll('#background [data-bg-page]').forEach(a => { a.hidden = a !== chapter; });
+  document.querySelectorAll('#background [data-bg-page]').forEach(a => { a.hidden = a.dataset.bgPage !== pageId; });
   document.querySelectorAll('#background [data-bg-nav]').forEach(a => a.toggleAttribute('aria-current', a.dataset.bgNav === pageId));
-  backgroundHash = '#background/' + pageId + (itemId ? '/' + itemId : '');
-  if (record) pageHash(null);
+  if (record) try { window.history.replaceState(window.history.state, '', '#background/' + pageId + (itemId ? '/' + itemId : '')); } catch { /* Local files may not allow history updates. */ }
   const pane = document.getElementById('pane-background'), target = itemId && document.getElementById('bg-' + itemId);
   if (target) {
     target.scrollIntoView?.({ block: 'start' }); target.classList.add('flash'); setTimeout(() => target.classList.remove('flash'), 1600);
@@ -4937,9 +4803,9 @@ function openPaper(id) {
   if (!byPaperId.has(id)) return;
   state.selected = null; document.getElementById('pop').hidden = true;
   showTab('background');
-  if (byBgPage.has('literature')) showBackgroundPage('literature');
   document.getElementById('paper-search').value = '';
   renderPapers();
+  if (byBgPage.has('literature')) showBackgroundPage('literature');
   const target = document.getElementById('paper-' + id);
   target.scrollIntoView({block: 'start'}); target.focus({preventScroll: true});
 }
@@ -5510,17 +5376,9 @@ function openPage(sel, back = null) {
 // (Functions, not constants, since a page may open before this point of the script runs.)
 function pageLookup(type) { return type === 'writeup' ? writeupIds() : { model: byMid, result: byRid, principle: byPid, group: byGid, argument: byAid }[type]; }
 function pageRoute(hash = window.location.hash || '') { return /^#(model|result|principle|group|writeup|argument)\/([A-Za-z0-9_.-]+)$/.exec(hash); }
-// Preserve query parameters and the existing record and chapter links. The
-// default tab keeps the short map URL; other tabs can also be bookmarked.
-const tabLinks = {graph: '#tab/graph', lattice: '#tab/lattice', models: '#tab/theory',
-  theorems: '#tab/results', open: '#tab/conjectures', results: '#tab/changes', contribute: '#tab/contribute'};
 function pageHash(sel) {
-  const old = window.location.hash;
-  if (!sel && old && !pageRoute() && !/^#background(?:\/|$)/.test(old) && !Object.values(tabLinks).includes(old)) return;
-  const hash = sel && pageLookup(sel.type)?.has(sel.id) ? '#' + sel.type + '/' + sel.id
-    : state.tab === 'background' ? backgroundHash
-    : state.tab === (T.default_tab || 'graph') ? '' : tabLinks[state.tab];
-  if (hash === old) return;
+  const hash = sel && pageLookup(sel.type)?.has(sel.id) ? '#' + sel.type + '/' + sel.id : '';
+  if (hash === (window.location.hash || '') || (!hash && !pageRoute())) return;
   try { window.history.replaceState(window.history.state, '', hash || window.location.pathname + window.location.search); } catch { /* Local files may not allow history updates. */ }
 }
 function pageBack() {
@@ -5532,30 +5390,14 @@ function pageBack() {
   } else if (prev) openPage(prev.sel, prev);
   else { state.page = null; showTab(state.tab); }
 }
-function showTab(tab, initial = false) {
+function showTab(tab) {
   hover(null);
-  state.tab = tab; state.page = null; pageHistory.length = 0; syncBgBack();
+  state.tab = tab; state.page = null; pageHistory.length = 0; syncBgBack(); pageHash(null);
   if (tab === 'graph' || tab === 'open' || tab === 'lattice' || tab === 'theorems') {
     // One sidebar for the three views, so background, source selections,
     // click slots, scrolling and pane sizes are shared rather than duplicated.
     const pane = document.getElementById('pane-' + tab);
     pane.prepend(document.getElementById('graph-sidebar'), document.getElementById('sidebar-divider'));
-    if (tab === 'theorems' || tab === 'open') {
-      let toggle = pane.querySelector('.list-filters');
-      if (!toggle) {
-        toggle = document.createElement('button');
-        toggle.className = 'lnk list-filters';
-        toggle.setAttribute('aria-controls', 'graph-sidebar');
-        toggle.setAttribute('aria-expanded', 'false');
-        toggle.textContent = 'Show filters';
-        toggle.onclick = () => {
-          const show = toggle.getAttribute('aria-expanded') === 'false';
-          toggle.setAttribute('aria-expanded', String(show));
-          toggle.textContent = show ? 'Hide filters' : 'Show filters';
-        };
-      }
-      pane.prepend(toggle);
-    }
     // The details divider likewise, so the graph and lattice details share one size.
     const details = pane.querySelector('.graph-details');
     if (details) { const divider = document.getElementById('details-divider'); details.before(divider); divider.setAttribute('aria-controls', details.id); }
@@ -5571,12 +5413,10 @@ function showTab(tab, initial = false) {
   document.querySelectorAll('.pane').forEach(p => p.dataset.active = (p.id === 'pane-' + tab));
   document.getElementById('pop').hidden = true;
   placeDetail();
-  if (tab === 'graph') { if (searchChangesGraph()) renderGraph(); fitInitial(); }
+  if (tab === 'graph') { if (!layout) renderGraph(); fitInitial(); }
   if (tab === 'background') ensureBackground();
-  if (!initial) pageHash(null);
   if (tab === 'models' && !document.getElementById('models').firstElementChild) renderModels();
   if (tab === 'lattice') { renderLattice(); latticeFitInitial(); }
-  if (tab === 'results' && !document.getElementById('results').firstElementChild) renderResults();
   if (tab === 'open') renderLynchpins();
   if (tab === 'theorems') renderTheorems();
 }
@@ -5690,11 +5530,6 @@ function edgeContext(premises, conclusion) {
   }
   return h;
 }
-function fillVerdictLinks(el, sel) {
-  if (waitingForModels(el, sel)) return;
-  el.innerHTML = leanVerdictLinks(byMid.get(sel.id), sel.principle);
-  wire(el);
-}
 function renderDetail() {
   const el = document.getElementById('pop'); const sel = state.selected;
   placeDetail(); syncDetailHint();
@@ -5764,7 +5599,7 @@ function renderDetail() {
     h += equivalentList([(sel.negative ? '!' : '') + sel.id]);
   } else if (sel.type === 'model-verdict') {
     const m = byMid.get(sel.id), e = modelEvidence(m, sel.principle);
-    h += `<div class="pop-t">${esc(m.name)}</div><div class="pop-s">${esc(name(sel.principle))}: ${e ? e.value ? '✓ satisfied' : '✗ violated' : '? unknown'}</div>${m.$verified?.includes(sel.principle) ? '<div id="pending-lean-links"></div>' : leanVerdictLinks(m, sel.principle)}`;
+    h += `<div class="pop-t">${esc(m.name)}</div><div class="pop-s">${esc(name(sel.principle))}: ${e ? e.value ? '✓ satisfied' : '✗ violated' : '? unknown'}</div>${leanVerdictLinks(m, sel.principle)}`;
     if (e) h += `<div class="badges">${evidenceBadges(e, m, sel.principle)}</div><div class="pop-l">${e.direct ? 'Recorded directly for the model.' : 'Derived from the model and the recorded implications.'}</div>${sourceSummary(e.items)}<div class="links"><button class="lnk" data-goto="1">details</button></div>`;
   } else {
     const x = sel.type === 'result' ? byRid.get(sel.id) : byMid.get(sel.id);
@@ -5784,8 +5619,6 @@ function renderDetail() {
     if (sel.type === 'result' && sel.premises) h += edgeContext(sel.premises, sel.conclusion);
   }
   el.innerHTML = '<button class="lnk detail-close" aria-label="Close details">×</button>' + h; el.hidden = false; el.scrollTop = 0; wire(el);
-  const pending = el.querySelector('#pending-lean-links');
-  if (pending) fillVerdictLinks(pending, sel);
   // Docked under a diagram the readout is the selection's, so closing it clears the selection, as a
   // click on the diagram's empty ground does. Elsewhere the popup only closes.
   el.querySelector('.detail-close').addEventListener('click', () => {
@@ -6422,7 +6255,7 @@ function renderBackground() {
   status.textContent = backgroundConflicts.length ? 'Inconsistent background — change or return an assumption.' : `${consequences.length} further principles follow · ${excluded.length} ruled out · ${E.models.length} known models`;
 }
 
-function renderAll(refit, opening = false) {
+function renderAll(refit) {
   // Filter/background changes must not reopen the last inspected item's popup.
   // Only an explicit select() opens details.
   state.selected = null; document.getElementById('pop').hidden = true; syncDetailHint();
@@ -6435,16 +6268,9 @@ function renderAll(refit, opening = false) {
   if (!BG_PAGES.length || state.tab === 'background') ensureBackground();
   if (state.tab === 'graph' || layout) { renderGraph(); if (refit) fitInitial(); }
   if (state.tab === 'models' || document.getElementById('models').firstElementChild) renderModels();
-  // The Changes badge is visible immediately. Leave the table and chart
-  // unmounted until the first visit on large maps.
-  if (!allModelChunks.length || state.tab === 'results' || document.getElementById('results').firstElementChild) renderResults();
-  else {
-    changesView.initialRows ??= changesRows();
-    document.getElementById('n-results').textContent = freshChanges(changesView.initialRows);
-  }
-  renderOpen();
+  renderResults(); renderOpen();
   if (state.tab === 'theorems') renderTheorems();
-  if (state.tab === 'lattice') { renderLatticeFilters(); if (!opening) renderLattice(); }
+  if (state.tab === 'lattice') { renderLatticeFilters(); renderLattice(); }
 }
 function ensureBackground() {
   const backgroundPage = document.getElementById('background');
@@ -6452,8 +6278,7 @@ function ensureBackground() {
     if (BG_PAGES.length) renderBackgroundPages(backgroundPage);
     else backgroundPage.innerHTML = DATA.background_html || '<p class="dim">—</p>';
     renderSubscripts(backgroundPage);
-    if (!byBgPage.has('literature')) mountPaperCatalogue();
-    backgroundPage.dataset.ready = 'true';
+    mountPaperCatalogue(); backgroundPage.dataset.ready = 'true';
     if (BG_PAGES.length) showBackgroundPage(bgRoute().page || BG_PAGES[0].id, bgRoute().item, false);
   }
 }
@@ -6628,16 +6453,6 @@ function flushGraphSearch() {
   clearTimeout(graphSearchPending.timer); graphSearchPending.timer = null;
   runGraphSearch(graphSearchPending.value);
 }
-// Most searches only highlight existing nodes. Rebuild when a query can
-// reveal or hide nodes, including when it changed on the other diagram.
-function searchChangesGraph() {
-  if (!layout) return true;
-  const {drawn, matches} = graphSearch;
-  if (drawn === matches) return false;
-  if (!state.showIso || state.conjectureOnly || state.unpublishedOnly) return true;
-  for (const id of state.excluded) if (drawn.has(id) !== matches.has(id)) return true;
-  return false;
-}
 function runGraphSearch(value) {
   clearTimeout(graphSearchPending.timer); graphSearchPending.timer = null;
   const normalize = findText;
@@ -6650,23 +6465,16 @@ function runGraphSearch(value) {
   }).map(p => p.id) : []);
   graphSearch.index = 0;
   for (const box of searchBoxes()) if (box.value !== value) box.value = value;
-  // A delayed keystroke must not redraw a hidden graph or close a new page.
-  if (state.page || (!onLattice() && state.tab !== 'graph')) { applyGraphSearch(); return; }
   // Searching closes the popup but keeps the focused principle's shading.
   state.selected = null; document.getElementById('pop').hidden = true;
-  if (!onLattice() && searchChangesGraph()) renderGraph();
+  if (onLattice()) { renderLattice(); if (!query) latticeFit(); }
+  else { renderGraph(); if (!query) fit(); }
   applyGraphSearch(true);
-  if (!query) onLattice() ? latticeFit() : fit();
 }
 for (const box of searchBoxes()) {
   box.addEventListener('input', e => scheduleGraphSearch(e.target.value));
   box.addEventListener('keydown', e => {
-    if (e.isComposing) return;
-    // First Enter submits pending text. Only cycle a list already displayed.
-    if (e.key === 'Enter' && graphSearchPending.timer !== null) {
-      e.preventDefault();
-      flushGraphSearch();
-    } else if (e.key === 'Enter' && graphSearch.matches.size) {
+    if (e.key === 'Enter' && graphSearch.matches.size) {
       e.preventDefault();
       graphSearch.index = (graphSearch.index + (e.shiftKey ? -1 : 1) + graphSearch.matches.size) % graphSearch.matches.size;
       applyGraphSearch(true);
@@ -7438,7 +7246,28 @@ function renderLatticeFilters() {
       toLabel: e.to.meet ? e.to.generators.map(name).join(' ∧ ') : e.to.names.join(' ≡ '),
       reverses: e.reverses});
   }
-  wireDiagram(svg, lattice.view, latticeApplyView, handleLatticeClick);
+  let drag = null;
+  svg.addEventListener('pointerdown', ev => {
+    if (ev.button !== 0) return;
+    drag = {x: ev.clientX, y: ev.clientY, tx: lattice.view.tx, ty: lattice.view.ty, moved: false,
+      target: ev.target, extend: ev.shiftKey || ev.metaKey || ev.ctrlKey};
+  });
+  svg.addEventListener('pointermove', ev => {
+    if (!drag) return;
+    const dx = ev.clientX - drag.x, dy = ev.clientY - drag.y;
+    if (!drag.moved && Math.abs(dx) + Math.abs(dy) <= 3) return;   // a click is not a drag
+    drag.moved = true;
+    lattice.view.tx = drag.tx + dx; lattice.view.ty = drag.ty + dy; latticeApplyView();
+  });
+  svg.addEventListener('pointerup', () => { if (drag && !drag.moved) handleLatticeClick(drag.target, drag.extend); drag = null; });
+  svg.addEventListener('pointerleave', () => { drag = null; });
+  svg.addEventListener('wheel', ev => {
+    ev.preventDefault();
+    const f = Math.exp(-ev.deltaY * 0.0015), r = svg.getBoundingClientRect();
+    const mx = ev.clientX - r.left, my = ev.clientY - r.top;
+    lattice.view.tx = mx - (mx - lattice.view.tx) * f; lattice.view.ty = my - (my - lattice.view.ty) * f;
+    lattice.view.k *= f; latticeApplyView();
+  }, {passive: false});
 })();
 
 
@@ -7451,7 +7280,6 @@ const viewChoice = { graph: null, lattice: null };
 function viewParam(key, value) {
   try {
     const url = new URL(window.location.href);
-    if (url.searchParams.get(key) === (value ?? null)) return;
     value == null ? url.searchParams.delete(key) : url.searchParams.set(key, value);
     window.history.replaceState(window.history.state, '', url);
   } catch { /* Local files may not allow history updates. */ }
@@ -7557,15 +7385,13 @@ function applyLatticeView(id, render = true) {
 })();
 // Choose the opening diagram before laying out either view.
 const firstTab = T.default_tab && document.querySelector(`.tab[data-tab="${T.default_tab}"]:not([hidden])`);
-const linkedTab = Object.keys(tabLinks).find(tab => tabLinks[tab] === initialHash && (tab !== 'contribute' || DATA.contribute_html));
-if (linkedTab || firstTab) state.tab = linkedTab || firstTab.dataset.tab;
-// showTab draws the initial lattice once the pane has its final size.
-renderAll(true, !!(firstTab || linkedTab));
+if (firstTab) state.tab = firstTab.dataset.tab;
+renderAll(true);
 if (state.tab === 'graph') requestAnimationFrame(fit);
 for (const id of ['pr-filters', 'lat-filters', 'models', 'open', 'pop', 'graph-related', 'lat-related']) wirePreviews(document.getElementById(id));
-if ((linkedTab || firstTab) && state.tab !== 'graph') showTab(state.tab, true);
+if (firstTab && state.tab !== 'graph') showTab(state.tab);
 // A link to a Background page or item, #background/<page>[/<item>], opens it.
-if (/^#background(\/|$)/.test(initialHash)) showTab('background', true);
+if (BG_PAGES.length && /^#background(\/|$)/.test(window.location.hash || '')) { showTab('background'); showBackgroundPage(bgRoute().page, bgRoute().item, false); }
 // A link to a record page, #model/<id> (or result, principle, group), opens it.
 { const m = pageRoute(initialHash); if (m && pageLookup(m[1]).has(m[2])) openPage({ type: m[1], id: m[2] }); }
 </script>

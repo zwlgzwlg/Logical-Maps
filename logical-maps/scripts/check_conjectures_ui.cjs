@@ -47,10 +47,10 @@ const model=(id,satisfies,violates,status='conjectured',source='submission',was_
   sources:['Fixture source'],source_names:['Fixture source'],
 });
 const q=(premises,conclusion,yes,no,rank,extra)=>({kind:'question',premises,conclusion,yes,no,rank,...extra});
-const rec=(id,kind,notes)=>({id,kind,notes});
+const rec=(id,kind,notes)=>({id,kind,notes,tier:null});
 // What pmap.py stores for this fixture: its settled share and, under the topic background, the
 // questions its recorded conjectures ask (the ranking's own top rows are not needed here).
-const recorded=[q(['b'],'a',13,2,14,{auto_rank:7,claim:'not',conjectures:[rec('open-model','model','')]}),q(['a'],'b',6,2,17,{auto_rank:34,claim:'entails',conjectures:[rec('open-query','result','Open still.')]}),
+const recorded=[q(['b'],'a',13,2,14,{auto_rank:7,claim:'not',conjectures:[rec('open-model','model','')]}),q(['a'],'b',6,2,17,{auto_rank:34,claim:'entails',tier:'bronze',conjectures:[rec('open-query','result','Open still.')]}),
   q(['b'],'false',26,0,38,{auto_rank:2,claim:'not',conjectures:[rec('open-model','model','')]}),
   q(['a'],'false',null,null,null,{status:'consistent',claim:'not',verdict:'proved',conjectures:[rec('proved-model','model','')]}),
   q(['a'],'d',null,null,null,{status:'excluded',claim:'entails',verdict:'refuted',conjectures:[rec('refuted-query','result',''),rec('proved-model','model','')]}),
@@ -66,7 +66,7 @@ const fixture={
   results:[
     rule('history-result',['a'],'c','proved','paper',true),
     rule('conflict',['a','d'],false,'proved','paper'),
-    {...rule('open-query',['a'],'b'),notes:'Open still.',stars:1},
+    {...rule('open-query',['a'],'b'),notes:'Open still.'},
     rule('proved-query',['a'],'c'),
     rule('refuted-query',['a'],'d'),
     rule('incompatible-query',['a','d'],'b'),
@@ -77,13 +77,6 @@ const fixture={
     model('proved-model',['a'],['d']),
     model('refuted-model',['a','d'],[]),
   ],
-  server_analysis:{conjectures:{
-    'proved-query':{status:'proved',via:['history-result']},
-    'refuted-query':{status:'refuted',models:['history-model']},
-    'incompatible-query':{status:'incompatible',via:['conflict']},
-    'proved-model':{status:'proved',models:['history-model']},
-    'refuted-model':{status:'refuted',via:['conflict']},
-  }},
   progress:[progress],
   lynchpins:{skipped:null,reports:[{background:null,name:null,principles:[],negative:[],inconsistent_background:false,classes:[['a'],['b'],['c'],['d'],['e']],trivial:[],fitting_models:['history-model'],open:48,progress,rows:[],auto:[],recorded}]},
 };
@@ -108,7 +101,7 @@ try {
   assert.equal(graphCheckbox.getAttribute('aria-pressed'),'true','the conjecture lists keep their own shown principles');
   assert.equal(doc.getElementById('source-filter-heading').textContent,'Evidence sources');
   assert.ok(!visible(dom,doc.getElementById('graph-options')));
-  assert.ok(visible(dom,doc.querySelector('#open-recorded .conj-scope')));
+  assert.ok(visible(dom,doc.getElementById('conjecture-options')));
   assert.ok(visible(dom,graphCheckbox));
   assert.ok(visible(dom,doc.querySelector('#pr-filters [data-show-negative="e"]')));
   assert.ok(visible(dom,doc.querySelector('.pr-category-actions')));
@@ -131,8 +124,8 @@ try {
   openSection(dom,'open-recorded');
   assert.deepEqual(keys(dom),['q|b|a','q|a|b','q|b|false'],'open conjectures only, by central rank');
   assert.deepEqual([...doc.querySelectorAll('#open-recorded td.rank')].map(td=>td.textContent),['14','17','38'],'the central rank, so b ⊬ ⊥ at 26 / 0 sinks');
-  assert.equal(rowOf(dom,'q|a|b').querySelector('.stars').textContent,'★☆☆','the rating comes from the record');
-  assert.equal(rowOf(dom,'q|b|a').querySelector('.stars').textContent,'','unrated records show no stars');
+  assert.ok(rowOf(dom,'q|a|b').querySelector('.star.iridescent.bronze'),'a conjecture with notes is starred');
+  assert.equal(rowOf(dom,'q|b|a').querySelector('.star'),null,'one without notes is not');
   assert.equal(rowOf(dom,'q|a|b').querySelector('.links button[data-open-result="open-query"]').textContent,'details','a link to the record, no dropdown');
   assert.equal(rowOf(dom,'q|a|b').querySelector('details'),null);
   assert.equal(rowOf(dom,'q|b|a').dataset.claim,'not','a model conjectures against the entailment');
@@ -140,18 +133,14 @@ try {
   assert.deepEqual([...rowOf(dom,'q|b|a').querySelectorAll('td.num:not(.rank)')].map(td=>td.textContent),['2','13'],'its scores are what confirming or refuting it would settle');
   assert.match(rowOf(dom,'q|a|b').textContent,/A ⊢ B/);
   setResolved(dom,true);
-  // Show all switches from ranked questions to one entry per recorded conjecture.
-  const catalogue = [...doc.querySelectorAll('#open-recorded .conj-catalogue tbody tr')];
-  assert.equal(catalogue.length,8);
-  for (const [id,fate,evidence] of [
-    ['open-query','open'],['open-model','open'],['history-result','proved','history-result'],
-    ['proved-query','since proved','history-result'],['refuted-query','refuted','history-model'],
-    ['incompatible-query','incompatible premises','conflict'],['proved-model','confirmed','history-model'],
-    ['refuted-model','refuted','conflict']]) {
-    const row=catalogue.find(tr=>tr.querySelector(`.stmt[data-open-result="${id}"],.stmt[data-open-model="${id}"]`));
-    assert.equal(row.querySelector('.fate').textContent,fate,id);
-    if(evidence) assert.ok(row.querySelector(`.settled [data-open-result="${evidence}"],.settled [data-open-model="${evidence}"]`),id);
+  assert.deepEqual(keys(dom),['q|b|a','q|a|b','q|b|false','q|a|false','q|a|d','q|a+d|b','q|a+d|false','q|a|c'],'Show resolved adds the settled ones');
+  // A settled conjecture shows its verdict relative to what it claimed.
+  for(const [key,status,verdict] of [['q|a|false','consistent','proved'],['q|a|d','excluded','refuted'],['q|a+d|b','excluded','refuted'],['q|a+d|false','inconsistent','refuted'],['q|a|c','proved','proved']]) {
+    assert.equal(rowOf(dom,key).dataset.status,status,key);
+    assert.equal(rowOf(dom,key).querySelector('.status').textContent,verdict,key);
+    assert.equal(rowOf(dom,key).querySelector('td.rank').textContent,'—');
   }
+  assert.equal(rowOf(dom,'q|a|d').querySelectorAll('.links button').length,2,'each record that asks the question gets its link');
   setResolved(dom,false);
   assert.deepEqual(keys(dom),['q|b|a','q|a|b','q|b|false']);
 
@@ -176,7 +165,7 @@ try {
   assert.ok(doc.getElementById('pane-graph').contains(divider));
   assert.equal(Number(divider.getAttribute('aria-valuenow')),newWidth);
   assert.ok(!visible(dom,doc.getElementById('graph-options')),'the arrow options are set aside for now');
-  assert.ok(!visible(dom,doc.querySelector('#open-recorded .conj-scope')));
+  assert.ok(!visible(dom,doc.getElementById('conjecture-options')));
   assert.ok(visible(dom,graphCheckbox));
   assert.equal(graphCheckbox.getAttribute('aria-pressed'),'false');
   assert.deepEqual(graphMembership(dom),originalGraph);
@@ -195,7 +184,7 @@ try {
   assert.deepEqual(assumptions(dom),[]);
   assert.deepEqual(keys(dom),['q|b|a','q|a|b','q|b|false']);
 
-  // Actual topic: the preserved DTU conjecture keeps its history. The model conjecture, a total
+  // Actual topic: the preserved DTU conjecture keeps its history. The silver conjecture, a total
   // comonotonic extension of the CDF-area preorder, was refuted on 3 October 2026 by the St
   // Petersburg result, so under DU and DTU it is settled: it waits for Show resolved and is then
   // listed, unranked, as refuted. An open recorded conjecture sits at its rank.
@@ -209,17 +198,20 @@ try {
   const real=page(data,'http://localhost/'),rd=real.window.document;
   const du=assumptions(real);
   show(real,'open'); openSection(real,'open-recorded');
-  const areaRow=()=>rd.querySelector('#open-recorded [data-open-model="conjectured-total-comonotonic-area-extension"]')?.closest('tr') ?? null;
-  const refutedArea=label=>{
-    assert.equal(areaRow(),null,`settled under ${label}, so it waits for Show resolved`);
+  const silver=()=>rd.querySelector('#open-recorded [data-starred="silver"]');
+  const refutedSilver=label=>{
+    assert.equal(silver(),null,`settled under ${label}, so it waits for Show resolved`);
     setResolved(real,true);
-    assert.ok(areaRow(),`listed under ${label} with Show resolved`);
-    assert.equal(areaRow().querySelector('.fate').textContent,'refuted');
-    assert.match(areaRow().querySelector('.stmt').textContent,/⇏/);
-    assert.ok(areaRow().querySelector('.settled [data-open-result="st-petersburg-refutes-total-comonotonic-preservation"]'));
+    assert.ok(silver(),`listed under ${label} with Show resolved`);
+    assert.equal(silver().dataset.status,'inconsistent','the package it asks about is inconsistent');
+    assert.equal(silver().dataset.claim,'not','a model conjectures against the entailment');
+    assert.equal(silver().querySelector('.status').textContent,'refuted');
+    assert.equal(silver().querySelector('td.rank').textContent,'—','unranked once settled');
+    assert.match(silver().textContent,/⊬ ⊥/);
+    assert.ok(silver().querySelector('.links button[data-open-model]'),'with a link to the record');
     setResolved(real,false);
   };
-  refutedArea('DU');
+  refutedSilver('DU');
   assert.ok(keys(real).every(k=>!rowOf(real,k).dataset.status||rowOf(real,k).dataset.status==='outside'),'settled ones wait for Show resolved');
   const affine=rowOf(real,'q|comonotonic-sum-consistency|rational-affine-preservation');
   assert.ok(affine,'an open recorded conjecture is listed under DU');
@@ -227,12 +219,12 @@ try {
   assert.match(affine.querySelector('td.rank').textContent,/^\d+$/,'at its rank');
   real.window.addBackgroundPreset('dtu');
   assert.deepEqual(assumptions(real),[...du,'totality'].sort());
-  refutedArea('DTU');
+  refutedSilver('DTU');
   assert.ok(visible(real,rd.querySelector('#background-dock [data-background-preset="du"]')));
   assert.ok(visible(real,rd.querySelector('#background-dock [data-background-preset="dtu"]')));
   const shown=keys(real).length;
   setResolved(real,true);
-  assert.ok(rd.querySelectorAll('#open-recorded .conj-catalogue tbody tr').length>shown,'Show all includes settled records');
+  assert.ok(keys(real).length>shown,'Show resolved adds the settled recorded conjectures');
   setResolved(real,false);
 
   // Inconsistent backgrounds have their own warning; no explosion is used to
@@ -242,7 +234,7 @@ try {
   assert.equal(rd.getElementById('open-warning').hidden,false);
   rd.querySelector('#background-list [data-remove-background="archimedean-gambles"]').click();
   assert.equal(rd.getElementById('open-warning').hidden,true);
-  assert.ok(areaRow());
+  assert.ok(silver());
   setResolved(real,false);
   // Hidden inconsistent evidence cannot turn a question into a genuine open
   // question, nor may inconsistency manufacture a proof by explosion.
@@ -262,40 +254,35 @@ try {
   const classicData=siteData('classicism');
   const classic=page(classicData);
   const cd=classic.window.document;
-  show(classic,'graph');
-  // Hide one category first; the lists below are compared with and without it.
-  const categoryButtons=[...cd.querySelectorAll('#pr-filters [data-category="signature"] [data-show-positive]')];
-  const categoryToggle=()=>cd.querySelector('#pr-filters [data-category="signature"] [data-category-select]');
-  categoryToggle().click();
-  assert.ok(categoryButtons.length>0 && categoryButtons.every(b=>b.getAttribute('aria-pressed')==='false'),'the category control hides its principles');
+  const signatureButtons=[...cd.querySelectorAll('#pr-filters [data-category="signature"] [data-show-positive]')];
+  assert.ok(signatureButtons.length>0 && signatureButtons.every(b=>b.getAttribute('aria-pressed')==='false'),'signature schemata start hidden');
   const defaultGraph=graphMembership(classic);
   show(classic,'open');
-  if(categoryToggle().textContent!=='show positive') categoryToggle().click();  // Conjectures keeps a selection of its own
   const sections=['lynchpins','open-auto'];
   const listed=id=>[...cd.querySelectorAll(`#${id} [data-lynchpin]`)].map(tr=>tr.dataset.lynchpin);
   sections.forEach(id=>openSection(classic,id));
   const defaultLists=Object.fromEntries(sections.map(id=>[id,listed(id)]));
   const defaultProgress=cd.getElementById('open-progress').textContent;
-  assert.equal(categoryToggle().textContent,'show positive');
-  categoryToggle().click();
-  assert.ok(categoryButtons.every(b=>b.getAttribute('aria-pressed')==='true'),'the category control restores them');
+  const signatureToggle=()=>cd.querySelector('#pr-filters [data-category="signature"] [data-category-select]');
+  assert.equal(signatureToggle().textContent,'show positive');
+  signatureToggle().click();
+  assert.ok(signatureButtons.every(b=>b.getAttribute('aria-pressed')==='true'),'the category control restores signature schemata');
   const baseline=Object.fromEntries(sections.map(id=>[id,listed(id)]));
   const baselineProgress=cd.getElementById('open-progress').textContent;
   // The report as the page holds it, after decodePayload has undone the build's size encoding.
   const report=classic.window.eval('DATA').lynchpins.reports.find(r=>r.background===null);
-  // Use a live group. The old BF example has fallen out of the open rankings.
-  const group=report.rows.find(r=>r.conclusions?.length>2 && r.premises.length===2);
-  assert.ok(group,'the map includes questions with equivalent conclusions');
+  const premisePair=['distinctness-necessary-r','strong-leibniz-r'];
+  const bfAlternatives=['barcan-r','converse-witnessed-possibility-r','necessary-barcan-r','necessary-distinctness-necessary-r','necessary-gallin-extensional-comprehension-r'];
   for(const list of [report.rows,report.auto]) {
-    const matches=list.filter(r=>r.kind==='question' && (r.premise_sets||[r.premises]).some(S=>JSON.stringify(S)===JSON.stringify(group.premises))
-      && (r.conclusions||[r.conclusion]).some(c=>group.conclusions.includes(c)));
-    assert.equal(matches.length,1,'the equivalent alternatives appear as one question');
-    assert.deepEqual([...matches[0].conclusions],[...group.conclusions]);
+    const matches=list.filter(r=>r.kind==='question' && (r.premise_sets||[r.premises]).some(S=>JSON.stringify(S)===JSON.stringify(premisePair))
+      && (r.conclusions||[r.conclusion]).some(c=>bfAlternatives.includes(c)));
+    assert.equal(matches.length,1,'ND + Strong Leibniz has one question for the equivalent BF alternatives');
+    assert.ok(bfAlternatives.every(c=>matches[0].conclusions.includes(c)));
   }
   const rowKey=r=>r.kind==='check'?`check|${r.model}|${r.principle}`:`q|${r.premises.join('+')}|${r.conclusion}`;
   const expected=id=>{
     const hidden=new Set([...cd.querySelectorAll('#pr-filters [data-show-positive][aria-pressed="false"]')].map(b=>b.dataset.showPositive));
-    return Array.from(report[id==='lynchpins'?'rows':'auto']).flatMap(r=>{
+    return report[id==='lynchpins'?'rows':'auto'].flatMap(r=>{
       if(r.kind==='check') return hidden.has(r.principle)?[]:[rowKey(r)];
       const premises=(r.premise_sets||[r.premises]).find(S=>S.every(p=>!hidden.has(p)));
       const conclusion=(r.conclusions||[r.conclusion]).find(c=>!hidden.has(c));
@@ -311,22 +298,22 @@ try {
   for(const id of hidden) cd.querySelector(`#pr-filters [data-show-positive="${id}"]`).click();
   for(const id of sections) assert.deepEqual(listed(id),baseline[id],'showing the principles restores the real ranking');
   assert.equal(cd.getElementById('open-progress').textContent,baselineProgress,'showing the principles restores the percentage and count');
-  categoryToggle().click();
+  signatureToggle().click();
   for(const id of sections) {
-    assert.equal(listed(id).length,30,'hiding a category still gives 30 questions');
-    assert.deepEqual(listed(id),expected(id),'the highest-ranked eligible questions replace the hidden ones');
-    const categoryIds=new Set(categoryButtons.map(b=>b.dataset.showPositive));
-    if(baseline[id].some(k=>k.split(/[|+]/).some(p=>categoryIds.has(p))))  // a list may have no question to replace
+    assert.equal(listed(id).length,30,'hiding the Σ category still gives 30 questions');
+    assert.deepEqual(listed(id),expected(id),'the highest-ranked eligible questions replace hidden Σ questions');
+    const sigmaIds=new Set(signatureButtons.map(b=>b.dataset.showPositive));
+    if(baseline[id].some(k=>k.split(/[|+]/).some(p=>sigmaIds.has(p))))  // a list may have no Σ question to replace
       assert.ok(listed(id).some(k=>!baseline[id].includes(k)),'later entries fill the gaps');
-    assert.deepEqual(listed(id),defaultLists[id],'hiding the category again restores the filtered top 30');
+    assert.deepEqual(listed(id),defaultLists[id],'hiding signature schemata restores the initial filtered top 30');
   }
-  const categoryProgress=cd.getElementById('open-progress').textContent;
-  assert.equal(categoryProgress,defaultProgress,'so do the percentage and count');
-  assert.notEqual(categoryProgress,baselineProgress,'the real map’s progress follows the filter');
+  const sigmaProgress=cd.getElementById('open-progress').textContent;
+  assert.equal(sigmaProgress,defaultProgress,'the initial percentage and count exclude signature schemata');
+  assert.notEqual(sigmaProgress,baselineProgress,'the real map’s progress follows the Σ filter');
   const questionCount=text=>Number(text.match(/of ([\d,]+) questions/)[1].replaceAll(',',''));
-  assert.ok(questionCount(categoryProgress)<questionCount(baselineProgress),'hidden questions are removed from the denominator');
+  assert.ok(questionCount(sigmaProgress)<questionCount(baselineProgress),'hidden Σ questions are removed from the denominator');
   show(classic,'graph');
-  assert.deepEqual(graphMembership(classic),defaultGraph,'the graph shares the hidden category');
+  assert.deepEqual(graphMembership(classic),defaultGraph,'the graph shares the default and restored signature visibility');
   assert.deepEqual(errors,[]);
-  console.log('PASS: conjectures in the central-questions format, in their records\' direction with verdicts once settled, ratings with a details link, stable shares under source filters, shared sidebar controls, ad-hoc and incompatible backgrounds, and the model conjecture on the real map.');
+  console.log('PASS: conjectures in the central-questions format, in their records\' direction with verdicts once settled, tiered stars with a details link, stable shares under source filters, shared sidebar controls, ad-hoc and incompatible backgrounds, and the silver conjecture on the real map.');
 } finally { pages.forEach(dom=>dom.window.close()); }

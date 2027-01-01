@@ -31,16 +31,6 @@ try {
   assert.notEqual(doc.querySelector('.pr-row.search-current').dataset.prRow, first);
   input.dispatchEvent(new w.KeyboardEvent('keydown', {key: 'Enter', shiftKey: true, bubbles: true}));
   assert.equal(doc.querySelector('.pr-row.search-current').dataset.prRow, first);
-  // Submit a new query inside the typing delay. It must not cycle the old matches.
-  const submit = value => {
-    input.value = value;
-    input.dispatchEvent(new w.Event('input', {bubbles: true}));
-    input.dispatchEvent(new w.KeyboardEvent('keydown', {key: 'Enter', bubbles: true}));
-    assert.equal(w.eval('graphSearchPending.timer'), null);
-  };
-  submit('no such principle'); assert.equal(status(), 'No matching principles');
-  submit('invariance');
-  assert.equal(doc.querySelector('.pr-row.search-current').dataset.prRow, first);
   search('no such principle'); assert.equal(status(), 'No matching principles');
   assert.equal(doc.querySelectorAll('.search-match').length, 0);
   // Search may reveal a cleared/isolated principle without changing selections.
@@ -54,15 +44,6 @@ try {
   assert.equal(input.value, ''); assert.equal(status(), '');
   // Only the True box remains, carrying the topic's default assumptions.
   assert.ok([...doc.querySelectorAll('#graph .node')].every(n => n.dataset.members.split(',').includes('⊤')), 'Clearing search restores hidden nodes');
-  // A lattice search can temporarily expose a hidden graph node too.
-  doc.querySelector('[data-tab="lattice"]').click();
-  const finder = doc.getElementById('lat-search');
-  finder.value = 'mirror preference';
-  finder.dispatchEvent(new w.Event('input', {bubbles: true}));
-  finder.dispatchEvent(new w.KeyboardEvent('keydown', {key: 'Enter', bubbles: true}));
-  doc.querySelector('[data-tab="graph"]').click();
-  assert.ok(graphMatch()?.dataset.members.includes(target));
-  search('');
   w.changeBackground(target, true); search('reflection');
   assert.match(status(), /In background/);
   assert.ok(doc.querySelector(`[data-background-id="${target}"].search-current`));
