@@ -1,0 +1,21 @@
+id: sparse-direct-return
+name: Sparse direct return
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Finite Inextensibility from one of the returns,
+    1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: boolean-exit-families
+settings: {construction: Use two return coordinates and test inextensible fields at the source.}
+arguments:
+- holds: [arithmetic-necessitism, distinctness-necessary-r, necessary-atomicity-r, necessary-axiom-of-infinity-e,
+    necessary-axiom-of-infinity-t, necessary-relational-choice-r, necessary-transversal-choice-r, pure-b-r,
+    second-order-analytic-necessitism]
+  fails: [countable-boolean-completeness-t, plenitude-r, weak-rigid-comprehension-r]
+  writeup: proof-lottery-return

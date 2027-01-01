@@ -10,6 +10,7 @@
 - **Everything Entails Its ND-Necessity.** Every proposition entails that it is ND-necessary.
 - **□Vicinity.** Necessarily, there is a true proposition that entails the possibility of each true proposition.
 - **Grz.** The Grzegorczyk axiom: every truth could be true and necessarily impossible if false.
+- **□Boolean Completeness (type t).** Necessarily, every property of propositions has a greatest lower bound.
 - **Analytic Necessitism.** If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type $\sigma$.
 - **Second-Order Analytic Necessitism.** If there could be a real number structure, there is a rigid one, necessarily a real number structure, together with represented powers of every arity up to $n$: rigid properties of rigid relations among the structure's numbers and reals that necessarily represent every relation on them. One sentence for each type $\sigma$ and each $n\ge1$.
 - **Transversal Choice.** Every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.
@@ -81,6 +82,10 @@ Each site can test its own loops, where every current truth can be recovered by 
 Every true scalar at the isolated root has one constant bit on its entire future. Either it remains true, or after entry it cannot return.
 
 *Write-up: [dense-pivot-cuts-with-class-labels](dense-pivot-cuts-with-class-labels.html). Address: `symmetric-permutation-entrance-without-return#single-step`. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2026-12-25.*
+
+### Holds □Boolean Completeness (type t).
+
+*Write-up: [scalar-atom-joins-intensional-transversal](scalar-atom-joins-intensional-transversal.html). By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2026-12-31.*
 
 ### Holds Analytic Necessitism, Second-Order Analytic Necessitism.
 

@@ -1,0 +1,19 @@
+id: marked-coloured-deletions
+name: Coloured cofinite deletions with integer marks
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Coloured cofinite deletions with integer marks, 31 December 2026.
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+definition: >-
+  Use a single site with natural-number individuals and cofinite partial bijections on auxiliary labels preserving the generic colours. Order and mark the deleted labels. Compare rows by iterated ultrafilter tests on the marks.
+arguments:
+- holds: [second-order-analytic-necessitism, no-pure-contingency-r, necessary-boolean-completeness-t, necessary-axiom-of-infinity-e, necessary-axiom-of-infinity-t]
+  fails: [arithmetic-necessitism]
+  writeup: proof-marked-coloured-deletions

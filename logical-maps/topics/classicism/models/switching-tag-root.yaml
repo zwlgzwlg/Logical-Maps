@@ -1,0 +1,37 @@
+id: switching-tag-root
+name: Switching tags and a common return
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Rigid fields and weakly rigid parts, 31 December
+    2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: split-returns-and-rigid-parts
+settings: {construction: Use countably many root readings with identity transitions. The middle site has an eventually
+    constant sequence of exit rows and a common return to the root., case: switching-tag-root}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      switching-tag-root: {label: root, text: Root.}
+      switching-tag-middle: {label: middle site, text: Middle site.}
+definition: '{{case}}'
+arguments:
+- when:
+    case: [switching-tag-root]
+  holds: [distinctness-necessary-r, rigid-comprehension-r]
+  fails: [necessary-rigid-power-r]
+  writeup: separated-power
+- holds: [necessary-atomicity-r, necessary-tame-rigidity-r]
+  writeup: separated-power
+- when:
+    case: [switching-tag-middle]
+  holds: [necessary-axiom-of-infinity-e, second-order-analytic-necessitism]
+  fails: [rigid-power-r]
+  writeup: separated-power

@@ -1,0 +1,23 @@
+id: cohen-free-population
+name: Cohen free population
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, When a real structure can be put on propositions,
+    1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: boolean-exit-families
+settings: {construction: Use the designated termination rule on the priority construction. Evaluate at the
+    source.}
+arguments:
+- holds: [analytic-necessitism, axiom-of-infinity-e, axiom-of-infinity-t, forcing-possibilism, necessary-atoms-are-strong-atoms-r,
+    necessary-finite-weak-inextensibility-r, necessity-of-arithmetic, potential-infinity-e, potential-infinity-t,
+    second-order-analytic-necessitism, witnessed-possibility-r]
+  fails: [converse-witnessed-possibility-r, necessary-axiom-of-infinity-e, necessary-axiom-of-infinity-t,
+    necessary-potential-infinity-e, necessary-potential-infinity-t, pure-b-r]
+  writeup: possible-true-atom-from-mp

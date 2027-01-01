@@ -1,0 +1,35 @@
+id: fixed-coded-groups
+name: Real labels in a fixed exit coordinate
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Real labels in a fixed exit coordinate, 31 December
+    2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: forcing-and-analysis
+settings: {construction: Index the fixed exit coordinate by real labels. Vary the action on those labels., case: fixed-coded-groups}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      fixed-coded-groups: {label: Cantor groups, text: Cantor groups.}
+      fixed-coded-clusters: {label: countable clusters, text: Countable clusters.}
+definition: '{{case}}'
+arguments:
+- when:
+    case: [fixed-coded-groups]
+  holds: [second-order-analytic-necessitism, well-ordering-r]
+  writeup: proof-fixed-coded-groups
+- holds: [axiom-of-infinity-t]
+  fails: [necessary-axiom-of-infinity-t]
+  writeup: proof-fixed-coded-groups
+- when:
+    case: [fixed-coded-clusters]
+  holds: [analytic-necessitism, necessary-rigid-comprehension-r]
+  writeup: proof-fixed-coded-groups

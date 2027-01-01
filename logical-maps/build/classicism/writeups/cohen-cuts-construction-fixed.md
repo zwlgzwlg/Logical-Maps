@@ -9,6 +9,9 @@
 - **Second-Order Analytic Necessitism.** If there could be a real number structure, there is a rigid one, necessarily a real number structure, together with represented powers of every arity up to $n$: rigid properties of rigid relations among the structure's numbers and reals that necessarily represent every relation on them. One sentence for each type $\sigma$ and each $n\ge1$.
 - **□Boolean Completeness (type t).** Necessarily, every property of propositions has a greatest lower bound.
 - **□.2.** Necessarily, whatever is possibly necessary is necessarily possible.
+- **□Axiom of Infinity (type e).** Necessarily, there are not finitely many individuals.
+- **□Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
+- **Tame Rigidity.** Every weakly rigid relation, including a proposition, is rigid.
 - **¬ Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
 - **¬ Necessity of Arithmetic.** Every arithmetical sentence is either necessarily true or necessarily false, given that possibly zero is not a successor and successor is injective on numbers, where the numbers are the finite cardinalities of properties of a type $\sigma$. One sentence for each type $\sigma$ and each arithmetical sentence at $\sigma$.
 - **¬ Intensional Choice.** If a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.
@@ -50,6 +53,14 @@ Delete maximally many pinned sites retaining truth, or continue in an exit where
 Intensional Choice fails. For an index point $a$ let $L_a$ be the proposition true at the loops that do not delete $a$ and false at the sinks. Let $F$ hold at each loop of just the propositions $L_a$, for all the index points $a$, and at the sinks of the necessary proposition alone. It is admitted, with empty pin, and necessarily has instances. Suppose that $G$ entails $F$ and necessarily has exactly one instance. Let the finite set $N$ pin $G$, and let $h$ be a loop that deletes every member of $N$. After $h$ the pin of $G$ is empty, so its extension is unchanged by the colour-preserving permutations of the index points. The one instance of $G$ after $h$ is some $L_a$. But one of these permutations moves $a$ to another point $b$ of the same class, which is infinite, so $L_b$ is an instance of $G$ too, and it is distinct from $L_a$, because some loop deletes one of the two points and not the other.
 
 *Address: `cohen-cuts-construction-fixed#every-point-moves`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
+
+### Holds □Axiom of Infinity (type e), □Axiom of Infinity (type t).
+
+*Write-up: [proof-hidden-guard](proof-hidden-guard.html). By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2026-12-31.*
+
+### Holds Tame Rigidity.
+
+*Write-up: [proof-cofinite-pullback](proof-cofinite-pullback.html). By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2026-12-31.*
 
 ### Fails .3.
 

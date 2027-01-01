@@ -1,0 +1,44 @@
+id: common-permutation-entrance
+name: Permutation components
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two entrances to failure of Rigid Power, 31 December
+    2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: orbits-and-blocks
+settings: {construction: Use permutations on the separate components and vary their terminal readings., case: common-permutation-entrance}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      common-permutation-entrance: {label: one common terminal value, text: One common terminal value.}
+      fan-after-forecasts: {label: fan after forecasts, text: Fan after forecasts.}
+      pin-after-forecasts: {label: pins after forecasts, text: Pins after forecasts.}
+definition: '{{case}}'
+arguments:
+- when:
+    case: [common-permutation-entrance, fan-after-forecasts]
+  holds: [necessary-atomicity-r]
+  writeup: proof-common-permutation-entrance
+- holds: [necessary-tame-rigidity-r]
+  fails: [necessary-rigid-power-r]
+  writeup: proof-common-permutation-entrance
+- when:
+    case: [common-permutation-entrance]
+  holds: [rigid-comprehension-r, necessary-actuality]
+  writeup: proof-common-permutation-entrance
+- when:
+    case: [fan-after-forecasts, pin-after-forecasts]
+  holds: [finite-weak-rigidity-r, necessary-axiom-of-infinity-e]
+  writeup: proof-common-permutation-entrance
+- when:
+    case: [pin-after-forecasts]
+  holds: [necessary-modal-dot-three]
+  writeup: proof-common-permutation-entrance

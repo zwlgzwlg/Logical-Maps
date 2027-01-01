@@ -115,3 +115,7 @@ arguments:
       Isolated arrows supply arbitrary current extensions, countable supports supply necessary countable
       completeness, and a common projection supplies Gallin comprehension, but no operation can track
       a suitable permutation of the sections.
+  - holds: [necessary-rigid-power-r, necessary-tame-rigidity-r]
+    writeup: proof-countably-pinned-one-hot-sections
+    by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+    date: '2026-12-31'

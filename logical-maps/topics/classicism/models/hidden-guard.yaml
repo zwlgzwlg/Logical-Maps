@@ -1,0 +1,45 @@
+id: hidden-guard
+name: Fixed arithmetic exit
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Using the fixed arithmetic exit, 31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: forcing-and-analysis
+settings: {construction: Keep the arithmetic exit fixed. Vary the restrictions imposed at the source., case: hidden-guard}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      hidden-guard: {label: a full root, text: A full root.}
+      cuts-peano-agreement: {label: Peano agreement on the cuts, text: Peano agreement on the cuts.}
+      cuts-fixed-veto: {label: singleton source and an arithmetic veto, text: Singleton source and an arithmetic
+          veto.}
+definition: '{{case}}'
+arguments:
+- when:
+    case: [hidden-guard, cuts-fixed-veto]
+  holds: [arithmetic-necessitism, axiom-of-infinity-t]
+  fails: [necessity-of-arithmetic]
+  writeup: proof-hidden-guard
+- when:
+    case: [hidden-guard]
+  holds: [necessity-of-second-order-analysis, transversal-choice-r, axiom-of-infinity-e]
+  writeup: proof-hidden-guard
+- holds: [necessary-boolean-completeness-t]
+  writeup: proof-hidden-guard
+- when:
+    case: [cuts-peano-agreement]
+  holds: [necessity-of-arithmetic, necessary-axiom-of-infinity-t]
+  fails: [arithmetic-necessitism]
+  writeup: proof-hidden-guard
+- when:
+    case: [cuts-peano-agreement, cuts-fixed-veto]
+  holds: [second-order-analytic-necessitism]
+  writeup: proof-hidden-guard

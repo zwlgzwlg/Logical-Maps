@@ -1,0 +1,20 @@
+id: retraction-countable-individual-names
+name: Full retraction with countably many independently movable individual names
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Retractions and free witnesses, 31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: Σ with countably infinitely many individual names
+group: witness-trees-and-markers
+settings: {construction: 'Use [[full-retraction-independent-constants]] at the smaller object with countably
+    infinitely many individual names.'}
+arguments:
+- holds: [functional-choice-r, independence-signature-r, necessary-axiom-of-infinity-e, necessary-axiom-of-infinity-t,
+    necessary-intensional-choice-r, necessary-modal-dot-three, necessary-rigid-comprehension-r]
+  fails: [barcan-t]
+  writeup: proof-full-retraction-independent-constants

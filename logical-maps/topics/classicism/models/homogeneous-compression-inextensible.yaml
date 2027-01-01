@@ -1,0 +1,19 @@
+id: homogeneous-compression-inextensible
+name: Homogeneous entrance with one block
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Lifting all rigid subrelations at a homogeneous entrance, 31 December 2026.
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+definition: >-
+  At A take observations into a countably infinite set as individuals and threads through the homogeneous sequence as entrances. Use the single later site where no finite label can map to the distinguished infinite block.
+arguments:
+- holds: [rigid-comprehension-r, rigid-power-r, necessary-inextensible-comprehension-r]
+  fails: [weakly-rigid-power-r]
+  writeup: proof-homogeneous-compression-power

@@ -115,6 +115,8 @@ and reports unless it is asked for by name.
 - `python3 scripts/pmap.py history` — add to `topics/<topic>/history.json` a point for each
   day of `origin/main`'s first-parent history (its last commit that day) that the ledger lacks:
   the settled counts of the whole map under the topic background alone, two-premise and Core.
+  `history-selection.json` stores the same questions by premise and conclusion for each day.
+  The Changes tab fetches these masks only when a reader restricts Open share or Counts.
   Each commit is loaded by its own `pmap.py` and counted by today's `Lynchpins`; `--rebuild`
   recounts every point, and bumping `HISTORY_VERSION` does so too, for when what counts as a
   question changes. Run it after merges to main, having fetched. A build only reads the ledger,

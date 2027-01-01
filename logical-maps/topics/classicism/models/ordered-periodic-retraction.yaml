@@ -1,0 +1,44 @@
+id: ordered-periodic-retraction
+name: "Periodic extensions along a shift"
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources:
+- >-
+  GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Periodic extensions along a shift, 31 December
+  2026.
+source_names: ['Astra via Kodsi, 31 Dec']
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+sigma_scope: any Σ
+group: periods-and-hidden-blocks
+settings:
+  construction: >-
+    At the evaluation site $T$ use integer sequences eventually equal to a dummy, shifted to the
+    left. Relations have ordinary rows eventually constant at a periodic extension, and an
+    extension with the same period at the one-individual site $H$. The arrow to $H$ retains the latter extension and the
+    periodic one. Returning repeats the periodic row. Use the dummy and top relations as names.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - barcan-r
+  - necessary-atomicity-t
+  - necessary-self-atoms-are-atoms-r
+  fails:
+  - necessary-atomicity-r
+  writeup: proof-ordered-periodic-retraction
+  revisions:
+  - date: '2027-01-01'
+    by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+    note: >-
+      Impose joint periodicity for closure under abstraction. Withdraw necessary Transversal Choice.
+  text: >-
+    Each late observation repeats on an ordinary row, allowing witnesses to lift by padding. The
+    ordinary singleton rows give strong atoms, while a periodic extension at $H$ on integer entries
+    splits again on doubling its period.

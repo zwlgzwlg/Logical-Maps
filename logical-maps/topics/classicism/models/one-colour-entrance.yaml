@@ -1,0 +1,46 @@
+id: one-colour-entrance
+name: A root before recurrent colours
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Rigid comprehension at a new root is tameness at
+    the old one, 31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: orbits-and-blocks
+settings: {construction: Prepend a root to the recurrent colours with base individuals. Vary the colouring and
+    the reflection requirement., case: one-colour-entrance}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      one-colour-entrance: {label: one coloured point, text: One coloured point.}
+      infinite-colour-entrance: {label: infinitely many coloured points, text: Infinitely many coloured points.}
+      class-reflecting-entrance: {label: class reflection, text: Class reflection.}
+definition: '{{case}}'
+arguments:
+- holds: [necessary-barcan-r, vanishing-actuality]
+  writeup: proof-one-colour-entrance
+- when:
+    case: [one-colour-entrance, infinite-colour-entrance]
+  holds: [necessary-boolean-completeness-r, necessary-axiom-of-infinity-e, necessary-self-atoms-are-atoms-r]
+  fails: [necessary-inextensible-comprehension-r]
+  writeup: proof-one-colour-entrance
+- when:
+    case: [one-colour-entrance]
+  holds: [rigid-comprehension-r]
+  writeup: proof-one-colour-entrance
+- when:
+    case: [class-reflecting-entrance]
+  holds: [necessary-truths-are-nd-necessary]
+  fails: [necessary-weakly-inextensible-comprehension-r]
+  writeup: proof-one-colour-entrance
+- when:
+    case: [infinite-colour-entrance]
+  fails: [rigid-comprehension-r]
+  writeup: proof-one-colour-entrance

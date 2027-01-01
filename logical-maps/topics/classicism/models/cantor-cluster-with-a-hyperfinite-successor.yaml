@@ -118,3 +118,7 @@ arguments:
       the empty proposition or such a union, and in the latter case is divided in the same way. So $\forall
       p\,.\,\Box Xp$ is true at the evaluation point. But in the second cluster, as in each of its factors,
       the proposition true at a single string is an atom, so $\Box\forall p\,.\,Xp$ is false.
+  - holds: [necessary-atoms-are-strong-atoms-r]
+    writeup: proof-settling-finite-orbit
+    by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+    date: '2026-12-31'

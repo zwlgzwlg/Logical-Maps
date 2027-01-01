@@ -1,0 +1,21 @@
+id: infinite-coinfinite-entrance-retract
+name: Infinite coinfinite entrance retract
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, The same entrance with and without a return,
+    1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: orbits-and-blocks
+settings: {construction: Identify the third site with the root as in the first proof. The second describes
+    the entrance before this identification.}
+arguments:
+- holds: [analytic-necessitism, atoms-are-self-atoms-t, necessary-axiom-of-infinity-t, necessary-rigid-comprehension-r,
+    pure-b-r]
+  fails: [necessary-atoms-are-self-atoms-t, necessary-five-implies-nd-necessity]
+  writeup: proof-infinite-coinfinite-entrance-retract-combined

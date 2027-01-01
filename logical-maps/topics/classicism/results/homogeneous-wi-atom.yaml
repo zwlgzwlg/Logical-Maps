@@ -1,0 +1,16 @@
+id: homogeneous-wi-atom
+premises: [finite-weak-inextensibility-r, no-pure-contingency-r, atoms-are-self-atoms-t]
+conclusion: necessary-self-atoms-are-atoms-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, A finite cover and recurrent priorities, 31 December
+    2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+proof: A finite cover of the truths by atoms gives a possible instance of B. No Pure Contingency makes it necessary.
+  See the write-up for the argument.

@@ -1,0 +1,24 @@
+id: lottery-resets
+name: Lottery resets
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, What changes when terminal identity is held
+    fixed, 1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: boolean-exit-families
+settings: {construction: Keep full current extensions at the root of the lottery and fix the identity interpretation
+    at the terminal.}
+arguments:
+- holds: [atoms-are-self-atoms-t, forcing-possibilism, necessary-axiom-of-infinity-e, necessary-boolean-completeness-r,
+    necessary-potential-infinity-e, necessary-potential-infinity-t, necessary-rigid-comprehension-r, necessity-of-arithmetic,
+    non-contingency-of-ch, relational-choice-r, transversal-choice-r]
+  fails: [analytic-necessitism, converse-witnessed-possibility-r, intensional-choice-r, necessary-atoms-are-self-atoms-t,
+    necessary-axiom-of-infinity-t, necessity-of-second-order-analysis, plenitude-r, pure-b-r, rigid-power-r,
+    second-order-analytic-necessitism]
+  writeup: proof-lottery-fixed-power

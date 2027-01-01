@@ -1,0 +1,8 @@
+id: periods-and-hidden-blocks
+name: Periods and hidden blocks
+about: Compare tuples under the translations still allowed on a block. Changing when a label becomes available
+  can separate atomicity from the lifting of rigid parts.
+definition: '{{construction}}'
+arguments: []
+parameters:
+  construction: {text: 'Sites, moves and the evaluation point.'}

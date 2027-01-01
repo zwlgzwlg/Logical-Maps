@@ -1,0 +1,16 @@
+id: lift-on-atomic-occurrence
+premises: [barcan-relational, self-atoms-are-atoms-t, necessary-atoms-are-self-atoms-t]
+conclusion: necessary-atoms-are-strong-atoms-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Preserving the reals, their theory, and their
+    powers, 1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+proof: Restrict to the part on which an atom occurs. Relational Barcan allows the local calculation to be
+  applied throughout. See [[mp-countable-necessitism]].

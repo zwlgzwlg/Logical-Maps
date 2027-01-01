@@ -225,3 +225,7 @@ arguments:
     text: >-
       The construction verifies Atomlessness, □Boolean Completeness, Second-Order Analytic Necessitism,
       B for pure sentences. It refutes □Axiom of Infinity (type t).
+  - holds: [necessary-rigid-power-r]
+    writeup: proof-parts-under-all-maps
+    by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+    date: '2027-01-01'

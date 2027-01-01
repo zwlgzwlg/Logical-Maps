@@ -1,0 +1,22 @@
+id: old-successor-through-coded-clubs
+name: Old successor through coded clubs
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Analysis along a chain of universes, 1 January
+    2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: forcing-and-analysis
+settings: {construction: Compare successive forcing extensions of the constructible universe by their full
+    current relations.}
+arguments:
+- holds: [arithmetic-necessitism, necessary-axiom-of-infinity-e, necessary-axiom-of-infinity-t, necessary-barcan-r,
+    necessary-intensional-choice-r, necessary-modal-dot-three, necessary-relational-choice-r, necessary-rigid-power-r,
+    necessary-strong-atomicity-r, necessary-tame-rigidity-r, necessary-weakly-rigid-power-r, pure-b-r, signature-b-r]
+  fails: [necessity-of-analysis, necessity-of-second-order-analysis]
+  writeup: proof-changing-universes

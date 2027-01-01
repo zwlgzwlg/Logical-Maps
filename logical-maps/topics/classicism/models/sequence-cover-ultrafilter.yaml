@@ -1,0 +1,20 @@
+id: sequence-cover-ultrafilter
+name: Sequence cover ultrafilter
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two ways to guard a Barcan test, 1 January
+    2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: limits-and-observations
+settings: {construction: Append a final block of uncountable cofinality and use the indicated left germs
+    at the limit.}
+arguments:
+- holds: [barcan-r, boolean-completeness-r, necessary-atomicity-r, rigid-power-r]
+  fails: [necessary-inextensible-comprehension-r]
+  writeup: barcan-on-a-linear-cone-by-an-nd-guard

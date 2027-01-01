@@ -1,0 +1,20 @@
+id: long-tree-return
+name: A constant domain on the long binary tree
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, One Boolean algebra, two readings of equality,
+    1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: boolean-exit-families
+settings: {construction: Evaluate the long tree construction on one constant domain with a Boolean reading.}
+arguments:
+- holds: [boolean-completeness-r, forcing-possibilism, necessary-axiom-of-infinity-e, necessary-barcan-r,
+    necessary-distinctness-necessary-r, necessary-potential-infinity-e, plenitude-r, rigid-comprehension-r]
+  fails: [atomicity-t]
+  writeup: proof-long-tree-return

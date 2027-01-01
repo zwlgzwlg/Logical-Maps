@@ -1,0 +1,15 @@
+id: masked-predicates-lift-strong-atomicity-t
+premises: [rigid-comprehension-r, rigid-power-r, strong-atomicity-t]
+conclusion: atomicity-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, An atom from a rigid part, 31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+proof: Restrict tests to a strong propositional atom. Off the atom they coincide. Use a rigid part to obtain
+  an atom of the required tuple type. See the write-up for the argument.

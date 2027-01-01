@@ -8,6 +8,7 @@
 - **Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
 - **Gallin Extensional Comprehension.** Every relation is coextensive with one that is persistent and has a persistent pointwise negation. This is the source’s comparison with Gallin’s different rigidity convention.
 - **□Atomicity.** Necessarily, every non-bottom entity of each relational type has an atom below it.
+- **Finite Weak Rigidity.** Every weakly rigid relation, including a proposition, is finite.
 - **Axiom of Infinity (type t).** There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 - **Infinity Schema (type t).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
 - **□Transversal Choice.** Necessarily, every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.
@@ -46,6 +47,10 @@ There is one individual, and there is a site $S_n$ for each positive integer $n$
 The return restores every root entity, so distinct ones remain distinct. *Gallin's comprehension principle*: given an extension $X$ at the root, let a relation hold at each site of the tuples whose return belongs to $X$; the array is the same for all labels. *Mathematical Possibilism*: with one individual, and with every set of tuples an actual extension at the root, every small complete Boolean algebra is finite. One with $d$ atoms is represented by the propositions false except after entrances with the first $d$ labels. *Atomicity*: entailment at the root is inclusion at the root and, for each label, at almost all sites; so an entity with one tuple, either at the root or at almost all sites for one label, is an atom, and every other entity has one of these below it. At a site there is one more extension. *The Axiom of Infinity at $t$* is false at $S_n$: a proposition there is a truth value with a proposition of the root for which $n$ will serve, and that is given by $n+2$ truth values.
 
 *Write-up: [finite-label-rows](finite-label-rows.html). Address: `finite-entrances-and-returns-construction-constant-tail#constant-tail`. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2026-12-26.*
+
+### Holds Finite Weak Rigidity.
+
+*Write-up: [proof-last-return](proof-last-return.html). By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2027-01-01.*
 
 ### Holds Axiom of Infinity (type t), Infinity Schema (type t).
 

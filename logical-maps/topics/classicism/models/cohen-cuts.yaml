@@ -297,3 +297,13 @@ arguments:
       many, and the property that holds of just the propositional properties with a finite extension is
       admitted, having empty pin; so induction gives that no finite cardinality belongs to the property
       that every proposition has.
+  - when: {construction: fixed}
+    holds: [necessary-axiom-of-infinity-e, necessary-axiom-of-infinity-t]
+    writeup: proof-hidden-guard
+    by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+    date: '2026-12-31'
+  - when: {construction: fixed}
+    holds: [tame-rigidity-r]
+    writeup: proof-cofinite-pullback
+    by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+    date: '2026-12-31'

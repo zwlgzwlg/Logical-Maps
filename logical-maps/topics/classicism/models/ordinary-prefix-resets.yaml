@@ -109,3 +109,7 @@ arguments:
       gives Modal Well-Ordering. Only an identity arrow can be undone, because after a step or a reset no
       further move gives back the arrow with none. So the proposition true at the identity alone is true,
       and wherever it has become false it is $\bot$; so it is a strong atom.
+  - holds: [necessary-truths-are-nd-necessary, necessary-vanishing-actuality]
+    writeup: recover-pure-b-hats
+    by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+    date: '2027-01-01'

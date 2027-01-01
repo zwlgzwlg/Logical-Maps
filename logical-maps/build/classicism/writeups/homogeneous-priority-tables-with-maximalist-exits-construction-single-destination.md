@@ -10,6 +10,7 @@
 - **Transversal Choice.** Every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.
 - **Transversal.** There is a property of properties that picks out exactly one property from each coextension class, that is, exactly one property coextensive with any given property.
 - **Possible Infinity (type e).** Possibly there are not finitely many individuals: the Axiom of Infinity at this type, under a diamond.
+- **Two-hat necessities are ND-necessary.** Whatever is two-hat necessary is ND-necessary: the distinctness-preserving modality agrees with its hat.
 - **□.2.** Necessarily, whatever is possibly necessary is necessarily possible.
 - **□Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
 - **□Potential Infinity (type e).** Necessarily, for every natural number there could be at least that many individuals.
@@ -66,6 +67,10 @@ All current relations are available at the singleton root, so actual well-orders
 Consider the property that holds of the propositions true at just one priority, a successor ordinal, and false at the exit. Every set of propositions is an actual extension, so there is such a property. An upper bound is true at every successor ordinal; being constant from some priority on, it is true at all priorities from some countable ordinal on, and at the identity. Make it false at one limit ordinal beyond that point. The result is admitted, is still an upper bound, and is strictly below the first. So there is no least upper bound.
 
 *Address: `homogeneous-priority-tables-with-maximalist-exits-construction-single-destination#removable-priorities`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
+
+### Holds Two-hat necessities are ND-necessary.
+
+*Write-up: [proof-two-hats-at-maximalist-exits](proof-two-hats-at-maximalist-exits.html). By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2027-01-01.*
 
 ### Fails Analytic Necessitism.
 

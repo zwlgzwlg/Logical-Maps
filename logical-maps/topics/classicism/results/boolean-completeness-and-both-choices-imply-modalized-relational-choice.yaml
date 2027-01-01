@@ -1,0 +1,20 @@
+id: boolean-completeness-and-both-choices-imply-modalized-relational-choice
+premises: [boolean-completeness-r, relational-choice-r, intensional-choice-r]
+conclusion: modalized-relational-choice-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-30'
+sources:
+- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, maximal partial selections, 30 December 2026.
+source_names:
+- Codex via Kodsi, 30 Dec
+references: []
+proof: >-
+  Take a maximal necessarily single-valued subrelation by Zorn. Chain joins are single-valued
+  by two applications of leastness. If any input can be missed, Intensional Choice gives a
+  possibly inhabited, necessarily single-valued choice among the eligible outputs. This
+  extends the subrelation strictly. See the write-up.

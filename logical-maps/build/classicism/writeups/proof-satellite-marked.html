@@ -1,0 +1,512 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Two finiteness tests for compulsory return</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Two finiteness tests for compulsory return</h1></header><p>GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi. 1 January 2027.</p>
+<p>Use the compulsory return of <em>Cohen classes on profiles with
+returns</em>. The two finiteness tests below strengthen that very
+setting. We then add exact observations to get Mathematical
+Possibilism.</p>
+<h2 id="one-obstruction-to-both-kinds-of-infinity">One obstruction to
+both kinds of infinity</h2>
+<p>Take a root R and satellite S. Write j for return. In the original, a
+root relation x has its current Boolean table and a sequence V_n of
+satellite tables modulo eventual equality of <strong>whole</strong>
+tables. The entrance h_n(x) has current table V_n and tag x. Return
+takes the tag, so jh_n is identity for every choice of representatives.
+Individuals are unchanged on both moves. Use the same notation on
+tuples. The whole sequence has a common countable support. The extra
+observations below never constrain this sequence.</p>
+<p>Let F at R have infinite actual extension, and use V_n for its
+satellite tables. If F is weakly persistent, then outside any given
+finite set of tuples and above any given index we can find a satellite
+tuple c with j(c) outside that finite set and V_n(c) nonzero at a later
+n. Indeed any fresh actual member lifts into F with Boolean value one
+cofinitely often.</p>
+<p>The same conclusion follows <strong>without persistence</strong> if F
+is inextensible. For cofinitely many n its satellite entrance satisfies
+weak inextensibility with Boolean value one. For each such n and each
+actual tuple a of F, some c with j(c)=a must have nonzero entry.
+Otherwise use a satellite tester full currently, with tag full except
+for deleting a at the first current root row. Every satellite member
+then passes necessarily, because its return is different from a. But the
+return of F is not below that tag, already on the given tuple at the
+original row. That makes the weak inextensibility instance fail. This
+argument works at the level of Boolean values, since the failure of a
+literal root inclusion is crisp in the satellite box test.</p>
+<p>In either case choose strictly increasing n and c_n with V_n(c_n)
+nonzero and pairwise distinct returns j(c_n). In the supported case this
+can be done in the ground. Existence above each bound with any finite
+list of returns forbidden is a statement on ground sets, so ground
+recursion works. Delete just c_n on these satellite rows of a root
+tester, full elsewhere. This is admitted, using the countable union of
+the supports. Each original tuple necessarily passes as it can hit a
+deletion only at the index corresponding to its own return. Yet the
+inclusion fails at infinitely many indices, refuting weak
+inextensibility. This proves Finite Weak Rigidity and Finite
+Inextensibility. The proof requires neither one broad set common to
+every tuple nor that every satellite witness be an original lift.</p>
+<p>The stronger Finite Weak Inextensibility fails. Put all tuples of an
+infinite field on the actual row and nothing anywhere else. In the
+Boolean version take a crisp field and a crisp actual row. Any tester
+necessarily covering every such tuple bounds this relation. The field of
+all propositions works.</p>
+<h2 id="shared-signs">Shared signs</h2>
+<p>The quoted proof supplies C in the original. To check both
+modifications, compute local term extensions on the whole local argument
+product. A root output gets, at each entrance, the satellite computation
+on the entered parameters. A satellite output takes as tag the root
+output on the returned parameters. This is recursive on terms, first
+computing current tables and then attaching the result at R. The
+entrance of this output agrees with the satellite calculation in both
+components since every parameter returns exactly. Changing finitely many
+representatives affects only finitely many whole tables. This checks
+composition, substitution and application. At extra exact observations
+the same calculation holds literally. In the supported versions use
+equivariance, and equality at every generic to obtain the required
+Boolean equality of tables for H. In the ordinary version use equality
+at each observation. Take individual zero and top relation
+constants.</p>
+<p>Distinct root entities lift distinctly because of their tags. At S
+two different scalars with the same tag merge on return. Thus a pure
+truth at the satellite, failure of ND at t, refutes Converse Witnessed
+Possibility. Conversely every site can return to the root, so Pure B
+holds. In a supported version a true pure root assertion has Boolean
+value one by permutation homogeneity. For scalar Barcan use the entrance
+tester omitting precisely the scalar with false current bit and root top
+tag. This is missed cofinitely by every fixed original scalar, including
+top, yet is present as an argument at every entrance. Take full tester
+on all other rows.</p>
+<p>For failure of countable Boolean completeness partition the entrance
+indices into infinite blocks. The scalars supported just on successive
+blocks with value one there form an admitted countable field, by a crisp
+graph on ordinary numerals. Every upper bound is one cofinitely within
+each block. Delete one such entry per block. The new bound is strictly
+smaller. In the supported versions take the first such index in each
+block in the ground.</p>
+<p>The arithmetic calculation in <a
+href="proof-priority-with-one-return.html">priority</a> applies at both
+sites. Numerals are given by the usual finite terms, with admitted
+current ranges and ordinary operations, including all generic
+evaluations. At t both sites have infinitely many entities, hence the
+antecedent of Arithmetic Necessitism holds, and the number relation
+fails rigidity by the test above. In the two modifications the
+individual population is fixed ω as well. In the original keep the
+single individual. The fresh-class and label-pair arguments of the
+quoted proof and <a href="proof-priority-resets.html">resets</a> give
+both Analytic Necessitisms and failure of Relational and Transversal
+Choice for the supported cases. In the unmodified satellite both scalar
+algebras are atomless. A nonzero current bit splits by a fresh bit. For
+a nonzero sequence modulo finite, use a fresh label outside its common
+support to split at infinitely many nonzero entries. The same tests
+apply to the tag at S.</p>
+<h2 id="marked-entrances">Marked entrances</h2>
+<p>Use two independent copies of the labelled partition construction of
+the quoted proof. Each site computes current truth with its own Boolean
+algebra. Use countable supports in both label sets together, the group
+at each site acting trivially on the other site’s truth values. In
+addition to the cofinite sequence at R take countably many separate
+exact entrances to S with the same tag rule. Require every satellite
+table in a root entity, including these extra entries, to be invariant
+as a whole under the satellite label group. Satellite entities
+themselves have arbitrary supported current tables and arbitrary root
+tags. Root entities are fixed under the satellite group by induction.
+The entrances of root parameters are therefore fixed too, so the whole
+bound-argument table computed at any entrance has the required
+invariance. The deleted c_n in the finiteness test need not be
+invariant. In the marked case delete instead the <strong>entire
+fibre</strong> of j(c_n) at that row. The same argument applies and the
+deletion is invariant.</p>
+<p>All supported current predicates at each site remain available, with
+the other entries filled independently. In particular the fresh-class
+proof uses the action of that site’s own group. The current test of a
+parameter tuple uses one Boolean algebra, even when the ground tuple
+domains were constructed with both actions. Ground representatives at S
+have countable support under the satellite group and the argument by
+moving this support to fresh twins is unchanged.</p>
+<p>At R the scalar entries of exact entrances are two-valued, by
+invariance and homogeneity. Thus there are infinitely many pairwise
+distinct atoms. They become divisible on arrival, since current truth
+and the nonzero tag separate. There is no strongest actual truth as the
+current Boolean factor is atomless. By the two sequence lemmas in <a
+href="proof-priority-resets.html">resets</a> every internally complete
+Boolean algebra is finite here. Thus the exact scalar atoms suffice for
+Mathematical Possibilism. To refute Plenitude, take the actual function
+of individual n with value top or bottom according to bit n of one
+actual root label real. Its current graph uses only that label. The
+table of any representing operation on the first exact satellite
+entrance has only zero and one entries on the fixed individuals, by
+invariance. It would be a <strong>ground</strong> sequence giving
+precisely that new real.</p>
+<h2 id="ordinary-observations">Ordinary observations</h2>
+<p>Use ordinary two-valued current calculations and arbitrary current
+subsets at both sites. Modify R in two ways.</p>
+<ul>
+<li>Replace the current row by a set of μ interchangeable current rows,
+one designated, where μ is the supremum of the finite beths. All these
+sites have identical domains, and changing current row preserves every
+entity. A satellite tag is the entire root entity. Its inclusion and top
+tests refer to every row.</li>
+<li>Take also exact entrances to S indexed by a compact zero-dimensional
+space K. The family of current satellite tables for an entity must be
+locally constant into the discrete space of <strong>whole
+tables</strong>. Take K the Stone space of the product of all nontrivial
+atomless complete Boolean algebras of size less than μ, up to
+isomorphism.</li>
+</ul>
+<p>A finite list of parameters is locally constant on common
+neighbourhoods as entered objects because the tags are fixed.
+Consequently the computed table is locally constant even with all fresh
+bound arguments. On interchangeable rows no continuity is required. This
+completes the additional C checks. In the finiteness argument the tester
+can be full on all current rows. At a different current row the same
+argument omits from the tag at that row.</p>
+<p>At R even at higher types the only atoms are singletons at an
+interchangeable row. Indeed a nonempty clopen splits, as does any
+infinite sequence support modulo finite. Each such atom at R remains
+itself on changing current rows and arrives at S as an empty table with
+an atomic tag. At S the additional atoms are singletons on the current
+table alone, sent to bottom on return. Thus every atom is necessarily
+strong. All actual graphs exist, giving both choices necessarily. Full
+external analysis holds wherever presented. There is a real structure at
+t but no rigid one by the finiteness test. Plenitude fails since an
+actual map on ω can prescribe infinitely many different clopens as the
+exact components of its scalar outputs. A single operation on the fixed
+individuals would give a locally constant family of whole tables on
+compact K, of finite range. Its columns can describe only finitely many
+distinct clopens.</p>
+<p>For Mathematical Possibilism use the finite-family threshold bound of
+<a href="proof-separated-observations.html">separates</a> §1. Each rigid
+family is a finite union of haecceities by the weak-inextensibility test
+with that union, so the ordinal benchmark is at most countable. Full
+current graphs make each small complete algebra have size below μ. Split
+it by the join of all atoms. The atomic part is the powerset on its
+atoms, represented on a subset of the interchangeable rows. The
+complementary atomless part is represented by its factor among the
+clopens of K. Put bottom in the sequence component. This is one
+principal interval as required.</p>
+</body></html>

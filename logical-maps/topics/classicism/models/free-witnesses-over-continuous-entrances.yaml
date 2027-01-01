@@ -139,3 +139,8 @@ arguments:
     text: >-
       The construction verifies □Atoms are self-atoms (type t), □McKinsey, Possibly Witnessed Possibility,
       Self-Atomicity. It refutes □Strong Actuality.
+  - when: {component: as-constructed}
+    holds: [barcan-r]
+    writeup: necessary-irrecoverability-pure-b-and-scalar-atomicity-imply-npc
+    by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+    date: '2026-12-31'

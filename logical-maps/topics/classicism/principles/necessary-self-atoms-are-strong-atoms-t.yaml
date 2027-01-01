@@ -1,6 +1,6 @@
 id: necessary-self-atoms-are-strong-atoms-t
 name: □Self-atoms are strong atoms (type t)
-category: more-boolean-structure
+category: bridges
 statement: Necessarily, every self-atom is a strong atom.
 formal: $\Box\forall p\, .\,\operatorname{SelfAtom}_t(p)\to\operatorname{SAtom}_t(p)$
 definitions: 'where $\operatorname{SelfAtom}_t(p):=\Diamond p\land\Box(p\to\operatorname{Atom}_t(p))$: a

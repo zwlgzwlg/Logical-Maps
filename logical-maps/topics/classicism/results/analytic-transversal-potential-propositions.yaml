@@ -1,0 +1,15 @@
+id: analytic-transversal-potential-propositions
+premises: [analytic-necessitism, transversal-r, potential-infinity-t]
+conclusion: necessary-potential-infinity-t
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, A guard for the numerical codes, 31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+proof: Use Transversal to choose representatives of the real codes in the guarded structure. See the common proof
+  in [[analytic-cbc-finite-rigidity-imply-finitude]].

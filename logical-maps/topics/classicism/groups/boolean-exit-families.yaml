@@ -1,0 +1,8 @@
+id: boolean-exit-families
+name: Boolean exits and order bounds
+about: An independent exit supplies the Boolean algebra. Control the ordinal bound by restricting the orders
+  at the exits or the rigid fields at the source.
+definition: '{{construction}}'
+arguments: []
+parameters:
+  construction: {text: 'Sites, moves and the evaluation point.'}

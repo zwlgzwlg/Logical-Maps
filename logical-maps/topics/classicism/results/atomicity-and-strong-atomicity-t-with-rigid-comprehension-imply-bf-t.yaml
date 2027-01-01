@@ -1,0 +1,15 @@
+id: atomicity-and-strong-atomicity-t-with-rigid-comprehension-imply-bf-t
+premises: [atomicity-r, strong-atomicity-t, rigid-comprehension-r]
+conclusion: barcan-t
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Atomic answers at a higher type, 31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+proof: Apply Rigid Comprehension at the next type. Use an atom of that type to isolate the failure of coverage
+  and Strong Atomicity at the argument type to contradict it. See the write-up for the argument.

@@ -1,0 +1,15 @@
+id: truths-by-stable-names
+premises: [atomicity-t, necessary-boolean-completeness-r, intensional-choice-r]
+conclusion: necessary-actuality
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two joins recover Actuality, 31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+proof: Take one join to supply names of truths and a second to record their answers at one visit. See the write-up
+  for the argument.

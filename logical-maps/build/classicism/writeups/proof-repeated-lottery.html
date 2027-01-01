@@ -1,0 +1,515 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Repeating the lottery with a fixed pure theory</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Repeating the lottery with a fixed pure theory</h1></header><p>GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi. 1 January 2027.</p>
+<p><strong>Result.</strong> Even with necessary Rigid Comprehension,
+necessary individual Infinity and Mathematical Possibilism, the whole
+signature can be noncontingent while Analytic Necessitism fails. This
+gives Converse Witnessed Possibility and Pure B. No terminal model with
+visibly different pure truths is needed.</p>
+<h2 id="a-definition-by-finite-truncations">1. A definition by finite
+truncations</h2>
+<p>At each stage use the symmetric root lottery of <a
+href="proof-short-orders-lottery.html">lottery</a> §4, recalculated in
+the current universe. Use the label set A itself as individuals, with
+distinguished a for interpreting the constants. Thus A is a countably
+infinite set externally, with the full permutation action. A move sends
+every individual to a in the new universe. The forcing for one move is
+the lottery completion B followed by Coll(ω,θ), with θ specified by the
+schedule below. The tail of the schedule controls every later move. All
+definitions are uniform from the remaining cardinals. Use the canonical
+regular open completion of the finitely supported product in §4, so no
+external choice of orbit representatives enters the definition of the
+forcing. All root label permutations act on this forcing through B.</p>
+<p>The key change to §2 of <a
+href="proof-short-orders-lottery.html">lottery</a> is that the
+destination is itself a root. To avoid recursion on a future universe we
+give the full type definition. Work by induction on simple types,
+simultaneously in the sense of a uniform set-theoretic definition for
+any remaining schedule. At a relation type the argument domains have
+already been defined in each universe.</p>
+<ul>
+<li>Depth zero records are all finitely supported subsets of the whole
+current tuple domain.</li>
+<li>A depth d+1 record is a current row and a name modulo forced
+equality for a depth d record in the next universe. Require invariance
+of the name class under the homogeneous collapse automorphisms, and
+require that it be forced fixed by the pointwise stabilizer of a for the
+<strong>next</strong> label action. Require also finite support of the
+pair under the <strong>current</strong> action on rows and names. The
+latter acts through the first forcing and fixes the ordinal schedule.
+The next label group is computed afresh in the next universe.</li>
+<li>Truncate by dropping the last row, applying the preceding truncation
+to the name. Use all coherent sequences of these records with a single
+finite current support. The current row is the common depth zero
+restriction. The projection of this object is the name for the coherent
+sequence of its projected truncations. In the next universe this has
+common support contained in {a}. Conversely a current row and such an
+invariant name of a full object give all the truncations, provided the
+pair has a common finite support.</li>
+</ul>
+<p>For precision the depth recursion can be coded as a recursion on
+formulas, using the set forcing relation for the previous depth,
+<strong>or</strong> by using the finite iterations directly. In the
+latter description first form all finite initial iterations of the
+schedule. At depth d use a list of d+1 rows, the r-th a name over the
+first r steps for a subset of the already defined local tuple set. In
+each prefix extension impose the finite support and two invariances just
+given on the suffix, from the last row back. Use the canonical Boolean
+classes of names for members of the specified sets. For example one may
+record the values of membership of each possible argument name,
+identifying duplicate names by forced equality. Thus depth is an
+ordinary set recursion on a finite list of spaces of names, using the
+same fixed finite type definitions. Equivalently the Boolean valued sets
+of rows at positions 0 through d are built first, then one uses the
+ordinary operation “set of invariant name classes for members of this
+set” successively on the finite list. The suffix identifications use
+factorization of finite forcing iterations. This describes sets
+uniformly even as d varies. It needs no satisfaction predicate for the
+universe. Coherent countable lists of name classes give names for lists,
+by choosing representatives in the ground. Arbitrary supported current
+rows can be continued by empty rows.</p>
+<h2 id="operations-rigidity-and-the-ordinal-bound">2. Operations,
+rigidity and the ordinal bound</h2>
+<p>Compute terms by structural induction. Current operations are
+ordinary, with unrestricted quantification over the indicated domains.
+For an output at depth d assemble the d+1 current answers on the
+successive projections of the parameters, taking whole local domains at
+binders. Here current answers for an abstract use the already
+constructed full interpretations of its proper subterms. Equivariance
+gives all the required finite supports and invariances, since the
+entered parameters are fixed by the new stabilizer of a. The same finite
+set of current parameter supports works for every d. Truncations agree
+and projection commutes with each term. Thus substitution, application
+and conversion hold, and equality of H-equivalent bodies at every row
+and every local tuple gives identity of their abstracts. Every tuple has
+a current singleton, so identity is literal. This proves C. A box holds
+exactly if the current value is true and every finite future value is
+forced true, by the truncation definition of scalar identity. Conversely
+any nonzero scalar has a nonzero observation at finite depth.</p>
+<p>At every stage, for any supported current set of tuples, take as
+successive rows its actual direct images along the finite iterations.
+These are admitted. At each move every individual image and every
+entered object is fixed by the new stabilizer of a, and the last
+collapse automorphisms fix the names. The same statements hold for names
+of the entire remaining list of images. The original finite support
+works throughout by equivariance. Every further direct image is the
+direct image of the previous one. The persistence and inextensibility
+calculation of <a href="proof-short-orders-lottery.html">lottery</a>
+thus applies after every move. In particular any rigid field is
+identical to this direct-image copy of its current extension. Pointwise
+intersections for a supported family use the intersection of the
+projected predicates at each row. This gives necessary Boolean
+Completeness by the same argument, without requiring intersection to
+commute with direct images.</p>
+<p>A well-order at any stage has a finite field, by a transposition off
+its finite support. For the ordinal bound use all entities which, at
+<strong>every</strong> depth, are the same fixed test of well-orderhood
+and length at least n, with n a natural number or ∞. These tests are
+invariant and admitted, and the field of them has an admitted current
+name. For a rigid family the absolute list of thresholds suffices at
+every depth by exact direct images. Its supremum is finite or ∞. Thus
+the benchmark is countable and fixed pointwise. The host argument of <a
+href="proof-short-orders-lottery.html">lottery</a> §4 gives MP now. In
+detail take the scalar interval whose only permitted nonzero bit is the
+current bit of the next site. A homogeneous-collapse-invariant name for
+this bit is exactly a B-value. Its further rows are empty. Finite
+support at this stage cuts B down to the internal lottery product. This
+is the required representation space, independently of the rest of the
+schedule.</p>
+<h2 id="other-signs">3. Other signs</h2>
+<p>Each current truth supported only at depth zero is a true strong
+scalar atom if its bit is one. Each scalar atom is concentrated at one
+finite depth, by intersection with the empty-elsewhere depth markers.
+Wherever it comes true it has only its current row left, so is a
+self-atom. The represented atomless interval refutes scalar Atomicity.
+The individual population and the scalar domain are infinite throughout,
+with the standard counting calculation. Swapping two fresh individuals
+refutes both actual choices. Intensional Choice fails on the property
+full except in the first subsequent row, where it excludes precisely a.
+That row cannot have an invariant singleton refinement. Different
+outputs on two individuals with different projected bits refute
+Plenitude. For scalar BF take a tester full except at the first move,
+where it accepts precisely the local scalars fixed by the stabilizer of
+a. This is an invariant current row there. Every projected scalar
+qualifies, yet the independent isolated component labels indexed by
+individuals give local exceptions.</p>
+<p>The finite-support argument of <a
+href="proof-short-orders-lottery.html">lottery</a> gives full analysis
+on every real structure internally at each stage. A real structure
+currently exists on t, using distinct fixed component codes (one common
+pin suffices). No rigid real structure necessarily remaining a real
+structure can exist. At the next move its four rigid relations are exact
+images, while necessary distinctness of its numbers and reals makes the
+images isomorphic on those domains. Thus each new real code would give
+an old subset of the numbers via its original code. But the collapse
+adds a real and that subset of the projected numbers is admitted, since
+the numbers are fixed by one finite stabilizer. This contradiction also
+gives failure of Rigid Power by taking the projected standard e-numerals
+and arguing as at the end of <a
+href="proof-short-orders-lottery.html">lottery</a>.</p>
+<h2 id="making-closed-truth-constant">4. Making closed truth
+constant</h2>
+<p>In a ground universe choose an increasing sequence of uncountable
+cardinals λ_i, starting above the continuum and growing sufficiently
+rapidly. Thin it using the tail lemma of <em>A homogeneous chain of
+growing finite populations</em> (). That forcing has size at most the
+ground continuum. After thinning, the root is formed after the collapse
+of the first selected cardinal to countable. For each transition take θ
+to be the next selected cardinal. The current model uses only the later
+schedule. It does not use the history or any earlier generics.</p>
+<p>To spell out sufficient spacing, after the thinning forcing and a
+collapse of λ_i the continuum is at most the original 2^{λ_i} by
+counting names. Thus the local μ is bounded by the ground supremum of
+its finite power iterates (one may start with λ_i and iterate to ω+1).
+The host uses at most a further finite power bound, as do its
+presentations, their product and its completion. Take λ_{i+1} regular
+above the ground beth iterate of λ_i to ω+20. This also bounds the size
+of a dense presentation of the two-step forcing consisting of the
+initial collapse and the corresponding B, by using a forced enumeration
+with that ground bound. Consequently any prefix up to and including a
+selected collapse is equivalent over the thinning extension to that last
+collapse alone. Induct using the absorption argument of <a
+href="proof-short-orders-lottery.html">lottery</a>. Equivalence is only
+needed on sentences about the new universe with the unused schedule as
+ground parameter.</p>
+<p>For any finite list of signature sentences the test on a subsequence
+is whether collapsing its first cardinal forces that sentence in the
+structure just defined from its remaining tail. Each is an ordinary
+set-theoretic test, and homogeneity makes the decision definite. The
+tail lemma makes the decisions identical for all tails in the same
+thinning extension. Absorption therefore makes every finite future
+evaluation agree with the root. For any requested analytical sentences
+also include the tests of the full-real theory after the first collapse.
+This gives full agreement on those sentences regardless of the carrier
+used. Compactness gives the simultaneous assertions. The interpretation
+of constants by a and top is coherent at every move, including for the
+full signature. Thus No Contingency holds, and Converse Witnessed
+Possibility follows by existential closure. All uses of the tail lemma
+involve only finitely many tests at once.</p>
+</body></html>

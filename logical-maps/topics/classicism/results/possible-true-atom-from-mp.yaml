@@ -1,0 +1,16 @@
+id: possible-true-atom-from-mp
+premises: [analytic-necessitism, forcing-possibilism, atoms-are-self-atoms-t]
+conclusion: arithmetic-necessitism
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, When a real structure can be put on propositions,
+    1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+proof: Read real codes on a scalar self-atom and apply Analytic Necessitism to compare the numerical systems.
+  See the proof in the write-up.

@@ -1,0 +1,22 @@
+id: two-stack-protected-instructions
+name: Word instructions with protected terminal positions
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Word instructions with protected terminal positions,
+    31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: two-stack-realizability
+settings: {}
+definition: At a singleton individual domain, a letter preserves a specified initial segment of the terminal
+  positions. The bound on which letters a table ignores can vary with the prefix already read. Relational names
+  denote top.
+arguments:
+- holds: [barcan-r, modalized-relational-choice-r, forcing-possibilism, arithmetic-necessitism, second-order-analytic-necessitism]
+  fails: [transversal-choice-r]
+  writeup: proof-two-stack-protected-instructions

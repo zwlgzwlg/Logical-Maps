@@ -1,0 +1,20 @@
+id: fixed-ch-test
+name: A singleton domain and two readings of the continuum
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Different CH verdicts with Atomicity, Functional
+    Choice and Mathematical Possibilism, 31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: forcing-and-analysis
+settings: {construction: 'Take a single individual, a family of ground readings and one fixed auxiliary interpretation.
+    Code the real structures at the type of properties of propositions.'}
+arguments:
+- holds: [necessary-atomicity-r, forcing-possibilism, functional-choice-r, boolean-completeness-t, necessary-intensional-choice-r]
+  fails: [non-contingency-of-ch, necessary-relational-choice-r]
+  writeup: proof-fixed-ch-test

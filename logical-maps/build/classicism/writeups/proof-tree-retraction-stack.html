@@ -1,0 +1,513 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Witnessing on ordinary descents</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Witnessing on ordinary descents</h1></header><p>GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi. 1 January 2027.</p>
+<p><strong>Main result.</strong> At one point Pure B, Witnessed
+Possibility, necessary Infinity at e and necessary Potential Infinity at
+t are compatible with necessary Finite Inextensibility and necessary
+Finite Weak Rigidity, although the propositions are finite there.
+Removing the local stack keeps both finite bounds at the point and
+permits even failure of Potential Infinity at t.</p>
+<h2 id="a-common-finite-list-construction">A common finite-list
+construction</h2>
+<p>For m requests take at least m ordinary letters, say b=max(m,2), and
+heights 0 to L, with L&gt;2^m+1. There is an ordinary step of each
+letter from each positive height to the preceding height. In the reset
+versions one may reset between any two objects. Keep the entire ordinary
+word if no reset occurs, and otherwise just the ordinary prefix before
+the first reset, the fact of resetting and the final object. This is the
+finite category of <em>Binary paths with resets</em>, with b letters. No
+nonidentity path represents an identity.</p>
+<p>In the reset versions use the same countably infinite population at
+each object. Fix an infinite reserve containing 0 and with infinite
+complement. For ordinary steps at each positive height take maps f_i
+fixing the reserve pointwise with the joint map x↦(f_1(x),…,f_b(x)) onto
+the b-fold product. Use the complement for the surjection. Every reset
+fixes the reserve and sends all other individuals to 0. These transports
+respect the path convention since every continuation fixes the image of
+a reset. The maps are fixed <strong>before</strong> measuring the pure
+antecedents. If there are no individual slots the identity action on
+individuals would also suffice.</p>
+<p>Colour the heights by the vector of truths of the m pure existential
+antecedents at the principal site of each height. Choose h&gt;k of the
+same colour. Use a common ordinary path from h to k+1 and distinct last
+letters for the requests. Each true antecedent at h has witnesses at k.
+For any individual constant, the joint map along the chosen paths is
+onto by surjectivity of the common prefix and the last-step
+prescription. Assign its value at h accordingly. For each relational
+constant prescribe on each chosen path and all its continuations the
+rows of a representative of the desired witness at k. This works because
+right continuation after a fixed ordinary word is injective on the arrow
+records, and the continuations for different chosen words are disjoint,
+even through resets. Distinct constants within one request ensure
+compatibility. Unused names and entries can be filled arbitrarily.</p>
+<p>Below, every chosen ordinary word is mandatory when evaluating
+necessity. Thus a named witness at its destination gives the requested
+possibility. Use first-order compactness of the typed Henkin
+presentation for all finite lists of instances, retaining all the stated
+pure signs. Pure B in each reset version follows because every site can
+return to the designated one by mandatory moves. Truth of a pure
+sentence there is independent of transported parameters.</p>
+<h2 id="putting-a-retraction-at-each-height">Putting a retraction at
+each height</h2>
+<p>Write r_v for the principal site at height v. Add s_v, with entrances
+E_i from r_v for i natural and a return R from s_v, cancelling E_i R. In
+the stack setting add at s_v the stack entrances H_j and return J
+with</p>
+<pre><code>H_j J = 1,     E_i H_j = E_i J = E_i,     H_j R = J R = R.</code></pre>
+<p>In the bare setting omit H and J. These local steps preserve
+individuals identically. Only the r sites carry the base paths.</p>
+<p>Use all raw tables on reduced words, with entries arbitrary subsets
+of the entire local argument fields at the ending site. Starting at r
+the normal forms are a base arrow a, optionally followed by E_i at its
+end. Starting at s they are the local stack forms (just the identity in
+the bare version) or R followed by one of those r forms. Indeed one must
+return from each local excursion before taking a base letter. Local
+reductions are the confluent reductions of the catalogue. Reduction of
+the intervening base paths then uses the ordinary category law.
+Equivalently, scan the path with the local rules and multiply the
+accumulated base record whenever a base letter occurs. This normal form
+is unchanged by each defining equation. The ordinary-prefix copying
+argument therefore works on all continuations from r_k.</p>
+<p>Fix a free ultrafilter U on the naturals. Use equality of whole
+entries on a broad tree of unreduced words, retaining all legal base
+letters and returns and U-many children separately for each legal
+entrance kind at every retained node. Use the term semantics of
+<em>Ultrafilter stack</em>. The local and base equations are compatible
+with concatenation and individual transport. Representatives agreeing on
+a broad tree give equal shifted classes at each retained node by taking
+its subtree. For finitely many parameters intersect the trees before
+evaluating on <strong>all</strong> fresh arguments. This yields the same
+table and shift calculation for abstraction and application as in the
+source, hence substitution, conversion and Logical Equivalence. Literal
+equality is detected by current singletons. Inclusion tests all entries
+on a broad tree. All current extensions are available.</p>
+<p>At r the order is the product over outgoing base arrows a of the
+ordinary powerset for the row at a and the ultrapower of the powerset
+for the rows at a E_i. Necessity of those tests follows by using the
+designated base paths and first entrances. Conversely at each visit to
+an accumulated arrow a repeat its chosen U-large set of indices. Stack
+steps after E_i leave this entry unchanged, and returning restores the
+record. At s the order has the returning r factor and the independent
+local stack factor of the cited construction, or just the current
+powerset in place of the latter. Restrict a broad tree to pure stack
+paths and separately to the subtree at R. For the converse attach the
+same r tree whenever R is first taken from any stack residual.</p>
+<p>Thus every relation type is atomic at every site by powerset
+singletons, ultrafilter singletons and the stack atomicity argument in
+the source. At r there are just two independent scalar bits per outgoing
+base arrow. At s there is one additional bit in the bare version and
+infinitely many in the stack version (already on the mandatory powers of
+J). The ordinary numeral iterates exhaust each Frege number field by the
+availability of all current subsets, and count ordinary finite sizes.
+Each guarded arithmetic instance therefore has its standard truth
+wherever its guard holds. Individuals are infinite everywhere. In the
+stack case t has Potential Infinity at every site, since all finite
+sizes are available at s and that reading is possible at r. In the bare
+case a single finite bound in each factor exceeds every scalar domain
+size, so Potential Infinity at t fails. At r the single Axiom of
+Infinity at t fails in both cases. These are sentences retained under
+compactness. The bound in the bare construction need not be uniform
+across factors.</p>
+<p>The two finite bounds at r use E_i, R. In the stack setting use H_i,
+J at s as well. Write K_i and D for the applicable entrance and matching
+return, so K_i D cancels. Suppose F has distinct current tuples x_n, n
+natural. For a weakly rigid F, persistence gives an instance returning
+to x_n at U-many first entrances, separately for each n. For
+inextensible F, U-many first entrances satisfy weak inextensibility.
+There must there be an instance returning to x_n, since otherwise the
+child tester full except for deleting x_n at reduced D necessarily
+accepts each child member but violates inclusion on returning to F. At
+entrance i omit from a source tester every tuple returning to x_n for
+the largest n≤i hit there, if any. Use full entries elsewhere. The
+selected index tends to infinity modulo U. Each particular original
+tuple passes necessarily, since a word reducing to K_i must use that
+letter and offending indices can be discarded at every occurrence. Yet
+the tester fails to include F on U-many first entrances. The new base
+arrows affect neither omission test, since any path using a nonidentity
+base arrow cannot reduce to a local entrance or local return. Thus every
+weakly rigid field and every inextensible field is finite at the
+specified sites, including all tuple types. In particular Finite
+Rigidity holds at the designated r.</p>
+<h2 id="the-ordinary-category-alone">The ordinary category alone</h2>
+<p>In the same ordinary reset category with the same individual maps,
+use just the full action model with no local decorations. Every current
+tuple field is available and there are finitely many arrows. The same
+witnessing argument applies. Each factor has infinite population and a
+common finite bound on all its scalar domain sizes.</p>
+<p>Analytic Necessitism and Second-Order Analytic Necessitism hold at
+every type. No structure is possible on e, since it is countable with
+full current powersets, or at any type containing only t, since these
+are finite. At every relational type containing e take continuum many
+labels at each object, distinct and carried to their corresponding
+labels by every arrow. For a direct e-argument use the tables testing
+membership of that argument in any chosen subset of the infinite reserve
+at every destination. Otherwise choose an argument of lower relational
+type containing e and test membership in any subset of a countable list
+of its corresponding labels, using the labels of the ending site in each
+row. These whole tables shift exactly, and distinctness is visible
+currently. On these labels put the standard number and real fields,
+successor and incidence, with the corresponding extensions at every
+arrow. They have exact direct images and are rigid. The same
+construction for each subset of each finite power of the label field,
+and the field of these tables itself, gives the required represented
+powers. All local readings have full analysis.</p>
+<p>A scalar supported on exactly the immediate reset from h to h is an
+atom. At that reset it holds both at the local identity and after a
+second such reset. Full tables separate these occurrences, refuting
+Atoms are Self-Atoms at t.</p>
+<h2 id="a-hidden-bicyclic-action-with-zero">A hidden bicyclic action
+with zero</h2>
+<p>Use the ordinary descents without resets, with a single individual
+everywhere. From height zero put countably many distinct arrows u_j into
+one new object Y. At Y use the bicyclic monoid on f,r with fr=1 in
+travel order, with one two-sided absorbing zero adjoined. Impose u_j
+w=u_j for all its moves. The ordinary prefixes remain distinct. Use full
+action tables, evaluated at the upper of two equally coloured heights as
+before. Every site has infinitely many distinct outgoing arrows and all
+types are atomic. Every site has a continuation settling any scalar, by
+entering Y on an absorbed arrow or taking zero at Y itself. This gives
+necessary McKinsey.</p>
+<p>Every truth at the chosen height has an occurrence after which it
+cannot return once lost. Use an occurrence on an absorbed arrow if
+available, and otherwise an ordinary occurrence of greatest path length.
+Thus Grz and Irrecoverability hold there.</p>
+<p>At Y let a be the scalar supported on the identity, and p the
+ND-possibility of a. Then p is two-hat necessary, witnessed by a itself,
+hence 5-necessary. At f it is false. Indeed the only continuation
+returning f to the identity is r, by the normal forms r^i f^j, and at r
+the local identity-only scalar is impossible. Thus that local scalar
+witnesses ND-necessity of the negation of the transported a at f. But
+every truth at the initial Y remains possible at f by r, so p is not
+ND-necessary at Y. This refutes the necessary 5-to-ND law.</p>
+<p>Finally take at Y the scalar true precisely on r^n f^n for n≥0. After
+any such occurrence, following r loses the truth and then following f
+regains it. The current identity-only truth at the chosen occurrence is
+impossible after rf, since rf has no right inverse. Thus
+Irrecoverability fails at Y.</p>
+</body></html>

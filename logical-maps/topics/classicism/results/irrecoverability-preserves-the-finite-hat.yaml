@@ -1,0 +1,15 @@
+id: irrecoverability-preserves-the-finite-hat
+premises: [finitude-r, irrecoverability, two-hat-implies-nd-necessity]
+conclusion: necessary-five-implies-nd-necessity
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Counting on a return, 31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+proof: Count the finite range at a return and use Irrecoverability to compare the two modal tests. See the write-up
+  for the argument.

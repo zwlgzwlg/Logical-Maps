@@ -1,0 +1,20 @@
+id: irrational-fibre-entrance-free
+name: An irrational cut with trivial symmetry
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Rigid Power without Weakly Rigid Power at a
+    flagged entrance, 1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: orbits-and-blocks
+settings: {construction: Use the two flagged observations at irrational cuts with trivial symmetry at B.}
+arguments:
+- holds: [intensional-choice-r, necessary-intensional-choice-r, necessary-modal-dot-three, necessary-rigid-power-r,
+    rigid-comprehension-r, tame-rigidity-r]
+  fails: [necessary-tame-rigidity-r, weakly-rigid-power-r]
+  writeup: proof-irrational-fibre-entrance

@@ -1,0 +1,20 @@
+id: two-point-cluster-after-a-root
+name: A point followed by two mutually accessible points
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, A finite preorder and the limit of a line, 31 December
+    2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: limits-and-observations
+settings: {construction: Use the full action model of the three-point preorder with a root below a two-point
+    cluster. Take one individual and top relations.}
+arguments:
+- holds: [finitude-r, necessary-barcan-r, vanishing-actuality, necessary-modal-dot-three]
+  fails: [necessary-truths-are-nd-necessary]
+  writeup: proof-finite-preorder

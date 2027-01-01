@@ -1,6 +1,6 @@
 id: atoms-are-self-atoms-r
 name: Atoms are self-atoms
-category: more-boolean-structure
+category: bridges
 statement: 'At each relational type, every atom is a self-atom: necessarily, if it is instantiated, it
   is an atom.'
 formal: $\forall X^\sigma\, .\,\operatorname{Atom}_\sigma(X)\to\operatorname{SelfAtom}_\sigma(X)\qquad(\sigma\ne

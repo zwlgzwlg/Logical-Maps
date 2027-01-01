@@ -1,0 +1,19 @@
+id: unmarked-line-matched-final
+name: Unmarked line matched final
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Finite matchings between ordinary rows, 1 January
+    2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: limits-and-observations
+settings: {construction: Use finite matchings between ordinary rows. Evaluate at the unmarked point.}
+arguments:
+- holds: [arithmetic-necessitism, barcan-r, necessary-finite-rigidity-r, weakly-inextensible-comprehension-r]
+  fails: [finite-inextensibility-r]
+  writeup: proof-unmarked-line-matched-final

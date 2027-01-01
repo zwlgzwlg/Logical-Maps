@@ -1,0 +1,30 @@
+# Real labels in a fixed exit coordinate
+
+GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi. 31 December 2026.
+
+Both versions have Analytic Necessitism, even its second-order form, and actual Infinity at t. Both refute necessary actual Infinity there. One supplies Well-Ordering and Relational Choice. The other supplies necessary Rigid Comprehension.
+
+Use the levels R, r, S in that order, with a single individual throughout. The middle level r has one point, an identity and a compulsory observation of S. Its relation data are a current extension plus a whole S value satisfying the invariance condition specified below. R has its local observations and a single exit to r that forgets the local motion, so the r entry stays fixed. Every R relation has one additional whole value at r. Use the usual top constants.
+
+## The two interpretations
+
+* For fixed-coded-groups let R and S each use the full locally constant Cantor group construction in [Exits](proof-priority-stars.html), with arbitrary local extensions and an independent extra r value at R. All group arrows before an exit have no effect on the exit coordinate. The S value allowed in r is any group-fixed table. Term closure is exactly the group and fixed-exit argument there. Arbitrary current extensions give Well-Ordering and Relational Choice using external choice.
+* For fixed-coded-clusters let R and S be disjoint countably infinite clusters, with all arrows inside each and identity transport inside each. The arrow from each R point to r is unique, and from r there is one to each S point. At R and S take a separate extension on every local point. For S relations require finite support of the entire table under the full permutations of S, acting on both points and arguments by their induced actions. At r allow only invariant S entries and arbitrary current extensions. At R use finite support under permutations of R on the points and arguments with the independent r entry.
+
+## Restriction at r in the cluster version
+
+Invariance under all permutations of S applies to the **entire entity**, allowing the rows on moved arguments to change. This distinction matters since the identity on propositions, for instance, uses varying incidence on bound arguments. Every r entity is fixed under the S action.
+
+The unrestricted S quantifiers are equivariant by bijective change of variables. Hence each exit term on invariant free parameters is invariant. Inside either cluster finite parameter supports suffice for the whole term. All projections commute with term evaluation on the projected parameters, including at each point of S over r, by this row definition. The same substitution, conversion, singleton separation and H-equivalence checks as for [the exits](proof-priority-stars.html) apply. A singleton on a local tuple is supported by the tuple support.
+
+For necessary Rigid Comprehension in this version take any current extension A. In a cluster A has finite support including its evaluation point. Give the copy the constant extension A throughout that cluster. Include at all later sites exactly the direct images of A. On exiting R all projection values at r are fixed under the S action. On exiting r, all projected elements are invariant S entities, so the row consisting of their tuples is invariant and can be held constant throughout S. The same prescriptions work starting at r or S. These are admitted copies with exact images on every continuation, giving rigidity by the direct tester argument.
+
+## Calculation of the analytic signs
+
+At S the scalars are countably infinite, respectively the clopens of the Cantor group and the finite or cofinite subsets of its cluster. In either version only the two constant bits on S occur as scalar coordinates of r, so r has exactly four scalars. R has countably infinitely many. Frege finiteness at R is ordinary since the standard iterates form an admitted inductive test, with empty support in the cluster case.
+
+A type with only individual arguments, including t, identifies with the scalars as the individual is unique. These types admit no real structure at any level. In the group version current extensions are full and such a structure would require continuum many labels. At r these types are finite. In the two symmetric clusters every number obtained by a standard successor iteration would be fixed by the pointwise stabilizer of the joint support of the structure and the evaluation point, by functionality. At these types only finitely many elements are fixed by that stabilizer, impossible. The individual type is itself finite.
+
+At every other relational type choose one argument position of relational type. At S embed scalars in that argument type as relations constant in their arguments. In the group case take any countably infinite family of different scalar codes, and for each subset of the family use the corresponding membership test on that position with the same extension at every group arrow. All these tables are group-fixed. In the cluster case use instead the embedded finite subsets of S and test whether their cardinalities belong to a given set of natural numbers. These constant-row tests are invariant under all permutations of S. In both cases this gives continuum many different labels at S. Use them as the old entries of labels at r with empty current extensions, and lift those to R with empty local rows.
+
+All these labels stay distinct. For every relation on the labels use exactly its corresponding extension on the labels at each level. For each arity likewise collect all such relations as the extension of a power predicate at each level. The tables are constant in the local motions and in the cluster version all entries have empty support by invariance of the labels. Thus they are admitted even at the exits and these are precisely the carried relations and powers of [the carried structures lemma](analytic-necessitism-instance-by-instance.html#carried-structures). This proves all remaining analytic instances.

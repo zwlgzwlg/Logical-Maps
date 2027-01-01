@@ -8,6 +8,9 @@
 - **Finite Inextensibility.** Every inextensible relation, including a proposition, is finite.
 - **Truths are 5-necessary.** Every truth is 5-necessary: necessary under every S5 operator.
 - **□Finite Weak Rigidity.** Necessarily, every weakly rigid relation, including a proposition, is finite.
+- **□Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
+- **□Potential Infinity (type e).** Necessarily, for every natural number there could be at least that many individuals.
+- **Possible Infinity (type e).** Possibly there are not finitely many individuals: the Axiom of Infinity at this type, under a diamond.
 - **Transversal Choice.** Every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.
 - **Relational Choice.** Every serial binary relation has a functional subrelation.
 - **Well-Ordering.** Every type, including e, is well-ordered by some relation.
@@ -16,6 +19,7 @@
 - **¬ Two-hat necessities are ND-necessary.** Whatever is two-hat necessary is ND-necessary: the distinctness-preserving modality agrees with its hat.
 - **¬ Countable Boolean Completeness (type t).** Every countable property of propositions has a least upper bound, where a property is countable relative to a type $\sigma$ when it injects into the finite cardinalities of properties of type $\sigma$; one instance for each $\sigma$.
 - **¬ □Finite Inextensibility.** Necessarily, every inextensible relation, including a proposition, is finite.
+- **¬ Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
 - **¬ Analytic Necessitism.** If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type $\sigma$.
 - **¬ Independence (signature Σ).** No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.
 - **¬ Witnessed Possibility.** For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.
@@ -63,6 +67,10 @@ Partition a priority row into infinite blocks. From any upper bound of their ind
 The exit forces one finite pin for all members of each weakly rigid relation. Priority omissions there give the finite bound, yet the unpaired individuals form an infinite inextensible property. The whole exit coordinate transfers both conclusions to the box tests.
 
 *Write-up: [paired-and-unpaired-priorities](paired-and-unpaired-priorities.html). Address: `priority-profiles-maximalist-exit-terms-mates#unpaired-exit`. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 25 December 2026.*
+
+### Holds □Axiom of Infinity (type t), □Potential Infinity (type e), Possible Infinity (type e). Fails Infinity Schema (type e).
+
+*Write-up: [proof-priority-forest](proof-priority-forest.html). By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2026-12-31.*
 
 ### Fails Analytic Necessitism.
 

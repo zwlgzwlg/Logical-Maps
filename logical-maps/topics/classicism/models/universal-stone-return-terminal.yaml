@@ -1,0 +1,38 @@
+id: universal-stone-return-terminal
+name: Stone returns
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Stone returns in one or two universes, 31 December
+    2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: forcing-and-analysis
+settings: {construction: Use Stone returns and vary the universe in which the terminal rows are interpreted.,
+  case: universal-stone-return-terminal}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      universal-stone-return-terminal: {label: with a terminal extension, text: With a terminal extension.}
+      cohen-stone-return: {label: 'without the terminal, across a Cohen extension', text: 'Without the terminal,
+          across a Cohen extension.'}
+definition: '{{case}}'
+arguments:
+- holds: [forcing-possibilism, arithmetic-necessitism, necessary-axiom-of-infinity-e, necessary-transversal-choice-r]
+  writeup: proof-universal-stone-return-terminal
+- when:
+    case: [universal-stone-return-terminal]
+  holds: [necessary-rigid-power-r, necessity-of-second-order-analysis, necessary-intensional-choice-r]
+  fails: [weak-rigid-comprehension-r, necessary-potential-infinity-t]
+  writeup: proof-universal-stone-return-terminal
+- when:
+    case: [cohen-stone-return]
+  holds: [necessary-axiom-of-infinity-t, pure-b-r]
+  fails: [non-contingency-of-ch, rigid-comprehension-r]
+  writeup: proof-universal-stone-return-terminal

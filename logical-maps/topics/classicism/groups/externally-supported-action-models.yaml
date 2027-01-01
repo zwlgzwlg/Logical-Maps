@@ -45,7 +45,7 @@ about: >-
   sinks]], have frames of their own.
 
 
-  Eight more members have frames of their own. [[free-choice-orbit]] is again one S5 cluster whose worlds the group
+  Other members have frames of their own. [[free-choice-orbit]] is again one S5 cluster whose worlds the group
   moves; how far support restricts an extension there depends on how many group elements fix the world, and its
   three versions are evaluated at worlds of different kinds. In [[independent-pair-terminals]] and
   [[switched-line]] a pair of individuals is marked at each of infinitely many later worlds, and an earlier world must
@@ -170,6 +170,7 @@ order:
 - profinite-cosets-with-finite-stabilizers
 - profinite-cosets-with-finite-stabilizers-and-terminals
 - decreasing-symmetries-on-an-integer-line
+- changing-support
 - switched-line
 - dense-grades
 - free-words-supported-pair-flips

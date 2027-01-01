@@ -1,0 +1,20 @@
+id: homogeneous-entrance-with-reserves
+name: Homogeneous entrance with reserves
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, A homogeneous entrance with reserves for choice,
+    1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: orbits-and-blocks
+settings: {construction: Reserve extra coordinates for selectors in the homogeneous entrance.}
+arguments:
+- holds: [necessary-boolean-completeness-r, necessary-intensional-choice-r, necessary-rigid-power-r, necessary-tame-rigidity-r,
+    necessary-weakly-rigid-power-r, necessity-of-second-order-analysis, rigid-comprehension-r, strong-actuality]
+  fails: [necessary-actuality, necessary-weak-rigid-comprehension-r]
+  writeup: proof-homogeneous-entrance-with-reserves

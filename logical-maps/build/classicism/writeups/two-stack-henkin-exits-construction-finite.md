@@ -8,6 +8,8 @@
 - **Modalized Relational Choice.** Every necessarily serial relation is entailed by a necessarily functional relation.
 - **□Relational Choice.** Necessarily, every serial binary relation has a functional subrelation.
 - **Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
+- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
+- **Second-Order Analytic Necessitism.** If there could be a real number structure, there is a rigid one, necessarily a real number structure, together with represented powers of every arity up to $n$: rigid properties of rigid relations among the structure's numbers and reals that necessarily represent every relation on them. One sentence for each type $\sigma$ and each $n\ge1$.
 - **McKinsey.** The McKinsey axiom: whatever is necessarily possible is possibly necessary.
 - **¬ Transversal Choice.** Every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.
 - **¬ Transversal.** There is a property of properties that picks out exactly one property from each coextension class, that is, exactly one property coextensive with any given property.
@@ -55,6 +57,10 @@ The projection of a sentence is the sequence of its truth values in the one-worl
 Potential Infinity (type $t$) is false in each one-world model, there being only two propositions: three is a finite cardinality and could not hold of any property of propositions. So its projection is not top, and it is not necessary.
 
 *Address: `two-stack-henkin-exits-construction-finite#two-coordinates`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
+
+### Holds Arithmetic Necessitism, Second-Order Analytic Necessitism.
+
+*Write-up: [proof-isolated-two-stack-words](proof-isolated-two-stack-words.html). By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2026-12-31.*
 
 ### Fails .2.
 

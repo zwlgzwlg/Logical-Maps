@@ -163,3 +163,8 @@ arguments:
       Stone sinks they are constant. The size below which every complete Boolean algebra is a factor is chosen above this bound. So every
       small complete Boolean algebra is the algebra of the propositions that entail a certain one, that
       true at just the sinks of the corresponding factor.
+  - when: {fan: direct, sinks: none}
+    holds: [necessary-tame-rigidity-r]
+    writeup: proof-secured-limit
+    by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+    date: '2026-12-31'

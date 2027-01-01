@@ -1,0 +1,22 @@
+id: stone-closed-analytic
+name: A closed extension over a Stone space
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Preserving the reals, their theory, and their
+    powers, 1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: forcing-and-analysis
+settings: {construction: 'Use the closed extension in the Stone construction. The paired labels argument
+    gives the failure of Rigid Power, and fullness at the root supplies Relational Choice.'}
+arguments:
+- holds: [analytic-necessitism, forcing-possibilism, necessary-axiom-of-infinity-e, necessary-axiom-of-infinity-t,
+    necessary-barcan-r, necessary-barcan-t, necessary-potential-infinity-e, necessary-potential-infinity-t,
+    relational-choice-r]
+  fails: [necessity-of-second-order-analysis, non-contingency-of-ch, rigid-power-r, second-order-analytic-necessitism]
+  writeup: proof-stone-closed-analytic-combined

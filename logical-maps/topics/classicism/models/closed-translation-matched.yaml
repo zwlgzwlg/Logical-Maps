@@ -1,0 +1,20 @@
+id: closed-translation-matched
+name: Closed translation matched
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Preserving the reals, their theory, and their
+    powers, 1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: forcing-and-analysis
+settings: {construction: Compare the two analytic readings by the common labels for numbers and reals.}
+arguments:
+- holds: [analytic-necessitism, necessary-axiom-of-infinity-e, necessary-axiom-of-infinity-t, necessary-potential-infinity-e,
+    necessary-potential-infinity-t, necessary-rigid-comprehension-r, necessity-of-second-order-analysis]
+  fails: [second-order-analytic-necessitism]
+  writeup: mp-countable-necessitism

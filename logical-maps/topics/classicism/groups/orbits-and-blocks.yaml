@@ -1,0 +1,8 @@
+id: orbits-and-blocks
+name: Orbits, colours and pairs
+about: Track the support of an extension under the permutations allowed at its site. A new entrance can change
+  which choices or representatives are available.
+definition: '{{construction}}'
+arguments: []
+parameters:
+  construction: {text: 'Sites, moves and the evaluation point.'}

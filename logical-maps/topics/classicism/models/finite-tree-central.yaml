@@ -1,0 +1,39 @@
+id: finite-tree-central
+name: Finite witness trees
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two decorations of the existing witness trees, 31
+    December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: Σ with an individual and a relational constant
+group: witness-trees-and-markers
+settings: {construction: Use the finite-list witness construction on trees. Vary how the entrances can identify
+    individuals., case: finite-tree-central}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      finite-tree-central: {label: central entrances, text: Central entrances., sigma_scope: Σ with an individual
+          and a relational constant}
+      finite-tree-collision-rich: {label: many collisions, text: Many collisions., sigma_scope: Σ with an individual
+          and a relational constant}
+definition: '{{case}}'
+arguments:
+- when:
+    case: [finite-tree-central]
+  holds: [necessary-self-atomicity-r, grz, necessary-axiom-of-infinity-t]
+  fails: [necessary-irrecoverability]
+  writeup: proof-finite-tree-central
+- holds: [witnessed-possibility-r]
+  writeup: proof-finite-tree-central
+- when:
+    case: [finite-tree-collision-rich]
+  holds: [necessary-barcan-relational, necessary-strong-atomicity-r, necessary-grz, axiom-of-infinity-t]
+  fails: [possibly-witnessed-possibility-r]
+  writeup: proof-finite-tree-central

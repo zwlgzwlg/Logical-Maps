@@ -1,0 +1,24 @@
+id: return-forest-witness
+name: Return forest witness
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Recovering modal laws and moving witness assignments,
+    1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: witness-trees-and-markers
+settings: {construction: Use the witness assignments on the ordinary prefix tree with the indicated reset
+    rule.}
+arguments:
+- holds: [atomlessness, barcan-r, countable-boolean-completeness-r, modal-well-ordering-r, necessary-axiom-of-infinity-t,
+    necessary-finite-inextensibility-r, necessity-of-second-order-analysis, pure-b-r, truth-implies-two-hat-necessity,
+    witnessed-possibility-r]
+  fails: [analytic-necessitism, axiom-of-infinity-e, boolean-completeness-t, finite-weak-rigidity-r, functional-choice-r,
+    infinity-e, irrecoverability, mckinsey, modal-dot-two, necessary-barcan-t, necessary-countable-boolean-completeness-t,
+    possible-infinity-e, potential-infinity-e, self-atoms-are-atoms-t, two-hat-implies-nd-necessity, weakly-inextensible-comprehension-r]
+  writeup: recover-pure-b-hats

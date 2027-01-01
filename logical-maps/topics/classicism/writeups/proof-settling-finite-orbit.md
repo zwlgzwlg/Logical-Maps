@@ -1,0 +1,21 @@
+# Where are the atoms in the Cantor cluster model?
+
+GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi. 31 December 2026.
+
+Retain exactly [the Cantor cluster with a hyperfinite successor](cantor-cluster-with-a-hyperfinite-successor.html). At every point of the first cluster there are **no atoms at any relational type**. Indeed if a relation is nonzero its existential closure is a nonzero proposition. Split that proposition into two nonzero parts by the existing clopen argument. Conjoining the relation with those parts gives two disjoint nonzero subrelations since their existential closures are those very parts. Hence Atoms are Strong Atoms holds vacuously throughout this cluster.
+
+At the second cluster all arrows are invertible. An atom stays an atom under each such transfer, so is strong at every relational type. There are scalar atoms there, for example the sequence of one string per finite factor gives a singleton proposition by Łoś. Thus **necessary Atoms are Strong Atoms** and **failure of necessary Atomlessness** accompany the already recorded Atomlessness and necessary .3. In particular necessary Self-atoms are Atoms holds as requested. No new model is needed.
+
+## A finite orbit with eventual constancy
+
+Alter the [finite-orbit model](proof-finite-orbit.html) in exactly one respect. Every table must be eventually constant as a sequence of **whole extensions**. The restriction applies at every relational type, including the scalars.
+
+For clarity, take one object with time monoid $\mathbb N$ under addition. Use individuals $0,d,d'$ and let each positive shift send all individuals to 0. The involution $\pi$ exchanges $d,d'$ and fixes 0. For each relational type use tables assigning an extension on the literal local tuples at each time, subject to eventual constancy. The zeroth row is free. Each positive row must be invariant under the tuple action of $\pi$. Define the involution on tables by applying it to the tuple sets at every row. Shift by $k$ takes the row sequence $A_n$ to $A_{n+k}$. Take 0 and top as the signature names.
+
+The involution and shifts commute, and each positive shift has involution-fixed image on all types. For every parameter its successive shifted **entities** stabilize. Indeed all sufficiently late shifts take the entire table to the same constant sequence. Compute each term row on the shifted parameter tuple, with all fresh arguments and the whole local quantifier domains. The current rules are equivariant by induction, since the involution is a bijection on each domain, preserves application on corresponding inputs and commutes with transport. Thus every positive output row is invariant and the rows eventually agree uniformly even on the fresh arguments. Addition gives commutation with shifts, including for sections and abstraction. Arbitrary current singletons separate literal arguments. Difference of tables is observed at some time on a local tuple, so an H-equivalence at all assignments gives identical abstracts. This is the same C verification as in the original model with the stabilization check added.
+
+A scalar is finite or cofinite. A true scalar of finite extent has a last true row, after which its loss is permanent. A cofinite one eventually holds forever. This gives Grz and hence Irrecoverability. One point and fixed signature values give No Contingency for the signature and Converse Witnessed Possibility, using the constants themselves as witnesses. All these closed positive assertions hold necessarily.
+
+Every nonzero scalar includes a singleton time, and translation takes a singleton to a singleton or empty. This proves necessary Strong Atomicity at $t$. At an arbitrary relational type, retain one tuple at row zero if occupied, or one involution orbit in one occupied positive row, empty elsewhere. This table is admitted, and is an atom by the corresponding row condition. Hence ordinary Atomicity holds necessarily throughout. But the unary predicate occupied just at row 1 with extension $\{d,d'\}$ is an atom, while one shift makes it instantiated at the free zeroth row where a single side can be retained. Thus Atoms are Self-atoms fails at type $et$.
+
+This variant is separate from the original setting. For example, unions of scalar singletons at the even positions have no join, so the earlier completeness argument cannot be retained.

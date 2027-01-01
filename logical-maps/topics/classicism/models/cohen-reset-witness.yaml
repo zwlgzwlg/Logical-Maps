@@ -1,0 +1,23 @@
+id: cohen-reset-witness
+name: Cohen reset witness
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Witnesses on the priority profiles with resets,
+    1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: witness-trees-and-markers
+settings: {construction: Use reset rows on priority profiles and realize each finite list of witness requests
+    on its own initial moves.}
+arguments:
+- holds: [analytic-necessitism, converse-witnessed-possibility-r, necessary-axiom-of-infinity-e, necessary-axiom-of-infinity-t,
+    necessary-finite-weak-inextensibility-r, necessary-potential-infinity-e, necessary-potential-infinity-t,
+    necessary-self-atoms-are-atoms-r, no-pure-contingency-r, possibly-witnessed-possibility-r, pure-b-r,
+    second-order-analytic-necessitism, self-atoms-are-strong-atoms-r, witnessed-possibility-r]
+  fails: [arithmetic-necessitism, atoms-are-self-atoms-t]
+  writeup: proof-resets-with-witnesses

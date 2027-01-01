@@ -1,0 +1,36 @@
+id: new-person-fan
+name: Replicas with an extra exit
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Lifting through replicas, 31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: replicas-and-shared-exits
+settings: {construction: Allow exceptional individuals as well as exceptional relation rows in the replication
+    construction., case: new-person-fan}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      new-person-fan: {label: one new individual, text: One new individual.}
+      escape-fan: {label: an escape arrow, text: An escape arrow.}
+definition: '{{case}}'
+arguments:
+- holds: [barcan-r, necessary-strong-atomicity-r, modal-well-ordering-r]
+  writeup: proof-new-person-fan
+- when:
+    case: [new-person-fan]
+  holds: [necessary-barcan-relational, rigid-power-r]
+  fails: [necessary-barcan-r]
+  writeup: proof-new-person-fan
+- when:
+    case: [escape-fan]
+  holds: [necessary-barcan-t]
+  fails: [necessary-barcan-relational]
+  writeup: proof-new-person-fan

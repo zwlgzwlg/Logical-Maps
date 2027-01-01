@@ -7,6 +7,8 @@
 - **Second-Order Analytic Necessitism.** If there could be a real number structure, there is a rigid one, necessarily a real number structure, together with represented powers of every arity up to $n$: rigid properties of rigid relations among the structure's numbers and reals that necessarily represent every relation on them. One sentence for each type $\sigma$ and each $n\ge1$.
 - **Analytic Necessitism.** If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type $\sigma$.
 - **Finite Weak Inextensibility.** Every weakly inextensible relation, including a proposition, is finite.
+- **□Axiom of Infinity (type e).** Necessarily, there are not finitely many individuals.
+- **Necessity of Arithmetic.** Every arithmetical sentence is either necessarily true or necessarily false, given that possibly zero is not a successor and successor is injective on numbers, where the numbers are the finite cardinalities of properties of a type $\sigma$. One sentence for each type $\sigma$ and each arithmetical sentence at $\sigma$.
 - **□Atomlessness.** Necessarily, every possible proposition has a possible proposition strictly below it.
 - **□Atoms are self-atoms.** Necessarily, at each relational type, every atom is a self-atom: necessarily, if it is instantiated, it is an atom.
 - **□Atoms are strong atoms.** Necessarily, at each relational type, every atom is a strong atom: it necessarily entails every entity of the type or its negation.
@@ -30,7 +32,7 @@
 
 ## Definition
 
-The worlds include words in the letters $H_{i,n}$ and $R_i$, for natural numbers $i$ and $n$, obeying the three rules of [[priority-profiles]], with the natural numbers as individuals. In addition an arrow leads from each word to each of two further models, built with the same Boolean values: one on the worlds of [[hidden-limit-discrete]], with one individual, and one on those of [[finite-support-pair-injections-or-collapses]], with the natural numbers as individuals. Each relational entity includes an arbitrary entity of each of these models, to which these arrows carry it, and which the letters do not change. All individuals are carried to the sole individual of the first, and to zero in the second. Constants of type $e$ denote zero, and relational constants denote the top element of their type.
+The worlds include words in the letters $H_{i,n}$ and $R_i$, for natural numbers $i$ and $n$, obeying the three rules of [[priority-profiles]], with the natural numbers as individuals. In addition an arrow leads from each word to each of two further models, built with the same Boolean values. Both have the natural numbers as individuals. In [[hidden-limit-discrete]] each grade fixes every individual. In [[finite-support-pair-injections-or-collapses]] the arrows act as usual. The two arrows out of each word send all individuals to zero. Each relation carries a whole value for each further model, unchanged by the letters. At the source the individual constants denote zero and the relational constants denote top.
 
 **The Boolean values.** Every version is built in a countable transitive model $M$ of enough of ZFC. Let $A$ be the first uncountable ordinal of $M$; its members are called *labels*. A generic filter partitions $A$ into classes and assigns a new real to each class. A forcing condition specifies the partition on a countable set of labels and finitely many bits of the reals. The Boolean values used are those that depend on countably many labels: they are fixed by every permutation of $A$ that fixes each of those labels. Call an entity *supported* if it is unchanged, in the same sense, by the permutations that fix each member of some countable set of labels.
 
@@ -53,6 +55,12 @@ The common support of a supposed real structure would support all its real codes
 A fresh priority fixes the given infinite relation. The whole ground sequence of omissions has countable support. Each fixed tuple passes on its own tree by the return test.
 
 *Write-up: [cohen-classes-on-priority-profiles](cohen-classes-on-priority-profiles.html). Address: `cohen-classes-on-priority-profiles-construction-frames#full-omission`. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026.*
+
+### Holds □Axiom of Infinity (type e), Necessity of Arithmetic.
+
+Give the hidden limit a fixed countably infinite population. All three sites now have infinitely many individuals and admit the ordinary numeral range at each counting type.
+
+*Write-up: [cohen-classes-on-priority-profiles](cohen-classes-on-priority-profiles.html). Address: `cohen-classes-on-priority-profiles-construction-frames#numbers-at-both-exits`. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2026-12-31.*
 
 ### Fails □Tame Rigidity, □Rigid Power.
 
@@ -110,7 +118,7 @@ Let $c$ be the constant, of relational type $\tau$, and $A$ a closed pure term w
 
 Let $\varphi$ be the sentence. It is true, and at the world in question $\Box\neg\varphi$ is true, so $\Diamond\varphi$ is possibly false: $\varphi\land\neg\Box\Diamond\varphi$. This contradicts B for pure sentences. The argument fewer-propositions-after is the case in which $\varphi$ says that there are at least $n$ propositions.
 
-*General argument `arguments/pure-truth-lost-pure-b`. It requires that Some closed pure sentence is true at the evaluation point, while at some world seen from there it is false for ever: false there and at every world seen from there. For example, there is exactly one individual at the evaluation object, and there are always several at some later object. (The model need not be an action model.) Here: There are at least two individuals; in the first of the two further models there is always one. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
+*General argument `arguments/pure-truth-lost-pure-b`. It requires that Some closed pure sentence is true at the evaluation point, while at some world seen from there it is false for ever: false there and at every world seen from there. For example, there is exactly one individual at the evaluation object, and there are always several at some later object. (The model need not be an action model.) Here: Finite Weak Inextensibility for unary properties of individuals holds at the source by the priority argument. In the pair injection and collapse model the whole infinite population is rigid at every shift, so this same pure sentence stays false there. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 
 ### Fails Irrecoverability.
 
@@ -138,6 +146,7 @@ Every world sees a $p$-world and a $\neg p$-world, so $\Box\Diamond p\land\Box\D
 - **OpenAI via Kodsi, 24 Dec** — GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two exits with no possible real structure, 24 December 2026.
 - **Astra via Kodsi, 25 Dec** — GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Cofinite entrances, canonical arithmetic and absent continua, 25 December 2026.
 - **Astra via Kodsi, 25 Dec** — GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Cohen classes, choice and arithmetic rigidity, 25 December 2026.
+- **Astra via Kodsi, 31 Dec** — GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two applications of Cohen classes on priority profiles, 31 December 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/cohen-classes-on-priority-profiles.yaml</code></p>
 

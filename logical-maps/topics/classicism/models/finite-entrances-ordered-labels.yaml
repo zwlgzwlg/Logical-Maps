@@ -1,0 +1,20 @@
+id: finite-entrances-ordered-labels
+name: Finite entrances with ordered labels
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Omitting a last return, 1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: limits-and-observations
+settings: {construction: Order the entrance labels and take the successive ultrafilter readings of their
+    ranks.}
+arguments:
+- holds: [axiom-of-infinity-t, countable-boolean-completeness-t, finite-weak-rigidity-r, gallin-extensional-comprehension-r,
+    intensional-choice-r, necessary-atomicity-r, necessary-axiom-of-infinity-e, plenitude-r, signature-b-r]
+  fails: [necessary-axiom-of-infinity-t]
+  writeup: proof-last-return

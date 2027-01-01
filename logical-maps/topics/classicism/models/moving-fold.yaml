@@ -1,0 +1,36 @@
+id: moving-fold
+name: A fold before the shifts
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two repeated terminal observations, 31 December
+    2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: alphabet-actions
+settings: {construction: Use a terminal site whose arrows are the natural numbers under addition. Fold the inputs
+    before applying these shifts., case: moving-fold}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      moving-fold: {label: one terminal, text: One terminal.}
+      moving-fold-return: {label: separate retractions, text: Separate retractions.}
+definition: '{{case}}'
+arguments:
+- holds: [necessary-rigid-comprehension-r, necessary-axiom-of-infinity-t, atoms-are-strong-atoms-t, necessary-self-atoms-are-atoms-r]
+  writeup: proof-moving-fold
+- when:
+    case: [moving-fold]
+  holds: [necessary-truths-are-nd-necessary]
+  fails: [necessary-atoms-are-self-atoms-t]
+  writeup: proof-moving-fold
+- when:
+    case: [moving-fold-return]
+  fails: [necessary-five-implies-nd-necessity]
+  writeup: proof-moving-fold

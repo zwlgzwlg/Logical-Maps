@@ -1,0 +1,20 @@
+id: isolated-two-stack-words
+name: An isolated predecessor to the two stacks of words
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two tests on the continuum in the two-stack examples,
+    31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: forcing-and-analysis
+settings: {construction: Add an isolated initial site to the two stacks of words. Compare the readings using
+    one ground interpretation.}
+arguments:
+- holds: [necessary-barcan-r, necessary-modalized-relational-choice-r, non-contingency-of-ch, transversal-choice-r]
+  fails: [modal-well-ordering-r]
+  writeup: proof-isolated-two-stack-words

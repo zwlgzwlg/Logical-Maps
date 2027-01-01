@@ -1568,6 +1568,87 @@ class Lynchpins:
             out.append((s, None if not consistency else "refuted" if held else "open"))
         return out
 
+    def contributions(self, *, details=None) -> tuple[dict, dict]:
+        """Overlapping credit for the current Progress questions under the topic background."""
+        if self.inconsistent:
+            return {}, {}
+        models = {m["id"]: sum((fm & self.qmask[j]).bit_count() + (self.qfalse[j] is not None)
+                               for j in base)
+                  for m, (_, fm), base in zip(self.witnesses, self.wit, self.base)}
+        proofs = dict.fromkeys(self.E.rules_by_id, 0)
+        # One bit per question, grouped by premises. A proof of S ⇒ c starts from S.
+        # To prove an exclusion start from S + c and aim for False. Consistency
+        # questions with a proof of inconsistency aim for False directly.
+        width = (len(self.bit) + 7) // 8
+
+        if details is not None:
+            # One shared set of eligible columns per premise row. A model needs only
+            # this and its existing verdicts, not a copy of every question it settles.
+            pos = {x: i for i, x in enumerate(self.ids)}
+            details.update(ids=self.ids, stride=8 * width, proofs={}, rows=[
+                ([pos[x] for x in prem], hex(mask | (self.bit[FALSE] if st is not None else 0)))
+                for (prem, _, _), mask, st in zip(self.sets, self.qmask, self.qfalse)])
+            positions = {}
+
+        def pack(rows):
+            return int.from_bytes(b"".join(row.to_bytes(width, "little") for row in rows), "little")
+
+        for i in range(0, len(self.sets), 1024):  # bound the size of the proof trace
+            batch = slice(i, i + 1024)
+            sets = self.sets[batch]
+            rows = [g | (self.bit[FALSE] if st == "proved" else 0)
+                    for g, st in zip(self.settled[batch], self.qfalse[batch])]
+            questions = pack(rows)
+            positive = pack(g & closure for g, (_, _, closure) in zip(self.settled[batch], sets))
+            negative = questions ^ positive
+            reached, wanted = {FALSE: 0}, {FALSE: negative}
+            first = pack([1] * len(sets))
+            for j, a in enumerate(self.ids):
+                col = first << j
+                given = questions if a in self.background else pack(
+                    g if a in prem else 0 for g, (prem, _, _) in zip(rows, sets))
+                reached[a] = given | (col & negative)
+                wanted[a] = col & positive
+
+            # Keep every tied first derivation in each round. Later circular
+            # derivations earn no credit. Trace back only from the requested goals.
+            trace = []
+            while True:
+                layer = []
+                for rid, prem, head in self.E.rules:
+                    new = questions ^ reached[head]
+                    for a in prem:
+                        new &= reached[a]
+                        if not new:
+                            break
+                    if new:
+                        layer.append((rid, prem, head, new))
+                if not layer:
+                    break
+                for _, _, head, new in layer:
+                    reached[head] |= new
+                trace.extend(layer)
+            for rid, prem, head, new in reversed(trace):
+                used = new & wanted[head]
+                if used:
+                    proofs[rid] += used.bit_count()
+                    if details is not None:
+                        # One-based positions so the sign can distinguish an exclusion.
+                        out = positions.setdefault(rid, [])
+                        for low in self._bits(used):
+                            k = i * width * 8 + low.bit_length()
+                            out.append(-k if low & negative else k)
+                    for a in prem:
+                        wanted[a] |= used
+        if details is not None:
+            for rid, values in positions.items():
+                last = 0
+                deltas = details["proofs"][rid] = []
+                for k in sorted(values, key=abs):
+                    deltas.append(k - last if k > 0 else k + last)
+                    last = abs(k)
+        return proofs, models
+
     def progress(self, *, include_selection: bool = False, lean: dict | None = None) -> dict:
         """Share of the questions settled; optionally include counts filterable by shown principles.
         With lean (the Lean-checked part of the evidence, see lean_checked), also how many of the
@@ -2478,10 +2559,40 @@ def history_path(topic_id: str) -> Path:
     return TOPICS / topic_id / "history.json"
 
 
-def history_counts(data: dict) -> dict:
+def history_selection_path(topic_id: str) -> Path:
+    return TOPICS / topic_id / "history-selection.json"
+
+
+def pack_history(selection: dict) -> dict:
+    """Same rows as Conjectures, small enough to keep every day. Each row starts with two
+    little-endian uint16 premise indices (the extra index means no premise). Four bitsets
+    follow, with consistency in the extra column. See selectedHistory in the viewer."""
+    import base64, gzip, struct
+    ids = selection["principles"]
+    n = len(ids)
+    index = {v: i for i, v in enumerate(ids)}
+    rows = []
+    for premises, questions, settled, consistency, core, *lean in selection["groups"]:
+        a, b = [index[p] for p in premises] + [n] * (2 - len(premises))
+        row = bytearray(struct.pack("<HH", a, b))
+        checked, lean_status = lean or ("0", None)
+        asked = consistency is not None
+        for mask, extra in ((questions, asked), (settled, consistency in ("proved", "refuted")),
+                            (core, asked), (checked, lean_status in ("proved", "refuted"))):
+            row.extend((int(mask, 16) | (int(extra) << n)).to_bytes(n // 8 + 1, "little"))
+        rows.append(row)
+    # Similar verdicts together compress better. No ranking is used for counting.
+    rows.sort(key=lambda row: row[4:])
+    raw = gzip.compress(b"".join(rows), 6, mtime=0)
+    return {"ids": ids, "rows": base64.b64encode(raw).decode("ascii")}
+
+
+def history_counts(data: dict, *, selections=None, key=None) -> dict:
     """The counts one point of the history records, under the topic background alone."""
     lean = lean_checked(data)
-    p = Lynchpins(data).progress(lean=lean)
+    p = Lynchpins(data).progress(lean=lean, include_selection=selections is not None)
+    if selections is not None:
+        selections[key] = pack_history(p["selection"])
     part = p.get("lean") or {"settled": 0, "core_settled": 0}
     return {"principles": len(data["principles"]),
             "results": sum(r.get("status") == "proved" for r in data["results"]),
@@ -2525,6 +2636,9 @@ def update_history(topic_id: str, ref: str = HISTORY_REF, rebuild: bool = False)
     import subprocess
     path = history_path(topic_id)
     old = json.loads(path.read_text()) if path.exists() else {}
+    sidecar = history_selection_path(topic_id)
+    saved = json.loads(sidecar.read_text()) if sidecar.exists() else {}
+    selections = {}
     known = {} if rebuild or old.get("version") != HISTORY_VERSION else {x["commit"]: x for x in old.get("points", [])}
     log = subprocess.run(["git", "log", ref, "--first-parent", "--format=%H %cd", "--date=short", "--", *site_data_files(topic_id)],
                          cwd=ROOT.parent, capture_output=True, text=True, check=True).stdout.split("\n")
@@ -2535,14 +2649,18 @@ def update_history(topic_id: str, ref: str = HISTORY_REF, rebuild: bool = False)
     points = []
     for day, commit in sorted(last.items()):
         short = commit[:8]
-        if short in known:
+        if short in known and short in saved:
+            selections[short] = saved[short]
             points.append(known[short]); continue
         inputs = _history_inputs(topic_id, commit)
         if inputs is None:
             continue
-        point = {"date": day, "commit": short, **history_counts(inputs)}
+        point = {"date": day, "commit": short, **history_counts(inputs, selections=selections, key=short)}
         print(f"{day} {short}: {point['settled']:,} of {point['questions']:,} settled ({point['lean_settled']:,} in Lean); core {point['core_settled']:,} of {point['core_questions']:,} ({point['core_lean_settled']:,})")
         points.append(point)
+    # One entry per line so adding a day doesn't repeat thousands of principle IDs in the diff.
+    entries = [json.dumps(k) + ":" + json.dumps(v, separators=(",", ":")) for k, v in selections.items()]
+    sidecar.write_text("{\n" + ",\n".join(entries) + "\n}\n", encoding="utf-8")
     path.write_text(json.dumps({"version": HISTORY_VERSION, "ref": ref, "points": points}, indent=1) + "\n", encoding="utf-8")
     return path
 
@@ -4658,8 +4776,8 @@ def _viewer_json(viewer_payload: dict) -> str:
 
 
 def split_model_details(page: dict) -> tuple[dict, dict]:
-    """Keep the verdicts, source and change history on the page. Defer the prose
-    used on model/group pages and by full-text search. Each group opens with
+    """Keep the verdicts, source and change history on the page. Defer model
+    prose and detailed Lean certificates until requested. Each group opens with
     one request, including its variants and their shared arguments."""
     import hashlib
     page = restore_repeats(page)
@@ -4695,11 +4813,18 @@ def split_model_details(page: dict) -> tuple[dict, dict]:
 
     def record(m, fields):
         row = defer(m, fields)
+        # Changes needs the count; the explorer needs to know which popups
+        # have links. Load the full certificates with the model's own prose.
+        if "lean" in fields and m.get("lean"):
+            verified = [v.get("holds") or v.get("fails") for v in m["lean"].get("verdicts", [])
+                        if v.get("status") == "verified"]
+            if verified:
+                row["$verified"] = verified
         if m.get("arguments"):
             row = {**row, "arguments": [argument(a) for a in m["arguments"]]}
         return row
 
-    model_fields = ("definition", "met", "meets", "purpose", "notes", "description", "sigma_scope")
+    model_fields = ("lean", "definition", "met", "meets", "purpose", "notes", "description", "sigma_scope")
     group_fields = ("definition", "meets", "about", "notes", "conditions")
     page["models"] = [record(m, model_fields) for m in page["models"]]
     if "groups" in page:
@@ -4726,7 +4851,8 @@ def split_model_details(page: dict) -> tuple[dict, dict]:
     for m in page["models"]:
         collect(m.get("group") or "", m)
     page["model_chunks"] = chunks
-    return share_repeats(page), {k: share_repeats({"model_details": v}) for k, v in batches.items()}
+    # Repeated principle ids are often shorter than a full sentence.
+    return share_repeats(page, shortest=18), {k: share_repeats({"model_details": v}) for k, v in batches.items()}
 
 
 def model_verdicts(engine: Engine) -> dict[str, str]:
@@ -4737,7 +4863,7 @@ def model_verdicts(engine: Engine) -> dict[str, str]:
             for mid, held in engine.holds.items() if mid not in engine.model_conflicts}
 
 
-def write_page_chunks(payload: dict, where: Path, engine: Engine) -> dict:
+def write_page_chunks(payload: dict, where: Path, engine: Engine, history_masks=None, credits=None) -> dict:
     """Move on-demand data from the page to scripts
     `<name>-<hash>.js` in `where` that set `window.PMAP_CHUNKS[name]`; `chunks` maps each name to
     its file. Stale chunk scripts in `where` are removed. The input is not modified."""
@@ -4754,7 +4880,11 @@ def write_page_chunks(payload: dict, where: Path, engine: Engine) -> dict:
         # Readers see the rendered versions. Keep the Markdown sources in data.json and downloads.
         for key in ("background_md", "extraction_md", "contribute_md"):
             page.pop(key, None)
-    for name in (*PAGE_CHUNKS, "model-details"):
+    if history_masks:
+        parts["history-selection"] = {"history_selection": history_masks}
+    if credits:
+        parts["credit-questions"] = {"credit_questions": credits}
+    for name in (*PAGE_CHUNKS, "model-details", "history-selection", "credit-questions"):
         for old in where.glob(f"{name}-*.js"):
             old.unlink()
     for name, part in parts.items():
@@ -4965,10 +5095,23 @@ def build_topic(topic_id: str, out: Path | None = None, *, fragment: bool = Fals
     viewer_payload = compact_viewer_payload({**payload, **{k: ranked[k] for k in PAGE_CHUNKS["conjectures"] if k in ranked}})
     if len(json.dumps(viewer_payload, ensure_ascii=False, separators=(",", ":")).encode("utf-8")) > VIEWER_PAYLOAD_TARGET:
         viewer_payload = share_repeats(viewer_payload)
+    credits = {}
+    if payload.get("progress"):
+        proofs, models = _engines(data)[0][2].contributions(details=credits)
+        viewer_payload["contributions"] = {"proofs": [proofs.get(r["id"], 0) for r in payload["results"]],
+                                         "models": [models.get(m["id"], 0) for m in payload["models"]]}
     write_site_data(viewer_payload, outdir)
     bundle_topic(topic_id, data=data, an=an)
     html = TEMPLATE.read_text(encoding="utf-8").replace("<!--__PMAP_THEME__-->", theme_head(topic_id, math_path=None if out else 'math'))
-    page_payload = write_page_chunks(viewer_payload, (out or outdir / "index.html").parent, an["engine"])
+    # Keep the daily masks out of the initial page and of the Conjectures download.
+    masks = None
+    sidecar = history_selection_path(topic_id)
+    if sidecar.exists() and payload.get("progress") and payload["history"]["points"]:
+        masks = json.loads(sidecar.read_text())
+        if any(p["commit"] not in masks for p in payload["history"]["points"]):
+            raise ValueError(f"{sidecar}: missing history point; rerun pmap.py history")
+        masks["live"] = pack_history(payload["progress"][0]["selection"])
+    page_payload = write_page_chunks(viewer_payload, (out or outdir / "index.html").parent, an["engine"], masks, credits)
     blob = _viewer_json(page_payload).replace("</", "<\\/")
     html = html.replace("/*__PMAP_DATA__*/null", blob)
     html = html.replace("__PMAP_TITLE__", payload["topic"]["title"])
@@ -7374,6 +7517,15 @@ def selftest():
         p = L.progress()
         assert brute_progress(L) == (p["questions"], p["settled"]), (p, brute_progress(L))
         selection = L.progress(include_selection=True)["selection"]
+        import gzip, base64
+        packed = pack_history(selection)
+        rows = gzip.decompress(base64.b64decode(packed["rows"]))
+        width = len(packed["ids"]) // 8 + 1
+        stride = 4 + 4 * width
+        def bits(offset):
+            return sum(int.from_bytes(rows[i:i+width], "little").bit_count()
+                       for i in range(4 + offset * width, len(rows), stride))
+        assert (bits(0), bits(1), bits(2)) == (p["questions"], p["settled"], p["core"]["questions"])
         for shown in (set(L.ids), set(), set(L.ids[:1]), set(L.ids[::2]), set(L.ids) - {L.ids[-1]}):
             mask = sum(1 << i for i, pid in enumerate(selection["principles"]) if pid in shown)
             groups = [g for g in selection["groups"] if set(g[0]) <= shown]
@@ -7397,6 +7549,20 @@ def selftest():
             "principles": [P(x) for x in "bg a b c d e f g".split()],
             "results": [R("r1", ["a"], "b"), R("r2", ["b"], "a"), R("r3", ["a", "c"], "d"), R("r6", ["e"], "c"), R("x", ["d", "e"], FALSE), R("g", ["g"], "e")],
             "models": [M("m1", ["a"], ["d"]), M("m2", ["b", "c"], ["e"]), M("m3", ["g"], [])]}
+    # a ⇒ b ⇒ c gives both proofs of a ⇒ b credit for both questions.
+    tied = {"topic": {}, "principles": [P(x) for x in "abc"],
+            "results": [R("u", ["a"], "b"), R("v", ["a"], "b"), R("w", ["b"], "c")],
+            "models": [M("m", ["b"], ["a"]), M("n", ["b"], ["a"])]}
+    details = {}
+    scores, witnesses = Lynchpins(tied).contributions(details=details)
+    assert details["proofs"]["u"] == details["proofs"]["v"]
+    assert all(len(details["proofs"][k]) == n for k, n in scores.items())
+    assert details["proofs"]["u"][1] == 1  # adjacent conclusions b and c
+    assert scores == {"u": 2, "v": 2, "w": 2}, scores
+    assert witnesses == {"m": 5, "n": 5}, witnesses
+    tied["results"] = [R("x", ["a", "b"], FALSE)]
+    assert Lynchpins(tied).contributions(details=details)[0] == {"x": 3}
+    assert all(d < 0 for d in details["proofs"]["x"])  # two exclusions and one inconsistency
     Lr = Lynchpins(rich)
     for Lx in (Lr, Lynchpins(rich, background=["c"]), Lynchpins(rich, negative_background=["d"])):
         same_share(Lx)

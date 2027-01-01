@@ -1,0 +1,67 @@
+# Rigid Power without Weakly Rigid Power at a flagged entrance
+
+GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi. 1 January 2027.
+
+**Claim.** In ZFC, necessary .3, necessary Boolean Completeness, necessary Rigid Power and local Rigid Comprehension are compatible with failure of Weakly Rigid Power. The same setting satisfies Grz necessarily.
+
+The idea is to admit two successive steps with identity action on individuals. At each individual step the images of a rigid field must be exact. For the composite, every finite observation of the individuals is also compatible with merging points. This lets a weakly rigid field acquire an extra member on the composite, even though no such member could be acquired in two exact steps.
+
+## Numerical maps
+
+Use the countable space N of finite-support functions from the positive rationals to the naturals, with distance between distinct points the largest level of disagreement. A regrading is a bijection changing positive distances by an increasing bijection of the levels. Write G for this group. The monoid M consists of G and the surjections which collapse distances below some strictly positive **irrational** cut to zero and regrade the remaining levels by an increasing bijection onto all levels. There are no rational cuts. Composition stays in M. A further proper cut pulls back to a gap with neither a last lower nor a first upper rational. Any two such maps in increasing order of kernels factor one through the other in M, by the induced map on the quotient.
+
+Here are the elementary extension facts used below.
+
+1. Finite configurations related by a prescribed regrading extend to a bijection realizing it, by back and forth. To add a point at a prescribed nearest distance, copy a nearest neighbour above that level and use a fresh value there, taking the remaining lower coordinates zero. The same argument works inside any ball below an irrational cut. Finite increasing matches of distances extend by interpolation on the dense rational intervals.
+2. A proper map exists for each cut by deleting the low coordinates and reindexing. Every g in G can be matched on any finite set by a proper map. Choose the cut below all positive distances on the set, interpolate the required distances above it and use (1) at the target. Proper maps have infinite fibres.
+3. If proper h,k agree on a finite P, there is a g in G fixing P pointwise with hg=k (composition written as functions). Above the cut of k the distance regrading of g is prescribed by those of h,k. Below it choose an order isomorphism onto the levels below the cut of h fixing the distances in P that were collapsed. Both lower intervals have no last point. Match the fibres over each target point by (1), fixing the prescribed points of P. Across fibres the distances already agree by the prescription above the cuts.
+
+## Sites
+
+At A take the group G of moves. At B the moves are (i,f), with i=0,1,2. At 0 and 1 allow just G, at 2 all of M. Compose by adding the flags capped at 2 and composing the numerical maps. Put d=(1,id). Entrances A→B are all proper maps, composed by ordinary composition ignoring the flag. At each site the individuals are N with the indicated numerical transports. The symmetries are G, using flag 0 at B.
+
+At every relational type use all target-equivariant tables of extensions with a finite pin P in N. The extension depends only on the target, the flag where applicable, and the numerical restriction to P. Entrances have no flag. Agreement on this data survives postcomposition, so entire transports agree. A shift transports a pin to its image. The usual symmetric action interpretation now gives C. Indeed symmetry moves are current automorphisms, term tables at a move are evaluated with the shifted parameters on all local arguments, and finite parameter pins combine. Thus the tables are admitted and commute with shifts. Singleton tests give literal identity and comparison of all rows gives H. Interpret relation constants by top and carry individual parameters along the histories.
+
+Out of either site any two moves are comparable by continuation, by factorization in M and the order of the flags. This gives necessary .3. For a fixed scalar, truth depends only on the target, flag and which of the finitely many pair distances of its pin have collapsed. Equal such data differ on the pin by a target symmetry. These data can only progress along a finite chain. From any truth take a last attainable true pattern, giving Grz.
+
+At either site take two moves h,k agreeing on pin P and the other data. If h is proper, k proper, use (3). If both are bijections use their quotient. In the remaining case of flag 2, replace the bijective one by a proper map matching it on any specified larger finite pin, using (2). Thus for any prescribed enlargements Q,L of P there exist a move u matching h on Q and a source symmetry g fixing P with ug matching k on L. This proves Boolean Completeness by the map's join argument on pins. Explicitly, for a family pinned by P, at h take the union of X_k over its current members X and all matching k on P. This is equivariant and pinned. For an upper bound Z use Q,L enlarged to pin Z,X respectively. Then X_k = (gX)_u ⊆ Z_u = Z_h since g preserves the current family. So this is the join. Take complements for meets.
+
+## Rigid fields
+
+Write hE for the direct image of a tuple field E. An admitted profile of direct images is rigid. Two weakly rigid fields with the same present members are identical by mutual testing.
+
+At A any current field E with pin P has admitted exact images. Its current stabilizer contains the symmetries fixing P. On two entrances agreeing on P apply (3), and on group moves take quotients. Hence the images agree. This gives Rigid Comprehension and Tame Rigidity at A.
+
+At B call a tuple old if d² fixes it. Equivalently its transport depends only on the underlying numerical map, ignoring the flag. All A images at B are old, as are all flag-2 images. On old tuples we write f for the action of any lift of f. If D is a field of old tuples closed under the action of all maps in M fixing a finite P, the sets fD depend only on f restricted to P. For two proper maps use (3). When h is a bijection, k=h v with v fixing P, giving kD ⊆ hD. For the reverse inclusion match h by a proper map on P and the pin of the contributing tuple, then use (3) if k is proper. Two bijections are immediate.
+
+For any B current set E invariant under symmetries fixing P, put D=d²E. If D is stable under M fixing P, E has an exact spelling: the unit images and flag-1 images are pinned using symmetry, and flag-2 images use the preceding paragraph. Conversely, for a rigid field F with pin P and extension E, its extension at d is exactly dE. Use the tester full elsewhere and with extension g(dE) at (1,g), admitted by invariance. Persistence and weak inextensibility force equality. Apply this again to dF to obtain D at d². Because F is pinned, every (2,f) fixing P has this same extension, and persistence from d² gives fD ⊆ D. Thus the exact spelling is available and equals F by uniqueness.
+
+## Lifting all rigid parts
+
+Here is the useful compression. Let l be a proper map and P finite. Let E be a current field invariant under the symmetries fixing P, acted on by l either as an entrance from A or as a numerical map on old tuples at B. Let Y ⊆ lE be stable under M fixing a finite T. Enlarge P to contain preimages under l of T. Choose a rational r below the cut of l but above all collapsed distances in P. Enlarge P to Q by adding two points at distance r. Put
+
+    E' = {x∈E : kx ∈ Y for every proper k agreeing with l on Q}.
+
+This set is invariant under the group fixing Q. In the old-tuple case, if E was stable under all M fixing the original pin, E' is stable under all M fixing Q, by precomposition. We claim lE'=Y.
+
+Take lx in Y. Enlarge a finite pin of x to include P. By a regrading g fixing P move all the collapsed distances of this larger pin below r while keeping the uncollapsed ones fixed. This is possible by interpolation, choosing the level map to be the identity above the cut. Within each l-fibre apply (1) so that lg=l. Hence gx belongs to E. Any proper k agreeing on Q collapses every distance ≤r. Thus on the moved finite pin its kernel contains l's and it induces a finite map from the l-images to the k-images. The induced map extends to v in M. Indeed the collapsed levels form an initial part of the finite distance list, so choose an irrational cut separating them from the survivors, interpolate the surviving distances and extend by (1). The points of T are fixed because of the preimages included in P. Therefore k(gx)=v(lx) belongs to Y. This proves gx∈E', as required. In this reasoning at B, (1) concerns numerical points. The equality on the moved tuple uses its finite pin and independence of flags.
+
+At A lift a rigid part of the image of F at an entrance l. Its extension Y consists of old tuples. It is fixed as a field by d², by exactness and coextension uniqueness, so it is stable under M fixing a pin by persistence. Apply the compression to E=F_current. The exact spelling of E' is below F and its l-image is the required part by uniqueness.
+
+At B it suffices first to lift along d and d². For a rigid part with extension Y contained in dE take E'={x∈E : dx∈Y}. It is invariant over the combined pins and d²E'=dY=d²Y, stable by the rigid-field calculation. Hence the exact spelling works. For d² the same preimage works with d² in place of d, since then Y already consists of old tuples. Units lift by inversion. For a proper flag-2 map l apply the compression to D=d²E and the rigid part with extension Y⊆lD, stable as at A. Take the full d²-preimage of the resulting D' within E. Its d²-image is D', stable, so again its exact spelling works. This proves exactness of the power at each site and hence necessary Rigid Power.
+
+## Failure
+
+At B fix a point a. On flags 0 and 1 take the extension N minus the image of a, and on flag 2 take all of N. This field is persistent. A tester necessarily accepting all original members must be full on every proper map because all fibres are infinite. It is then full at every flag-2 move by (2) applied to its finite pin. The flag-0 and flag-1 tests follow directly. This proves weak rigidity. After d, its current extension still omits a but its next d extension is full. The tester which omits the image of a only on flag 1 proves failure of weak inextensibility there.
+
+At A the exact universal individual field projects to the universal field at B. All its weakly rigid parts at A are rigid. Consequently they necessarily pass the test of rigidity. At B the displayed weak part fails that test. Thus the weak power fails even weak inextensibility at A.
+
+## Other signs and a Choice variant
+
+In the symmetric setting the unit row is a true scalar entailing every truth, at each site. Once lost it cannot return. Hence necessary Actuality, Vicinity and Truths are ND-necessary. On each current coextension class take the unique table agreeing on the unit row and empty elsewhere. It is admitted because units are symmetries. The field of such tables is invariant under all units and admits the profile with just its unit rows, giving Transversal throughout. This version subsumes the finite matching examples, including the local .2 example.
+
+**Intensional Choice.** Keep the same moves, composition and numerical pins. Drop the requirement of equivariance at target B, using just the identity there as designated symmetry. In particular at B the invertible numerical moves are still moves. They need no longer be current automorphisms. A's units are still symmetries. This relaxation applies both to B tables and to entrance rows from A. Closure of the interpretation uses exactly the same shift argument. No assertion of necessary Boolean Completeness or of necessary Grz is used in this setting.
+
+At A, given a necessarily inhabited property pinned by P, take a singleton from its current extension, using the translates of that singleton at A units. Enlarge the pin to include a pin for the selected object. At B entrances choose any one member of the extension separately for each restriction to P. There is no further target equivariance condition. This is an admitted necessarily singleton subproperty. At B itself choose separately for each flag and restriction. Thus Intensional Choice holds throughout.
+
+We detail why both power calculations survive. At A the current invariance and fibre matching use only A symmetries. At B we used invariance of the current set E of a **rigid** field under unit moves fixing P. This follows without designated symmetry: when g fixes P, gF=F by pinning, so persistence gives gE⊆E and inversion gives equality. For arbitrary unit moves the transported extension is exactly the translated E by persistence in both directions. In particular the tester at flag 1 is still pinned. The exact spelling criterion requires this setwise invariance only for the fields where it was verified. In lifting through d or d², the stabilizer of the combined pins preserves the two current sets by this argument, and commutation with d preserves the preimage. In the compression argument every stabilizing bijection used belongs to that same group of moves, so stability suffices there too. Finally, weak inextensibility of the exceptional field used only the numerical pin of the tester, and its failure on the next step uses an admitted tester in either version.

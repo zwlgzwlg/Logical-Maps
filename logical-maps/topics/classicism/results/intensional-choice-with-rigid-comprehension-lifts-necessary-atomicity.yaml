@@ -1,0 +1,16 @@
+id: intensional-choice-with-rigid-comprehension-lifts-necessary-atomicity
+premises: [intensional-choice-r, rigid-comprehension-r, necessary-atomicity-t]
+conclusion: necessary-atomicity-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Partial singletons and binary partitions, 31 December
+    2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+proof: Rigidify the partial singleton predicates. Intensional Choice would supply one of them picking a tuple
+  outside their images whenever such a tuple was available. See the write-up for the argument.

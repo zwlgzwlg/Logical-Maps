@@ -1,0 +1,8 @@
+id: priority-and-cancellation
+name: Priorities with cancellation
+about: The retained letter in a product controls which rows can be reached. A pair of shifts adds a second ordering
+  of observations.
+definition: '{{construction}}'
+arguments: []
+parameters:
+  construction: {text: 'Sites, moves and the evaluation point.'}

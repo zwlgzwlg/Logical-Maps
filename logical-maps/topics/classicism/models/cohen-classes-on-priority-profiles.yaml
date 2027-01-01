@@ -23,12 +23,11 @@ parameters:
           The worlds include words in the letters $H_{i,n}$ and $R_i$, for natural numbers $i$ and $n$,
           obeying the three rules of [[priority-profiles]], with the natural numbers as individuals. In
           addition an arrow leads from each word to each of two further models, built with the same Boolean
-          values: one on the worlds of [[hidden-limit-discrete]], with one individual, and one on those
-          of [[finite-support-pair-injections-or-collapses]], with the natural numbers as individuals.
-          Each relational entity includes an arbitrary entity of each of these models, to which these
-          arrows carry it, and which the letters do not change. All individuals are carried to the sole
-          individual of the first, and to zero in the second. Constants of type $e$ denote zero, and relational
-          constants denote the top element of their type.
+          values. Both have the natural numbers as individuals. In [[hidden-limit-discrete]] each grade
+          fixes every individual. In [[finite-support-pair-injections-or-collapses]] the arrows act as
+          usual. The two arrows out of each word send all individuals to zero. Each relation carries a
+          whole value for each further model, unchanged by the letters. At the source the individual
+          constants denote zero and the relational constants denote top.
       satellite:
         label: return after every departure
         text: >-
@@ -72,12 +71,16 @@ sources:
   - >-
     GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Cohen classes, choice and arithmetic rigidity, 25
     December 2026.
+  - >-
+    GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two applications of Cohen classes on priority
+    profiles, 31 December 2026.
 source_names:
   - Astra via Kodsi, 24 Dec
   - Priority profiles and Cohen classes
   - OpenAI via Kodsi, 24 Dec
   - Astra via Kodsi, 25 Dec
   - Astra via Kodsi, 25 Dec
+  - Astra via Kodsi, 31 Dec
 references:
   - paper: bacon-dorr-classicism
     role: background
@@ -221,7 +224,9 @@ meets:
     when:
       construction: frames
     text: >-
-      There are at least two individuals; in the first of the two further models there is always one.
+      Finite Weak Inextensibility for unary properties of individuals holds at the source by the
+      priority argument. In the pair injection and collapse model the whole infinite population
+      is rigid at every shift, so this same pure sentence stays false there.
   nested-futures-everywhere:
     when:
       construction: satellite
@@ -281,6 +286,17 @@ arguments:
     text: >-
       With the sole individual and top relation names a closed sentence is constant in the words and has
       invariant Boolean value, hence zero or one. Thus the local bounds and scalar infinity hold necessarily.
+  - id: numbers-at-both-exits
+    when:
+      construction: frames
+    by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+    date: '2026-12-31'
+    choice: uses
+    holds: [necessary-axiom-of-infinity-e, necessity-of-arithmetic]
+    writeup: cohen-classes-on-priority-profiles
+    text: >-
+      Give the hidden limit a fixed countably infinite population. All three sites now have infinitely
+      many individuals and admit the ordinary numeral range at each counting type.
   - id: restricted-exit-pair
     when:
       construction: frames
@@ -430,3 +446,15 @@ arguments:
       $\neg b$. Neither has value one, so $Xp$ and $Xq$ have value zero, and so do $\Box_5p$ and $\Box_5q$.
       Hence $p\to\Box_5p$ has value $\neg b$ and $q\to\Box_5q$ value $b$, and the statement that every
       truth is 5-necessary has value zero.
+  - when: {construction: priority}
+    fails: [two-hat-implies-nd-necessity]
+    writeup: proof-cohen-priority-parity
+    by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+    date: '2027-01-01'
+  - when: {construction: satellite}
+    holds: [finite-inextensibility-r, finite-weak-rigidity-r, necessary-axiom-of-infinity-t, necessary-potential-infinity-t,
+      necessity-of-arithmetic, pure-b-r]
+    fails: [barcan-t, converse-witnessed-possibility-r, transversal-choice-r]
+    writeup: proof-satellite-marked
+    by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+    date: '2027-01-01'

@@ -1,0 +1,19 @@
+id: two-entrances-elementary-map
+name: Two entrances and an elementary map at the integer exit
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Why the type of the Barcan premise matters, 31 December
+    2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: limits-and-observations
+settings: {construction: 'Use two entrances to the integer exit, with an elementary map relating their readings.'}
+arguments:
+- holds: [necessary-strong-atomicity-t, necessary-modal-dot-three, barcan-t]
+  fails: [necessary-barcan-t]
+  writeup: proof-two-level

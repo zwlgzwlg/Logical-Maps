@@ -1,0 +1,20 @@
+id: branch-ultrafilters
+name: Reduced-power retraction along binary branches
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Atomic retractions without scalar completeness,
+    31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: split-returns-and-rigid-parts
+settings: {construction: 'In [[reduced-power-retraction]] use finite binary strings as indices. Compare two forecasts
+    modulo a free ultrafilter on each infinite branch. Use a single individual throughout.'}
+arguments:
+- holds: [functional-choice-r, forcing-possibilism, necessary-atomicity-r]
+  fails: [boolean-completeness-t]
+  writeup: proof-branch-ultrafilters

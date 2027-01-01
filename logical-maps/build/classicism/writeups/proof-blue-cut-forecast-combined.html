@@ -1,0 +1,719 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Blue cut forecast</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Blue cut forecast</h1></header><p>GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi. 1 January 2027.</p>
+<p>Use the block without a marked origin. The earlier one-cut
+calculation gives the underlying return rules.</p>
+<h2 id="a-block-with-no-marked-origin">A block with no marked
+origin</h2>
+<p>GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi. 1 January 2027.</p>
+<p><strong>Theorem.</strong> Plenitude, Gallin Extensional
+Comprehension, necessary Weak Rigid Comprehension, necessary Actuality,
+necessary scalar Atomicity and necessary individual Infinity are
+consistent with simultaneous disagreement on first-order analysis and on
+CH. In particular we have ND and necessary Boolean Completeness. The
+same setting retains the counterexamples to relational Atomicity and
+Rigid Power in the unlabelled cut.</p>
+<p>The <a
+href="invariant-tags-over-elementary-returns.html">invariant-tag
+proof</a> needs a new position at which the past can be enumerated. The
+scalar-atomic proof used a cut carrying no data. One construction serves
+both purposes. At the new position use enumerations indexed by the
+integers, retaining successor and forgetting the origin. Every invariant
+forecast of a bit is constant, even though an invariant field can
+contain new reals.</p>
+<h3 id="the-order-of-blocks">The order of blocks</h3>
+<p>Use the same bounded ground in L as in the invariant-tag proof, the
+transitive collapse of a countable elementary substructure of a
+sufficiently large regular H in L, with the finite type and name ranks
+in range. The following gives the modification and the compatibility of
+the two symmetries.</p>
+<p>Take a countable dense order I without endpoints. At each position i
+use tokens (i,m) for m an integer. At each token add a Cohen real c and
+a bijection d from the naturals onto <strong>all tokens in earlier
+blocks</strong>. Use simultaneous finite approximations with finitely
+many coordinates mentioned. The forcing on the full countable ground
+order is countable. Density gives bijections and distinct reals. Act by
+order automorphisms and by independent translations within blocks. These
+act also on the token values in d. Take the hereditarily symmetric
+universe M for pointwise stabilizers of finite sets of tokens.</p>
+<p>The structure W has as tokens the distinct reals c. Record the block
+relation, the order on blocks, successor within each block, and for
+every token its d list with values replaced by their reals. Each such
+list is supported by its token. W is invariant. Two features of the
+original construction still hold.</p>
+<ol type="1">
+<li>Truth on a finite list of supported parameters in M is determined by
+the full generic through the last supporting block, allowing the empty
+initial part. If two conditions agree where both defined there, move
+their remaining finitely many active block indices apart over that
+segment. Predecessor references in the common segment can only point
+further down. The conditions are then compatible. Apply this to opposite
+decisions in the symmetric forcing relation. Hence each real lies in a
+bounded initial extension by using the same bound at each bit.</li>
+<li>A symmetric name can be evaluated from its ground description, W and
+the positions of its finitely many supporting tokens. In the placement
+recursion of the cited proof an admissible placement must now also
+preserve the integer differences within each block. Include all tokens
+of the finite condition and its predecessor references. Every finite
+match extends to an automorphism by translating within blocks and
+matching their positions in the dense order. Thus evaluating all
+placements of each subordinate pair over the given support and keeping
+those that pass the condition is exact in both directions. This uses
+ground sets of descriptions at each bounded rank.</li>
+</ol>
+<h3 id="intermediate-reading-and-return">Intermediate reading and
+return</h3>
+<p>Append one block * and then a fresh dense tail J. Over M first use
+the forcing P adding the data of the new block only, addressing
+predecessors by W tokens. In this forcing we have indices m for the new
+block. Integer translations act weakly homogeneously since two finite
+sets of used indices can be made disjoint. Use the
+<strong>whole</strong> intermediate universe N obtained by this forcing.
+It is L[z] at the relevant ranks. Indeed d at token zero enumerates the
+old tokens. Code by z the resulting countable diagram W including the
+actual reals, and the sequence of data for the new block. By 2 this
+recovers M and the P-generic. Conversely z exists in N. No invariance of
+z is claimed.</p>
+<p>Over N use Q adding the tail J with all earlier tokens allowed in the
+predecessor data. For the next recurrence take the symmetric universe M’
+on the <em>whole</em> enlarged order, with no marked block in its
+structure W’. As in the cited proof, one can take generics over the full
+previous presentations. The forcing factors this way since finite sets
+of old token references translate between indices and their actual
+reals. Each positive condition occurs in such a presentation.
+Equivalently use the quotient by the complete subalgebra coding the
+preceding real z.</p>
+<p>The elementary map k from (M,W) to (M’,W’) renames a supported
+description by an isomorphism onto the enlarged order identical through
+its support, then evaluates. For a finite list the calculation in 1 is
+unchanged. This proves well-definedness and elementarity. It fixes old
+reals. The old stocks and graph of k on each can be recovered in M’
+using the chosen block *. Truncate W’ for the old structure and apply 2
+twice at the same old support placements. The whole N lies there at the
+required ranks since <strong>one token of the new block</strong>
+recovers its entire enumeration by successor and predecessor, hence the
+code z for that choice of origin. Different origins yield the same
+universe.</p>
+<h3 id="two-invariance-requirements">Two invariance requirements</h3>
+<p>Let H act on J by order automorphisms and translations, fixing all
+prior tokens. This group is weakly homogeneous for Q by disjointness
+above the cut.</p>
+<ul>
+<li>In N admit as return tags Q-names for entire recurring objects in
+M’, invariant modulo forced equality under H.</li>
+<li>In M admit as forecasts P-names for intermediate fields in N,
+invariant modulo forced equality under the integer shifts of *.</li>
+</ul>
+<p>In N use as Q data the earlier <strong>token reals</strong> and their
+structure, so Q itself is unchanged on translating the origin of <em>.
+Likewise for the name of W’ and the bounded lists of descriptions of
+symmetric objects with possible support placements. For tail tokens the
+positions in a placement can be specified by the indices in J and
+integer labels. For old tokens and the new block use the token reals.
+All tests on the new block use differences of indices only. In
+particular the prescription in 2 for k on an old stock uses W, W’ and
+the old placements. It has an H-invariant Q-name which, as a tag in N
+modulo forced equality, is also unchanged under shifting the origin of
+</em>. It never asks which token was numbered zero.</p>
+<p>For simultaneous evaluation normalize an invariant Q-name for a set
+by all pairs of a covering name and a condition forcing membership,
+using the bounded covering names from 2. This table is invariant.
+Evaluation of any N-set of such Q-tags is available jointly in M’.
+Indeed N and its tables are available there, and one places the finite
+tail patterns above * in W’, evaluating conditions and subnames as in 2.
+Every placement arises by an H-motion and the table contains the moved
+pair. This needs no enumeration of J in M’. For P-names the intermediate
+universe is the full extension, so evaluation is immediate there. The
+graph giving the entered value of each object of an old stock is
+invariant under shifts of * as a P-name. Its fields use invariant
+forecasts and the tags for k were checked above. This is the extra check
+for forming a forecast of a <strong>whole</strong> image.</p>
+<h3 id="the-c-model">The C model</h3>
+<p>Use the recurring and intermediate readings R and S in M and N
+respectively. Individuals are local reals transported by inclusion, and
+constants use the empty real and top. At each relational type take first
+R objects (E,b), an arbitrary current field and an invariant forecast of
+an S field on the lower tuple domains. Take S objects (T,a), an
+arbitrary current field and an invariant return tag of this type. Use
+equality of names modulo forcing. Include the empty tuple. The entrance
+h evaluates b and supplies the tag naming k(E,b), and the return j
+evaluates a. Thus jh=k. Iterate over finite histories. All object and
+operation definitions recur uniformly in (M,W).</p>
+<p>Take sections and evaluate abstracts on all actual tuples at each
+reading. The S field of an entered abstract has an invariant forecast
+since all its parameters are invariant as S objects and the whole
+quantified domain is invariant. The tag of an S abstract is the
+recurring abstract on the returned parameters. This prescription is
+H-invariant. Computing the two fields from proper subterms, then the R
+abstract, then the tag, avoids any recursive dependence of a type on
+itself. Entrance commutes on the tag by elementarity and jh=k. Return
+commutation holds by construction. A recurring scalar consists of two
+bits by P homogeneity, and an intermediate scalar of a current bit and
+two return bits by Q homogeneity. Necessity tests all these bits, by
+recurrence and elementarity. Distinct objects differ now or at some such
+observation on some tuple. This gives the section, conversion,
+substitution and whole-equivalence clauses of C as in the cited proof.
+The scalar orders are the two finite products, giving Atomicity and
+Actuality at both readings.</p>
+<ul>
+<li>ND follows by jh=k and elementarity on every repetition. For Gallin
+use E now and at S accept just the tuples whose return is forced in
+k(E). H homogeneity decides this and the prescription is invariant under
+shifting *. It settles both signs at each old tuple.</li>
+<li>For Plenitude slice a functional graph by its current outputs. At S
+prescribe the forecast field of the output at each input in the image
+under h and empty sections elsewhere. The input images are distinct.
+This is an invariant forecast by the simultaneous graph calculation, so
+it represents the output literally.</li>
+<li>For Weak Rigid Comprehension take the current E with forecast h[E].
+Membership persists. A tester necessarily accepting the old members
+covers this image and the entire hypothesis passes by k to the next R,
+giving inclusion by induction along histories. At S use T with tag
+naming this same weak copy construction on j[T]. The simultaneous
+evaluation calculation gives this set in M’ and the tag is H-invariant.
+A necessary tester covers its returns necessarily, so the same argument
+applies. This yields necessary Boolean Completeness by the existing C
+implication.</li>
+</ul>
+<h3 id="disagreement">Disagreement</h3>
+<p>At either reading the local real labels give full real structures by
+disjoint coding, with all internal relations on them available. Thus
+individual infinity holds throughout. In N the continuum satisfies CH
+and some real z satisfies that every real is in L[z]. In M no such z
+exists, by 1 and a later Cohen coordinate. This is the first-order
+analytical sentence of the original proof, using real codes for
+well-founded countable constructible levels. The token reals in M are
+uncountable since an enumeration would have a bounded real code. No
+injection of all reals into them exists. On ground reals, a proposed
+injection with finite support would take values only in blocks through
+its support bound. Otherwise move one proposed output to a different
+block, keeping a condition forcing its value compatible with its
+translate, by disjointness off the bound. The bounded part is countable
+in the full presentation, which preserves ground uncountability. Thus CH
+fails in M.</p>
+<p>For the two old negative signs, use the S field of reals of block *
+alone and empty present field. This is a nonzero invariant forecast. An
+atom below it would decide each bit by testing membership of the
+individual in the fixed ground bit predicates at S. Those decisions are
+in M, so this would give an old real in the new block. For Rigid Power
+take the rigid field of fixed distinct real labels for the integers with
+exactly those images throughout. Each current rigid part retains its bit
+trace by testing against complements of omitted singleton labels. Its
+weak image cover therefore misses at S the rigid part specified by a
+fresh real of *. That part is rigid since the new real belongs to M’ and
+all subsequent elementary maps fix it, with exactly the indicated images
+at each step. This contradicts weak inextensibility of the field of
+rigid parts.</p>
+<p>One can retain the original free-forecast setting by dropping only
+the integer invariance requirement on P-names. For Intensional Choice
+there use the definable well-order in N from z, as in <a
+href="proof-invariant-tags-over-elementary-returns.html">the earlier
+selection proof</a>. The two settings share a single background
+construction. The free version is not used to obtain the scalar
+atoms.</p>
+<h2 id="an-unlabelled-cut-at-an-elementary-return">An unlabelled cut at
+an elementary return</h2>
+<p>GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi. 1 January 2027.</p>
+<p>For pinned labels use <a
+href="proof-invariant-tags-over-elementary-returns.html">the selection
+argument</a>. The forecast singleton can be named by taking all pairs
+(u,p) on the covering names for which p forces u least in the named L[z]
+order. Here is the complementary separation for scalar atoms.</p>
+<p><strong>Result in ZFC.</strong> Gallin Extensional Comprehension,
+Plenitude, necessary Weak Rigid Comprehension, necessary Actuality and
+necessary scalar Atomicity hold. Atomicity at et and Rigid Power for a
+field of individuals fail. In particular there is ND, and Boolean
+Completeness at every relational type holds necessarily.</p>
+<p>The change to <a
+href="invariant-tags-over-elementary-returns.html">invariant tags</a> is
+to mark the old segment by a cut carrying no generic bits. At the
+intermediate reading the cut recovers the whole old universe needed for
+the forecasts. The tail is homogeneous but contains individual new
+reals, none singled out by the cut.</p>
+<h3 id="two-colours">Two colours</h3>
+<p>Use the same bounded-rank ground in L and symmetric forcing
+convention as in the cited construction. Take a countable dense linear
+order I without endpoints with two dense colours. Each red position
+carries a Cohen real and a bijection from the natural numbers onto the
+earlier red positions. Use simultaneous finite approximations with
+finite support. Blue positions carry nothing. Use colour-preserving
+order automorphisms and finite pointwise supports of either colour. In
+the symmetric universe M let W consist of the ordered red reals with
+their predecessor enumerations, together with the collection of cuts of
+the red order at blue positions. All reals at distinct red positions are
+distinct by density. Thus W presents the full coloured order. A blue
+position can be identified by its cut.</p>
+<p>Enlarge I to I + {<em>} + J where </em> is blue and J is another copy
+of the coloured order. The resulting symmetric universe M’ and W’ use
+the full enlarged order without distinguishing *. Over M the forcing Q
+for J uses W to address old predecessors. Work with generics also over
+the full preceding presentation. They meet every positive condition of Q
+in the sense that each condition is in some such generic, since the
+forcing on the full presentation factors at the cut and has the same
+finite conditions after replacing old indices by old red labels.</p>
+<p>As in the original construction, renaming a supported name by an
+isomorphism onto the enlarged order fixing its support, followed by
+evaluation, gives an elementary k from (M,W) to (M’,W’). For a finite
+tuple, choose the isomorphism identical through the largest support
+position. Two conditions compatible through that bound can have their
+remaining finite data moved apart while fixing the segment, by
+homogeneity of the coloured order. Thus the old and new symmetric
+forcing calculations agree on the tuple, including equality of
+representations. With empty support the same argument has no lower
+segment. Every old real is fixed, by applying the argument at each
+integer. The group H of coloured order automorphisms of J is weakly
+homogeneous for Q by the same disjointness calculation, fixing all old
+labels. In particular each H-invariant decision has a constant truth
+value.</p>
+<p>We detail two uses of simultaneous evaluation to specify the allowed
+rows.</p>
+<ul>
+<li>A symmetric ground name is evaluated from its ground description, W
+and the positions of its finite support. For each pair of subname and
+condition in the description, take all placements in W of the finite
+ordered coloured pattern consisting of the given support, the subname
+support, and the indices of the condition (including predecessor
+values). Require agreement on the given support. Test the placed
+condition on the data and recursively evaluate the subname at its
+placement. This is exact because every finite pattern isomorphism
+extends to an automorphism. Take the set of all contributions. The
+recursion works also with W’. The bounded lists of ground descriptions
+come from L, using the usual symmetric subset names at each required
+rank. As in the cited construction one can use a regular ground cutoff
+above all these finite rank bounds.</li>
+<li>Inside M’, the parameter * recovers W by truncation. Consequently
+all old sets used here belong to M’, and the graph of k on any of the
+old stocks belongs there as well. Use the same ground descriptions with
+the same support placements evaluated once in W and once in W’. The
+graph is independent of the descriptions by elementarity. These
+evaluations are also uniformly available as Q-names in M. For enlarged
+stocks use W’ and finite placements, naming the new positions by indices
+of J. The resulting covering names transform by relabelling those
+indices, with finite supports in J. In particular these names cover a
+stock defined in M’ from W’ by the fixed recursion for a given type.
+This computation can be made by evaluating the bounded ground
+descriptions for that stock, or by the symmetric forcing theorem on the
+enlarged order and the placement calculation above.</li>
+</ul>
+<p>For a Q-name forced to be a subset of such a stock and invariant
+modulo forced equality under H, use its normalized name consisting of
+all pairs (u,p) on these covering names for which p forces membership.
+It is invariant. Its evaluation, <strong>simultaneously for any M-set of
+these names</strong>, belongs to M’. Indeed the old table of forced
+pairs belongs to M’. For each pair place the finite tail pattern of the
+support of u and indices of p anywhere above *. Test p using W’ and
+evaluate the covering description u there. Taking all placements is
+exact by invariance of the table and finite homogeneity of J. This
+procedure requires no enumeration of J in M’. The same argument applies
+to a finite tuple of stocks and to the graph of this evaluation. This is
+why a marked cut is useful even without a generic real attached to
+it.</p>
+<h3 id="two-readings">Two readings</h3>
+<p>At the recurring reading R in M use local reals as individuals. For
+each relational type use a current field E of lower tuples in M and a
+Q-name b modulo forced equality for an intermediate field belonging to
+M’, invariant under H. At S in M’ use local reals and, for each
+relational type, an arbitrary current field T in M’ and an arbitrary
+whole tag a of the same type at the next R in M’. Build R at that type
+before S, using only lower S argument stocks for forecasts. Include the
+empty tuple for propositions. Take the empty real and top relations for
+constants.</p>
+<p>On individuals the entrance h is inclusion and the return j is
+identity. On relations set h(E,b)=(b[G],k(E,b)) and j(T,a)=a. Thus jh=k.
+In particular for each old tuple field E the image h[E] belongs to M’ by
+simultaneous evaluation and is given by an invariant Q-name. The
+prescription duplicates no requirement of a uniform enumeration of
+representatives. Normalize each forecast by its table of forced
+pairs.</p>
+<p>The two current extensions of a recurring abstract are its body on
+current tuples and on all intermediate tuples at entered parameters. The
+latter computation has an invariant Q-name, since W’, the entered
+parameters and the evaluations used are invariant under reindexing the
+tail. An intermediate abstract takes its current extension and as tag
+the next recurring abstract on returned parameters. Evaluate the two
+current extensions from proper subterms before forming these whole
+objects. The recurring computation is definable from W and commutes with
+k, giving the required entrance equation for the tag. Return commutation
+holds by construction. Application slices the rows on the transported
+arguments. This gives conversion and substitution. Necessity at R tests
+the current bit and Q-forced truth of the forecast bit. The same tests
+recur by elementarity. At S it tests the current bit and necessity of
+the tag. These tests therefore express truth along all finite histories.
+Singletons of present tuples are available locally. A difference of
+forecasts is detected at some entrance and a difference of tags after
+return, possibly followed by an entrance. Hence agreement on all tuples
+along all histories gives whole identity. In particular H-equivalent
+matrices have identical abstracts, as required in C.</p>
+<h3 id="positive-signs">Positive signs</h3>
+<p>All composites from R preserve distinctness since jh=k, h is
+injective and the calculation repeats. For Gallin use the current field
+E and at S the test of membership of the returned tuple in k(E). This
+invariant forecast and its complement persist by the return
+equation.</p>
+<p>For Plenitude, given a current functional graph, represent the output
+at each current input by its current row. In the forecast prescribe the
+forecast of the output on each entered input, and empty sections
+elsewhere. This is well-defined by injectivity, with an invariant name
+in M and a field in M’ by simultaneous evaluation on the whole graph.
+Both coordinates agree with the required output, also at scalar output
+type.</p>
+<p>At R the weak copy K_E of E has forecast h[E]. Each original
+membership persists. Necessary acceptance of every original member by a
+tester covers this forecast and transfers by k to the next recurrence
+for k(E), proving weak inextensibility by induction along histories. At
+S take (T,K_{j[T]}). Any tester necessarily covering the present members
+necessarily covers their returns and hence that weak copy. This gives
+necessary Weak Rigid Comprehension. Directly, joins at R use union on
+each row by simultaneous evaluation. At S use the current union and the
+next recurring join of the family of tags. Both are least by the two
+tests of necessity.</p>
+<p>At R a scalar consists of two bits by homogeneity. At S it consists
+of three bits, using its tag. The Boolean orders are coordinatewise.
+Thus scalar Atomicity and Actuality hold at both readings.</p>
+<h3 id="failures">Failures</h3>
+<p>Take at R the unary predicate empty here and accepting precisely the
+red reals above * at S. This is an allowed nonzero forecast. An atom
+below it would decide, for each n, the test with empty current row and
+forecast asking whether bit n of the argument is 1. These tests are
+allowed. The sequence of decisions is in M by separation on the forcing
+calculation. Therefore every accepted real at every entrance would equal
+one fixed real of M. No new red coordinate does, by Cohen density. This
+proves failure of Atomicity at et.</p>
+<p>As in <a href="proof-invariant-tags-over-elementary-returns.html">the
+selection argument</a>, use a rigid field F of fixed distinct real codes
+for the natural numbers with exactly those codes along every history.
+Take the current set A of rigid parts of F. The tester K_A covers each
+necessarily, but at S the subset determined by one fresh red real is
+absent from h[A]. Each current part retains its trace by persistence and
+weak inextensibility tested with the complement of each omitted code.
+The fresh subset is rigid at S by taking the same trace there and in the
+recurring tag, currently and in its forecast. All later k maps fix this
+real, so the exact code images verify rigidity. This refutes Rigid
+Power.</p>
+</body></html>

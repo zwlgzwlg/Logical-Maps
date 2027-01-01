@@ -1,0 +1,20 @@
+id: flat-fan
+name: Coincident paths over a supported alphabet
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, What changes when paths coincide?, 31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: alphabet-actions
+settings: {construction: 'Use one individual, one initial arrow and one exit per letter. Identify the composites
+    from the initial site.'}
+arguments:
+- holds: [necessary-rigid-comprehension-r, necessary-self-atomicity-r, necessary-intensional-choice-r, self-atoms-are-atoms-r,
+    necessary-rigid-power-r]
+  fails: [necessary-atomicity-t]
+  writeup: proof-flat-fan

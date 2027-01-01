@@ -1,0 +1,656 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>A self-atom counterexample with one individual</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>A self-atom counterexample with one individual</h1></header><p>GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi. 1 January 2027.</p>
+<p><strong>Claim.</strong> There is a C point satisfying Necessary
+Distinctness, Mathematical Possibilism and Atoms Are Self-Atoms at t, at
+which propositional finiteness is possible. The individual type is a
+singleton throughout.</p>
+<p>The <a href="ordinal-codes.html">numerical coding argument</a> rules
+this out under Potential Infinity at e. With a single individual the
+inexact ordinal benchmark is finite. We still have to realize all small
+complete Boolean algebras, including some infinite ones. We put an
+atomless part of each required shape at the finite exits of <a
+href="proof-stone-partition-returns.html">the Stone partition
+construction</a>, and place the atoms at separate ordinary observations.
+The designated observation pairs two vector spaces at one point of
+Cantor space. This supplies new subsets of any infinite orbit of
+candidate atoms. Varying the pairing away from that point removes the
+second space from every small carrier.</p>
+<h2 id="symmetries">Symmetries</h2>
+<p>Let V be the direct sum of countably many copies of the two-element
+field with its displayed basis. Write V_n for the first n coordinates as
+a subspace and L for the union of the finite general linear groups on
+these subspaces, acting by identity on the remaining coordinates. Write
+L_n for the pointwise fixer of V_n in L. It allows shears into V_n.</p>
+<p>Let C be the Cantor group of binary sequences, Z the eventually zero
+sequences acting on C by translation, and K the group of locally
+constant functions C → L with L discrete. Use <span
+class="math display">G=L\times(K\rtimes Z)</span> with translation of
+the input on K. Let U_n require the first factor to fix V_n pointwise,
+every value of the second to do likewise, and the translation to vanish
+in its first n places. These groups decrease. Each fixed group element
+normalizes U_n for all sufficiently large n. Take n beyond the matrix
+supports and a cylinder level determining the function. The matrix bound
+suffices for conjugating pointwise fixers, and the translations in U_n
+then fix the conjugating function. A G-object is supported when some U_n
+fixes it.</p>
+<p>Take Ω the orbit of (0,1) under <span
+class="math display">(d,f,s)(z,M)=(z+s,\ f(z+s)M d^T).</span> Here 1 is
+the identity matrix. Thus Ω = Z × L. At the designated observation (0,1)
+the stabilizer H consists of triples with s=0 and f(0)=d^{-T}. Its
+subgroup H_n=H∩U_n projects on the first factor to the full finitary
+linear group on the tail after n, acting trivially on V_n, with
+<strong>both</strong> off-diagonal blocks zero. Indeed d and its inverse
+transpose must both fix V_n pointwise. Conversely one may use the
+constant function of value <span class="math inline">d^{-T}</span>.</p>
+<p>Each U_n has finitely many orbits on Ω. After moving z within its
+cylinder it suffices to count double cosets of L_n and the transpose of
+L_n on L, by using constant functions. Modulo left multiplication by L_n
+a matrix M is specified by the ordered independent vectors <span
+class="math inline">M^{-1}e_i</span> for i≤n. The inverse transposes
+acting on this tuple allow arbitrary finitary changes of basis on the
+tail. The first n coordinates and the linear-dependence pattern of the
+tails give finitely many possibilities. On the other hand every nonempty
+supported subset of Ω splits into two nonempty supported subsets by
+testing a fresh bit of z. On V, acted on by the first factor, U_n also
+has finitely many orbits, and every singleton has a support.</p>
+<h2 id="small-carriers">Small carriers</h2>
+<p>The construction below gives G-sets of literal entities with every
+element supported. At (0,1) it gives precisely the current extensions on
+each tuple set fixed by some H_n. This includes arbitrary relations on a
+set of elements fixed individually by a common H_n. Here H denotes a
+group, distinct from the ordinal benchmark.</p>
+<p>In these circumstances a small carrier X has only finitely many
+members fixed by H_m, for each m. Indeed the inexact ordinal field has
+at most three members. The first three thresholds say well-ordered,
+well-ordered and nonempty, and false. This computation uses all rows,
+including the finite exits. These three form an admitted field closed
+under successor and the required limits. A rigid family currently
+contained in this finite list is the finite union of its members’
+haecceities by weak persistence and weak inextensibility. Its limit thus
+gives the largest listed index present, or zero for the empty family.
+This is the finite bound argument in <a
+href="mathematical-possibilism-in-full-action-models.html">Mathematical
+Possibilism in full action models</a>, using only these finite
+families.</p>
+<p>If infinitely many members of X were fixed by H_m, take an externally
+countably infinite subset of them. All subsets and all comparison graphs
+on it are available at the designated observation. It strictly exceeds
+the benchmark and is power closed, since every strictly smaller subfield
+is finite and its subsets can be coded on a finite subfield. This
+contradicts smallness. Consequently X is externally at most countable,
+since every element has some support.</p>
+<h2 id="eliminating-variation-off-the-designated-point">Eliminating
+variation off the designated point</h2>
+<p>Let the carrier X and order of a small complete Boolean algebra be
+fixed as current extensions by H_n. We first prove that every x in X is
+fixed by <strong>all</strong> functions in K with values in L_n, acting
+with d=1 and s=0. These functions need not fix the designated
+observation.</p>
+<p>Otherwise, partitioning into cylinders gives a constant matrix g in
+L_n acting on a single cylinder Q and trivially elsewhere that moves x.
+Refine so the level of Q exceeds a support of x. At every finer level
+the action restricted to at least one subcylinder moves x, since the
+product moves it. Translations fixing the prefix of Q fix x and act
+transitively on those subcylinders, so every such restriction moves
+x.</p>
+<p>Take m large enough to contain g, exceed a support of x and have m−n
+≥ 3. The subgroup of GL(V_m) fixing V_n pointwise is perfect. Elementary
+matrices with off-diagonal entry in column j&gt;n generate it, by
+elimination on the tail block and the rectangular block above. For an
+elementary matrix in position (i,j) choose a third k&gt;n distinct from
+both. The commutator of the elementary matrices in positions (i,k) and
+(k,j) gives that generator.</p>
+<p>Use infinitely many disjoint subcylinders of Q missing 0. On each,
+the finite perfect group just described acts by constant matrices,
+trivial elsewhere. These actions commute pairwise, belong to H_n, and
+each moves x. The joint orbit stays inside X and is fixed pointwise by
+H_m. Indeed, if r is a product of the cylinder actions and h∈H_m, then
+<span class="math inline">r^{-1}hr</span> has zero translation and still
+fixes V_m pointwise in both matrix coordinates. Thus <span
+class="math inline">r^{-1}hr\in U_m</span> and fixes x.</p>
+<p>The orbit cannot be finite. In a finite permutation group two of the
+nontrivial images would be equal, hence abelian since they commute
+elementwise, contrary to perfectness. This contradicts the bound on
+H_m-fixed members, proving the assertion.</p>
+<p>The tail group in the first factor <strong>alone</strong> therefore
+acts on X by Boolean automorphisms. Pair each such matrix with its
+constant inverse transpose to see this. Each element has a finite vector
+support for the tail action, since the original G-support gives one.</p>
+<h2 id="only-finitely-many-atoms-can-be-required">Only finitely many
+atoms can be required</h2>
+<p>For this tail action each element has a least finite-dimensional
+supporting subspace. The intersection of two supports supports. In a
+basis adapted to the intersection and the two subspaces, the pointwise
+fixer of the intersection is generated by elementary matrices whose
+source column lies outside the intersection. Each fixes at least one of
+the two subspaces. The basis change is finite. Taking a support of least
+dimension proves the assertion. Least supports are equivariant.</p>
+<p>Suppose an atom has nonzero least support in the tail. In its tail
+orbit select all atoms whose least supports lie in the kernel of the
+first coordinate functional on the tail. This family is
+H_{n+1}-invariant, so has an admitted current predicate. Its join in X
+exists by internal completeness. Among the atoms of that orbit exactly
+the selected ones are below the join. For each unselected atom its
+complement bounds every summand.</p>
+<p>But this family is not invariant under the pointwise fixer of any
+finite initial subspace in the tail. Place a support of the required
+dimension on fresh basis vectors beyond that subspace and the first tail
+coordinate. Then add the first tail vector to one of those vectors by a
+shear fixing the prescribed subspace. The support changes from selected
+to unselected. This contradicts the finite vector support of the join.
+All atoms are thus fixed by the whole tail group, hence by H_n. There
+are finitely many.</p>
+<h2 id="a-single-host-algebra-chosen-in-advance">A single host algebra
+chosen in advance</h2>
+<p>For the first factor L take all at most countable nontrivial atomless
+Boolean algebras B on subsets of the natural numbers equipped with an
+L-action by automorphisms in which every element is fixed by some L_m.
+This is a set. No external completeness is required. For each such B put
+one copy at every finite-dimensional subspace W of V. Use the quotient
+V/W for its coordinates. More precisely choose identifications <span
+class="math inline">j_W:V\to V/W</span> taking the ith basis vector to
+the class of the (i+dim W)th for all sufficiently large i. This is
+possible by completing a basis within a finite initial segment. For
+<span class="math inline">W=V_n</span> use this shift throughout.
+Transport the copy at W to the one at dW by the action of <span
+class="math display">j_{dW}^{-1}\bar d\,j_W\in L,</span> where <span
+class="math inline">\bar d:V/W\to V/dW</span> is induced by d. This is
+an action by composition, and every element of a specified copy is fixed
+by some L_m that also fixes its address. Indeed pin W and finitely many
+lifts of supporting vectors.</p>
+<p>Form the Boolean algebra A of families in this product agreeing off
+finitely many components with constant zero or constant one. Use just
+the first factor of G to act on A. Every element is supported, A is
+atomless, and each specified copy is an entire principal interval. There
+are components, for example the clopen algebra with trivial action.
+Nonzero elements split by splitting a nonzero coordinate.</p>
+<p>Our model’s scalar order will be the product of A and the supported
+subsets of the disjoint union Ω ⊔ V, with usual inclusion on these
+subsets. This suffices for Mathematical Possibilism. Split X above into
+the powerset of its finitely many atoms and the Boolean interval under
+the complement of their join. The finite part is realized by that many
+distinct singleton addresses in V, adding a finite pin. For a nontrivial
+remainder use its countable Boolean algebra with the tail action,
+renumbering the tail from the beginning. Its carrier and order with
+action are among the specifications B up to renaming. At <span
+class="math inline">W=V_n</span> the chosen copy transforms under H_n
+exactly as the remainder of X. Hence the isomorphism graph into this
+interval is H_n-invariant. Together with the finite part this realizes X
+below one scalar, with an admitted comparison graph after increasing n
+for the finitely many pins if needed. Empty parts use bottom. This uses
+only the abstract description of the scalar order and its G-action, so
+the specification of A is independent of the eventual domains of the
+types.</p>
+<h2 id="the-sites">The sites</h2>
+<p>The ordinary observations are Ω ⊔ V on common domains, with no
+changes of parameters between them. Additional sites are indexed by
+pairs i = (B_i,P_i), where B_i is any conjugate of a U_n and P_i any
+finite Boolean subalgebra of A fixed pointwise by B_i. The action on
+indices uses conjugation and translation of P_i. Write <span
+class="math inline">A_i^*</span> for the finite set of atoms of P_i.</p>
+<p>Choose an ultrafilter on the indices containing the following
+sets.</p>
+<ul>
+<li>For each n and finite subalgebra Q take the indices with <span
+class="math inline">B_i\subseteq U_n</span> and <span
+class="math inline">P_i\supseteq Q</span>.</li>
+<li>For each g∈G take the indices fixed by g.</li>
+</ul>
+<p>These sets have the finite intersection property. Any finitely many
+group elements generate a finite group. Use a common cylinder level
+determining the functions, a common finite bound on translation supports
+and a common finite matrix block. Close the specified finite Boolean
+data under this group and generate the resulting finite Boolean algebra
+P. Choose m sufficiently large that U_m fixes P pointwise and is
+normalized by the group. Then (U_m,P) works. Thus the ultrafilter exists
+and is G-invariant. Say “almost all” for membership in it.</p>
+<p>Use a singleton individual domain everywhere. At each relation type
+build the common ordinary domain first, then the additional domains of
+that type. Use D for the already constructed argument tuples at the
+ordinary observations and <span class="math inline">D_i</span> for those
+at site i. For propositions take the one empty tuple. All data below
+transform by moving observations, indices, cells and lower type
+arguments.</p>
+<p>An ordinary representative has a subset of D at every ordinary
+observation and an array <span class="math inline">Y_i(k)\subseteq
+D_i</span> for each i and <span class="math inline">k\in A_i^*</span>.
+Require a single U_n to fix this whole record. Require also a bound Q, a
+finite Boolean subalgebra of A such that whenever <span
+class="math inline">P_i\supseteq Q</span>, the array at i depends on k
+only via the atom of Q above k. Identify representatives with identical
+ordinary rows and equal <strong>whole</strong> arrays at almost all i.
+This quotient carries the G-action by invariance of the ultrafilter. A
+representative qualifies for i if it is fixed by B_i and has bound P_i.
+Each representative qualifies for almost all i.</p>
+<p>An entity at site i consists of any subset of <span
+class="math inline">D_i</span> and an ordinary tag, namely an ordinary
+class having some representative qualifying for i. Return J reads the
+tag. For a qualifying representative r, entry at i,k gives <span
+class="math display">H_{i,k}r=(Y_i(k),[r]).</span> Thus return recovers
+the exact class. The definitions give bijections of the whole site
+domains along g taking i to gi. For individuals all moves are trivial.
+Use the sole individual and top for any signature constants.</p>
+<p>At the distinguished ordinary observation the possible current
+extensions are exactly the H_n-supported sets as promised. Necessity of
+that restriction follows from the support of a representative.
+Conversely translate such a set on the U_n-orbit of the observation and
+give empty extensions elsewhere, with empty arrays. This is well-defined
+because the stabilizer within U_n is H_n. In particular singletons can
+be tested at every ordinary observation. At the additional sites the
+current tests are unrestricted.</p>
+<h2 id="terms-and-modal-tests">Terms and modal tests</h2>
+<p>Use the two local prescriptions of <a
+href="finite-label-rows.html">finite label rows</a>. Current
+prescriptions at every observation and site are the usual ones, with
+identity of whole objects, current application by taking the section,
+and quantification over all local entities. An abstraction has the
+current extension given by its body on all local bound arguments,
+including any remaining argument places. Whole objects are formed as
+follows.</p>
+<ul>
+<li>On ordinary parameters compute the prescribed rows at every ordinary
+observation. For the arrays choose representatives of the parameters. At
+i where all qualify compute the current site prescription on their
+entries at k, for every k. At other i use empty rows.</li>
+<li>On site parameters compute the prescribed current extension and
+attach the ordinary result on the returned parameters.</li>
+</ul>
+<p>In the first clause common support for the representatives fixes the
+answer by equivariance, including the qualification test. If Q is a
+common bound then at any i with <span class="math inline">P_i\supseteq
+Q</span> the whole parameter entries, when defined, agree within each
+Q-cell. Thus the entire rows agree there, including on fresh arguments.
+At an unqualified index all rows are empty. Changing representatives has
+no effect on the class since a finite parameter list has identical
+entries for all k at almost all i. In the second clause the tag is
+allowed: compute its ordinary result with representatives qualifying for
+i. The resulting representative is fixed by B_i and has bound P_i by the
+very same argument.</p>
+<p>This is an induction on terms. Both current prescriptions use proper
+subterms before attaching a return. Entry commutes with the operation at
+almost all i simultaneously for every k, since current rows then agree
+by construction and the two returned tags are the identical ordinary
+result. Return commutes exactly. These equalities give substitution,
+beta by sections and eta by recovery of the whole record. For
+abstraction the parameter agreement precedes the choice of any bound
+tuple. H-equivalent bodies agree at every observation and every site
+under all assignments, so their abstracts have the same records. This
+verifies C including the theoremhood condition on Logical
+Equivalence.</p>
+<p>In particular, ordinary necessity of a formula requires truth at
+every ordinary observation and truth at every k for almost all i on the
+entries. Site necessity requires current truth and ordinary necessity
+after return. These follow by comparison with the top record. Ordinary
+distinctness persists throughout since entry retains the whole tag. Thus
+ND holds. Each site has finitely many propositions. Its current bit has
+two choices. The ordinary part of the tag is fixed by B_i, with only
+finitely many possibilities by the orbit calculation for U_n and
+conjugacy. The array part is in P_i by the scalar calculation below.
+Local finiteness in the map’s sense follows by finite adjunction. Thus
+the necessary Axiom of Infinity at t fails.</p>
+<h2 id="scalar-calculation">Scalar calculation</h2>
+<p>On ordinary records the scalar arrays with bound Q return just one
+element of Q. On the cone where P_i includes Q the bits are constant per
+Q-cell, so for almost all i the same finite pattern prevails. Refining
+the bound gives the same element of A. Conversely every element of A is
+obtained by using it on the cone of finite subalgebras containing it and
+zero elsewhere. This prescription is equivariant. Equality and order are
+exactly equality and order on A, by taking a common finite refinement.
+Arbitrary supported ordinary truth sets can be used independently. This
+proves the claimed product and G-action, and completes the argument for
+Mathematical Possibilism.</p>
+<p>The only ordinary scalar atoms are the singleton V observations, with
+zero elsewhere. They cannot hold at an additional site on entry except
+on a negligible set of indices. Wherever one holds on the ordinary part,
+the order is the identical ordinary scalar order, so it is an atom
+there. This proves exactly the required self-atom assertion.</p>
+<h2 id="population-size">Population size</h2>
+<p>The same counterexample works for every fixed positive finite number
+d of individuals. Use one common d-element set with trivial action,
+identity entries and identity returns. Every current test on its tuples
+is available. The three thresholds in the smallness argument are
+replaced by the first d+2, ending in bottom. At every site the nth
+threshold tests whether a well-ordered field has at least n elements by
+the usual finite initial segment calculation. As before the finite list
+is closed under the limit operation on rigid subfamilies. All the other
+steps apply unchanged, including the calculation that the extra sites
+have finitely many propositions.</p>
+<p>One can consequently impose, simultaneously for each
+<strong>standard</strong> positive integer d, that necessarily there are
+at least d individuals. Every finite fragment holds by the preceding
+construction, so use compactness in the ordinary many-sorted first-order
+presentation of C. This still gives a counterexample, hence still fails
+Potential Infinity at e by <a href="ordinal-codes.html">the coding
+argument</a>. There is no contradiction between the external list of
+bounds and failure for a number quantified over inside the model. Even
+Possible Infinity at e, which would imply Potential Infinity, is
+excluded in every counterexample. Compactness in this paragraph does not
+assert that the concrete finite-site presentation survives verbatim.</p>
+</body></html>

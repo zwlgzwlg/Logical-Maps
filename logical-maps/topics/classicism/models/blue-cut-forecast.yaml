@@ -1,0 +1,21 @@
+id: blue-cut-forecast
+name: An extra block without a marked origin
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, A block with no marked origin, 1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: forcing-and-analysis
+settings: {construction: Use the block without a marked origin. The earlier one-cut calculation gives the
+    underlying return rules.}
+arguments:
+- holds: [gallin-extensional-comprehension-r, necessary-actuality, necessary-atomicity-t, necessary-axiom-of-infinity-e,
+    necessary-weak-rigid-comprehension-r, plenitude-r]
+  fails: [atomicity-r, necessity-of-analysis, necessity-of-second-order-analysis, non-contingency-of-ch,
+    rigid-power-r]
+  writeup: proof-blue-cut-forecast-combined

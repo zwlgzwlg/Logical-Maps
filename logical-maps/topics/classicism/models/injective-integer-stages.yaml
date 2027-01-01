@@ -86,3 +86,9 @@ arguments:
     also surjective on the supported subset. A future rigid subrelation
     therefore lifts by taking its inverse image within the current bound
     at a representative. The proof applies at every stage.
+- when: {sigma: glued-name}
+  holds: [analytic-necessitism, second-order-analytic-necessitism]
+  fails: [atoms-are-self-atoms-t]
+  writeup: proof-common-terminal-observations
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2027-01-01'

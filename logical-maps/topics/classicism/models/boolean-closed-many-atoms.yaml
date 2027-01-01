@@ -1,0 +1,21 @@
+id: boolean-closed-many-atoms
+name: Boolean closed many atoms
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Preserving the reals, their theory, and their
+    powers, 1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: forcing-and-analysis
+settings: {construction: Compare the two analytic readings by the common labels for numbers and reals.}
+arguments:
+- holds: [analytic-necessitism, forcing-possibilism, functional-choice-r, necessary-axiom-of-infinity-t,
+    necessary-barcan-r, necessary-countable-boolean-completeness-r, necessary-distinctness-necessary-r,
+    rigid-comprehension-r, rigid-power-r]
+  fails: [necessary-boolean-completeness-t, necessity-of-second-order-analysis, non-contingency-of-ch, second-order-analytic-necessitism]
+  writeup: mp-countable-necessitism

@@ -1,0 +1,37 @@
+id: symmetric-exit
+name: Integer exits with orbits
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Invariant exits and integer shifts, 31 December
+    2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: boolean-exit-families
+settings: {construction: Use the symmetric exit with integer shifts and one source individual. Vary the forcing
+    at the exit., case: symmetric-exit}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      symmetric-exit: {label: symmetric real, text: Symmetric real.}
+      closed-orbit: {label: countably closed forcing, text: Countably closed forcing.}
+definition: '{{case}}'
+arguments:
+- holds: [necessary-rigid-comprehension-r, forcing-possibilism, necessary-strong-atomicity-t]
+  writeup: proof-symmetric-exit
+- when:
+    case: [symmetric-exit]
+  holds: [necessary-axiom-of-infinity-t, well-ordering-r, necessary-atoms-are-strong-atoms-r, necessary-modal-dot-three]
+  fails: [necessary-relational-choice-r, barcan-t, non-contingency-of-ch]
+  writeup: proof-symmetric-exit
+- when:
+    case: [closed-orbit]
+  holds: [necessary-barcan-t, non-contingency-of-ch, analytic-necessitism]
+  fails: [necessity-of-second-order-analysis]
+  writeup: proof-symmetric-exit

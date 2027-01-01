@@ -1,0 +1,20 @@
+id: priority-loops-exit
+name: Priority loops exit
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, The homogeneous line and two other recurrent
+    settings, 1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: limits-and-observations
+settings: {construction: Attach a group of loops at the entrance to the priority site.}
+arguments:
+- holds: [atoms-are-self-atoms-t, necessary-axiom-of-infinity-t, necessary-finite-weak-inextensibility-r,
+    necessary-self-atoms-are-atoms-r]
+  fails: [necessary-atoms-are-self-atoms-t]
+  writeup: proof-line-and-loops

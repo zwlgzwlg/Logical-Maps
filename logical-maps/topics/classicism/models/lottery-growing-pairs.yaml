@@ -1,0 +1,22 @@
+id: lottery-growing-pairs
+name: Lottery growing pairs
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two variants of the growing lottery, 1 January
+    2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: boolean-exit-families
+settings: {construction: Start the lottery over growing populations with the empty population index. Use
+    the specified branch at the entrance.}
+arguments:
+- holds: [forcing-possibilism, necessary-boolean-completeness-r, necessary-intensional-choice-r, necessary-potential-infinity-e,
+    necessary-rigid-comprehension-r]
+  fails: [barcan-t, converse-witnessed-possibility-r, necessity-of-second-order-analysis, non-contingency-of-ch,
+    possible-infinity-e, relational-choice-r]
+  writeup: proof-lottery-growing-pairs

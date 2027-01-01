@@ -1,0 +1,16 @@
+id: recover-pure-b-hats
+premises: [irrecoverability, pure-b-r, two-hat-implies-nd-necessity]
+conclusion: necessary-irrecoverability
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Recovering modal laws and moving witness assignments,
+    1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+proof: Apply Irrecoverability to each sign of a varying pure sentence. Recurrence then gives Vicinity, allowing
+  the comparison of necessities. See the proof in the write-up.

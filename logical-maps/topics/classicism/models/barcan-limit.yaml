@@ -1,0 +1,19 @@
+id: barcan-limit
+name: An invisible limit of individuals
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, One invisible individual limit, 31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: exact-entrances-and-forests
+settings: {construction: Use countably many direct exits and a further exit determined by their ultralimit.}
+arguments:
+- holds: [barcan-r, necessary-barcan-relational, necessary-strong-atomicity-r, necessary-boolean-completeness-t,
+    boolean-completeness-r, necessary-potential-infinity-e, axiom-of-infinity-t, necessary-relational-choice-r]
+  fails: [necessary-axiom-of-infinity-e, necessary-potential-infinity-t]
+  writeup: proof-barcan-limit

@@ -227,22 +227,18 @@ try{
   assert.equal(pop.hidden,false);
   assert.equal(d.querySelector('#pop .pop-t').textContent,'A','The popup names the principle');
   assert.match(pop.textContent,/Statement of A/,'And gives its statement');
-  // The lattice draws entailment and consistency itself, so it does not colour its
-  // nodes by their relation to the selection as the graph does: the selection is
-  // marked, and nothing else takes a relation class.
-  const relClasses=()=>[...d.querySelectorAll('#lat-graph .lat-node')].map(g=>[...g.classList].find(c=>c.startsWith('rel-'))).filter(Boolean);
-  assert.deepEqual(relClasses(),['rel-base'],'Only the selection is marked');
-  assert.equal(d.getElementById('lat-legend').hidden,false,'The legend names the selection');
-  assert.equal(d.querySelector('#lat-legend b').textContent,'A');
-  assert.equal(d.querySelector('#lat-legend .key'),null,'With no colours to explain');
+  // The lattice uses the same relation colours as the graph.
+  assert.ok(d.querySelector('#lat-graph [data-lat-node="lat:a"].rel-base'));
+  assert.equal(d.getElementById('lat-legend').hidden,false);
+  assert.deepEqual([...d.querySelectorAll('#lat-legend .key .n')].map(n=>n.textContent),['0','0','0','2']);
   assert.equal(d.querySelector('#lat-legend .rel-status'),null,'The consistency report leaves the top line');
   assert.match(d.getElementById('lat-detail-foot').textContent,/background/,'And reports from the foot instead');
   const rel=sel=>[...d.querySelector(sel).classList].find(c=>c.startsWith('rel-'));
-  assert.equal(rel('#lat-graph .lat-top'),undefined,'True is not coloured');
-  assert.equal(rel('#lat-graph .lat-bottom'),undefined,'Nor is False');
+  assert.equal(rel('#lat-graph .lat-top'),'rel-entailed','The selection entails True');
+  assert.equal(rel('#lat-graph .lat-bottom'),'rel-excluded','It excludes False');
   add('d');
   const fill=sel=>w.getComputedStyle(d.querySelector(sel+' rect')).fill;
-  assert.equal(rel('#lat-graph .lat-node[data-lat-node="lat:d"]'),undefined,'D, which A excludes, is not coloured either');
+  assert.equal(rel('#lat-graph .lat-node[data-lat-node="lat:d"]'),'rel-excluded','A excludes D');
   assert.notEqual(fill('#lat-graph .lat-node[data-lat-node="lat:d"]'),fill('#lat-graph .rel-base'),'The selection stands out from it');
   assert.ok(!/Shift-click/.test(d.getElementById('lat-hint').textContent),'The lattice hint does not offer shift-click');
   w.eval('latticeToggle("d")');
@@ -296,11 +292,11 @@ try{
   w.eval('lattice.shown=["a","b"];renderLattice();');
   tap(w,d.querySelector('#lat-graph text[data-principle="a"]'));
 
-  // An ∧: the conjunction, with each conjunct and its statement.
+  // A conjunction lists links to both principles and lets the reader remove each one.
   tap(w,d.querySelector('#lat-graph .lat-meet'));
   assert.equal(d.querySelector('#pop .pop-t').textContent,'A ∧ B','The ∧ names its conjunction');
-  assert.match(pop.textContent,/Statement of A/);
-  assert.match(pop.textContent,/Statement of B/);
+  assert.deepEqual([...pop.querySelectorAll('[data-open-principle]')].map(b=>b.dataset.openPrinciple),['a','b']);
+  assert.deepEqual([...pop.querySelectorAll('[data-remove-selection]')].map(b=>b.dataset.removeSelection),['a','b']);
 
   // An arrow: where it comes from, and what rules the converse out.
   const settled=[...d.querySelectorAll('#lat-graph .lat-edge:not(.may-reverse)')][0];

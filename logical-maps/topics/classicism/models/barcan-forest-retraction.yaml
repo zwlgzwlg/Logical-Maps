@@ -1,0 +1,65 @@
+id: barcan-forest-retraction
+name: Covered entrances to an ultrafilter model
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, A Barcan entrance to an ultrafilter model, 31 December
+    2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: exact-entrances-and-forests
+settings: {construction: Start with a full return forest on countably many individuals. Use the covering families
+    of entrances to the ultrafilter model., case: barcan-forest-retraction}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      barcan-forest-retraction: {label: fixed retraction, text: Fixed retraction.}
+      barcan-forest-stone: {label: Stone component, text: Stone component.}
+      barcan-forest-shift: {label: shift component, text: Shift component.}
+      barcan-forest-pinned: {label: pinned ordinary rows, text: Pinned ordinary rows., sigma_scope: Σ with infinitely
+          many individual names}
+definition: '{{case}}'
+arguments:
+- holds: [barcan-r]
+  writeup: proof-barcan-forest-retraction
+- when:
+    case: [barcan-forest-retraction]
+  holds: [necessary-finite-inextensibility-r]
+  writeup: proof-barcan-forest-retraction
+- when:
+    case: [barcan-forest-retraction, barcan-forest-stone]
+  holds: [necessary-axiom-of-infinity-e]
+  writeup: proof-barcan-forest-retraction
+- when:
+    case: [barcan-forest-stone, barcan-forest-shift]
+  holds: [forcing-possibilism, necessary-potential-infinity-t]
+  fails: [intensional-choice-r]
+  writeup: proof-barcan-forest-retraction
+- when:
+    case: [barcan-forest-stone, barcan-forest-shift, barcan-forest-pinned]
+  holds: [finite-inextensibility-r]
+  writeup: proof-barcan-forest-retraction
+- when:
+    case: [barcan-forest-shift]
+  holds: [necessary-potential-infinity-e]
+  fails: [necessary-axiom-of-infinity-e]
+  writeup: proof-barcan-forest-retraction
+- when:
+    case: [barcan-forest-pinned]
+  holds: [possibility-plus-r]
+  fails: [relational-choice-r]
+  writeup: proof-barcan-forest-retraction
+- when:
+    case: [barcan-forest-retraction, barcan-forest-pinned]
+  fails: [forcing-possibilism]
+  writeup: proof-barcan-forest-retraction
+- when:
+    case: [barcan-forest-retraction, barcan-forest-stone, barcan-forest-shift]
+  fails: [necessary-axiom-of-infinity-t]
+  writeup: proof-barcan-forest-retraction

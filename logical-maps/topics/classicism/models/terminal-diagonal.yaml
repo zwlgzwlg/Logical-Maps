@@ -1,0 +1,37 @@
+id: terminal-diagonal
+name: Finite images at the middle site
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, A middle site with a finite image at each exit,
+    31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: replicas-and-shared-exits
+settings: {construction: Bound images at the middle site of a fan with limit observations. Vary the arrows to
+    the terminal site., case: terminal-diagonal}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      terminal-diagonal: {label: one terminal arrow, text: One terminal arrow.}
+      switching-diagonal: {label: the pair-switching fan, text: The pair-switching fan.}
+definition: '{{case}}'
+arguments:
+- when:
+    case: [terminal-diagonal]
+  holds: [necessary-actuality, necessary-tame-rigidity-r, modal-well-ordering-r, necessary-modal-dot-three]
+  writeup: proof-terminal-diagonal
+- holds: [rigid-power-r, necessary-barcan-t, necessary-axiom-of-infinity-e]
+  fails: [barcan-relational]
+  writeup: proof-terminal-diagonal
+- when:
+    case: [switching-diagonal]
+  holds: [necessary-strong-atomicity-r]
+  fails: [necessary-rigid-power-r]
+  writeup: proof-terminal-diagonal

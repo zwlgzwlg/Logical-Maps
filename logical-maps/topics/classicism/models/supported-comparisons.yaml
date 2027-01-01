@@ -1,0 +1,21 @@
+id: supported-comparisons
+name: One common terminal reading
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, A common terminal reading with a countable support,
+    31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: comparison-families
+settings: {construction: Retain three sites of the comparison tower with singleton individuals and one common
+    terminal reading.}
+arguments:
+- holds: [necessary-strong-atomicity-r, rigid-power-r, necessary-boolean-completeness-r, necessary-intensional-choice-r,
+    axiom-of-infinity-t]
+  fails: [necessary-rigid-power-r, barcan-t, relational-choice-r]
+  writeup: proof-supported-comparisons

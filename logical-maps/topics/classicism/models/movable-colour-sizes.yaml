@@ -1,0 +1,23 @@
+id: movable-colour-sizes
+name: Permuting the indices of finite and infinite colours
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Exchanging the finite and infinite colours, 31 December
+    2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: orbits-and-blocks
+settings: {construction: Use the permutations of the indices of the finite and infinite colour classes.}
+arguments:
+- holds: [necessary-barcan-r, necessary-boolean-completeness-r, necessary-atomlessness, no-contingency-signature-r]
+  fails: [inextensible-comprehension-r]
+  writeup: proof-movable-colour-sizes
+- holds: [necessary-rigid-power-r]
+  writeup: proof-movable-colour-sizes-extension
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2027-01-01'

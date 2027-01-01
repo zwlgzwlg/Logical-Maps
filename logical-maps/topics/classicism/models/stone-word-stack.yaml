@@ -1,0 +1,21 @@
+id: stone-word-stack
+name: Stone word stack
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Separating the observations from the returns,
+    1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: priority-and-cancellation
+settings: {construction: Separate the ordinary word observations from the returns and impose local constancy
+    on the Stone coordinate.}
+arguments:
+- holds: [forcing-possibilism, necessary-atoms-are-strong-atoms-r, necessary-axiom-of-infinity-t, necessary-finite-weak-rigidity-r,
+    necessary-potential-infinity-t, necessary-strong-actuality, no-contingency-signature-r]
+  fails: [arithmetic-necessitism, atomicity-t, axiom-of-infinity-e, potential-infinity-e, self-atoms-are-atoms-t]
+  writeup: proof-separated-observations

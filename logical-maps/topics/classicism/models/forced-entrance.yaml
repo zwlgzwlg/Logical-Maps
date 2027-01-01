@@ -1,0 +1,19 @@
+id: forced-entrance
+name: A forcing entrance to finite scalar observations
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Finite bounds with different terminal observations,
+    31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: exact-entrances-and-forests
+settings: {construction: Enter the finite scalar observations from the forcing construction.}
+arguments:
+- holds: [necessary-rigid-comprehension-r, necessary-potential-infinity-t, atoms-are-self-atoms-t]
+  fails: [necessary-axiom-of-infinity-t]
+  writeup: proof-priority-stars

@@ -102,9 +102,11 @@ sources:
   - >-
     GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, countable joins and return forests with exits, 25 December
     2026.
+  - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, applications to the two exit versions, 30 December 2026.
 source_names:
   - Astra via Kodsi, 24 Dec
   - Astra via Kodsi, 25 Dec
+  - Codex via Kodsi, 30 Dec
 references:
   - paper: bacon-dorr-classicism
     role: background
@@ -286,30 +288,45 @@ meets:
       domains:
         - paired
         - unpaired
+        - new-parts
+        - arithmetic
     text: >-
       No symmetry is imposed, so every set of tuples is an actual extension at the evaluation object,
-      and identity is literal there.
+      and identity is literal there. In both versions with exits repeat the chosen extension
+      at all root words and use empty exit components.
   infinitely-many-propositions:
     when:
       domains:
         - paired
         - unpaired
+        - new-parts
+        - arithmetic
     text: >-
       For each set $A$ of natural numbers there is the proposition true after a path from the root just
       when the last loop on it with a natural number as its label has its label in $A$, and false at positive
-      heights.
+      heights and on any extra exits.
   real-number-structure-with-finite-rigidity:
     when:
       domains:
         - paired
         - unpaired
+        - new-parts
+        - arithmetic
     text: >-
-      The type is $t$. For each set $A$ of natural numbers there is the proposition true after a path
-      from the root just when the last loop on it with a natural number as its label has its label in
-      $A$, and false at positive heights. It depends neither on the ordinary arrows nor on the loops with
-      infinite labels, as the conditions require. Every set of tuples is an actual extension at the evaluation
-      object. Finite Rigidity follows from [[necessary-finite-inextensibility-r]] or, with unpaired labels,
-      is part of [[necessary-finite-rigidity-r]], each proved separately for this model.
+      The preceding propositions code every subset of the natural numbers at type $t$.
+      All current extensions are available. Finite Rigidity follows from Finite Inextensibility
+      at the root or, with unpaired labels, from necessary Finite Rigidity.
+  finite-types-somewhere:
+    when: {domains: arithmetic}
+    text: The exit $L$ has one individual and just two arrows, so every type is finite.
+  infinitely-many-propositional-atoms:
+    when: {domains: arithmetic}
+    text: >-
+      Use the singleton of the identity in one of the numbered $L$ components and
+      bottom elsewhere. This is admitted since only one component differs from bottom.
+  countable-parts-of-infinite-extensions:
+    when: {domains: arithmetic}
+    text: Every set of tuples is an actual extension at the root.
   pure-truth-lost-for-good:
     when:
       domains: arithmetic
@@ -612,3 +629,8 @@ arguments:
       still force every inextensible field to be finite, including at the positive levels.
     by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
     date: '2026-12-25'
+  - when: {domains: unpaired}
+    holds: [five-implies-two-hat-necessity]
+    writeup: proof-return-forest-domains-unpaired
+    by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+    date: '2026-12-31'

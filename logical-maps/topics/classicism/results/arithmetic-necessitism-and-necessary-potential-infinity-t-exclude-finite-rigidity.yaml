@@ -1,0 +1,21 @@
+id: arithmetic-necessitism-and-necessary-potential-infinity-t-exclude-finite-rigidity
+premises: [arithmetic-necessitism, necessary-potential-infinity-t, finite-rigidity-r]
+conclusion: 'false'
+status: proved
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-30'
+sources:
+- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, the number property under Potential Infinity at type t, 30 December 2026.
+source_names:
+- Codex via Kodsi, 30 Dec
+references: []
+proof: >-
+  At $\sigma=t$, [[potential-infinity-forms]] gives $\Box I^*_\sigma$.
+  Arithmetic Necessitism makes $\mathbb N_\sigma$ rigid and Finite Rigidity makes it finite.
+  But $I^*_\sigma$ makes successor a bijection onto a proper subproperty, missing zero,
+  contrary to [[finite-subrelations-and-minimal-instances|Dedekind finiteness]].
+  This weakens the infinity premise in the [[arithmetic-necessitism-and-necessary-axiom-of-infinity-t-incompatible-with-finite-rigidity|earlier argument at $t$]].

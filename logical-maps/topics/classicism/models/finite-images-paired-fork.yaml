@@ -1,0 +1,21 @@
+id: finite-images-paired-fork
+name: Finite images paired fork
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Testing powers at an entrance, 1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: split-returns-and-rigid-parts
+settings: {construction: 'Restrict the proper maps at the entrance to finite images, keeping all admitted
+    local tests.'}
+arguments:
+- holds: [atoms-are-strong-atoms-r, modal-dot-three, necessary-actuality, necessary-atomicity-r, necessary-modal-dot-two,
+    necessary-rigid-power-r, necessary-self-atoms-are-atoms-r, necessary-tame-rigidity-r, necessary-weakly-rigid-power-r,
+    self-atomicity-r, strong-atomicity-t]
+  fails: [barcan-t, necessary-modal-dot-three, necessary-self-atomicity-t, rigid-comprehension-r]
+  writeup: proof-finite-images-paired-line

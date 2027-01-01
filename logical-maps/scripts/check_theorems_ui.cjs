@@ -12,7 +12,10 @@ const data = {
   topic: {id: 'theorems', title: 'Results fixture', background: [], source_catalog: [{id: 'paper', name: 'A paper', kind: 'published-paper'}]},
   principles: [...'abce'].map(id => ({id, name: id.toUpperCase(), statement: `Principle ${id}`})),
   results: [rule('a-b', ['a'], 'b'), rule('b-c', ['b'], 'c'), rule('c-a', ['c'], 'a'), rule('ae-false', ['a', 'e'], 'false'), rule('guess', ['e'], 'c', 'conjectured')],
-  models: [],
+  models: [{id: 'm', name: 'Example', satisfies: ['e'], violates: ['a'], certificate, status: 'proved'}],
+  contributions: {proofs: [2, 1, 2, 0, 0], models: [4]},
+  credit_questions: {ids: [...'abce'], stride: 8, rows: [[[0], '0x1e'], [[2], '0x1b'], [[3], '0x17']],
+    proofs: {'a-b': [2, 1], 'c-a': [9, -3], 'b-c': [3]}},
 };
 const vc = new VirtualConsole(); vc.on('jsdomError', e => errors.push(e));
 const dom = new JSDOM(template.replace('/*__PMAP_DATA__*/null', () => JSON.stringify(data)), {url: 'https://maps.example/', runScripts: 'dangerously', pretendToBeVisual: true, virtualConsole: vc});
@@ -27,6 +30,32 @@ try {
   $('#pr-all').click();
   assert.deepEqual(groups(), [['a', ['c-a']], ['b', ['a-b']], ['c', ['b-c']], ['false', ['ae-false']]], 'Proved results by conclusion, incompatibilities last; no conjecture');
   assert.match($('#theorems .theorems-count').textContent, /^4 results$/);
+
+  const ranking = $('#theorems details.contributions');
+  assert.equal(ranking.open, false);
+  ranking.open = true;
+  ranking.dispatchEvent(new w.Event('toggle'));
+  assert.deepEqual($$('[data-credit]').map(b => b.dataset.credit), ['a-b', 'c-a', 'b-c', 'm']);
+  assert.deepEqual($$('.contribution-lists li').map(li => li.value), [1, 1, 3, 1], 'Give ties equal rank');
+  w.HTMLDialogElement.prototype.showModal ||= function () { this.open = true; };
+  w.HTMLDialogElement.prototype.close ||= function () { this.open = false; this.onclose(); };
+  const listed = () => $$('.credit-dialog li').map(li => li.textContent);
+  $('[data-credit-count="a-b"]').click();
+  assert.deepEqual(listed(), ['A ⇒ BProved', 'A ⇒ CProved']);
+  const filter = $('.credit-dialog select');
+  filter.value = '2'; filter.onchange();
+  assert.deepEqual(listed(), ['A ⇒ CProved']);
+  $('.credit-dialog button').click();
+  $('[data-credit-count="c-a"]').click();
+  assert.deepEqual(listed(), ['C ⇒ AProved', 'C ⇒ EExcluded']);
+  $('.credit-dialog button').click();
+  $('[data-credit-count="m"]').click();
+  assert.deepEqual(listed(), ['E ⇒ ARefuted', 'E ⇒ BRefuted', 'E ⇒ CRefuted', 'EConsistent']);
+  const verdict = $$('.credit-dialog select')[1];
+  verdict.value = 'Consistent'; verdict.onchange();
+  assert.deepEqual(listed(), ['EConsistent']);
+  $('.credit-dialog button').click();
+  assert.equal($('#pop').hidden, true, 'Opening a score leaves the original record closed');
 
   // The sidebar's principles bound the list: a result is listed only among shown principles.
   $('#pr-filters [data-show-positive="a"]').click();

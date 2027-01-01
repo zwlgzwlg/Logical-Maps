@@ -12,6 +12,7 @@
 - **B for sentences of Σ.** The B instance for every closed sentence of the language of the fixed signature Sigma.
 - **□.3.** Necessarily, of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
 - **Modal Well-Ordering.** Every type, including e, has a relation that is necessarily a well-order of it.
+- **□Atoms are strong atoms.** Necessarily, at each relational type, every atom is a strong atom: it necessarily entails every entity of the type or its negation.
 - **BF.** The Barcan Formula at every type. The predicate formulation closes the formula schema using lambda abstraction.
 - **□Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
 - **¬ Rigid Power.** If a relation is rigid, so is the property of being a rigid relation that entails it.
@@ -68,6 +69,10 @@ All the stages $K_i$ are isomorphic, since the countable ordinals from $i$ on ar
 In a single block compare observations by the suffix order, and across blocks by parent returns. Repeat a fixed well-order for each target.
 
 *Write-up: [ordered-returns](ordered-returns.html). Address: `ordered-returns-blocks-single#suffixes`. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2026-12-25.*
+
+### Holds □Atoms are strong atoms.
+
+*Write-up: [proof-cantor-family-of-retractions](proof-cantor-family-of-retractions.html). By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2026-12-31.*
 
 ### Holds BF.
 

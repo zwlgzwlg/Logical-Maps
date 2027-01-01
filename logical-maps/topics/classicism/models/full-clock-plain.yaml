@@ -1,0 +1,20 @@
+id: full-clock-plain
+name: A full clock without a flag
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Self-atoms on a line of levels, 1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: limits-and-observations
+settings: {construction: Arrange the sites by level. At every level retain the specified action on the local
+    rows.}
+arguments:
+- holds: [necessary-axiom-of-infinity-e, necessary-axiom-of-infinity-t, necessary-barcan-r, necessary-rigid-comprehension-r,
+    necessary-self-atoms-are-strong-atoms-r, necessary-strong-atomicity-r, no-contingency-signature-r]
+  fails: [distinctness-necessary-r, gallin-extensional-comprehension-r]
+  writeup: proof-full-clock-plain

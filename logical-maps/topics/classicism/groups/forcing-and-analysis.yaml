@@ -1,0 +1,8 @@
+id: forcing-and-analysis
+name: Changing the universe of sets
+about: Entries interpreted by forcing names allow one site to use more sets than another. Which families acquire
+  new members depends on the forcing and on the direction of the moves.
+definition: '{{construction}}'
+arguments: []
+parameters:
+  construction: {text: 'Sites, moves and the evaluation point.'}

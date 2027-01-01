@@ -1,0 +1,24 @@
+id: individual-restart
+name: A homogeneous chain with constant individual maps
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Real carriers and rigid powers, 31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: orbits-and-blocks
+settings: {construction: Give every stage continuum many individuals. Each strict move sends them all to a designated
+    individual.}
+arguments:
+- holds: [converse-witnessed-possibility-r, necessary-rigid-comprehension-r, necessary-rigid-power-r, necessary-axiom-of-infinity-e,
+    necessary-axiom-of-infinity-t]
+  fails: [analytic-necessitism]
+  writeup: powers-of-union
+- holds: [necessary-barcan-relational]
+  writeup: proof-independent-rows
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2027-01-01'

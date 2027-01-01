@@ -1,0 +1,36 @@
+id: hidden-ladder-intermediate
+name: A hidden block released one label at a time
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Releasing a hidden block one label at a time, 31
+    December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: periods-and-hidden-blocks
+settings: {construction: Reveal one label of the hidden block at a time along an infinite chain., case: hidden-ladder-intermediate}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      hidden-ladder-intermediate: {label: intermediate entrance, text: Intermediate entrance.}
+      hidden-ladder-static: {label: static terminal restriction, text: Static terminal restriction.}
+definition: '{{case}}'
+arguments:
+- holds: [necessary-rigid-power-r, necessary-strong-atomicity-t, necessary-boolean-completeness-r]
+  writeup: proof-hidden-ladder-intermediate
+- when:
+    case: [hidden-ladder-intermediate]
+  holds: [necessary-barcan-t, necessary-axiom-of-infinity-e, necessary-modal-dot-three]
+  fails: [atomicity-r]
+  writeup: proof-hidden-ladder-intermediate
+- when:
+    case: [hidden-ladder-static]
+  holds: [rigid-comprehension-r, necessary-self-atoms-are-atoms-r]
+  fails: [necessary-atomicity-r]
+  writeup: proof-hidden-ladder-intermediate

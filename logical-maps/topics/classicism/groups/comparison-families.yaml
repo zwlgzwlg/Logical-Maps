@@ -1,0 +1,8 @@
+id: comparison-families
+name: Comparing terminal readings
+about: A family has to give compatible answers at several readings of a terminal value. The comparison may impose
+  a common support on its members.
+definition: '{{construction}}'
+arguments: []
+parameters:
+  construction: {text: 'Sites, moves and the evaluation point.'}

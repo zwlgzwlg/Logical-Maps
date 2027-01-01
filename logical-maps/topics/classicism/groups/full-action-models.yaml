@@ -235,6 +235,15 @@ parameters:
         requires: [numbered-returning-arrows]
         meets:
           countable-choice-reals-fails: An infinite Dedekind-finite set of reals gives a countable family of nonempty sets of reals with no choice function.
+      countable-flips:
+        label: countably supported Cohen reals
+        brief: countably many worlds in a symmetric extension with countable supports
+        text: >-
+          In a symmetric extension adding $\omega_1$ Cohen reals, allow countable supports for the
+          group of independent finite bit flips on each real. Take $W=\mathbb N$ inside that universe.
+          The resulting counterexamples have set models in ZFC by completeness.
+        choiceless: true
+        requires: [numbered-returning-arrows, countably-many-arrows, one-individual, sigma-top]
       sageev:
         text: >-
           Work in Sageev's 1975 model of ZF in which every infinite cardinal equals

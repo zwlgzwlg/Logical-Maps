@@ -1,0 +1,21 @@
+id: long-tree-lottery
+name: A lottery on branches of a long binary tree
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Barcan and Mathematical Possibilism on the
+    same individuals, 1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: boolean-exit-families
+settings: {construction: Use the same branches of a long binary tree at both sites. Admit tables with finitely
+    many branch parameters.}
+arguments:
+- holds: [barcan-r, forcing-possibilism, necessary-axiom-of-infinity-e, necessary-barcan-r, necessary-boolean-completeness-r,
+    necessary-potential-infinity-e, necessary-rigid-comprehension-r]
+  fails: [necessary-axiom-of-infinity-t, relational-choice-r]
+  writeup: proof-long-tree-lottery

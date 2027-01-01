@@ -1,0 +1,21 @@
+id: lottery-single-analytic-branch
+name: Lottery single analytic branch
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two variants of the growing lottery, 1 January
+    2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: boolean-exit-families
+settings: {construction: Start the lottery over growing populations with the empty population index. Use
+    the specified branch at the entrance.}
+arguments:
+- holds: [forcing-possibilism, necessary-boolean-completeness-r, necessary-intensional-choice-r, necessary-rigid-comprehension-r,
+    necessary-well-ordering-r, non-contingency-of-ch]
+  fails: [necessity-of-second-order-analysis, potential-infinity-e]
+  writeup: proof-lottery-growing-pairs

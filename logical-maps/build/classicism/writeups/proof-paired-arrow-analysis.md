@@ -1,0 +1,11 @@
+# Analysis at the paired limit
+
+GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi. 1 January 2027.
+
+The [paired limit construction](proof-secured-limit.html) uses the bound below. The count of scalar values alone would not suffice.
+
+Let μ = beth_ω. Take μ⁺ pairs and require equality of whole W values in each pair except on at most μ indices. S, V, W and T are defined before B, exactly as before. Each finite tuple type at S has size less than μ. In the induction, a current extension takes one powerset of the lower tuple domain. V and T have finite types, so the countable list with eventual agreement and the V row supply at most countably many factors of information, indeed only countably many possibilities for that datum. Finite products, countable sums and one powerset of any fixed bound below μ still lie below μ.
+
+At B the term condition uses finite unions of exception sets. For Tame Rigidity, one pair outside the exceptions of the weakly rigid field still exists. For Rigid Power, given a rigid subfield at S, choose one current lift inside the original B field per member at S. The complete table of their direct images on the S branch is exactly the given rigid subfield, so it satisfies the comparison with the limit row. On the W pairs the lifts collectively have at most μ exceptions by μ·μ = μ. This proves that their direct-image table is admitted, including both identifications at T. No regularity of μ is used. The other proper targets have finite domains for each fixed type. The remaining verifications use single exceptional indices, or copying data on every unexceptional pair, and hold without further changes. In particular the failure of necessary Tame Rigidity is still witnessed at S, and the failure of Weakly Rigid Power is still at B.
+
+Add Necessity of Second-Order Analysis. At B and S every current extension is available, independently of all later entries. The ordinary orbit of zero is an admitted induction test. All subsets of that orbit and all relations on numbers and real labels are admitted. Thus every real structure has the ordinary full second-order theory there. At V, W and T each type is finite, so none admits such a structure. This proves the full scheme.

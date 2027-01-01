@@ -1,0 +1,47 @@
+id: analysis-fan
+name: A return forest with two analytical exits
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Finite rigidity with two readings of analysis, 31
+    December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: forcing-and-analysis
+settings: {construction: Add two exits to the return forest to compare the interpretations of analysis. Vary
+    the forcing and the finite exit., case: analysis-fan}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      analysis-fan: {label: Cohen forcing and a finite exit, text: Cohen forcing and a finite exit.}
+      analysis-fan-many: {label: Cohen forcing without the finite exit, text: Cohen forcing without the finite
+          exit.}
+      analysis-fan-finite-closed: {label: countably closed collapse and a finite exit, text: Countably closed
+          collapse and a finite exit.}
+definition: '{{case}}'
+arguments:
+- holds: [finite-inextensibility-r, countable-boolean-completeness-r, barcan-r, necessary-countable-boolean-completeness-t]
+  fails: [transversal-r, non-contingency-of-ch]
+  writeup: proof-analysis-fan
+- when:
+    case: [analysis-fan, analysis-fan-finite-closed]
+  holds: [arithmetic-necessitism]
+  writeup: proof-analysis-fan
+- when:
+    case: [analysis-fan-many]
+  holds: [necessary-axiom-of-infinity-e, necessary-axiom-of-infinity-t]
+  writeup: proof-analysis-fan
+- when:
+    case: [analysis-fan-finite-closed]
+  holds: [necessity-of-analysis]
+  writeup: proof-analysis-fan
+- when:
+    case: [analysis-fan, analysis-fan-many]
+  fails: [necessity-of-analysis]
+  writeup: proof-analysis-fan

@@ -1,0 +1,24 @@
+id: priority-separated-returns
+name: Priority separated returns
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Ordinal priorities on the separated return,
+    1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: priority-and-cancellation
+settings: {construction: 'Use the separated returns in §1 of the second proof, with the priority refinement
+    in the first.'}
+arguments:
+- holds: [atoms-are-self-atoms-t, atoms-are-strong-atoms-r, axiom-of-infinity-t, finite-weak-inextensibility-r,
+    forcing-possibilism, necessary-axiom-of-infinity-e, necessary-five-implies-nd-necessity, necessary-potential-infinity-e,
+    necessary-potential-infinity-t, necessary-truths-are-nd-necessary, necessity-of-arithmetic, pure-b-r,
+    signature-b-r]
+  fails: [atomicity-t, converse-witnessed-possibility-r, necessary-atoms-are-self-atoms-t, necessary-axiom-of-infinity-t,
+    necessary-finite-rigidity-r]
+  writeup: proof-priority-separated-returns

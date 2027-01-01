@@ -123,3 +123,8 @@ arguments:
       erasures that erase all that is left of a countable pin of $p$. Then $p$ has the same truth value
       at the two resulting arrows, whose words are equivalent and whose erasures agree on the pin. This
       contradicts the choice of $p$ as true at one and false at the other. So .2 holds.
+  - when: {points: classes, profiles: classes}
+    holds: [necessary-truth-implies-two-hat-necessity]
+    writeup: proof-class-erasures
+    by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+    date: '2026-12-31'

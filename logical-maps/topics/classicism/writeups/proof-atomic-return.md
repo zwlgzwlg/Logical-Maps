@@ -1,0 +1,127 @@
+# A recurrent pair with an atomic entrance
+
+GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi. 31 December 2026.
+
+In ZFC there is a C point with **ND, Atomicity at every relational type and Necessity of Second-Order Analysis, but not Necessity of Arithmetic.** There are actual real structures. The origin also has local Well-Ordering, Gallin Extensional Comprehension, four propositions and necessary Infinity and Potential Infinity at e.
+
+Combine [the arithmetic excursion](recurrent-worlds-with-disagreeing-arithmetic.html) and its [negative-labelled variant](recurrent-labelled-partitions.html) using the interior of equality on the colour coordinates. The main extra step is supplying witnesses to the entrance **at every type**. Reserving one label per colour only addresses the last symmetry argument. We must also let the entrance describe enough of the return parameters. An unrestricted list of those parameters would destroy the low-rank coding used by the excursion.
+
+## 1. Diagram
+
+Work before folding. Use the excursion's A, B, T, with A containing all of the actual low segment V at ranks below ω+ω, B presented in A, T presented and countably saturated in B, and an elementary e from A into T with its graph on the low segment available in A. On numbers e = ji for the numeral maps i from A into B and j from B into T. A has standard numbers, and some arithmetic sentence θ true in A fails in B. Only elementary transport of the positive **tables and their tests** is needed. No isomorphism of universes is used here.
+
+In B let D be its segment below ω+ω. Let C be the Boolean completion of the finite labelled partition forcing, belonging to D. The labels are a separate copy of the natural numbers. A condition partitions finitely many labels and assigns finitely many bits to the real of each block. Extensions preserve all decisions including negative incidences. A generic gives infinitely many classes with distinct reals and infinitely many labels per class. Throughout, finite at the negative site means **B-finite**. Include in the diagram an external predicate G for a B-generic ultrafilter on C. This is available by first taking the pair B,T countable, meeting its dense sets and then doing the source's external saturation of this expanded pair. Genericity for every dense set in B is a first-order condition on the expansion. The same positive elementary hull construction works with the extra predicate among the presentation codes. In particular all the data just described are available in A. Computations inside B do not have G as a parameter.
+
+For later reference let L be the external set of least labels of the actual classes at G. On each finite set U of labels the actual partition, the map sending u to its representative l(u) in L and U∩L have B-finite codes. Indeed, decide the partition up through max U by a single condition. These codes are definable from U in (D,G). In using G, every internal join belonging to G has a term in G, by genericity. Finite conjunctions in G are closed also for internal finite lists all of whose entries lie in G, by the dual assertion.
+
+## 2. A small supply of witnesses
+
+We recall the mixed language. One side runs in D, the other in T with variables there bounded to prescribed low sorts. The only crossings are j(b) for B numbers b. We allow ordinary fixed T formulas on the T side, with low parameters. Formulas about Boolean values in C are ordinary D tests. The predicate G will be used in selecting witnesses **after** eliminating the T quantifiers.
+
+For clarity, the elimination for a tuple z of T variables takes the finite list of T tests
+$$
+       ψ_s(z,t,j(b))
+$$
+after inner quantifiers have been eliminated. Here b encodes all the numerical arguments, with empty arguments and finite tuples handled by padding and coding. Guess a B real for the entire table of answers for all b and s. Substitute it into the D tests. Require that every B-finite initial block of this table be realizable by a single eligible z in T. This last test uses only numerical crossings, since each such block is coded by a B number, j has initial numerical image and finite sequence coding is absolute on these inputs. Countable saturation in B gives a z for the entire table. In the other direction the trace of any z is in B by separation there. This is the excursion's quantifier elimination.
+
+In A put c = the cardinal of the reals. Take sets H in D's domain and K in the numerical domain of T (that is, H⊆D and K⊆ω of T, externally to those structures), of size at most c. Use as T parameters
+$$
+              e(f)(d),\qquad d∈K,
+$$
+where f is any low A function from numbers into a fixed low stock. Include constant functions, zero and finite tuple coding. Such parameters are closed under fixed T definitions with unique outputs in a prescribed low stock, by applying the definition pointwise in A, with defaults, then transferring. The same convention covers graphs of tests on low stocks using these parameters. We can require the following simultaneously.
+
+* H is elementary in (D,G). K is closed under numerical tuple coding and contains j(b) for every B number b in H.
+* For every real r of A and d in K, the real of B with bits b given by membership of the code of (d,j(b)) in e(r) belongs to H.
+* For every real r of A, d in K and B real R in H, if there are T numbers h,u such that h exceeds **all** j(b), u codes a binary string of length h giving R on the j(b)'s, and (d,h,u) belongs in coded form to e(r), put one such pair h,u in K.
+
+Close in countably many rounds. Each step costs at most c. The last condition is an external selection in A on the presentation, not an assertion that B contains K. All the sets and selections can be made in the original large positive H-universe before taking its elementary hull, or in A by the same size bound. The graph on the low segment suffices. Use one numerical index for the table by pairing s and b.
+
+**Witness property.** Given finitely many parameters from H and from the indicated T supply, a mixed test having a witness has one with all its D components in H and all its T components in that supply. We can require the Boolean result of a mixed computation on the witnesses to belong to G.
+
+Indeed retain the Boolean result as a D variable, and eliminate all T quantifiers, eliminating the requested T witness z last. Its table R and the block tests above now occur on the D side. With the remaining T parameters fixed, every numerical crossing test has its table in H by the second closure condition. To see this, combine the T parameters at the one number d and in A tabulate the test on d and the numerical argument as a real. Then choose all D witnesses, including R, in H by elementarity, using G on the output if required.
+
+The block tests permit in T **one** length h above all j(b) and a code u of a string of that length agreeing with R there, with some eligible z giving that entire string. This is another countable type in B. Each finite demand is met by a sufficiently long passing block. The condition on d,h,u saying there is such a z giving the length-h string, with no reference to R or to the cut, is the image of a single real test in A. Thus the third closure condition gives h,u in K. In A choose a witness in the prescribed stock as a function of d,h,u wherever the length test passes. Transfer gives z of the required form. This works for an entire finite tuple of requested T components. In particular it does not require all T elements to have boundedly many codes.
+
+**Row property.** A Boolean-valued mixed prescription on local arguments a and T arguments t with these same kinds of parameters can be stored as
+$$
+               Y(a,\{b: V(t,j(b))\}),
+$$
+where Y is a function in H and V is of the form e(f)(d) in a stock depending only on the argument shapes. Eliminate T quantifiers and collect the remaining T tests in the one table V by tabulation in A on the free T arguments, index and d. The D function of a and the resulting real is in H by elementarity, with empty defaults on malformed tables. This works even when the fixed parameter stocks are much higher than the argument shapes. Without the restrictions to H and the T supply the ordinary mixed row property holds, using arbitrary Y in D and V in T. No use of G is made in the row prescriptions.
+
+## 3. Profiles
+
+Use individuals the numbers at each site with ordinary equality. Their entrance is i and their return coordinate is j. Use zero and top for constants. Write
+$$
+ I(b)=\bigvee\{[s]:[s]≤b\},
+$$
+where [s] specifies finitely many label bits, without prescribing their partition. I is an equivariant interior preserving finite meets. A Boolean value supported by a finite subset of L is decided on a bit cylinder at G. In fact a value supported on U belongs to the completion of the restrictions to U, since two conditions agreeing compatibly there can be made compatible by moving the private labels of one off the other. At G a restriction to U with its partition and finitely many bits decides the value. If U⊆L, add bits witnessing all pairwise differences. These bits alone force the partition. These are internal forcing facts applied at the generic.
+
+We describe raw shapes, then impose congruence and quotient. At each relational type, including the scalar type with no arguments, use the following data on already constructed lower shapes.
+
+* A negative representative is (Y,V,z). Its current Boolean value on a tuple with local parts a and T parts t is the expression in the row property. The local part of a relation as argument is Y, and the T part is (V,z). A number b contributes b and j(b). The tag z is a positive raw representative of this same type in T.
+* A positive representative consists of any current subset X of the lower positive raw tuples and codes for a row as in the restricted row property. Such codes exist at low rank. Use a real each to index Y in H and d in K via fixed A surjections, and the low function f itself as third code. Empty defaults may be used at unsuitable indices. Its negative entrance J takes this row and the tag e of the entire positive representative. Thus zJ=e also on individuals.
+
+The shapes have bounded finite rank above ω for each type. In particular a T table V only concerns the **arguments** and a number. After the positive shape is given, the negative tag sort is its image. Nothing in the entrance requires a code for a table on its own stock.
+
+Negative label permutations are the internal finite permutations of labels. They act on Y by permuting its Boolean values and its local argument shapes together, leaving the real input alone. They fix individuals, T components and tags. Thus simultaneous transport of a tuple and a row permutes the output bit. All tests of support refer to the induced Boolean row on valid raw arguments. At negative require a finite support. At positive require the entering row to have a finite support contained in L. A support is tested by quantifying over coded finite permutations, only a numerical quantifier. The test for containment in L at positive is made in A.
+
+At negative let E denote Boolean equality on valid representatives. Require the current Boolean row to respect lower E in that tuple equality entails equivalence of the two evaluations, and require its tag to be positive-valid in T. At positive require congruence of both its ordinary current extension and its entering Boolean row on their respective lower arguments. Positive identity E+ is agreement of current extensions and membership in G of the Boolean agreement of the entering rows, the meet over **all** valid negative raw tuples. The latter is equivalent to membership in G of the interior of their agreement by the L support condition. Negative E is
+$$
+       I(\text{Boolean agreement of current rows})\land e(E_+)(z,z'),
+$$
+taking the tag test as crisp. These definitions are by type recursion. Complete the two current tests first, then the positive test at this type, then the tag test. The positive identity and validity graphs are low A sets. At negative their e-images are just extra T parameters. All negative tests are mixed, including meets and joins by their order definitions in D. They are equivariant and carried out inside B using its presented T. E is an open Boolean equivalence by the interior laws. At positive quotient by E+, at negative quotient by E belonging to G. The same negative interpretation makes sense at every B-generic filter with these same tables. J descends at the designated G and preserves validity by transfer of positive validity. Negative true E implies equality of tags modulo the transferred positive comparison.
+
+## 4. The calculus
+
+For each term we use a low positive operation f on raw parameters and a mixed negative operation g. They respect the respective comparisons, at negative in the Boolean sense. On valid arguments they satisfy
+$$
+           J f(p)\sim_G g(Jp),\qquad z g(y)\sim_{e(E_+)} e(f)(zy).
+$$
+The first comparison uses the designated G. Negative operations use H and supplied T parameters, and are equivariant in their inputs when the only fixed parameters are transferred positive graphs or other permutation-invariant data. In particular the operations for the logical language are equivariant. A mixed operation here may be given by formulas for the local and T outputs, with raw representatives chosen by the table procedure. The operation on quotients, not the particular raw representative, is equivariant.
+
+Here are details to ensure the mixed prescriptions compose. For a relation-valued operation prescribe an ordinary positive current reading on its parameters and remaining argument tuple, and a mixed negative Boolean reading respecting the comparisons. At each fixed positive parameter tuple p, substitute the raw values Jp in the negative prescription. This has H local parameters and T parameters in the indicated supply, including e(p). The restricted row property gives an entrance code. Its row has a finite L support, namely the union of the incoming parameter supports by equivariance. Choose such codes in A for every p. Together with the positive reading this gives f. Equal p's give equal positive results by congruence on the positive row, true E of their entrances at G, and Boolean congruence on the whole negative row. Take arbitrary defaults on invalid parameters. The graph is low by its raw domain and range. At negative, as functions of arbitrary negative parameters, the same tabulation procedure supplies a local row and a T table. In this procedure the local function depends on the local parameters alone and the T table on the T parameters alone, because all crossings use bound numerical indices. These graphs are mixed definitions with the stated parameter stocks. Give the result tag e(f) applied to the tags. Transferred congruence on the tags and the Boolean reading ensure validity and congruence. Indeed for open parameter equality c every pair of corresponding row values agree on c, hence the interior of their complete agreement contains c. The two displayed equations follow from the prescribed rows and zJ=e. For individuals use the projections and constant zero.
+
+Use this construction for sections by evaluation, for abstraction by adjoining the bound variables to the parameters of the body, and for formulas by ordinary and Boolean clauses, with quantification over the full valid domains. At negative arbitrary internal joins preserve agreement on any open parameter equality. Identity is the local comparison, which is also Leibniz identity since singleton tests using that comparison are admitted and congruence supplies the reverse implication. The positive operation need be coded only at a fixed list of input and output types, even if subterms or quantifiers use higher types. Composition preserves the equations. The readings determine the operations up to comparison. Indeed, agreement of positive readings and Boolean agreement of negative readings give agreement of the entering rows at G by the first equation, for all p and all fresh arguments. This gives E+ of the two results, a statement on the low graphs that transfers to compare their negative tags by the second equation. Thus substitution, beta and eta follow by the corresponding reading calculations.
+
+Negative quantification computes actual classical quantification at any B-generic by genericity for the internal joins. This gives the two local Henkin interpretations and their usual H laws. For Logical Equivalence an H-equivalence holds under all assignments at positive and at every such negative evaluation. Every nonzero Boolean value can be sent into G by a finite permutation, by the dense set of conditions realizing a relabelled copy of a fixed condition. Thus the Boolean readings agree, even on arguments first available at negative. The preceding uniqueness argument gives identical abstracts. This verifies C. In particular, for a scalar formula on p the positive box test is its current truth and the truth of its negative reading on Jp at G. The negative box test is I of its Boolean value conjoined with the transferred positive box test on its tags.
+
+## 5. Atomicity
+
+The positive order is the product of the current extension order and the order of entering Boolean rows modulo agreement at G. This follows by computing conjunction. Any current subset of the quotient is admitted with empty entrance row, so a nonzero current part yields an atom at once.
+
+Let the entering row P be nonempty at G. It has an occupant x whose local components belong to H and T components to the supply of §2. Indeed validity and evaluation are mixed, and the witness property applies to the output being in G. Obtain in H codes for finite supports for x and a finite L support for P, by the same argument. For the last requirement the variable for the support and the predicate checking inclusion in L can be kept on the D side with G after elimination. Enlarge the union to U by adjoining the representatives l(u) of all the relevant colours. Its code, the map l on U and the code of U∩L are in H.
+
+Use empty positive current extension and entering row
+$$
+ W(y)=\bigvee_{g\text{ fixing }U∩L}
+ \left(E(y,gx)\land
+ \bigwedge_{u∈U-L} [gu\text{ and }l(u)\text{ in the same class}]\right).
+$$
+The join is over finite permutations. These codes suffice for this mixed formula. The restricted row property applies, and W respects E and is supported by U∩L. It contains x at G. Each actual member is equal at G to the image of x under a colour-preserving permutation fixing L pointwise. Indeed a witnessing g sends each private pin to a label of the required colour other than that colour's representative. Complete the partial bijection on U by finite cycles in each colour, fixing L. This completion is internal since G decides the finite partition on the source and image labels. It preserves G and has the same effect on x since it agrees on the support. Consequently all members agree on P and on every other incoming test. This means agreement **in the positive order**, since genericity tests the whole meet by all actual instances. Thus W gives an atom below P.
+
+The pin is permitted to be arbitrarily long in B. This is where a stock indexed just by ordinary finite lists of selected labels would fail.
+
+## 6. Analysis and arithmetic
+
+The negative site has no real structure at any type. Here is the argument with the open equality. The individual numbers with their usual arithmetic form a Peano presentation. The graphs are mixed with empty tags, and induction on the individuals holds for every admitted property by Boolean induction inside B (equivalently, every such predicate gives a B sequence of Boolean values). A purported real structure would, by matching its numbers to this presentation via the least successor-closed matching, give a field of real representatives and a membership graph on individuals with exactly one representative per current trace. This is the ordinary internal matching in the cited negative-labelled model. In particular each class colour is such a trace by using its bit predicate with empty tag.
+
+Fix a common support F for the field and the graph. For a representative x fix a joint larger finite support U, and write b(n) for the Boolean value of membership of n in x. This sequence is in B by separation, with support U. Move the private pins U−F to fresh copies of their own colours by a finite permutation g fixing F and preserving G. Such a tuple of copies exists by genericity, even at a B-finite length, since a condition deciding U can be extended to assign that many additional labels to its blocks. This action preserves the field and graph at G and fixes the individuals, so extensionality gives E(x,gx) at G. It follows that one bit cylinder true at G forces b(n) equivalent to g b(n) simultaneously for all n.
+
+We spell out the locality consequence since the representative itself need not have a smaller support. Retain the actual partition on U and its translated copy on gU, joining blocks only through F. The two private stocks may now be independent. Give each corresponding pair of blocks the union of the two prescriptions from the finite bit cylinder. They agree at the original G. Labels outside these sets may be independent. By locality on the two supports and restriction to these partitions, a product condition with identical private prescriptions forces agreement on every bit between the two copies. Thus the first copy's bits are determined by the shared coordinates under this condition. Otherwise two extensions deciding a bit oppositely with compatible shared restrictions could be combined on the independent private stocks. For each bit take the join of the shared restrictions of extensions forcing it true. This yields a sequence in B on the shared forcing, recovering the original trace at G since the original restriction satisfies the first-copy prescriptions. A colour missed by F cannot be such a trace. Given any proposed B sequence on F, extend on the joint partition with a fresh bit on the outside class opposite the decided shared bit. This is the ordinary Cohen independence argument on the restriction below the actual partition. The calculation is internal in B and uses genericity, not well-foundedness of B. This contradicts fullness.
+
+At positive all current subsets of argument tuples are available with empty entrance. Every actual real structure is therefore standard, including its second-order quantifiers. At negative there is none. For any fixed analytic sentence whichever guarded verdict holds of the standard structure holds at both sites, hence necessarily at positive by the box test. On the other hand the individual numbers present Peano arithmetic at both sites, with opposite θ verdicts by the excursion. The positive box test and the standard local comparison of Frege numbers with those presentations refute Necessity of Arithmetic. The individual successor injection and the Peano guards give necessary Infinity and Potential Infinity there.
+
+ND holds at positive. If p and q differ, their tags at entrance are inequivalent by elementarity, so their Boolean equality is zero. The positive box test applies. The four scalars have independent current and incoming truth bits. For Gallin retain any positive current extension X and take as incoming row the crisp test e(X) of the projected arguments. This is permitted by the restricted row property, with empty support. Its current truth on positive arguments agrees with the entered truth by zJ=e. On negative arguments the truth is exactly the positive current test transferred to the tags. Thus both signs persist in the positive box test and also in the negative box test (the current bit is crisp and the corresponding positive persistence assertion transfers to the tags). This gives Gallin as in the negative-labelled model. Local Well-Ordering follows from full current subsets.
+
+
+## 7. Retaining the finite bound
+
+For local Finite Weak Rigidity the test for a nonempty fibre must use membership in G. A nonzero Boolean value would be insufficient.
+
+Suppose F is weakly rigid with infinite current extension. Choose a surjection d of the current quotient tuples in F onto the ordinary numbers, and use its pullback graph on raw tuples. In B compute for each b the Boolean value
+$$
+ s_b=\bigvee_{y:\ e(d)(zy)=j(b)} (JF)(y)
+$$
+over valid negative arguments. By weak persistence, the set of b with s_b in G includes every i(n). If bounded it has a maximum, by the internal Boolean calculation or ordinary induction with this B-sequence at G. If unbounded take a member at least the first counterexample to θ written in the excursion's Π₂ form. That counterexample exceeds every i(n). Either selection has an instance b in H. Indeed the maximum or threshold test is a Boolean-valued mixed computation, to which the witness property applies. Give a positive tester full current row and let it reject on entrance exactly the tuples with e(d)(zy)=j(b). This crisp test is permitted by §2, respects comparison and has empty support. Every current F-member necessarily passes it, yet it does not bound F by s_b in G. This contradicts weak inextensibility. Actual finite cardinalities are Frege finite by the full current extensions at positive.
+
+The conclusion is local. In particular the negative presentation is not required to have Atomicity or a finite Boolean algebra.

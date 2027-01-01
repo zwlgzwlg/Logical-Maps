@@ -1,0 +1,20 @@
+id: generic-columns
+name: Generic readings in columns
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Barcan for bits and for predicates, 31 December
+    2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: forcing-and-analysis
+settings: {construction: 'Arrange generic readings in columns, omitting the intermediate site and limit arrow
+    of the fork.'}
+arguments:
+- holds: [necessary-barcan-t, necessary-rigid-comprehension-r, modal-well-ordering-r, necessary-axiom-of-infinity-e]
+  fails: [barcan-relational, rigid-power-r]
+  writeup: proof-generic-columns

@@ -1,0 +1,50 @@
+id: last-equal-priority
+name: Priority words
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Linearly ordered possibilities with and without
+    scalar atoms, 31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: priority-and-cancellation
+settings: {construction: Use the least-priority tables on a single individual. Vary the rule for composing words.,
+  case: last-equal-priority}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      last-equal-priority: {label: last letter at a tie, text: Last letter at a tie.}
+      bicyclic-tail: {label: bicyclic tail, text: Bicyclic tail.}
+      bicyclic-with-priorities: {label: bicyclic shifts with priorities, text: Bicyclic shifts with priorities.}
+definition: '{{case}}'
+arguments:
+- when:
+    case: [last-equal-priority, bicyclic-with-priorities]
+  holds: [necessary-finite-weak-inextensibility-r]
+  writeup: proof-last-equal-priority
+- holds: [no-contingency-signature-r, necessary-modal-dot-three]
+  writeup: proof-last-equal-priority
+- when:
+    case: [last-equal-priority]
+  holds: [necessary-truths-are-nd-necessary, necessary-atomlessness]
+  writeup: proof-last-equal-priority
+- when:
+    case: [bicyclic-tail, bicyclic-with-priorities]
+  holds: [necessary-atomicity-r]
+  fails: [two-hat-implies-nd-necessity]
+  writeup: proof-last-equal-priority
+  revisions:
+  - date: '2027-01-01'
+    by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+    note: >-
+      Choose the trailing exponent separately in each occupied column of the ultrafilter setting.
+- when:
+    case: [bicyclic-tail]
+  holds: [necessary-rigid-comprehension-r, forcing-possibilism, necessary-transversal-choice-r]
+  writeup: proof-last-equal-priority

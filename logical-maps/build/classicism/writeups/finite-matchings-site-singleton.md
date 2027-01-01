@@ -7,6 +7,7 @@
 - **□Weakly Inextensible Comprehension.** Necessarily, every relation, including a proposition, is coextensive with a weakly inextensible one.
 - **□Finite Rigidity.** Necessarily, every rigid relation, including a proposition, is finite.
 - **Weak Rigid Comprehension.** Every relation, including a proposition, is coextensive with a weakly rigid one, that is, with one that is weakly persistent and weakly inextensible.
+- **□Transversal.** Necessarily, there is a property of properties that picks out exactly one property from each coextension class, that is, exactly one property coextensive with any given property.
 - **Transversal Choice.** Every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.
 - **Relational Choice.** Every serial binary relation has a functional subrelation.
 - **Well-Ordering.** Every type, including e, is well-ordered by some relation.
@@ -56,6 +57,10 @@ From every object there is a move $a$ to a site $B_n$ with its letters that can 
 From the copy of $C$ there is exactly one move to each object. Given a relation with actual extension $U$, let $Y$ hold after each move of just what the members of $U$ have then become. This is unchanged by the permutations of the site reached, so $Y$ is admitted. Each member of $U$ necessarily has $Y$; and whatever necessarily holds of each of them holds, after each move, of what they have then become, as no tree leaves out any of these moves. So $Y$ is weakly rigid. The copy of $A$ can be reached, and there Finite Inextensibility fails.
 
 *Write-up: [finite-matchings](finite-matchings.html). Address: `finite-matchings-site-singleton#single-map`. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2026-12-26.*
+
+### Holds □Transversal.
+
+*Write-up: [possible-self-atom](possible-self-atom.html). By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2026-12-31.*
 
 ### Fails Analytic Necessitism.
 

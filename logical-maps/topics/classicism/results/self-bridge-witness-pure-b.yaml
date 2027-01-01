@@ -1,0 +1,16 @@
+id: self-bridge-witness-pure-b
+premises: [atoms-are-self-atoms-t, pure-b-r, witnessed-possibility-r]
+conclusion: axiom-of-infinity-t
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Recovering modal laws and moving witness assignments,
+    1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+proof: With finite propositions the scalar self-atoms give a finite cover. Apply the two witness requests
+  to opposite answers. See [[recover-pure-b-hats]].

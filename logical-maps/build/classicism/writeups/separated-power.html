@@ -1,0 +1,750 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Rigid fields and weakly rigid parts</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Rigid fields and weakly rigid parts</h1></header><p>GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi. 31 December
+2026.</p>
+<h2 id="separated-arguments-and-weakly-rigid-parts">Separated arguments
+and weakly rigid parts</h2>
+<p>Local ND, Tame Rigidity and Rigid Power give Weakly Rigid Power
+directly by Lemmas 3 and 6 of the map’s
+<code>distinctness-necessary-t-and-inextensible-comprehension-imply-weakly-rigid-power</code>.
+In detail, start with a weakly rigid F. It is rigid by Tame. Identity
+between its argument tuples is necessarily settled throughout, since ND
+and NI settle each present comparison necessarily, 4 maintains this, and
+weak inextensibility of F twice extends the test to all later
+comparisons inside F. At any visit, for a weakly rigid X≤F each local
+F-member has settled X-membership. Use persistence for positives and,
+for an outsider a, apply weak inextensibility of X to exclusion of a. By
+4 and weak inextensibility of F this settledness holds throughout on F.
+Thus X is rigid. At every further visit a test U necessarily covering
+the X-members makes X→U necessarily cover each F-member, so F gives X≤U.
+Consequently the two powers of F are literally equal, so the weak power
+is rigid too.</p>
+<h2 id="a-fan-with-a-common-return">A fan with a common return</h2>
+<p>Adapt the discrete pair-switching fan and <a
+href="proof-common-permutation-entrance.html">the entrance
+construction</a>. Use countably many root readings R_i on common
+domains, with identity transitions between them. At V there is one
+distinguished exit * to T and one for each natural number n to T. At
+both V and T allow a return to every R_i. The root has one entrance to V
+and one to T. Include all composites. The individuals at R are a
+continuum-sized set D with a distinguished d. At V and T they are D plus
+a disjoint copy of the natural numbers. Entrances are inclusion, returns
+send the extra individuals to d and fix D. Exits fix D and on the extra
+individuals act as identity at * and transpose 2n and 2n+1 at n.</p>
+<p>At relation type, each letter in the displays below stands for a free
+extension on the argument tuples at that site. Compute tuple sets by
+type induction. <sub></sub>~text R = ((E_i)<em>i, B, C) V = (B, C</em>*,
+(C_n)_n, r) with C_n eventually constant T = (C, r) <sub></sub>~ Here
+E_i is read at R_i, B at V, C at T and r is an entire R value. Return
+projects to r. The entrances of r take B and C from r, with every exit
+entry equal to that C, and keep r as return. An exit projects to its
+indicated C together with r. Exits after entrance therefore give the
+direct entrance to T, and return undoes either entrance.</p>
+<p>Current operations are as usual, with abstraction over every current
+argument. Compute each extension at its indicated reading on transported
+parameters, including the R value on returned parameters. This works by
+induction on terms, computing R before either of the other two whole
+results, as the current rules need only proper subterms. At the numbered
+exits each parameter transport is eventually constant as a whole T
+value, so the same is true of the whole computed extensions. The
+displayed projection equations prove commutation, also for entrances
+because the parameters then have the same T value at all exits. Thus
+these clauses give substitution, slicing on application, both
+conversions and abstraction of equivalent matrices. Current singleton
+tests exist and differences are seen on current arguments at one of the
+readings, giving C. Take d and top for constants. Entailment is
+componentwise inclusion by these same observations.</p>
+<p>At R distinct objects stay distinct, by return. Each algebra is
+atomic. Use a singleton in any occupied coordinate, including a single
+isolated numbered entry or an atom in the return coordinate. Every
+current relation at R has the rigid spelling using its same extension at
+every R reading and its direct images at V and T. Direct images along
+the entire system give rigidity by composition.</p>
+<p>At each reading a weakly rigid relation necessarily has exact images.
+Persistence supplies inclusion of the images. For any surplus in a
+displayed extension, use a tester deleting that tuple just there and
+full elsewhere. One exceptional numbered exit is allowed. For a surplus
+in the return component delete it in that single coordinate of the R
+tag. These tests necessarily cover all current members, since
+repetitions of the displayed observations along composites give the very
+same tuple maps. Exactness from the starting point entails exactness
+after every step by composition. Thus Tame Rigidity holds
+throughout.</p>
+<p>At V the field of extra individuals is rigid. Use all extras at each
+exit and the haecceity of d on return. At T the evens are a rigid part
+with the same return. No rigid predicate at V has the evens as its *
+extension. Its current extension would be the evens by exactness, and
+the numbered extensions would fail to stabilize. A tester on predicates
+full except for omitting this part at * therefore witnesses failure of
+weak inextensibility of the rigid power at V. Evaluate at R.</p>
+<p>At all readings all current extensions are available, so Infinity and
+Potential Infinity at e follow from the infinite individual fields.
+There are continuum many mutually distinct coherent labels at each type.
+Use D at e and distinct bit sequences on R_i with zero ordinary bits at
+t, distinguished at V and T by the return tag. At higher types take the
+corresponding singleton tables on tuples of labels, with rows the
+indicated singletons and return the resulting R value. More generally
+any fixed set of label tuples gives a rigid table by this rule, since
+its rows are exact images, the T extensions constant across exits. Use
+such tables for all constituents of a standard real structure on the
+labels, then for every relation of each requested arity on those labels
+and the property of precisely these representing tables. These are exact
+images too. Full current semantics gives the structure and
+representation assertions at every reading, including on all new tests.
+This proves Second-Order Analytic Necessitism, in particular at V.</p>
+<h2 id="collapsing-one-label-before-a-return">Collapsing one label
+before a return</h2>
+<p>This uses a fresh label at a composite arrow, using finite
+permutations. The decisive asymmetry is that the direct arrows collapse
+one old point each, while the composite collapses none.</p>
+<p>Take one R individual d and the same set X at A, B and C, consisting
+of the labels in ℕ and two other points d,a. Entrances from R send d to
+d, returns send everything to d. The map A→B is identity. The direct
+arrows f_n from A to C collapse n to a and fix every other individual.
+The arrow B→C is an injection i fixing d,a and mapping ℕ bijectively to
+ℕ minus one label z. Write f_∞ for the composite. Use d and top as
+constants.</p>
+<p>Let G consist of the finite permutations of the labels, fixing d and
+a. Act on C by G. At B let g act on C data via i*g, fixing z and acting
+as g in the i-coordinates. At A act by G, including on the sequence
+index n. All R data are fixed under the actions. A pin is a finite set
+of labels whose pointwise stabilizer fixes the indicated object. Use the
+following domains at relation types. Each current row is a set of
+argument tuples at the indicated site. <sub></sub>~text R = (E_R, E_A,
+E_B, (E_n)_n) A = (E_A, E_B, (E_n)<em>n, r) B = (E_B, L, r) C = (L, r)
+<sub></sub>~ Here E_n and L are C rows and r is a whole R value. Use
+direct actions on extensions, with (gE)</em>{gn}=gE_n on sequences.
+Require finite pins on the displayed data at A, B, C, and at R require
+E_A, E_B and the sequence to be invariant with empty pin, E_R free.
+These prescriptions are inductive in argument types. At B a pin inside
+the i-coordinates together with z works for L at C. Conversely any
+finitely supported C row is permitted as L.</p>
+<p>Given an A-sequence with pin M, define its extra value <sub></sub>~
+E_∞ = p E_n for n outside M, p in G implementing i on M and sending n to
+z. <sub></sub>~ Indeed E_n is pinned by M together with n. Two choices
+give the same result since the comparison permutation fixes M and
+carries one index to the other. Enlarging M makes no difference. This
+operation preserves inclusion and complements by common choice. It
+intertwines g with i<em>g, by taking index gn for gE and permutation
+(i</em>g)p g^{-1}.</p>
+<p>Return by the tag r, and enter A from R by the displayed data and the
+given r itself as tag. Use projection to (E_n,r) for f_n, to (E_B,E_∞,r)
+for A→B and to (L,r) for B→C. Include all composites. In particular all
+entrances followed by return are identity on R, and every return after
+an ordinary arrow still gives its input’s return.</p>
+<h3 id="interpretation">Interpretation</h3>
+<p>Current operations use ordinary extensions on all local tuples and
+literal equality. Fill each row by the current operation at its site on
+the transported parameters, and use the entire R denotation on returned
+parameters for tags. Compute R before A, B, C at each compound
+expression, since for the current computations only proper subterms are
+needed. Use the projections above for the A, B and C rows of R. These
+are term rules for the displayed independent coordinates. The extra C
+value of an A result requires a check.</p>
+<p>For a finite parameter tuple x at A pinned on M the composite f_∞ x
+equals p f_n x for any common choice as above. For individuals this
+holds since a pin contains the individual if a label, and for relations
+it is the extra-value definition. This also works for tuples entered
+from R. All current computations are equivariant, since whole argument
+domains are preserved. More explicitly, f_{gn}(gx)=g f_n x, A→B is
+equivariant, and B→C intertwines g with i*g. Every A-entrance is fixed.
+Thus the corresponding pin of the parameters pins the resulting current
+rows and sequences, and empty pins work for R projections. At C
+equivariance on <strong>all</strong> bound arguments gives exactly the
+extra-value equation for the computed sequence, using the same n,p for
+the free parameters only. The return tags commute directly. This proves
+admission and commutation by induction, giving substitution and both
+conversions by the ordinary rowwise operations and sections. Current
+singleton tests exist since tuples have finite pins. Agreement on all
+arguments at all reachable rows detects every displayed coordinate,
+establishing literal identity and the C equivalence rule.</p>
+<h3 id="order-and-the-entrance">Order and the entrance</h3>
+<p>The order is coordinatewise inclusion, since the extra value
+preserves order and the remaining composite observations just repeat
+projections. At A, B, C the coordinatewise unions for any admitted
+family are permitted. A pin on its current extension fixes the
+corresponding unions of rows and the union sequence wherever present. At
+R take even arbitrary unions, since invariant data remain invariant. For
+a tag coordinate use the R join. This gives least upper bounds and hence
+Boolean Completeness throughout. Atomicity holds too. At A, B and C a
+singleton at any occupied ordinary row alone has a finite pin, including
+a single tuple at just one specified n. At R use a singleton in E_R, or
+one orbit of a tuple or of an index-tuple pair in the other independent
+coordinates. These invariant orbits are minimal. In tag coordinates take
+any such R atom alone.</p>
+<p>At R distinct things stay distinct by return. Every set of R tuples
+has a rigid spelling. Use the exact sets of their images in the
+displayed R coordinates. They are invariant by equivariance, and the
+composite image at f_∞ is also exact since one and the same permutation
+p sending n to z works for <strong>all</strong> entered tuples with
+empty pin. Thus all extensions along all paths are direct images and
+this persists by composition. This gives Rigid Comprehension.</p>
+<h3 id="a-rigid-part-which-does-not-lift">A rigid part which does not
+lift</h3>
+<p>At A take F with current and B extensions X, E_n equal to X minus n
+and tag the haecceity of d. Its extra extension is X minus z. These are
+exactly the images of X along each arrow and remain so after return.
+Hence F is rigid. At B the image of F has a rigid part Y with current
+extension X minus a, C extension X minus a and z, and the same tag.
+Again these are exact images.</p>
+<p>For a weakly rigid H at A its B extension is its current extension.
+Persistence gives inclusion and the reverse follows by a tester using
+just that current extension on the B row, full everywhere else. This is
+permitted since the extension has a finite pin. If H reached Y at B,
+therefore, every n would belong to H now. At f_n persistence would put a
+in E_n of H. But every permutation in G fixes a, so a would belong to
+E_∞ as well, contrary to the C extension of Y.</p>
+<p>The predicate on predicates with B row omitting Y alone and other
+independent rows full at A is admitted, since Y is invariant. It
+necessarily accepts every present rigid part, including after resets
+because its tag is top. It fails to accept Y at B. Thus the rigid power
+is not weakly inextensible at A. This refutes necessary Rigid Power at
+R.</p>
+<h2 id="common-split-returns">Common split returns</h2>
+<p>Use one individual throughout, top constants and the standard
+principal split return, as in <a href="paired-returns.html">paired
+returns</a>. R has one entrance to V and V a return to R. At V there are
+ordinary loops from a monoid. A relation at R consists of an arbitrary
+current extension and one invariant V extension. At V take an ordinary
+table as specified below and a whole R tag. Enter with the given V
+extension constant on the ordinary rows and the original R object as
+tag. Return by the tag. Ordinary transport acts by precomposition,
+preserving tags. Thus ordinary loops fix entered objects and return
+undoes entrance. In particular ND holds at R.</p>
+<p>For C use current operations on the transported parameters at each
+ordinary row and at the entrance, and R operations on returned
+parameters for the tags. As above these equations use the whole argument
+domains for binders. The controls below ensure equality of whole
+transported parameters and hence of the computed extension on all
+arguments. Equivariance holds by bijective relabeling on invertible
+moves, with entrance rows invariant since entered parameters are fixed.
+This gives the ordinary conversions, substitution and equivalence rule.
+Current singleton extensions are available, and all coordinates tested.
+At R use exact image spellings for all current fields, which are rigid
+since ordinary moves fix entered tuples. Thus R has Rigid Comprehension
+and Tame Rigidity.</p>
+<p>For either monoid let F be weakly rigid at V with current extension
+E. Its return tag must be exactly the rigid spelling of j[E], with j the
+return. Persistence gives the necessary inclusions, and a tester full on
+ordinary moves with this tag gives the reverse. After any ordinary h the
+returned set of the members of F_h contains j[E] by persistence and
+jh=j. It is also contained in j[E] since F-membership persists
+throughout. Indeed weak inextensibility applied to boxed membership
+gives this persistence by 4. Consequently any tester necessarily
+accepting the F_h members contains the whole return tag. It remains to
+check the ordinary rows.</p>
+<h3 id="minimum">Minimum</h3>
+<p>Use the monoid of natural numbers with infinity under minimum,
+identity infinity. Require the whole ordinary extensions eventually
+equal the infinity extension. No symmetries are required. Equalities on
+all sufficiently high rows also give equal whole transports because
+minimum preserves the cutoff. Every current extension is available by
+taking constant rows.</p>
+<p>At R choose one member at each of the two independent extensions of a
+necessarily inhabited property. The relation with these singleton rows
+is necessarily uniquely instantiated and below the original, giving
+Intensional Choice.</p>
+<p>Both algebras are atomic at every type. At R take a singleton in one
+coordinate. At V take an R atom in the tag, or a singleton at an
+isolated finite row. Occupancy at infinity implies occupancy at finite
+rows. At V no true scalar can be an atom by those same finite rows. Thus
+necessary Actuality fails at R.</p>
+<p>On each finite row n, F has the exact n-image of E by testing with
+that image at n and top elsewhere. At infinity exactness is automatic.
+Hence after any ordinary move the remaining ordinary observations are
+exact by composition, giving weak inextensibility together with the
+return test. After return F has a rigid spelling. This proves necessary
+Tame Rigidity.</p>
+<h3 id="all-maps">All maps</h3>
+<p>Use every map of an auxiliary countably infinite set to itself, with
+the full permutation group. Require finite source pins and target
+equivariance as in <a href="complete-symmetric-paired-sites.html">paired
+sites</a>, using singleton blocks. A table with pin S has equal rows at
+maps agreeing on S. This gives equal transports by postcomposition, and
+the transported pin is the image of S. Tuple haecceities provide the
+current singleton tests.</p>
+<p>At R unions are taken directly. At V take the R join of the tags of a
+current family of relations H. With S a pin of the family, take at h the
+union of X_d over current X in H and maps d agreeing with h on S. This
+is equivariant and pinned by S, and bounds the family. For any other
+upper bound with pin T including S, move the pin of X off T outside S by
+a permutation u fixing S. The relation uX is still in H. One can
+prescribe a map k agreeing with h on T such that ku agrees with d on the
+pin of X. Thus the upper bound at h covers (uX)_k = X_d. This proves
+leastness, hence necessary Boolean Completeness by duality.</p>
+<p>For a pin S of F the ordinary row F_h consists of all dx with x in E
+and d agreeing with h on S. Indeed this profile with top tag is an
+admitted tester necessarily accepting E, and the opposite inclusion
+follows by persistence and pinning. For a tester U with pin T
+necessarily covering F_h, take dx in F_{kh} with d agreeing with kh on
+S. Choose h’ agreeing with h on S and mapping the rest of a pin of x
+injectively into fresh points outside T and h[S]. Choose k’ agreeing
+with k on T and h[S] and prescribed on the fresh points so k’h’ agrees
+with d on x’s pin. Then h’x belongs to F_h, so dx belongs to U_{k’}=U_k.
+Together with the return argument this proves necessary Tame Rigidity.
+Consequently necessary Inextensible Comprehension follows also by the
+map theorem from Boolean Completeness and Tame.</p>
+<p>At V any true proposition has the same bit at all maps fixing its
+finite pin. Two fresh points outside the pin can either coalesce there
+or stay distinct. The event testing their coalescence is admitted and
+splits the proposition. Hence necessary Actuality fails at R.</p>
+<h2 id="atomhood-by-recording-all-local-answers">Atomhood by recording
+all local answers</h2>
+<p>Assume local ND, local Intensional Choice and necessary Rigid
+Comprehension. The map gives local relational Atomicity by B + Rigid
+Comprehension + necessary BC (Rigid Comprehension gives BC by
+rigidifying the indexing property and taking the ordinary existential
+join). We thus have local Rigid Power as well. Here and below rigid
+fields remain rigid at every visit.</p>
+<p>Suppose Atomicity at a relation type τ can fail. Pick a source scalar
+atom h entailing that failure. Use the argument of <a
+href="truths-by-stable-names.html">Two joins</a> for
+<strong>all</strong> objects of type τ. At the source consider the field
+of all A of type τt that necessarily select a unique τ-object whenever h
+holds and are empty outside h. Let N be a rigid coextension of this
+field. The defining condition is boxed, so by weak inextensibility of N
+all its members remain names throughout. Moreover N is necessarily
+separated, by ND and two uses of weak inextensibility as in the first
+proof above.</p>
+<p>Everywhere on h, every X of type τ has some name a in N reading X.
+Otherwise h entails that some X has no such name, by atomhood.
+Intensional Choice on this missed-object request on h, unrestricted
+elsewhere, followed by masking with h, gives an original name for such
+an X. This name necessarily belongs to N, impossible.</p>
+<p>At an h-visit fix a nonzero W of type τ with no atom below it. Take a
+rigid coextension L of the current graph <sub></sub>~ (a,X) ↦ N(a) ∧
+a(X). <sub></sub>~ Throughout the future L has inputs inside N and is
+functional. For the first claim use persistence and weak
+inextensibility. For the second, any two present entries (a,X),(b,Y)
+necessarily satisfy a=b → X=Y by separation in N or NI for equal
+outputs. Extend the implication by weak inextensibility of L twice. The
+graph therefore records the actual reading at this visit even where h
+later fails.</p>
+<p>Write P for the property of rigid parts of N. It is rigid at this
+visit by Rigid Power <strong>at the source</strong>, since N is an
+original rigid field. For D in P and tuples z of the argument sorts of τ
+put <sub></sub>~ Q(D,z) = W(z) ∧ ∀a (N(a) → (D(a) ↔︎ ∃X (L(a,X) ∧
+X(z)))). <sub></sub>~ At a further visit instantiating W take a rigid
+coextension of the recorded yes answers on N, false elsewhere. It lies
+below N by persistence of N and weak inextensibility of the coextension.
+Thus some D in P satisfies Q there. Hence <strong>some current
+D</strong> in P at the h-visit has Q(D,–) nonzero. Otherwise every
+current D in P necessarily fails to have any such instance,
+contradicting weak inextensibility of P.</p>
+<p>For each current X choose a current name a in N reading X. L(a,X)
+persists, and functionality means that Q(D,z) forces X(z) to have the
+value of D(a). This value is settled, by persistence if true and by weak
+inextensibility of D excluding a if false, since N is separated. So
+Q(D,–) decides every current X. Being nonzero it is an atom under W, a
+contradiction. The proof includes τ=t with the empty tuple. The name
+choices for individual X need no uniformization.</p>
+<h2 id="binary-exits-with-a-countable-reserve">Binary exits with a
+countable reserve</h2>
+<p>Use singleton individuals, top constants, and objects R, A and C.
+There is one entrance h from R to A, a return j_A and j_C from each of
+A,C to R, and exits f from A to C for every binary function on an
+uncountable set I. Include composites. There are no other ordinary
+moves. Use G the full permutation group on I, acting on functions by
+relabeling. This is a symmetry of the construction.</p>
+<p>A pin is a countable set of labels whose pointwise stabilizer fixes
+the indicated object. At each type use the following coordinates,
+extensions on the tuple sets at the indicated objects. <sub></sub>~text
+R = (E_R, E_A, V) A = (E_A, (V_f)_f, r) C = (V, r) <sub></sub>~ The V
+entries are C extensions. Enter from R using the displayed A data, with
+V constant across exits and the given r as tag. Return by the tag, and
+project at f by taking V_f and the same tag. Thus j_A h is identity and
+j_C f = j_A. Let G act trivially on R and C objects. At A use direct
+images on E_A and relabel f by g, so the new row at gf is the former row
+at f. E_R and the C extensions are unrestricted. At R require E_A
+invariant. At A require E_A to have a pin and V_f to depend only on the
+bits on a countable pin.</p>
+<p>We have (gf)(gx)=fx for every A tuple. For the C-logic compute
+current operations, use A and C computations on projected parameters for
+the specified coordinates and the R result on returned parameters for
+tags. All projected arguments at C depend only on a common pin for the
+finitely many free parameters at A. An entered parameter is invariant at
+A and its C transport is independent of f. Thus the corresponding R
+prescription is satisfied. Operations commute with projections by the
+coordinate equations and are equivariant by induction, computing the R
+result before the A and C tags. Whole current extensions at binders give
+the same support calculation on fresh arguments. Sections, substitution,
+both conversions and abstraction of equivalent formulas follow as in the
+previous returns. There are singleton tests on current tuples and
+differences in every displayed row are detected. ND holds at R by
+return. Necessary Atomicity fails there because at A any nonzero
+proposition under the exit-only event can be split by a bit outside its
+pin.</p>
+<h3 id="rigid-spellings">Rigid spellings</h3>
+<p>For a current field U at A with pin M use C extensions <sub></sub>~
+B(U)_f = {d x : x in U, d agrees with f on M}. <sub></sub>~ This
+construction does not depend on enlarging M. Given a larger pin T and dx
+as above, move a pin of x outside M to avoid T by a permutation g fixing
+M. Now gx is still in U. Choose d’ agreeing with f on T and with gd on
+the moved pin. Then d’(gx)=dx. Consequently any tester necessarily
+accepting U covers these C extensions, by enlarging M to include the
+tester’s pin.</p>
+<p>At R give every current field E its exact image profile. Its images
+h[E] are invariant and are pointwise fixed, with the same C images for
+all f, so this is admitted and rigid. At C any current field V is
+spelled rigidly using the R spelling of j_C[V] as tag, again by exact
+images. At A use U, B(U) and the R spelling of j_A[U]. Each C extension
+returns onto j_A[U], since j_C d = j_A and d=f is allowed. Thus each C
+projection is itself the rigid spelling just described. The A table
+necessarily accepts every present member of U and is least for this
+property by the tester calculation and exact tags. This proves rigidity
+and hence necessary Rigid Comprehension. Weakly rigid spellings are
+unique by mutual testing.</p>
+<h3 id="rigid-parts">Rigid parts</h3>
+<p>At R the property of rigid parts has exact images. At A any part of
+h[E] lifts by inverse image since every member of h[E] is individually
+invariant, and B applied with empty pin gives its exact C images. At C
+take inverse images under fh. At C itself all parts after return lift by
+inverse image under j_C within the given field. These facts also give
+exactness after further steps starting with these moves.</p>
+<p>At A take the rigid spelling of U. Every part of its returned field
+lifts by inverse image restricted to U, since j_A is invariant. For the
+exits take a tester necessarily accepting every present rigid part. Fix
+f and a C part with current extension Y contained in B(U)_f. Include
+both a pin of U and the tester’s exit pin in M. Choose d agreeing with f
+on M and taking each bit on infinitely many points of a countable
+reserve D outside M. Each y in Y has the form bx with x in U and b
+agreeing with f on M. Move a countable pin of x outside M into D,
+sending each point to a point where d takes its b-bit. Extend this
+partial bijection to a permutation g fixing M, possible since I is
+uncountable. Then d(gx)=bx and gx is pinned by M union D. Thus the set
+of all tuples in U pinned individually by M union D and sent into Y by d
+has image exactly Y. It has this same common pin. Its rigid spelling is
+a part of the spelling of U by the enlarged-pin formula, and at d has
+extension exactly Y. Its d-image is therefore the requested C part. The
+tester accepts it at d, hence at f. This proves weak inextensibility of
+the parts property at A, including the return coordinate by the
+inverse-image argument. Membership persists. All resulting C and R
+projections are rigid by the preceding cases, proving Rigid Power
+throughout.</p>
+</body></html>

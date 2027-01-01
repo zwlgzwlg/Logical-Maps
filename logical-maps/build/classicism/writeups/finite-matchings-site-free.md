@@ -8,6 +8,7 @@
 - **□Finite Rigidity.** Necessarily, every rigid relation, including a proposition, is finite.
 - **Boolean Completeness.** Every property of entities of a relational type has a greatest lower bound in that type.
 - **B for sentences of Σ.** The B instance for every closed sentence of the language of the fixed signature Sigma.
+- **□Transversal.** Necessarily, there is a property of properties that picks out exactly one property from each coextension class, that is, exactly one property coextensive with any given property.
 - **Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 - **Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
 - **.2.** The Geach axiom, or .2: whatever is possibly necessary is necessarily possible.
@@ -66,6 +67,10 @@ Let the set $U$ of relations at the copy of $A$ be the extension of a property t
 Every move takes $s$ to $s$ and the top elements to the top elements. After any sequence of moves some map, in the version with two levels preceded if need be by $r$, leads back to the site of evaluation (its copy), and no tree leaves it out. What has become of the constants there is what they denote now, so a closed sentence of Σ that is true now is true there. So it is necessarily possible.
 
 *Address: `finite-matchings-site-free#names-fixed`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-27.*
+
+### Holds □Transversal.
+
+*Write-up: [possible-self-atom](possible-self-atom.html). By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2026-12-31.*
 
 ### Fails Analytic Necessitism.
 

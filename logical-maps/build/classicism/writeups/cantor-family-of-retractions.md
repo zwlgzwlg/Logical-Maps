@@ -6,6 +6,7 @@
 
 - **Atoms are strong atoms.** At each relational type, every atom is a strong atom: it necessarily entails every entity of the type or its negation.
 - **□Rigid Comprehension.** Necessarily, every relation, including a proposition, is coextensive with a rigid one.
+- **□Rigid Power.** Necessarily, if a relation is rigid, so is the property of being a rigid relation that entails it.
 - **Axiom of Infinity (type t).** There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 - **Infinity Schema (type t).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
 - **□Actuality.** Necessarily, there is a true proposition that entails every true proposition.
@@ -52,6 +53,10 @@ The objects are $R$, $r$ and $s$. There are arrows $h:r\to s$ and $j:s\to r$ wit
 The construction verifies Atoms are strong atoms, □Rigid Comprehension. It refutes □5-necessities are ND-necessary.
 
 *Write-up: [overlapping-block-maps](overlapping-block-maps.html). Address: `cantor-family-of-retractions#construction`. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2026-12-24.*
+
+### Holds □Rigid Power.
+
+*Write-up: [proof-cantor-family-of-retractions](proof-cantor-family-of-retractions.html). By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2026-12-31.*
 
 ### Fails Analytic Necessitism.
 

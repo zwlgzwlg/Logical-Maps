@@ -1,0 +1,20 @@
+id: hidden-binary-periods
+name: Binary periods and support on the earlier rows
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Weakly rigid copies before a hidden block, 31 December
+    2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: periods-and-hidden-blocks
+settings: {construction: Use the hidden block with binary periods. Impose the support restriction on nonterminal
+    rows as well.}
+arguments:
+- holds: [necessary-strong-atomicity-t, necessary-self-atoms-are-atoms-r, intensional-choice-r, necessary-weak-rigid-comprehension-r]
+  fails: [necessary-atoms-are-self-atoms-r, necessary-atomicity-r]
+  writeup: proof-hidden-binary-periods

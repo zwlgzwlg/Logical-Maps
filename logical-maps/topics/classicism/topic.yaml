@@ -110,6 +110,9 @@ principle_categories:
   name: Varieties of necessity
 - id: signature
   name: Signature schemata (Σ)
+- id: bridges
+  name: Bridge principles
+  hidden_by_default: true
 - id: base
   name: Background consequences
 default_tab: lattice

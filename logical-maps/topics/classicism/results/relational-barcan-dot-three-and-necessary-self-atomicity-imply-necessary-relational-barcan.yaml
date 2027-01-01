@@ -1,0 +1,15 @@
+id: relational-barcan-dot-three-and-necessary-self-atomicity-imply-necessary-relational-barcan
+premises: [barcan-relational, modal-dot-three, necessary-self-atomicity-t]
+conclusion: necessary-barcan-relational
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Barcan on a line of self-atoms, 31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+proof: Use Barcan at the predicate type to obtain a present family witnessing a possible failure. Compare the
+  visits on a self-atom by .3, then apply Barcan at the argument type. See the write-up for the argument.

@@ -1,0 +1,21 @@
+id: finite-projection-cohen
+name: Finite projection Cohen
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, A finite obstruction to transporting rigid
+    subfields, 1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: forcing-and-analysis
+settings: {construction: At the entrance project the Cohen interpretation onto finitely many observations.}
+arguments:
+- holds: [boolean-completeness-r, necessary-axiom-of-infinity-e, necessary-grz, necessary-modal-dot-three,
+    necessary-relational-choice-r, necessary-strong-atomicity-t, non-contingency-of-ch, rigid-power-r]
+  fails: [arithmetic-necessitism, atomicity-r, necessary-atomicity-r, necessary-countable-boolean-completeness-r,
+    necessity-of-analysis, necessity-of-second-order-analysis]
+  writeup: proof-finite-projection-cohen

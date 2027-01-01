@@ -8,6 +8,7 @@
 - **□McKinsey.** Necessarily, whatever is necessarily possible is possibly necessary.
 - **Possibly Witnessed Possibility.** For pure formulas P with free variables among a finite tuple x and distinct matching constants c, a possible witness to P entails that P at those constants is possible. Equivalently, P necessary at the constants is necessary universally.
 - **Self-Atomicity.** At each relational type, every possible entity (one distinct from bottom) is entailed by a self-atom: a possible entity that necessarily, if instantiated, is an atom.
+- **BF.** The Barcan Formula at every type. The predicate formulation closes the formula schema using lambda abstraction.
 - **Actuality.** There is a true proposition that entails every true proposition.
 - **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
 - **□Transversal Choice.** Necessarily, every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.
@@ -63,6 +64,10 @@ The constants of Σ are [[gluing|glued]]: each pattern of constants that is to b
 The construction verifies □Atoms are self-atoms (type t), □McKinsey, Possibly Witnessed Possibility, Self-Atomicity. It refutes □Strong Actuality.
 
 *Write-up: [free-witnesses-with-splitting-returns](free-witnesses-with-splitting-returns.html). Address: `free-witnesses-over-continuous-entrances#construction`. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2026-12-24.*
+
+### Holds BF.
+
+*Write-up: [necessary-irrecoverability-pure-b-and-scalar-atomicity-imply-npc](necessary-irrecoverability-pure-b-and-scalar-atomicity-imply-npc.html). By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2026-12-31.*
 
 ### Holds Actuality.
 

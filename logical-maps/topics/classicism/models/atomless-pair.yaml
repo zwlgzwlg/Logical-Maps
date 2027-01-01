@@ -1,0 +1,37 @@
+id: atomless-pair
+name: Independent terminal pairs
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, When can choices be made simultaneously?, 31 December
+    2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: orbits-and-blocks
+settings: {construction: Use independent pairs of terminal sites with unrestricted root extensions. Vary the
+    space of exits and the permitted exceptions., case: atomless-pair}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      atomless-pair: {label: atomless space of exits, text: Atomless space of exits.}
+      independent-terminal-choice: {label: countably many exits with finite exceptions, text: Countably many
+          exits with finite exceptions.}
+definition: '{{case}}'
+arguments:
+- holds: [necessary-transversal-choice-r]
+  fails: [intensional-choice-r]
+  writeup: proof-profinite-infinite
+- when:
+    case: [atomless-pair]
+  holds: [necessary-rigid-comprehension-r, necessary-atoms-are-strong-atoms-r]
+  writeup: proof-profinite-infinite
+- when:
+    case: [independent-terminal-choice]
+  holds: [necessary-boolean-completeness-t, necessary-self-atomicity-r]
+  writeup: proof-profinite-infinite

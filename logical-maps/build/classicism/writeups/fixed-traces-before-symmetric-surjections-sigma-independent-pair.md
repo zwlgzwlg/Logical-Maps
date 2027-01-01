@@ -29,7 +29,6 @@
 - **¬ Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
 - **¬ Possible Infinity (type e).** Possibly there are not finitely many individuals: the Axiom of Infinity at this type, under a diamond.
 - **¬ Potential Infinity (type e).** For every natural number, there could be at least that many individuals: each number counted at type $e$ possibly holds of some property of individuals.
-- **¬ □Intensional Choice.** Necessarily, if a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.
 
 ## Definition
 
@@ -94,12 +93,6 @@ No two individuals are distinct, and the numeral $\operatorname{Suc}_e\mathbf{0}
 The numeral $\operatorname{Suc}_e\operatorname{Suc}_e\mathbf{0}_e$, a finite cardinality, holds of no property at any world: a property it holds of has two distinct instances, and no two individuals are distinct. So Potential Infinity (type $e$) fails, at that number. This is the strongest of the failures of infinity at type $e$ in such a model, the Axiom of Infinity and Possible Infinity each implying Potential Infinity.
 
 *General argument `arguments/potential-infinity-one-individual`. It requires that There is exactly one individual, at every world. Here: There is a single individual at every object. By Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell, 2026-11-24.*
-
-### Fails □Intensional Choice.
-
-[[symmetric-surjections-free-words-glued]] is seen from this model: The entrance $e$ leads to $O$, which is the object of [[symmetric-surjections-free-words-glued]] apart from the interpretation of Σ. Only entities invariant under the permutations are transported from the root, but the quantifiers at $O$ range over all its entities. So every pure sentence necessary here is true there. Not necessary here, since they or their necessitations fail there: [[intensional-choice-r]].
-
-*Address: `fixed-traces-before-symmetric-surjections-sigma-independent-pair#sees-symmetric-surjections-free-words-glued`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 
 
 ## Sources

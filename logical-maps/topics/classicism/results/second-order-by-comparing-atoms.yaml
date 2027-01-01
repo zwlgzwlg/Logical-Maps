@@ -1,0 +1,16 @@
+id: second-order-by-comparing-atoms
+premises: [distinctness-necessary-r, atomicity-r, necessary-countable-boolean-completeness-r]
+conclusion: necessity-of-second-order-analysis
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Comparing two possible analyses directly, 31 December
+    2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+proof: Compare two atoms with real structures. A rigid code for each set of numbers and a single invariant representative
+  for a relation witness transfer the induction between the atoms. See the write-up for the argument.

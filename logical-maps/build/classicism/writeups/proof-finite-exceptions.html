@@ -1,0 +1,697 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Repeating the limit construction at every stage</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Repeating the limit construction at every stage</h1></header><p>GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi. 31 December
+2026.</p>
+<p><strong>Result.</strong> No Pure Contingency, necessary BF at all
+types, necessary Strong Atomicity, necessary Inextensible Comprehension
+and necessary Weak Rigid Comprehension are consistent with the failure
+of Rigid Comprehension and Tame Rigidity. Within the following family
+<strong>Rigid Power, Intensional Choice, and Intensional Choice for
+propositions alone are equivalent</strong>. They hold exactly when
+infinite exceptional sets are allowed. The negative test for Rigid Power
+uses only a field of propositions.</p>
+<h2 id="the-repeated-copies">The repeated copies</h2>
+<p>Use a single object with arrows the finite words on <span
+class="math inline">a,b,d_i</span> for <span class="math inline">i\in
+I</span>, in chronological order. There is one fixed individual. Use
+either the finite subsets of an infinite <span
+class="math inline">I</span> as the small sets, or all subsets of size
+at most <span class="math inline">\kappa</span> for any infinite
+cardinal <span class="math inline">\kappa&lt;|I|</span>. Take <span
+class="math inline">\kappa=\aleph_0</span> for the latter. A word is
+<em>free</em> if it has no adjacent <span class="math inline">ab</span>.
+Write <span class="math inline">x_w</span> for transport along <span
+class="math inline">w</span> and <span class="math inline">x(w)</span>
+for the extension there. Subscripts concatenate in chronological order.
+For a family <span class="math inline">E</span> of tuples put <span
+class="math inline">E_w=\{x_w:x\in E\}</span>.</p>
+<p>The central requirement on a table is <span class="math display">x_{p
+d_i}=x_{pab}\quad\text{for every }p,\ i\notin
+S               \tag{1}</span> for some small <span
+class="math inline">S</span>. This is equality of the whole
+continuation. For instance one can prescribe a value after <span
+class="math inline">a</span> by copying its <span
+class="math inline">b</span>-continuation to all <span
+class="math inline">d_i</span>. We use symmetries so that actual sets of
+tuples have the corresponding uniformity on free words.</p>
+<p>A tree relabelling <span class="math inline">g</span> fixes the root,
+keeps <span class="math inline">a,b</span> and permutes the labels of
+the <span class="math inline">d</span> children at each node. Its
+residual <span class="math inline">g_p</span> satisfies <span
+class="math inline">g(pv)=g(p)g_p(v)</span>. Use the group <span
+class="math inline">G</span> of such maps for which a small <span
+class="math inline">T</span> works simultaneously everywhere.</p>
+<ul>
+<li>All local permutations fix every index outside <span
+class="math inline">T</span>.</li>
+<li><span class="math inline">g_{p d_i}=g_{pab}</span> for <span
+class="math inline">i\notin T</span> at every <span
+class="math inline">p</span>.</li>
+</ul>
+<p>These conditions pass to products by taking unions of exceptional
+sets, and to inverses with the same set. Every residual belongs to the
+group. Write <span class="math inline">G[S]</span> for the subgroup
+whose local permutations all fix <span class="math inline">S</span>
+pointwise. A set of tuples is supported by <span
+class="math inline">S</span> when fixed as a set by <span
+class="math inline">G[S]</span>.</p>
+<p>Construct the domains by types. At <span
+class="math inline">\bar\sigma t</span> admit the tables of extensions
+on <span class="math inline">\bar\sigma</span>-tuples satisfying (1)
+with every row supported by the same small <span
+class="math inline">S</span>. Relabelling carries <span
+class="math inline">x(p)</span> to <span
+class="math inline">g_p[x(p)]</span> at <span
+class="math inline">g(p)</span>, acting recursively on tuple entries.
+Thus <span class="math inline">(gx)_{g(p)}=g_p x_p</span>. Transport
+takes residual tables. Both are well-defined. If <span
+class="math inline">g</span> uses <span class="math inline">T</span>
+then <span class="math inline">S\cup T</span> suffices for <span
+class="math inline">gx</span>. For row supports, conjugating a member of
+<span class="math inline">G[S\cup T]</span> by any residual of <span
+class="math inline">g</span> gives a member of <span
+class="math inline">G[S]</span>, since the outer local permutations move
+indices only within <span class="math inline">T</span>. In detail, for a
+relabelling <span class="math inline">k</span> fixing <span
+class="math inline">T</span> at every node we have <span
+class="math inline">g_{k(p)}=g_p</span>. In computing either residual,
+each letter outside <span class="math inline">T</span> can be replaced
+by <span class="math inline">ab</span>. The two outer local permutations
+in the conjugate are therefore inverse at the corresponding nodes. For
+(1) use the residual condition on <span class="math inline">g</span>.
+Further, <span class="math inline">G[S]</span> fixes the entire table
+<span class="math inline">x</span>. Its action only changes letters
+outside <span class="math inline">S</span> and (1) permits every such
+letter to be replaced by <span class="math inline">ab</span> without
+affecting the extension. Each residual also fixes the row at which it
+acts.</p>
+<p>Use the ordinary action interpretation of C. At a word evaluate an
+abstract’s body on the transported parameters and all local tuples. For
+any fixed finite list of parameters there is a common <span
+class="math inline">S</span> as above. The parameters at any word are
+fixed by <span class="math inline">G[S]</span>. Evaluation is
+equivariant by induction using the residual identity, the bijections on
+quantified domains and the permutation of future paths. Thus each row is
+supported by <span class="math inline">S</span>. The parameter lists
+reached along <span class="math inline">p d_i</span> and <span
+class="math inline">pab</span> are identical off <span
+class="math inline">S</span>, giving (1) for the result. Sections work
+the same way. The clauses commute with shifting, equality is literal and
+distinguished by current singleton predicates, and agreement throughout
+on all tuples is equality of tables. This gives the H clauses and
+Logical Equivalence. Give relational constants top and individual
+constants the sole individual. The single object gives No Pure
+Contingency, hence Converse Witnessed Possibility.</p>
+<h2 id="immediate-consequences">Immediate consequences</h2>
+<ul>
+<li>Transport along every letter is onto. For <span
+class="math inline">a</span> install the requested table and make every
+<span class="math inline">d_i</span> carry its <span
+class="math inline">b</span>-residual. For <span
+class="math inline">b</span> or a particular <span
+class="math inline">d_i</span> install the requested table there,
+otherwise using empty rows and adding that index to the exceptions if
+needed. In each case (1) holds throughout. This gives necessary BF.</li>
+<li>Each nonempty table has an occupied free row by replacing
+occurrences of <span class="math inline">ab</span> with fresh <span
+class="math inline">d_i</span> using (1). The table holding of a single
+tuple there and nowhere else is admitted. Include the finitely many
+indices on the path and the supports of the entries. It is a strong atom
+since taking a residual gives a singleton table or the empty table. This
+proves necessary Strong Atomicity.</li>
+<li>Every supported current extension can occur alone. This gives
+Inextensible Comprehension, as at every strict continuation the field is
+empty. There are infinitely many scalar singletons, and the standard
+finite counts at <span class="math inline">t</span> form a supported
+inductive class, giving its Axiom of Infinity.</li>
+<li>Relational Choice fails. Ask a nonempty set of propositions for a
+member, with default bottom. Given a proposed graph choose two different
+indices outside its support. A swap at the root exchanges their scalar
+singleton words, fixing the property with just this pair in its current
+row and empty elsewhere. It therefore precludes a choice.</li>
+</ul>
+<h2 id="weak-and-full-comprehension">Weak and full comprehension</h2>
+<p>Let <span class="math inline">E</span> be any supported current
+field, with support <span class="math inline">S</span>. For every free
+prefix <span class="math inline">p</span> and <span
+class="math inline">i,j\notin S</span> one has <span
+class="math display">E_{p d_i}=E_{p
+d_j}.                                  \tag{2}</span> Indeed exchange
+the two children just at <span class="math inline">p</span>, leaving
+their subtrees unchanged. This is an allowed relabelling. Only the
+finitely many indices on the path to <span class="math inline">p</span>
+and the two interchanged labels need be exceptional, since <span
+class="math inline">p</span> is free.</p>
+<p>More generally each <span class="math inline">E_w</span> is supported
+by <span class="math inline">S</span>. Any member of <span
+class="math inline">G[S]</span> can be installed as the residual at
+<span class="math inline">w</span> while fixing <span
+class="math inline">w</span>. Work back one letter at a time. For a
+child <span class="math inline">d_i</span> use the exception <span
+class="math inline">i</span>, for <span class="math inline">b</span>
+change just that subtree, and for <span class="math inline">a</span>
+copy the required <span class="math inline">b</span>-residual on every
+<span class="math inline">d_i</span>. At each step leave the local
+permutation at the parent trivial. The same construction allows an
+arbitrary member of <span class="math inline">G[S]</span> as the
+residual when sending <span class="math inline">w</span> to any
+specified member of its orbit, by composition.</p>
+<p>Choose <span class="math inline">j\notin S</span> and let <span
+class="math inline">r(w)</span> replace every occurrence of <span
+class="math inline">ab</span> by <span class="math inline">d_j</span>.
+These occurrences never overlap. Put <span
+class="math display">J(E)(w)=E_{r(w)}.</span> This table is admitted.
+For <span class="math inline">i\notin S</span>, the two reduced words
+for <span class="math inline">p d_i v</span> and <span
+class="math inline">pabv</span> differ only by <span
+class="math inline">d_i</span> versus <span
+class="math inline">d_j</span> after <span
+class="math inline">r(p)</span>. Use (2) and take the common further
+image. Each current member belongs throughout, since in computing its
+image one may replace each <span class="math inline">ab</span> by a
+<span class="math inline">d_i</span> fresh also for that member, and (2)
+permits changing the resulting index back to <span
+class="math inline">j</span> in the image set. Every tester necessarily
+accepting the members of <span class="math inline">E</span> covers the
+rows at free words. This suffices for inclusion everywhere, by applying
+(1) with indices fresh for the two tables. Hence <span
+class="math inline">J(E)</span> is weakly rigid.</p>
+<p>Full rigidity is equivalent to exact images at <strong>all</strong>
+words. At an immediate child, weak persistence gives the forward
+inclusion and weak inextensibility gives the reverse by omitting one
+tuple at just that child. Such a test is admitted because that word is
+free. Applying this at every stage proves exactness. The converse
+follows from composition of direct images.</p>
+<p>Take for <span class="math inline">E</span> all the propositions true
+just at one word <span class="math inline">d_i</span>, with <span
+class="math inline">i</span> ranging over <span
+class="math inline">I</span>. This is an invariant current field. The
+exact images at <span class="math inline">d_i</span> include the truth
+at the empty word alone, but the exact image at <span
+class="math inline">ab</span> consists of bottom alone. Thus (1)
+precludes an exact profile. Rigid Comprehension and Tame Rigidity
+fail.</p>
+<h2 id="the-finite-bound">The finite bound</h2>
+<p>Write a proposition as the set of words where true. Take the
+following field of propositions: <span
+class="math display">z=\{ab\}\cup\{d_i:i\in I\},\qquad
+x_{n,D}=\{a^{n+1}\}\cup\{d_i:i\in D\}\quad(1\le n&lt;\omega,\
+|D|=n).</span> The field containing <span class="math inline">z</span>
+and all the <span class="math inline">x_{n,D}</span> is invariant. Its
+exact profile is admitted. At each <span class="math inline">d_i</span>
+and at <span class="math inline">ab</span> the images are precisely
+bottom and the singleton of the empty word. At any nonempty prefix all
+further tests of (1) are trivial, since no displayed word contains a
+later <span class="math inline">d_i</span> or a later <span
+class="math inline">ab</span>.</p>
+<p>At <span class="math inline">a</span> take the rigid part on the
+images <span class="math inline">\{a^n\}</span> of the <span
+class="math inline">x</span>’s, leaving out the image <span
+class="math inline">\{b\}</span> of <span class="math inline">z</span>.
+Its exact profile is admitted since only powers of <span
+class="math inline">a</span> occur. A rigid lift must omit <span
+class="math inline">z</span> and contain at least one <span
+class="math inline">x_{n,D}</span> for every <span
+class="math inline">n</span>. Its images at <span
+class="math inline">ab</span> are bottom alone, but at infinitely many
+<span class="math inline">d_i</span> some image is true. This
+contradicts (1) for finite exceptions. Thus the rigid power lacks exact
+images.</p>
+<p>The very same <span class="math inline">x_{n,D}</span> refute
+Intensional Choice for propositions. At word <span
+class="math inline">a^n</span> for <span
+class="math inline">n\ge1</span> ask for any <span
+class="math inline">x_{n,D}</span> of that index, and everywhere else
+ask for bottom. Each row is invariant and every continuation after <span
+class="math inline">p d_i</span> or <span class="math inline">pab</span>
+asks only for bottom. Thus the request is admitted. A choice with finite
+support <span class="math inline">S</span> must use <span
+class="math inline">D\subseteq S</span> at each <span
+class="math inline">a^n</span>, since otherwise a root swap of one index
+in <span class="math inline">D\setminus S</span> with one outside <span
+class="math inline">D\cup S</span> moves its chosen proposition. This
+fails for <span class="math inline">n&gt;|S|</span>.</p>
+<h2 id="any-infinite-bound">Any infinite bound</h2>
+<p>Let <span class="math inline">E</span> be the current field of a
+rigid relation. For a letter <span class="math inline">h</span> take a
+rigid part at <span class="math inline">h</span> with current field
+<span class="math inline">Y\subseteq E_h</span>. We will lift <span
+class="math inline">Y</span> to a subset of <span
+class="math inline">E</span> with an admitted exact profile. This is
+exactly the <a href="proof-cantor-words.html">one-letter lifting
+test</a>.</p>
+<p>Fix a small support <span class="math inline">S</span> for <span
+class="math inline">E,Y</span>, including the index of <span
+class="math inline">h</span> if <span class="math inline">h=d_j</span>.
+Enlarge it to <span class="math inline">C</span> with <span
+class="math inline">|C\setminus S|=\kappa</span>. For each <span
+class="math inline">y\in Y</span> choose <span class="math inline">x\in
+E</span> with <span class="math inline">x_h=y</span>. We can arrange the
+following by modifying <span class="math inline">x</span> within its
+<span class="math inline">G[S]</span>-orbit, leaving its <span
+class="math inline">h</span>-value unchanged.</p>
+<ol type="1">
+<li>At the root, <span class="math inline">x_{d_i}=x_{ab}</span>
+whenever <span class="math inline">i\notin C</span>.</li>
+<li>Within each immediate subtree other than <span
+class="math inline">h</span>, (1) for the tuple holds with exceptions in
+<span class="math inline">C</span>. If <span
+class="math inline">h=a</span>, exempt the subtrees <span
+class="math inline">d_i</span> for <span class="math inline">i\notin
+C</span> from this second requirement.</li>
+</ol>
+<p>First permute just the root <span class="math inline">d</span>
+labels, moving the small set of exceptions outside <span
+class="math inline">S</span> into <span class="math inline">C\setminus
+S</span>. To do so, first swap the exceptional set outside <span
+class="math inline">S</span> with an equinumerous fresh set disjoint
+from <span class="math inline">C</span> and all exceptions. Swap this
+fresh set into <span class="math inline">C\setminus S</span>. This
+composition fixes <span class="math inline">S</span> and moves at most
+<span class="math inline">\kappa</span> labels. This gives 1. Next
+choose a single permutation <span class="math inline">\pi</span> of
+small support fixing <span class="math inline">S</span> which moves the
+remaining exceptional labels of this tuple into <span
+class="math inline">C</span>, using the same argument. Relabelling every
+level by <span class="math inline">\pi</span> moves the exceptions of
+(1) into <span class="math inline">C</span>.</p>
+<ul>
+<li>If <span class="math inline">h=b</span> or <span
+class="math inline">d_j</span>, do this uniform relabelling in every
+immediate subtree except <span class="math inline">h</span>, leaving the
+root labels fixed. The actions at <span class="math inline">d_i</span>
+for <span class="math inline">i\notin C</span> and at <span
+class="math inline">ab</span> are identical.</li>
+<li>If <span class="math inline">h=a</span>, do it just inside <span
+class="math inline">b</span> and the <span
+class="math inline">d_j</span> for <span class="math inline">j\in
+C</span>. The actions at <span class="math inline">d_i</span> for <span
+class="math inline">i\notin C</span> and at <span
+class="math inline">ab</span> are then all trivial.</li>
+</ul>
+<p>These relabellings belong to <span class="math inline">G[S]</span>
+and preserve 1. The exceptional sets may depend on the chosen tuple
+before the two moves, but <span class="math inline">C</span> is common
+to all the results.</p>
+<p>Let <span class="math inline">D</span> collect the modified tuples
+and put <span class="math inline">L=G[C]D</span>. Then <span
+class="math inline">L\subseteq E</span>, and <span
+class="math inline">L_h=Y</span> since <span
+class="math inline">h</span> is fixed by this subgroup and all its
+residuals preserve <span class="math inline">Y</span>. We check the
+exact table <span class="math inline">w\mapsto L_w</span>. Write <span
+class="math inline">K=G[C]</span>. By the residual observation following
+(2), <span class="math display">L_w=\bigcup_{v\in Kw}
+K(D_v).                              \tag{3}</span> In particular all
+rows are supported by <span class="math inline">C</span>. For <span
+class="math inline">i\notin C</span> the orbit of <span
+class="math inline">p d_i</span> consists of all <span
+class="math inline">q d_j</span> with <span class="math inline">q\in
+Kp</span> and <span class="math inline">j\notin C</span>, while the
+orbit of <span class="math inline">pab</span> consists of the <span
+class="math inline">qab</span>. This follows by choosing the residual at
+<span class="math inline">p</span> freely.</p>
+<p>At <span class="math inline">p</span> empty, 1 and (3) now give <span
+class="math inline">L_{d_i}=L_{ab}</span> off <span
+class="math inline">C</span>. In the immediate subtrees covered by 2,
+that condition holds throughout each orbit of prefixes, so (3) gives
+<span class="math inline">L_{p d_i}=L_{pab}</span> there too. In the
+<span class="math inline">h</span>-subtree the image sets are those of
+<span class="math inline">Y</span>, whose exact table is admitted. The
+only remaining subtrees, for <span class="math inline">h=a</span>, start
+at <span class="math inline">d_i</span> outside <span
+class="math inline">C</span>. But <span
+class="math inline">L_{d_i}=L_{ab}=Y_b</span>, so their exact tables are
+the <span class="math inline">b</span>-residual of that same rigid
+table. Adding its small exceptional set to <span
+class="math inline">C</span> therefore suffices uniformly. This checks
+(1) for the exact table of <span class="math inline">L</span>.</p>
+<p>That table is a rigid part of the original relation, with the
+prescribed transport. Thus the property of being a rigid part has exact
+images, proving Rigid Power. The model is homogeneous, so it does so
+necessarily.</p>
+<h2 id="choice-under-the-same-bound">Choice under the same bound</h2>
+<p>Let <span class="math inline">P</span> be necessarily inhabited, with
+common small support and exception set <span
+class="math inline">S</span>. In a word <span
+class="math inline">w</span> replace each <span
+class="math inline">d_i</span> outside <span
+class="math inline">S</span> by <span class="math inline">ab</span>,
+obtaining <span class="math inline">w^*</span>. Equation (1) gives the
+identical extension at <span class="math inline">w</span> and <span
+class="math inline">w^*</span>. There are at most <span
+class="math inline">\kappa</span> such words, since the reduced alphabet
+has at most <span class="math inline">\kappa</span> letters. Pick a
+member of <span class="math inline">P(v)</span> for each such <span
+class="math inline">v</span>. At <span class="math inline">w</span> use
+the singleton of the member selected at <span
+class="math inline">w^*</span>. The supports of the selected members
+together with <span class="math inline">S</span> have size at most <span
+class="math inline">\kappa</span>, since <span
+class="math inline">\kappa\cdot\kappa=\kappa</span>. No regularity
+assumption enters. The table satisfies (1) including every continuation
+because <span class="math inline">(p d_i v)^*=(pabv)^*</span> off <span
+class="math inline">S</span>. It gives Intensional Choice necessarily,
+despite failure of Relational Choice.</p>
+<h2 id="the-one-individual-benchmark">The one-individual benchmark</h2>
+<p>For the infinite bound, Mathematical Possibilism follows by the
+one-individual argument in the map. The three inexact thresholds are
+well-ordered, well-ordered of length at least one, and impossible. They
+form an admitted inductive family. Rigid families on them have exactly
+their direct images, so intersections on well-orders are still
+thresholds. The benchmark is finite. Any infinite carrier has a
+countably infinite subfield on which all current graphs are admitted, by
+taking the union of the supports of its members. It exceeds the
+benchmark and is power-closed because a strictly smaller part is finite
+and its power can be coded on a finite part by the membership relation.
+Consequently small complete algebras are finite. A finite algebra with
+<span class="math inline">k</span> atoms is represented by the interval
+below the disjunction of <span class="math inline">k</span> distinct
+singleton free words. The finite isomorphism graph is admitted.</p>
+</body></html>

@@ -1,0 +1,19 @@
+id: branch-entrance
+name: An entrance to the branches
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, What the entrance can see, 1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: limits-and-observations
+settings: {construction: Use the entrance to a family of branches with the terminal action specified in
+    the proof.}
+arguments:
+- holds: [atomicity-t, forcing-possibilism, intensional-choice-r, necessary-weakly-inextensible-comprehension-r]
+  fails: [necessary-actuality]
+  writeup: proof-branch-entrance

@@ -381,3 +381,7 @@ arguments:
       - necessary-atoms-are-strong-atoms-r
     fails:
       - inextensible-comprehension-r
+  - holds: [necessary-rigid-power-r]
+    writeup: proof-counted-random-graph-returns
+    by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+    date: '2026-12-31'

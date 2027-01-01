@@ -1,0 +1,20 @@
+id: graded-rational-gaps
+name: Graded rational gaps
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Moving the rational intervals, 1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: limits-and-observations
+settings: {construction: Use moving rational intervals. The two sorts of labels have different extension
+    rules.}
+arguments:
+- holds: [necessary-atomicity-t, necessary-axiom-of-infinity-e, necessary-axiom-of-infinity-t, necessary-finite-inextensibility-r,
+    no-contingency-signature-r]
+  fails: [finite-weak-rigidity-r]
+  writeup: proof-graded-rational-gaps

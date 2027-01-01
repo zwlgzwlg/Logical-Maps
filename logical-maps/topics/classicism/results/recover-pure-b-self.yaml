@@ -1,0 +1,16 @@
+id: recover-pure-b-self
+premises: [irrecoverability, pure-b-r, self-atomicity-t]
+conclusion: no-pure-contingency-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Recovering modal laws and moving witness assignments,
+    1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+proof: A varying pure sentence would give B. Self-Atomicity then yields necessary B and rules out the variation.
+  See [[recover-pure-b-hats]].

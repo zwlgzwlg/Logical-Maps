@@ -7,6 +7,7 @@
 - **ND.** Distinct things of any type are necessarily distinct.
 - **Atomlessness.** Atomlessness in the displayed closed propositional formulation.
 - **B for sentences of Σ.** The B instance for every closed sentence of the language of the fixed signature Sigma.
+- **Finite Weak Rigidity.** Every weakly rigid relation, including a proposition, is finite.
 - **□Transversal Choice.** Necessarily, every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.
 - **□Relational Choice.** Necessarily, every serial binary relation has a functional subrelation.
 - **□Well-Ordering.** Necessarily, every type, including e, is well-ordered by some relation.
@@ -40,6 +41,10 @@ There is one individual. The group of infinite binary sequences under coordinate
 Below any nonzero proposition of the root there is a smaller one: require in addition a value at a coordinate on which it does not depend. At the site for a finite initial segment $F$ a root value depends only on the coordinates in $F$, so there are only finitely many propositions, and entering a site and returning leaves any given entity unchanged at almost all sites.
 
 *Write-up: [finite-entrances-and-returns](finite-entrances-and-returns.html). Address: `finite-entrances-and-returns-construction-translations#translations`. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2026-12-26.*
+
+### Holds Finite Weak Rigidity.
+
+*Write-up: [proof-last-return](proof-last-return.html). By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2027-01-01.*
 
 ### Holds □Transversal Choice, □Relational Choice, □Well-Ordering.
 

@@ -13,6 +13,7 @@
 - **□Strong Atomicity.** Necessarily, at each relational type, every possible entity (one distinct from bottom) is entailed by a strong atom: a possible entity that necessarily entails every entity of the type or its negation.
 - **□Inextensible Comprehension.** Necessarily, every relation, including a proposition, is coextensive with an inextensible one.
 - **Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
+- **□Rigid Power.** Necessarily, if a relation is rigid, so is the property of being a rigid relation that entails it.
 - **□Vanishing Actuality.** Necessarily, there is an actual-world proposition that is, necessarily, impossible if false.
 - **□Truths are ND-necessary.** Necessarily, every truth is ND-necessary. In C this is the identity $\Box_{\ne}=\lambda p\, .\,p$.
 - **Analytic Necessitism.** If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type $\sigma$.
@@ -67,6 +68,14 @@ BF fails at type $t$: the property that holds of everything, except that at grad
 Strong Atomicity: a relation other than $\bot$ holds of some tuple at some arrow, and at one other than $\Omega$, because its extension at $\Omega$ is also its extension at $\omega+n$ for large $n$. The relation that holds of just that tuple at just that arrow is admitted. For each arrow there is at most one further arrow leading from it to a given grade below $\Omega$, so every transport of this relation is $\bot$ or again of the same kind, and entails every relation or its negation. Inextensible Comprehension: take the relation with the given actual extension and empty extensions at the other arrows; after any arrow but the identity it is $\bot$. There is one object, so both hold necessarily. Mathematical Possibilism: take the finitely many entities that apply one fixed Boolean function, the same at every arrow, to the two truth values that an order on the one individual and a property of it have there. They include zero and are closed under successor and under limits of rigid families, so there are only finitely many inexact ordinals. Every infinite carrier has a countably infinite part, all of whose smaller parts are finite and can be coded in it, since every actual extension is available. So only finite Boolean algebras have to be represented, and one with $k$ atoms is isomorphic to the propositions entailing the disjunction of $k$ propositions each true at one arrow.
 
 *Write-up: [hidden-limit](hidden-limit.html). Address: `hidden-limit-discrete#case-discrete`. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026.*
+
+### Holds □Rigid Power.
+
+A rigid relation has exactly the direct images of its current field at every grade. Below $\Omega$ test weak inextensibility by prescribing just the image at that grade and everything elsewhere. At $\Omega$ do this twice at grade $\omega$, using rigidity after the first shift. Conversely exact images compose, so suffice for rigidity.
+
+Let $E$ be the current field of a rigid relation. To lift a rigid subrelation with field $D\subseteq h[E]$ after grade $h$, take $A=E\cap h^{-1}[D]$. Its exact profile is admitted. For finite $h$ the finite rows from $h$ on are the finite rows of the given subrelation. For infinite $h$, $n+h=h$ for finite $n$, so $n[A]=n[E]\cap h^{-1}[D]$ stabilizes. On the second tail $(\omega+n)[A]\subseteq(\omega+n)[E]=\Omega[E]$ eventually. Applying $\Omega$ fixes this set and gives $\Omega[A]$. Thus both tails work. Since $h[A]=D$, the power has exact images too. There is only one site.
+
+*Address: `hidden-limit-discrete#lifting-rigid-subrels`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-12-30.*
 
 ### Holds □Vanishing Actuality, □Truths are ND-necessary.
 

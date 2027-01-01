@@ -1,0 +1,20 @@
+id: one-reserve-chain
+name: One reserve chain
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, A single homogeneous chain at the entrance,
+    1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: orbits-and-blocks
+settings: {construction: Allow one chain of reserves at the homogeneous entrance.}
+arguments:
+- holds: [actuality, atomicity-t, boolean-completeness-t, necessary-countable-boolean-completeness-r, necessary-intensional-choice-r,
+    necessary-vicinity, well-ordering-r]
+  fails: [necessary-transversal-r]
+  writeup: proof-reserve-chain

@@ -1,0 +1,22 @@
+id: pair-stack
+name: A stack of pairs
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: ['OpenAI Codex (GPT-6), independent mathematical review of the model and verdicts, 31 December
+      2026']
+  date: '2026-12-31'
+sources: ['OpenAI Codex (GPT-6), prompted by Daniel Kodsi, A stack of pairs, 31 December 2026.']
+source_names: ['Codex via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: alphabet-actions
+settings: {construction: Individuals carry a binary stream. One letter inserts a zero and the other removes
+    the first bit. At each word allow translations of the surviving initial bits outside countably many indices.
+    Use an all-zero stream and top for names.}
+arguments:
+- holds: [converse-witnessed-possibility-r, necessary-relational-choice-r, necessary-boolean-completeness-t,
+    necessary-countable-boolean-completeness-r]
+  fails: [inextensible-comprehension-r]
+  writeup: proof-pair-stack

@@ -1,0 +1,16 @@
+id: self-bridge-finite-rigid-e
+premises: [atoms-are-self-atoms-t, finite-rigidity-r, potential-infinity-e]
+conclusion: axiom-of-infinity-t
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Recovering modal laws and moving witness assignments,
+    1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+proof: A finite scalar domain would give Atomicity and hence Self-Atomicity. Apply the finite cover argument
+  at an actual atom. See [[recover-pure-b-hats]].

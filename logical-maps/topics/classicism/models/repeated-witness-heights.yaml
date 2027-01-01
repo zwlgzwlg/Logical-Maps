@@ -1,0 +1,40 @@
+id: repeated-witness-heights
+name: "Witness trees at every hyperfinite stage"
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources:
+- >-
+  GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Witness trees at every hyperfinite stage, 31
+  December 2026.
+source_names: ['Astra via Kodsi, 31 Dec']
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+sigma_scope: any Σ
+group: witness-trees-and-markers
+settings:
+  construction: >-
+    At every stage of [[increasing-hyperfinite-stages]] use all the heights of the same finite
+    branching tree. A leaf can reach any height at any later stage. Use one individual and cyclic
+    loops at each height. For a finite list of Witnessed Possibility instances, choose the initial
+    height after interpreting the pure language and assign witnesses to distinct child branches.
+    Take the Henkin compactness limit.
+arguments:
+- id: construction
+  choice: uses
+  holds:
+  - necessary-potential-infinity-t
+  - pure-b-r
+  - witnessed-possibility-r
+  fails:
+  - possible-infinity-t
+  writeup: proof-repeated-witness-heights
+  text: >-
+    Every height recurs with the same pure theory, giving B for pure sentences. At an unmarked
+    height each demand already realized has witnesses lower down. At each site the internal finite
+    count exhausts the propositions, but the next stage realizes every present count.

@@ -45,6 +45,12 @@ arguments:
     uncountable ordinal onto it without adding a real. To name a tuple first available after
     forcing, lift it along the witnessing path before pasting the constants on disjoint ordinary
     cylinders.
+- when: {forcing: closed}
+  holds: [forcing-possibilism]
+  fails: [atomicity-t]
+  writeup: proof-independent-rows
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2027-01-01'
 meets:
   closed-forcing: These are the conditions used.
   initial-collapse: The variant that starts before the first collapse.

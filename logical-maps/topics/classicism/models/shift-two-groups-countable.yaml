@@ -1,0 +1,21 @@
+id: shift-two-groups-countable
+name: A shift with countable supports in two groups
+certificate:
+  source_id: misc
+  produced_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6 (OpenAI), prompted by Daniel Kodsi, Two commuting groups with countable supports, 1 January
+    2027.']
+source_names: ['Codex via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: orbits-and-blocks
+settings: {construction: Use the two commuting groups with countable supports below. For comparison the
+    linked shift uses finite supports.}
+arguments:
+- holds: [necessary-barcan-t, necessary-countable-boolean-completeness-r, necessary-strong-atomicity-t,
+    necessary-weakly-rigid-power-r, no-contingency-signature-r]
+  fails: [atomicity-r]
+  writeup: proof-shift-two-groups-countable-combined

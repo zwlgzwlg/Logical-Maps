@@ -97,3 +97,8 @@ arguments:
   text: >-
     A pure sentence, or condition, is possible at either world if it holds of some entities at either. If it holds of some entities at the negative world, the constants are what
     these entities are after the shift by the word assigned to the condition; if at the positive world, after going there and shifting by such a word.
+- when: {construction: words}
+  holds: [necessary-axiom-of-infinity-t]
+  writeup: proof-singleton-recurrent
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-31'

@@ -1,0 +1,21 @@
+id: cantor-cancellations-hidden-returns
+name: Cantor cancellations with hidden returns
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two returns, and a finiteness test, 1 January
+    2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: priority-and-cancellation
+settings: {construction: Cancel each entrance against either of two returns. Require a uniform finite bound
+    on the stream prefixes read.}
+arguments:
+- holds: [analytic-necessitism, necessary-atomlessness, necessary-axiom-of-infinity-t, necessary-finite-inextensibility-r,
+    necessary-finite-weak-rigidity-r, no-contingency-signature-r, second-order-analytic-necessitism]
+  fails: [finite-weak-inextensibility-r]
+  writeup: proof-discrete-returns

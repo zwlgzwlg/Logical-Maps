@@ -1,0 +1,25 @@
+id: parameter-exits
+name: Parameter exits with two support conditions
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, When can choices be made simultaneously?, 31 December
+    2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: orbits-and-blocks
+settings: {construction: Index exits by a natural number and a binary stream. Impose separate support conditions
+    on the two coordinates. At the terminal admit only hereditarily finitely supported relations.}
+arguments:
+- holds: [necessary-rigid-comprehension-r, necessary-atoms-are-strong-atoms-r, intensional-choice-r]
+  fails: [necessary-intensional-choice-r]
+  writeup: proof-profinite-infinite
+  revisions:
+  - date: '2027-01-01'
+    by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+    note: >-
+      Require finite pair support recursively at the terminal so every witness chosen there has a finite support.

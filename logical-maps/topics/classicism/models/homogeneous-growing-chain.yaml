@@ -1,0 +1,26 @@
+id: homogeneous-growing-chain
+name: A homogeneous chain of growing finite populations
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, A homogeneous chain of growing finite populations,
+    31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: exact-entrances-and-forests
+settings: {construction: 'Use [[full-omega-chain-new-individuals]] with a homogeneous sequence of increasing
+    finite populations.'}
+arguments:
+- holds: [necessary-potential-infinity-e, necessary-axiom-of-infinity-t, necessary-rigid-comprehension-r, necessary-relational-choice-r,
+    necessary-strong-atomicity-r, no-contingency-signature-r]
+  fails: [possible-infinity-e]
+  writeup: proof-homogeneous-growing-chain
+- holds: [necessary-barcan-relational, necessary-self-atoms-are-strong-atoms-r]
+  fails: [barcan-r, distinctness-necessary-r]
+  writeup: proof-full-clock-plain
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2027-01-01'

@@ -1,0 +1,16 @@
+id: self-witness-excludes-actual
+premises: [actuality, self-atoms-are-atoms-t, witnessed-possibility-r]
+conclusion: 'false'
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Self-atoms and witnessing exclude Actuality,
+    1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+proof: Apply the witness principle to two opposite conditions on a fixed signature constant under the same
+  actual guard. See the proof in the write-up.

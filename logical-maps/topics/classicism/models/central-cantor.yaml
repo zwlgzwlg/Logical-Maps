@@ -1,0 +1,48 @@
+id: central-cantor
+name: Central entrance to words
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, A central entrance to self-atoms on cylinders, 31
+    December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: alphabet-actions
+settings: {construction: 'Start with [[central-entrance]]. Restrict the alphabet and the rows admitted on words.',
+  case: central-cantor}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      central-cantor: {label: Cantor cylinders, text: Cantor cylinders.}
+      central-cantor-flat: {label: repeated integer rows on Cantor words, text: Repeated integer rows on Cantor
+          words.}
+      central-pair-flat: {label: repeated integer rows on binary words, text: Repeated integer rows on binary
+          words.}
+definition: '{{case}}'
+arguments:
+- when:
+    case: [central-cantor]
+  holds: [necessary-self-atomicity-r, self-atoms-are-strong-atoms-r]
+  fails: [necessary-atomicity-t]
+  writeup: proof-central-cantor
+- when:
+    case: [central-cantor, central-cantor-flat]
+  holds: [necessary-atoms-are-strong-atoms-r]
+  writeup: proof-central-cantor
+- holds: [modal-well-ordering-r, necessary-axiom-of-infinity-t]
+  writeup: proof-central-cantor
+- when:
+    case: [central-cantor-flat, central-pair-flat]
+  holds: [necessary-self-atoms-are-atoms-r, strong-atomicity-r, necessary-truths-are-nd-necessary]
+  fails: [necessary-modal-dot-three]
+  writeup: proof-central-cantor
+- when:
+    case: [central-pair-flat]
+  holds: [necessary-atomicity-r]
+  writeup: proof-central-cantor

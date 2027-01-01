@@ -1,6 +1,6 @@
 id: inextensible-comprehension-r
 name: Inextensible Comprehension
-category: comprehension
+category: bridges
 statement: Every relation, including a proposition, is coextensive with a inextensible one.
 formal: $\forall X^{\bar\sigma t}\, .\,\exists Y^{\bar\sigma t}\, .\,\operatorname{Inextensible}(Y)\land(X\equiv Y)$
 definitions: where $\operatorname{Inextensible}(Y):=\Box\forall X\, .\,(\forall\bar x\, .\,Y[\bar x]\to\Box

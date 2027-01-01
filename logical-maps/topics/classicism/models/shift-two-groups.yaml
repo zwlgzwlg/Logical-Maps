@@ -1,0 +1,19 @@
+id: shift-two-groups
+name: A shift with finite supports in two groups
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, A shift with permuted labels, 1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: orbits-and-blocks
+settings: {construction: Apply the left shift to finite-support tables. Two independent permutation groups
+    act on the first two rows.}
+arguments:
+- holds: [necessary-barcan-t, necessary-strong-atomicity-r, necessary-weakly-rigid-power-r, no-contingency-signature-r]
+  fails: [barcan-relational]
+  writeup: proof-shift-two-groups

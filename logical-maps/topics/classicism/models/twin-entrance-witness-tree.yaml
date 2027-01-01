@@ -1,0 +1,19 @@
+id: twin-entrance-witness-tree
+name: Folded witness trees with a free copy
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Give the folded passage a free copy, 31 December
+    2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: witness-trees-and-markers
+settings: {construction: Fold the witness trees while retaining a free copy.}
+arguments:
+- holds: [necessary-grz, necessary-self-atomicity-t, possibly-witnessed-possibility-r]
+  fails: [barcan-t]
+  writeup: proof-twin-entrance-witness-tree

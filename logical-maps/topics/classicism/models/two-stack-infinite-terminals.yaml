@@ -1,0 +1,21 @@
+id: two-stack-infinite-terminals
+name: Two stacks with infinite terminal domains
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two stacks with infinite terminal domains, 31
+    December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: two-stack-realizability
+settings: {}
+definition: At each terminal position use the full one-world hierarchy on the natural numbers. Each individual
+  projects to the same number at every position. Use zero and top for the names.
+arguments:
+- holds: [necessary-axiom-of-infinity-e, modalized-relational-choice-r, forcing-possibilism]
+  fails: [transversal-choice-r]
+  writeup: proof-two-stack-infinite-terminals

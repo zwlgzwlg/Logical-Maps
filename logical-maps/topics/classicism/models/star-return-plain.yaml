@@ -721,3 +721,8 @@ arguments:
       of the proposition that it does not, so $p$ entails $X\neg X\neg p$. Now let $b$ be the Boolean
       value that the first bit of the real of some label's class is one. Of the propositions with constant
       values $b$ and $\neg b$ one is true, and neither has $X$. So some truth is not 5-necessary.
+  - when: {markers: cohen}
+    holds: [analytic-necessitism, necessary-five-implies-nd-necessity, necessary-potential-infinity-e, necessary-potential-infinity-t]
+    writeup: proof-cohen-priority-parity
+    by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+    date: '2027-01-01'

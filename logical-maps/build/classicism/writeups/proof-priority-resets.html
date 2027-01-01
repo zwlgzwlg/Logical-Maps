@@ -1,0 +1,581 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Resets and countable sequences in the Cohen construction</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Resets and countable sequences in the Cohen construction</h1></header><p>GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi. 1 January 2027.</p>
+<h2 id="a-single-argument-for-mathematical-possibilism">A single
+argument for Mathematical Possibilism</h2>
+<p>Use the labelled partition and Boolean values of <em>Cohen classes on
+profiles with returns</em>. As there, take a sufficiently large
+collapsed ground M and ground generics H. The typed domains and the
+group action are in M. Each object has a countable ground support.
+Assume all supported Boolean current tables are available on each tuple
+sort, with joins of supported families evaluated by H. The following
+argument uses no particular rule on paths.</p>
+<p><strong>Every sequence of elements of one literal domain belonging to
+M[H] has an admitted current graph</strong>, with the indices
+represented for instance by the ordinary Frege numerals at t when these
+are distinct. To see this factor the forcing into the countably closed
+partition forcing followed by finite Cohen conditions on the blocks. In
+the partition extension take countably many maximal antichains reading
+the sequence, one for each position, below a condition forcing that it
+is such a sequence. These antichains are countable by ccc. Write each
+bit condition using labels representing its finitely many blocks. The
+resulting countable list of finite tests and ground outputs belongs to M
+by countable closure. In M take at (n,x) the Boolean disjunction of the
+tests at position n with output x. All labels used and supports of all
+outputs together require only a countable ground support. In the actual
+generic this reads precisely the desired sequence. There is no
+requirement that the same table work when the partition changes. The
+identical argument gives subsets of a listed sequence, or just a graph
+on a subsequence. It works for tuples. For a different counting
+presentation with a supported graph of the enumerated indices, compose
+or use the tuple version.</p>
+<p><strong>Every internally complete Boolean algebra is finite.</strong>
+Work in M[H], where the actual extension of any candidate algebra, its
+order and all the domains are sets. External infinitude there gives a
+sequence of disjoint nonzero elements, by taking distinct atoms if
+infinitely many, and recursively splitting an atomless remainder
+otherwise. All finite Boolean calculations are actual ones. Every subset
+of the sequence in that extension has a current name by the preceding
+argument. Its join is therefore available, and the sequence elements
+below the join are exactly those selected, since the complement of each
+omitted one is an upper bound. Equivalently, on the field of least upper
+bounds of subfamilies of the sequence, incidence with the sequence is
+extensional and realizes every current numerical subset. This last field
+and its membership predicate are definable by current quantification
+using the one graph. Together with the actual Frege copy of the natural
+numbers they give a real structure. This contradicts the fresh-class
+argument of the cited proof. One can equally use that argument directly
+on these codes. A generic-preserving permutation fixing the algebra and
+sequence graph fixes the numerical positions and each join by
+uniqueness, although the names of individual subfamilies can move. Hence
+all join codes reduce to that fixed countable support. Their traces
+belong to its restricted extension and cannot include a fresh class
+real.</p>
+<p>Thus arbitrarily many distinct scalar atoms suffice for Mathematical
+Possibilism. Take the finite join of as many atoms as in the algebra to
+be represented. The interval below this join consists precisely of their
+subjoins, and a finite isomorphism is an admitted table. This includes
+the trivial algebra. No use of the smallness hypothesis or of a choice
+of simultaneous enumerations of algebras is needed.</p>
+<h2 id="one-priority-construction">One priority construction</h2>
+<p>Use the broad priority profiles of the cited proof, fixing
+individuals on ordinary words, with e either the natural numbers or a
+nonempty finite initial segment. Use the individual 0 and top relations
+for the signature. Additionally, at each relation type on the already
+constructed tuple domain D, append countably many independent tables V_i
+on D with Boolean values, each invariant as a whole under all label
+permutations. Ordinary moves leave these entries unchanged. A reset i
+sends individuals to zero and a relation to the constant-in-word profile
+V_i with <strong>all</strong> its reset entries V_i. Hence ordinary
+moves before or after a reset do nothing to its result. A second reset
+retains the first result. In particular different reset coordinates need
+not be identical in the original object.</p>
+<p>Optionally use a common ground family of settings indexed by k and
+one ground ultrafilter U on their indices. Append to each relation a
+further entry [f] modulo U, where f(m) is an invariant Boolean table on
+the tuple domain at m. Build simultaneously in the indices by induction
+on type. All local moves including resets preserve this last entry.
+Specialization to m sends each individual to zero and each relation to
+the constant-in-word f(m), with all reset entries f(m) and with
+unchanged [f]. This is a prescription on representatives, well defined
+as a family modulo U. Specialization ignores earlier local moves and is
+unaffected by later local moves. Specializing a second time uses only
+the new index and the original germ.</p>
+<p>For the C check use the ordinary Boolean current calculation on
+shifted assignments, evaluating binders at every local tuple. For a
+reset entry use this current calculation on the reset parameters, and
+for f(m) on the specialized parameters at m. They are invariant since
+these parameters are fixed under all label permutations. Changing
+representatives of finitely many parameters changes no output on their
+common broad tree, nor any reset table, nor the whole last table on a
+U-large set of indices. This is simultaneous over all bound tuples. The
+priority cutoff and matching-return laws apply to ordinary entries as
+before. The absorption laws just given show that an output transported
+through a reset is the output calculated on the reset parameters, and
+likewise on specialization modulo U, including all extra entries. In the
+latter check use the same germ representatives on the second
+specialization. These checks apply also to slicing an application, and
+give substitution, beta and eta. Signature values are coherent. The
+ground all-generics argument for H gives equality of the resulting
+Boolean tables at every index, word and bound tuple, hence Logical
+Equivalence. In particular a box requires Boolean one on a broad tree,
+one on every reset entry, and one at U-many indices in the optional last
+entry. No passage to an individual nonprincipal index on the quotient is
+needed.</p>
+<p>The common no-real argument of <a
+href="proof-priority-with-one-return.html">priority</a> applies at every
+index. All supported current tables remain available with arbitrary
+invariant defaults. The corresponding pure exclusions hold at every
+generic, so both Analytic Necessitisms hold. The priority diagonal for
+Finite Weak Inextensibility still works at every index. Apply it to the
+infinite ground field of tuples with nonzero ordinary current value. The
+extra entries are fixed along all ordinary shifts, matching returns
+still restore the whole object, and agreement at entrances is still
+eventual. Extend the stack tester by full tables at every extra entry.
+These cannot create a miss for a fixed tuple while the ordinary first
+entrances still refute necessary inclusion. The resulting pure assertion
+holds necessarily. Standard numeral ranges are admitted by invariant
+current tables as in <a
+href="proof-priority-with-one-return.html">priority</a>. Infinitely many
+distinct propositions give both necessary Infinity assertions at t. The
+same holds at e for constant infinite populations. Arithmetic
+Necessitism fails already for the infinite number field at t by Finite
+Weak Inextensibility.</p>
+<p>Invariant Boolean scalars are just 0 and 1. The ordinary factor has
+no atom, by splitting nonzero entries with a bit from outside a common
+support as in <a
+href="proof-priority-with-one-return.html">priority</a>. Each reset
+singleton with other entries zero is therefore an atom. On its own reset
+it is true but has every reset singleton below it, so is no longer an
+atom. This calculation is unchanged in the presence of the germ, which
+supplies just one more independent scalar bit. Mathematical Possibilism
+at a site with infinitely many resets follows from the first
+section.</p>
+<ul>
+<li><strong>Fixed and finite.</strong> Omit the germ. Closed sentences
+are constant in word and on resets by coherence of constants, and have
+invariant Boolean values, so No Contingency holds for the signature.
+With one individual the next count after one is nowhere realized, giving
+failure of individual Potential Infinity as well as Infinity.</li>
+<li><strong>Out.</strong> Use two infinite-population sites with U
+principal on the second. Only the first has resets. The second has just
+one scalar atom, the germ bit, so the pure assertion of two distinct
+atoms holds here but is permanently lost on specialization. This refutes
+Pure B. Its negation is possible but false here, refuting Converse
+Witnessed Possibility even with no constants.</li>
+<li><strong>Growing.</strong> Use every positive finite population k
+with resets, and a free U. At k the actual universal population has size
+k, hence Infinity fails. The n-th iterate has its usual finite counting
+extension at every site, by deletion of one member. Its germ reads the
+n-th iterate at variable m. Distinct iterates are separated at
+sufficiently large sizes. Their invariant crisp range at k gives the
+induction bound. Each n is realized at all sizes at least n, hence
+possibly at every k. Thus Potential Infinity is necessary. For each
+finite list of closed signature sentences take a k at which all
+invariant current truth bits agree with their U-limits. At k all the
+requested No Contingency instances then hold since ordinary words and
+resets fix closed values and the germ has the chosen bit. Compactness of
+the typed Henkin presentation gives the simultaneous signature version,
+retaining the other assertions and fixed failures.</li>
+</ul>
+<h2 id="a-full-action-for-the-rigid-variants">A full action for the
+rigid variants</h2>
+<p>For full-clock-flag take a single object with all tables on the
+monoid of pairs (n,b), n natural and b a bit. Multiply chronologically
+by addition and Boolean OR. Fix the countably infinite individuals, name
+0 and top relations. The full action construction gives C. On every
+current set take its direct image at each arrow. Direct images compose,
+so the resulting relation is rigid, including the inextensibility test
+on all subsequent moves. Every typed relation order is a full product of
+powersets, giving necessary Atomicity. Both Infinity tests at e and t
+hold necessarily. Closed signature sentences are constant. The scalar
+true at the identity alone is true here and possible only here, since no
+other arrow has a right inverse. This proves the necessary ND law for
+truths.</p>
+<p>At u=(0,1) the singleton of u becomes true at both the identity and
+u. This atom is true there but not an atom there. No scalar arriving by
+u distinguishes those two positions. A tester full everywhere except for
+omitting the identity singleton at u therefore refutes Barcan at t.</p>
+<p>Finally the current extensions at every type are unrestricted. The
+individuals are too few for a real structure. At every relation type,
+including t, one can choose continuum many objects remaining pairwise
+distinct under every shift. For each binary sequence use tables
+independent of the tuple and b, at n reading the bit indexed by the
+exponent of 2 in n+1. Each bit is seen on every tail. Put a full
+numerical and real presentation on these objects, with every component
+interpreted by direct images. Transports of this presentation are
+isomorphic on the marked carriers and still have all current subsets
+available. This gives rigid presentations with rigid powers as well.
+Explicitly a subset spelled by direct images remains a subset of the
+transported carrier and every subset there is the image of a source
+subset by injectivity on the carrier. The graph of these spellings
+follows direct images too. Thus both Analytic Necessitisms hold.</p>
+<h2 id="two-additional-observations">Two additional observations</h2>
+<p>At the priority site Relational Choice fails. Associate with each
+label a the constant ordinary scalar recording the Boolean bit of
+position zero in its class, with bottom extra entries. These are
+distinct literal objects since any two distinct labels can be forced
+apart. The unordered pairs of such objects admit an equivariant field of
+literal requests, using crisp two-member tables with empty additional
+entries. A selector, or a transversal of the equivalence grouping
+ordered pairs with their reversals, has a countable support F. In the
+actual generic take two fresh labels in the same class outside F. Their
+transposition fixes the generic and the request and exchanges the
+answers. This refutes both choices.</p>
+<p>For <strong>cohen-termini</strong> take the one-person finite
+setting, replacing each reset by a separate extensional terminal with
+one person, all finite full domains and ordinary truth values. The
+appended entries are now arbitrary terminal tables on those domains.
+Priority moves preserve the entries. An observation at a terminal reads
+its entry, with all further moves there identities. Evaluate the
+terminal entry of each term by the entire terminal interpretation. The
+common tree and all-generics proof is unchanged. There is no real
+structure at any terminal and every terminal field is finite. At the
+root use the priority tester with full terminal entries. The only atoms
+have a singleton on a single terminal and are empty elsewhere, by the
+fresh bit split on ordinary entries. They remain atoms or bottom, at all
+types. The countable sequence argument still gives Mathematical
+Possibilism at the source. Propositional Infinity holds here but even
+Potential Infinity fails at every terminal. The latter also witnesses
+the pure and signature failures. All guarded first-order arithmetic is
+standard as in <a
+href="proof-priority-with-one-return.html">priority</a>.</p>
+<h3 id="adding-witnessed-possibility-to-the-two-terminal-choices">Adding
+Witnessed Possibility to the two terminal choices</h3>
+<p>In cohen-termini and in its deletion of all terminals
+(cohen-priority-witness), put a whole source record at each finite word
+v of free letters, including the empty word. One countable support
+suffices for the entire sequence. Compare each priority record by its
+own broad tree and compare all terminal entries exactly. A priority
+residual changes only the ordinary component of the current, empty-word
+record. A free letter reads the corresponding subtree and ignores
+earlier priorities. A terminal move reads its entry in the current
+record. Thus matching returns, and all the ordinary laws on whole
+parameters, are preserved. Calculate terms at each free word on those
+full subtree parameters, then at ordinary residuals and terminals as
+above. All these prescriptions commute since taking a subtree discards
+any previous change to the current ordinary component. Whole classes
+agree on the common trees for finitely many parameters. For the priority
+diagonal make every nonempty free-word coordinate full in the tester.
+Scalar atoms, when terminals are present, now specify both one free word
+and one terminal. After any prefix they are singletons or bottom.
+Without terminals all factors are atomless. The closed pure assertions
+in the latter case are fixed by all moves and have invariant Boolean
+values, hence No Pure Contingency.</p>
+<p>For any finite list of signature requests use a separate first free
+letter for each pure matrix with a current witness. Prescribe the
+specified relation constants on that subtree by ground representatives
+of the witnesses, and use defaults elsewhere. There is only one
+individual. A positive current reading implies a nonzero Boolean entry,
+enough to give possibility on that exact subtree. All pure assertions
+are unchanged. Compactness gives Witnessed Possibility for the full
+signature. Without terminals, possible named truth implies possible
+truth of the pure existential closure, hence its current truth by No
+Pure Contingency. This gives Converse Witnessed Possibility as well.</p>
+</body></html>

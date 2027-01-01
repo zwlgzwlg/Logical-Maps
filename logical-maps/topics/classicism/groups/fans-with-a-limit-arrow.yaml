@@ -80,6 +80,7 @@ parameters:
           Evaluate at $R$.
 order:
   - ultralimit-fork
+  - replicated-leaves
   - limit-fan
   - pair-switching-fan
   - free-loops-with-labelled-entrances

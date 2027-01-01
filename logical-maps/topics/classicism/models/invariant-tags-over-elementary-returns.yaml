@@ -87,6 +87,11 @@ arguments:
       everything up to $i$ and moves the other indices the condition mentions, $j$ among them, to new
       places. It fixes $f$ and $x$, and it takes the condition to one compatible with it, which forces
       that $f(x)$ is a different one of the generic reals. That is a contradiction.
+  - holds: [intensional-choice-r, necessary-actuality]
+    fails: [atomicity-t, rigid-power-r]
+    writeup: proof-invariant-tags-over-elementary-returns
+    by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+    date: '2027-01-01'
 meets:
   dedekind-infinite-individuals-everywhere: >-
     The individuals are the reals of the world, sets of natural numbers. The function taking a real $x$

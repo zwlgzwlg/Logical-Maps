@@ -1,0 +1,17 @@
+id: finite-weak-inextensibility-from-scalar-atoms-and-two-hats
+premises: [atomicity-t, finite-weak-rigidity-r, two-hat-implies-nd-necessity]
+conclusion: finite-weak-inextensibility-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Weakly inextensible fields at a scalar atom, 31
+    December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+proof: At an atom preserving the hypotheses, label each member of the field by its haecceity restricted to
+  a second true proposition. The labels together with the empty relation form a weakly rigid field. See the
+  write-up.

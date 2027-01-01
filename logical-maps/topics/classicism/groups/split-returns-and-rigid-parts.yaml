@@ -1,0 +1,8 @@
+id: split-returns-and-rigid-parts
+name: Returns and rigid parts
+about: A return restores a recorded value. The test for a rigid part asks whether an admissible selection on
+  the later field lifts through the entrance.
+definition: '{{construction}}'
+arguments: []
+parameters:
+  construction: {text: 'Sites, moves and the evaluation point.'}

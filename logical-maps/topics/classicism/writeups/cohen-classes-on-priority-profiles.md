@@ -51,6 +51,27 @@ an infinite ground set since it contains every current instance. The proof requi
 
 So every current tuple passes necessarily. At **each** first entrance $H_{j,n}$, however, $F$ retains a nonzero Boolean entry at $b_n$ and the tester omits it. Inclusion lacks Boolean value one there regardless of the selected generic. This proves Finite Weak Inextensibility in both priority versions. Without exits this is necessary, as is propositional infinity. There too the standard numerals at $t$ are distinct, by counting crisp finite subsets of the propositions. They obey $I_t^*$ necessarily and form an infinite current number field. That field fails weak inextensibility by the same test, refuting Arithmetic Necessitism.
 
+## Arithmetic with infinitely many individuals
+
+In the [two-exit version](cohen-priority-two-ordinary-frames.html) and the
+[version with one return](proof-priority-with-one-return.html), each site
+has infinitely many individuals. Every relational type is infinite too,
+already by varying a constant Boolean value. At each type a crisp predicate
+can select any given finite set since finitely many supports have countable
+union. So the numerals are distinct, witnessed by the finite sizes they count.
+
+At every site their range is a ground set fixed by label permutations.
+Its crisp predicate is inductive, hence there are no other numbers. The
+ordinary addition and multiplication recursions on these numerals give
+supported graphs too. They witness the upper bounds in the definitions by
+closure, and finite induction forces every required entry. Thus at each
+counting type every arithmetical sentence has its usual verdict at every
+generic and every observation, giving Necessity of Arithmetic. This does
+not require the number field to be rigid.
+
+This calculation for the two versions is due to GPT-6.3 Astra (OpenAI),
+prompted by Daniel Kodsi, 31 December 2026.
+
 ## No real number structure
 
 We use only countable ground supports, equivariance of the current Boolean tables, and admission of all supported current predicates. In particular the argument applies to *each* site including the two additional exits and the satellite below.

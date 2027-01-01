@@ -1,0 +1,20 @@
+id: stone-short-e
+name: A Stone space with a singleton terminal population
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, One shared continuation across a Stone space,
+    1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: split-returns-and-rigid-parts
+settings: {construction: Use the shared tail over the Stone entrance with a singleton terminal population.}
+arguments:
+- holds: [analytic-necessitism, axiom-of-infinity-e, forcing-possibilism, modal-well-ordering-r, necessary-axiom-of-infinity-t,
+    necessary-boolean-completeness-t, second-order-analytic-necessitism]
+  fails: [necessary-potential-infinity-e]
+  writeup: proof-stone-shared-tail

@@ -1,0 +1,19 @@
+id: star-retraction
+name: Atomic retraction indexed by pairs
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Atomic retraction indexed by pairs, 31 December 2026.
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+definition: >-
+  At the root take a singleton individual, finitely supported rows and forecasts indexed by unordered pairs, modulo finite disagreement. Use all free ultrafilters on the pairs at entrances and return by projection.
+arguments:
+- holds: [necessary-atomicity-r, necessary-countable-boolean-completeness-r, plenitude-r, necessary-boolean-completeness-t]
+  fails: [boolean-completeness-r]
+  writeup: proof-star-retraction

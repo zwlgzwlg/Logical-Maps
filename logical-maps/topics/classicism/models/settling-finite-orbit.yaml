@@ -1,0 +1,19 @@
+id: settling-finite-orbit
+name: A finite orbit with eventual constancy
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Where are the atoms in the Cantor cluster model?,
+    31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: orbits-and-blocks
+settings: {construction: Keep the finite orbit at the Cantor cluster. Require eventual constancy at the successor.}
+arguments:
+- holds: [necessary-grz, necessary-strong-atomicity-t, necessary-atomicity-r, no-contingency-signature-r]
+  fails: [atoms-are-self-atoms-r]
+  writeup: proof-settling-finite-orbit

@@ -69,3 +69,7 @@ arguments:
     text: >-
       A terminal defeats the persistence of a number structure. The two readings at the other points still
       disagree on arithmetic.
+  - holds: [necessary-atoms-are-self-atoms-t]
+    writeup: homogeneous-wi-atom
+    by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+    date: '2026-12-31'

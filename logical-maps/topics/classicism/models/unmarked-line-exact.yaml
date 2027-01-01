@@ -1,0 +1,20 @@
+id: unmarked-line-exact
+name: Unmarked line exact
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, An optional exact observation on the same line,
+    1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: limits-and-observations
+settings: {construction: 'Add an exact observation to the unmarked rational line, retaining the finite supports
+    on the ordinary rows.'}
+arguments:
+- holds: [barcan-r, finite-inextensibility-r, signature-b-r, weakly-inextensible-comprehension-r]
+  fails: [two-hat-implies-nd-necessity]
+  writeup: proof-unmarked-line-exact

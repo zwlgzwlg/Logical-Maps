@@ -1,0 +1,21 @@
+id: finite-erasures-with-return
+name: Finite erasures with an eventual return
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Erasures with an eventual return, 1 January
+    2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: forcing-and-analysis
+settings: {construction: Add a return using eventual agreement to the erasure construction described in
+    the second part.}
+arguments:
+- holds: [analytic-necessitism, axiom-of-infinity-t, countable-boolean-completeness-t, finite-inextensibility-r,
+    necessary-axiom-of-infinity-e, second-order-analytic-necessitism]
+  fails: [finitude-r]
+  writeup: proof-finite-erasures-with-return-combined

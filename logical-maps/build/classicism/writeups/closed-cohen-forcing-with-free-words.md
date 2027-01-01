@@ -4,6 +4,7 @@
 
 ## Package
 
+- **Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
 - **Logical Necessity.** The Logical Necessity schema: necessity at distinct matching constants is equivalent to universal truth of the pure-formula. Preserve the side conditions of Witnessed Possibility.
 - **□Rigid Comprehension.** Necessarily, every relation, including a proposition, is coextensive with a rigid one.
 - **□Tame Rigidity.** Necessarily, every weakly rigid relation, including a proposition, is rigid.
@@ -14,6 +15,7 @@
 - **Analytic Necessitism.** If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type $\sigma$.
 - **□Vanishing Actuality.** Necessarily, there is an actual-world proposition that is, necessarily, impossible if false.
 - **□Truths are ND-necessary.** Necessarily, every truth is ND-necessary. In C this is the identity $\Box_{\ne}=\lambda p\, .\,p$.
+- **¬ Atomicity (type t).** Every non-bottom proposition has an atom below it.
 - **¬ Rigid Power.** If a relation is rigid, so is the property of being a rigid relation that entails it.
 - **¬ Weakly Rigid Power.** If a relation is weakly rigid, so is the property of being a weakly rigid relation that entails it.
 - **¬ Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
@@ -32,6 +34,10 @@ Let $Q$ consist of the countable partial functions from omega-one to two. Start,
 *A member of the group Homogeneous forcing with free words, which supplies this definition with the record's settings, and the arguments marked as shared.*
 
 ## Arguments
+
+### Holds Mathematical Possibilism. Fails Atomicity (type t).
+
+*Write-up: [proof-independent-rows](proof-independent-rows.html). By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2027-01-01.*
 
 ### Holds Logical Necessity, □Rigid Comprehension, □Tame Rigidity, □Boolean Completeness, □BF, Modal Well-Ordering, □Strong Actuality.
 

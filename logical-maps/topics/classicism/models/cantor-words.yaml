@@ -1,0 +1,40 @@
+id: cantor-words
+name: Words with restricted symmetries
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Direct images and symmetries of words, 31 December
+    2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: alphabet-actions
+settings: {construction: 'Take finite words on an alphabet, composed in chronological order. Restrict the permitted
+    rows by the symmetries of the letters.', case: cantor-words}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      cantor-words: {label: Cantor alphabet with natural-number individuals, text: Cantor alphabet with natural-number
+          individuals.}
+      narrow: {label: unrestricted first position and countable pins thereafter, text: Unrestricted first position
+          and countable pins thereafter.}
+definition: '{{case}}'
+arguments:
+- when:
+    case: [cantor-words]
+  holds: [necessary-axiom-of-infinity-e, necessary-axiom-of-infinity-t, necessary-barcan-r, necessary-intensional-choice-r,
+    necessary-rigid-power-r, second-order-analytic-necessitism]
+  fails: [atomicity-t]
+  writeup: proof-cantor-words
+- holds: [necessary-rigid-comprehension-r, no-pure-contingency-r]
+  writeup: proof-cantor-words
+- when:
+    case: [narrow]
+  holds: [necessary-strong-atomicity-t, forcing-possibilism]
+  fails: [barcan-t]
+  writeup: proof-cantor-words

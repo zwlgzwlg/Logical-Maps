@@ -121,3 +121,7 @@ arguments:
       others of the same colour. Consider the atom true only at the entrance to $z$ given by $b_j(w)$
       and that colour. Carried along $b_j(w)$ to $s$ it becomes the proposition true at all the arrows
       from $s$ to $z$ of that colour, and it is not an atom there.
+  - holds: [necessary-rigid-comprehension-r]
+    writeup: proof-cantor-family-of-retractions
+    by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+    date: '2026-12-31'

@@ -1,0 +1,19 @@
+id: ordered-stack-with-cantor
+name: Ordered stack with Cantor translations
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Carrying an omission by a proposition, 31 December
+    2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: exact-entrances-and-forests
+settings: {construction: 'Use the same translations on the ordered stack, preserving its levels.'}
+arguments:
+- holds: [necessary-finite-weak-inextensibility-r, necessary-modal-dot-three, necessary-atomlessness]
+  fails: [five-implies-nd-necessity]
+  writeup: linear-local-barcan

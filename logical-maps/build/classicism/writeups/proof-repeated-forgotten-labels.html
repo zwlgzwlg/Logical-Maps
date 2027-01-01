@@ -1,0 +1,464 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Forgetting an exit label at every level</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Forgetting an exit label at every level</h1></header><p>GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi. 1 January 2027.</p>
+<p><strong>Result.</strong> One model has No Contingency for the
+signature, hence Converse Witnessed Possibility, and at every level
+Strong Atomicity at all types, Boolean Completeness at all relational
+types, Intensional Choice, Weak Rigid Comprehension, Barcan at every
+type and Actuality. Rigid Power fails already for a bound of type tt.
+This adapts <a href="proof-forgotten-labels.html">forgotten-labels</a>
+to isomorphic tails. The two letters in the composite are different to
+avoid overlapping replacements. The labels used to distinguish members
+after the first letter become invisible at the end of the composite.</p>
+<h3 id="tables">Tables</h3>
+<p>For every integer k ≥ −1 use a disjoint copy I_k of a fixed
+uncountable set. At each level k ≥ 0 use these arrows, freely composing
+them in travel order.</p>
+<ul>
+<li>a,b and c_i for i in I_{k−1} lead to level k+1.</li>
+<li>d_i for i in I_k leads to level k+2.</li>
+</ul>
+<p>The empty path is the identity. Individuals are the natural numbers
+with identity transports. Interpret constants in any signature by zero
+and top at every level. The product of the permutation groups of the I_k
+acts by relabelling. A pin is a countable set of labels, fixed
+pointwise. At level k all local objects will be unaffected by
+permutations below I_{k−1}.</p>
+<p>Induct on types simultaneously at all levels. A relation at k has one
+extension on the entire local argument domain at the end of each finite
+path w from k, including the empty path. Use the empty tuple for
+propositions. Relabel paths and argument tuples simultaneously. Admit
+tables X with a pin M satisfying both requirements below.</p>
+<ol type="1">
+<li>Permutations fixing M preserve the table.</li>
+<li>For every path u ending at j, every i in I_j outside M and every
+suffix v from j+2, X(u d_i v) = X(u a b v) as whole extensions.</li>
+</ol>
+<p>All indices on letters are those available at the level where the
+letter is used. Enlarging a pin preserves the conditions. Relabelling
+carries admitted tables to admitted tables and only levels from k−1 on
+can act at k. Transport h_u restricts the table by prefixing u. This is
+admitted by adjoining the letters’ labels in u to a pin. Relabelling and
+transport satisfy g(h_u X) = h_{gu}(gX).</p>
+<p>Call a path free if it contains no consecutive a b. <strong>Any
+equivariant assignment on free paths with a countable pin M has a unique
+admitted completion.</strong> Replace each occurrence of a b, starting
+at j, by a d_i with i in I_j outside M. Occurrences are disjoint and no
+new a b is formed. The answer is independent of the choices. Indeed the
+labels of I_j previously occurring in a path using a b at j are absent
+everywhere else on it, since I_j can label only d at j or c at j+1. They
+cannot occur in the endpoint domains either, which use levels j+1 and
+higher. Thus changing a fresh i is an allowed permutation with trivial
+action on the whole argument domain. The completion is equivariant and
+obeys condition 2, since one may make the indicated replacement first.
+Enlarging M leaves it unchanged. Conversely condition 2 recovers all
+values this way. Comparing on free paths suffices for inclusion by
+taking a common pin.</p>
+<h3 id="c-and-the-common-positive-signs">C and the common positive
+signs</h3>
+<p>Use ordinary current truth on each level. Application takes sections
+using the transported argument on every path. Abstraction evaluates the
+body on the transported parameters and all fresh local arguments at each
+endpoint. For condition 1 use term equivariance under simultaneous
+relabelling, which permutes every full local quantifier domain
+bijectively. For condition 2 take a common pin of the finitely many
+parameters. Their images under u d_i and u a b are literally identical
+by condition 2 for all suffixes. Thus even the whole rows of the
+abstract agree, with no restriction on fresh arguments. The same
+verifies sections, connectives and quantifiers. Associativity gives
+commutation with transport, substitution and the conversions. Current
+singleton tests are available at every type, using the tuple pin and the
+empty path alone. Identity is literal equality. Equality of all rows on
+all local arguments gives equality of tables, which verifies the C rule
+for theorem-equivalent bodies. Boxes test all paths, and entailment is
+rowwise inclusion. All tails are isomorphic by shifting levels and
+matching the corresponding label sets, preserving the constants. This
+proves the signature claim and in particular Converse Witnessed
+Possibility.</p>
+<p>Every nonbottom table has an occupied free row by completion. A
+singleton tuple confined to that free row is admitted by pinning the
+tuple and the path labels. It is empty on every other row, since generic
+replacements for a nonfree path avoid those labels. Its transports are
+either zero or again confined to a singleton on a free row, giving
+Strong Atomicity. The singleton scalar at the empty path gives
+Actuality.</p>
+<p>For Boolean Completeness take rowwise unions on free paths over a
+presently admitted family. The family pin fixes the assignment by
+equivariance of transport, so completion gives a join by the inclusion
+test. Likewise take the direct images of any present extension on free
+paths. Completion agrees currently, includes all transported original
+members by comparison with each tuple haecceity, and is included in
+every table necessarily accepting those members by free-path comparison.
+This is a weakly rigid copy.</p>
+<p>For Intensional Choice take a necessarily inhabited table with pin M.
+There are only countably many orbits of free paths over M. Each word has
+finite length, with the countably many pinned labels and otherwise only
+fresh labels to record, up to their equality pattern. On each orbit the
+extension is literally constant. In fact the permutations matching two
+paths over M can be confined to the indices used on the path, all
+strictly below the first level used by the endpoint domains. Choose the
+same one tuple for that whole orbit. Adjoin the pins of these countably
+many choices to M. The resulting free-path singleton assignment is
+equivariant over this larger pin. Completion gives a singleton on every
+path and is included in the original table.</p>
+<p>Each transport is onto. For an arbitrary whole relation X at the next
+point, lift through b or a specified c_i by placing X below that prefix
+and zero elsewhere. For d_i do the same, pinning i as an exception. For
+a place X below a and h_b X below every d_i, leaving other cones and the
+current row empty. This last prescription satisfies condition 2 already
+at the empty prefix, and all remaining comparisons are inherited. These
+lifts and unchanged individuals give Barcan at all types.</p>
+<h3 id="the-missed-rigid-part">The missed rigid part</h3>
+<p>A table is rigid exactly when it gives the direct images of its
+present field along all paths. At each step weak persistence gives one
+inclusion and weak inextensibility the other, since at a single letter
+one may exclude one unwanted tuple on that row alone. Iterate for rigid
+tables. Conversely exact images give rigidity by composition.</p>
+<p>Fix level k. For i in I_k take the proposition x_i true just on paths
+a c_i and d_i. Let y be true just on a b and every d_i. These are
+admitted, with pin {i} and empty pin respectively. Let F have for its
+current members the x_i and y and at every path their direct images. Its
+table is equivariant without pins. At a b the images are bottom and the
+scalar true just at the empty path. These are exactly the two images at
+each d_i as well. Every longer path has only bottom. Thus F is admitted
+and rigid.</p>
+<p>After a, the images of the x_i are the distinct scalars true just on
+c_i, and that of y is true just on b. Take the part Z consisting of all
+the former with their exact images on every continuation. This is
+admitted at k+1 with empty pin since all paths of length at least two in
+level increments have only bottom. It is a rigid part of h_a F.</p>
+<p>If a rigid part of F transported to Z, distinctness at a would force
+its present members to be precisely all the x_i. At a b their only image
+is bottom, whereas at every d_i they have both images. This violates
+condition 2 for any countable pin. Thus the property of being a rigid
+part of F has a member at a outside the image of its present members.
+The tester excluding Z just on that free row witnesses failure of weak
+inextensibility. This refutes Rigid Power, and the same field of the x_i
+lacks any rigid copy.</p>
+</body></html>

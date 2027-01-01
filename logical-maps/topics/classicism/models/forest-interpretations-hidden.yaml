@@ -1,0 +1,20 @@
+id: forest-interpretations-hidden
+name: Forest interpretations hidden
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Return forests with different signatures and
+    projections, 1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: Σ with infinitely many names of every type
+group: witness-trees-and-markers
+settings: {construction: Use the interpretation site with a two-element group at the terminal and allow
+    only constant terminal entries at the source.}
+arguments:
+- holds: [finite-inextensibility-r, forcing-possibilism, possibility-plus-r, relational-choice-r, witnessed-possibility-r]
+  fails: [barcan-t]
+  writeup: proof-forest-interpretations-full

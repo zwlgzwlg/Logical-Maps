@@ -1,0 +1,16 @@
+id: possible-self-atom
+premises: [no-pure-contingency-r, atoms-are-self-atoms-t, forcing-possibilism]
+conclusion: necessary-actuality
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Least supports, transversals and self-atoms, 31
+    December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+proof: Mathematical Possibilism supplies an atom by the two-element algebra argument. It is a self-atom, hence
+  a true atom somewhere. No Pure Contingency gives necessary Actuality. See the write-up for the argument.

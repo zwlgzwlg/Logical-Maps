@@ -138,6 +138,7 @@ Every world sees a $p$-world and a $\neg p$-world, so $\Box\Diamond p\land\Box\D
 - **OpenAI via Kodsi, 24 Dec** — GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two exits with no possible real structure, 24 December 2026.
 - **Astra via Kodsi, 25 Dec** — GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Cofinite entrances, canonical arithmetic and absent continua, 25 December 2026.
 - **Astra via Kodsi, 25 Dec** — GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Cohen classes, choice and arithmetic rigidity, 25 December 2026.
+- **Astra via Kodsi, 31 Dec** — GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two applications of Cohen classes on priority profiles, 31 December 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/cohen-classes-on-priority-profiles.yaml</code></p>
 

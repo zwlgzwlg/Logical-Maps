@@ -181,3 +181,14 @@ The singleton-root coalesced model still awaits an expansion to the fixed
 nonlogical signature; its record explains this separate obligation.
 Two results reported without proofs in the draft retain pending verification status.
 No record claims an independent human check or Lean verification.
+
+
+## Conditional countermodels
+
+::: theorem {#embedding-bounds}
+title: elementary embeddings and failures of comprehension
+credit: OpenAI Codex and GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 31 December 2026
+writeup: proof-relative-embeddings
+---
+A finite elementary embedding hypothesis gives set countermodels to 85 implications. Conversely, a set countermodel to any one of them yields a set model of ZFC with an ineffable cardinal. The exact strength remains open. The map excludes these conditional refutations from its totals.
+:::

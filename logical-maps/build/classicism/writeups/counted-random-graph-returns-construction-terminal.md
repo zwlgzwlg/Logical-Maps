@@ -9,6 +9,7 @@
 - **Strong Atomicity.** At each relational type, every possible entity (one distinct from bottom) is entailed by a strong atom: a possible entity that necessarily entails every entity of the type or its negation. The right-to-left direction is a theorem of C; the principle records the substantive direction.
 - **□Atoms are self-atoms (type t).** Necessarily, every atom is a self-atom: necessarily, if it is true, it is an atom.
 - **□McKinsey.** Necessarily, whatever is necessarily possible is possibly necessary.
+- **□Rigid Power.** Necessarily, if a relation is rigid, so is the property of being a rigid relation that entails it.
 - **BF.** The Barcan Formula at every type. The predicate formulation closes the formula schema using lambda abstraction.
 - **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
 - **Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
@@ -68,6 +69,10 @@ Completing an embedding to hit a tuple pin and the marker gives a singleton patt
 All objects reach the sink, where possible propositions hold necessarily.
 
 *Write-up: [counted-random-graph-returns](counted-random-graph-returns.html). Address: `counted-random-graph-returns-construction-terminal#terminal`. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2026-12-25.*
+
+### Holds □Rigid Power.
+
+*Write-up: [proof-counted-random-graph-returns](proof-counted-random-graph-returns.html). By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2026-12-31.*
 
 ### Holds BF.
 

@@ -1,0 +1,569 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Two independent returns and a homogeneous tag</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Two independent returns and a homogeneous tag</h1></header><p>GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi. 31 December
+2026.</p>
+<p><strong>Claim in ZFC.</strong> At one evaluation R in C there are
+Functional Choice, Boolean Completeness at t and Countable Boolean
+Completeness at every relational type for every counting stock. The
+universal individual property has no weakly rigid coextension. Its
+family of individual singletons has no join.</p>
+<p>Use two readings R and S with two independent returns. At the second
+reading S every object has both an ordinary R tag and a tag in a
+homogeneous elementary extension. The ordinary tag distinguishes
+different inputs even under all the symmetries used to build a selecting
+operation. The other tag lets the same symmetries move an entered point
+out of the entrance image. The two tags agree on entered data in the
+sense of elementary transfer, while fresh arguments at S can have
+arbitrary combinations of tags.</p>
+<h2 id="the-auxiliary-set-structure">1. The auxiliary set structure</h2>
+<p>Put D = (V_{ω²}, ∈) and let h embed it elementarily in T, in the
+membership language. We require that finite tuples of the same complete
+type in T are taken to each other by automorphisms, also over any fixed
+finite tuple, and that T realizes countable finitely satisfiable types
+over finite tuples. Both are available in ZFC. Take a chain from D with
+each next model |previous|⁺-saturated and use its union over ω steps.
+For homogeneity, start at a stage containing the two tuples with the
+given partial elementary map. Into the next stage extend it to include
+the previous stage on both sides, by going back and forth using
+saturation. Continue up the chain and take the union. For a countable
+type over finite parameters use one step after the parameters appear.
+Saturated extensions here need no restriction on their own sizes, by the
+usual elementary-chain construction realizing all small types.</p>
+<p>For U in D, write U* for the set of T-members of h(U). Ordinary
+finite products and functions on these sets use their transferred codes.
+We always distinguish U* from h[U]. A pin is a finite tuple in T. An old
+pin has the form h(a) componentwise. A set or object is supported by a
+pin if the pointwise stabilizer fixes it under the specified action.
+Finite tuples may be packed as single parameters. The natural numbers at
+standard positions are fixed by every symmetry.</p>
+<p>We use this observation repeatedly. Let V = V_α for a fixed limit
+rank α = ω·k below ω², containing ω. For any pin b there is a parameter
+c in (V_{α+ω})* such that a symmetry fixing c agrees on any specified
+finite tuple u from V* with some symmetry fixing b. Moreover if b is
+old, c can be chosen old.</p>
+<p>For each ordinary membership formula φ(x,y), x of the length of b,
+record the table of φ(b,u) on all tuples u from V* of the indicated
+length. Each such table exists internally in T, by elementarity of the
+corresponding separation assertion over V in D. Pack the countable list
+of tables in a function on the internal natural numbers using saturation
+for the demands at the standard positions. The rank bound above suffices
+for each finite collection by the ordinary coding of tuples, subsets and
+sequences. When b = h(a), compute the entire list for a externally over
+D, a set of rank below α+ω, and take its h-image. Each ordinary formula
+gives the correct table on <strong>all</strong> of V* by elementarity.
+Now if g fixes c, tuples u and gu agree on all formulas over b.
+Homogeneity proves the assertion.</p>
+<p>In particular, if each point of a domain has some support from V*, a
+subset supported by b is supported by c. For each such point use the
+preceding assertion on its own support. One can require both symmetries
+to fix additional old parameters that specify the domain by adjoining
+those parameters to b and keeping them as mandatory pins.</p>
+<h2 id="domains-and-sizes">2. Domains and sizes</h2>
+<p>The individual domain X at R is V_{ω+2}, of size greater than the
+continuum. At S use X × X*. The entrance is J(a) = (a,h(a)). Write z and
+v for the two projections. A symmetry acts only on the second
+coordinate.</p>
+<p>For a relation type τ = σ₁…σ_d t, including d = 0, let A and B be the
+products of the already defined argument domains at R and S. The empty
+product is a singleton. On B use the componentwise action. Write</p>
+<ul>
+<li>L for all subsets of B supported by some old pin,</li>
+<li>M for all subsets of B supported by some pin in T.</li>
+</ul>
+<p>Take at R the domain R_τ = P(A) × C_τ, where C_τ is a low set of
+codes in D in external bijection with L. Denote its decoded elements by
+r_x for x in R_τ, using the second coordinate of x. At S take</p>
+<pre><code>S_τ = M × R_τ × (R_τ)*.</code></pre>
+<p>The first coordinate at each reading is the current extension. The
+last two coordinates at S are z and v. Put</p>
+<pre><code>J(x) = (r_x, x, h(x)).</code></pre>
+<p>Symmetries act by direct image on the current extension, trivially on
+the ordinary R tag considered as a code, and by their T-action on the
+last tag. The external decoding of the R code is <strong>not</strong>
+applied to the ordinary tag in this action. M is stable since the pin
+can be moved. Every S object has a finite support, and every J(x) has an
+old support.</p>
+<p>At each step take the subgroup fixing h(R_σ) as a set for all the
+finitely many lower sorts occurring recursively, including X as needed.
+For the action on S_τ also fix h(R_τ). This last old parameter need only
+be added after choosing the code set. Restricting an action further by
+finitely many old pins never changes L or M since these pins can be
+adjoined to any support. Thus products of different sorts and later term
+calculations use compatible actions. There is no assumption that G acts
+on L or on the entrance diagram.</p>
+<p>Here are precise bounds verifying that this recursion is possible.
+Give e depth 0 and each relation depth one above the maximum argument
+depth with empty maximum 0. Write α_n = ω·(5+2n), λ_n = |V_{α_n}|. At
+depth at most n we maintain</p>
+<ol type="1">
+<li>all R domains belong to V_{α_n},</li>
+<li>each S point has a finite support in (V_{α_n})*,</li>
+<li>every fixed finite product of S domains has at most λ_n orbits under
+the stabilizer of any extra finite pin.</li>
+</ol>
+<p>At depth zero these bounds follow from X and the countable language,
+since finite T tuples over fixed finite parameters have at most
+continuum many types and hence orbits. At depth n+1 the observation in
+§1 compresses supports of rows on B into (V_{α_n+ω})*, with old pins for
+members of L. There are at most |V_{α_n+ω}| old codes for these
+supports, finite tuples included. For each fixed support there are at
+most 2^{λ_n} invariant subsets by (3). Hence choose C_τ in V_{α_{n+1}}
+of that required size, for example a subset of V_{α_n+ω}. All factors of
+R_τ and their product fit well below α_{n+1}. This proves (1), and the
+row supports together with the transferred tag and shape pins prove
+(2).</p>
+<p>For (3) at the new depth, take finite supports of the finitely many
+new current rows and append the T tags. Over the extra pin and mandatory
+pins there are at most continuum many orbits of this combined tuple.
+Move it to a representative. With this tuple fixed each new current row
+is a union of at most λ_n argument orbits, giving at most 2^{λ_n}
+choices per row. Lower-depth components have at most λ_n orbits under
+this enlarged stabilizer. Ordinary tags have at most λ_{n+1} choices,
+giving the desired bound. In particular the external size of the
+saturated T is irrelevant.</p>
+<p>All finite-arity maps on any fixed list of R sorts with values in
+another such sort have graphs in D. The ranks leave the same margin for
+the charts, projections and compositions of any fixed finite term. C_τ
+names rows by <strong>literal bijection</strong>. We transfer only
+ordinary low graphs, never the external decoding map.</p>
+<h2 id="calculus">3. Calculus</h2>
+<p>For operations on parameters write f at R and g at S. They satisfy,
+on whole values,</p>
+<pre><code>J f(p) = g(Jp),       z g(y) = f(zy),       v g(y) = h(f)(vy).</code></pre>
+<p>Here h(f) denotes the transferred graph, acting on the full T
+domains. We require g equivariant under a subgroup fixing finitely many
+old pins, with the shape pins understood. Projections satisfy these
+conditions, and composition preserves them by transfer of graph
+composition. Individuals need only projections and constants. Take a
+fixed individual at R and its image at S, and for relational constants
+use top and its image.</p>
+<p>To prescribe an operation into τ give its current readings F and G,
+respectively subsets of the parameter product times the remaining
+argument product. The R reading is arbitrary and the S reading is
+supported by an old pin. At R set f(p) to have current extension F_p and
+forecast G_{Jp}. This last row belongs to L since Jp has an old support.
+At S set</p>
+<pre><code>g(y) = (G_y, f(zy), h(f)(vy)).</code></pre>
+<p>The current row belongs to M since y has a finite support. These
+prescriptions satisfy all three equations. For equivariance of g add
+h(f) to the old pins, including shape parameters as needed. The ordinary
+tag is unaffected and the T graph is then equivariant. The equations and
+the two readings determine the operation uniquely, since the first
+equation fixes the R forecast and the last two fix both S tags. There is
+no coherence requirement between z and v on fresh arguments.</p>
+<p>For application use this prescription on the current section at each
+reading. Its R forecast on x,a is exactly the section of r_x on Ja. At S
+the ordinary tag is the R application of the ordinary tags and the T tag
+is its transferred application. The S current section test is
+equivariant by direct image. For abstraction use the current readings of
+the body with the bound argument adjoined to the remaining arguments. On
+subsequent application both current readings recover those of the body,
+so uniqueness yields beta. Eta follows by the same section calculation.
+Composition and uniqueness give substitution, including for abstraction
+after substituting parameter operations.</p>
+<p>Use ordinary current truth tables and quantification over the whole
+local domains at the two readings. Each S quantification test is
+invariant by bijectivity of the actions on the quantified domains.
+Equality is literal at both readings and agrees with predicative
+identity because arbitrary individual singleton tests on every sort are
+admitted locally, using the point’s finite support at S. These clauses
+give the local H laws. In particular an H-equivalence gives equal
+current readings on every tuple at both readings, and hence identical
+abstracts by uniqueness. This proves the required Logical Equivalence
+with its theoremhood restriction. It does not require any H-equivalence
+to be assumed at just one reading.</p>
+<p>For a proposition the two R components are bits. At S there is one
+current bit and the two independent tags, each a pair of bits. Identity
+with top at R tests both R bits, hence a formula with given parameters
+holds necessarily there exactly when it holds currently and at S with
+the entered parameters. Equality with top at S tests all its components.
+For relations at R, the Boolean order is inclusion on both whole rows,
+since pointwise Boolean operations act on the two current readings and
+the code map is injective.</p>
+<h2 id="functional-choice">4. Functional Choice</h2>
+<p>Choose any function f assigning an R object of a given relational
+type to each argument of the input type, using ordinary choice in a
+serial relation. The same proof works for finite input tuples. We
+prescribe an operation whose R application at each a gives f(a) as a
+whole object. Use its required current extension as the section on a.
+For the S row we need a single supported subset whose section at Ja is
+r_{f(a)}.</p>
+<p>For each a pick an old support h(b_a) for r_{f(a)}, packing finite
+pins into one code. By §2 we may choose all b_a at one bounded rank
+below ω², so the whole map b assigning b_a to a belongs to D. Let H fix
+h(b) and the necessary shape parameters. Set the S section at k Ja, for
+k in H, equal to</p>
+<pre><code>k r_{f(a)}.</code></pre>
+<p>This is well-defined. The ordinary tags recover a, since they are
+unchanged by every k. An element of H fixing Ja fixes h(a), hence h(b_a)
+by the graph h(b), and so it fixes r_{f(a)}. Give the empty section
+elsewhere. This S row is H-invariant, so belongs to L at the operation
+type. The R object with these two rows therefore exists. Application
+gives precisely f(a) by the section calculation. This proves Functional
+Choice. No choice of an R element from an arbitrary orbit of fresh S
+arguments occurs.</p>
+<h2 id="completeness-and-the-missing-weak-copy">5. Completeness and the
+missing weak copy</h2>
+<p>The scalar algebra at R has four elements. For any externally
+countable family at R take the ordinary union of each row. For the
+forecasts, compress the old supports to the common bound of §2 and form
+their sequence in D. A symmetry fixing its h-image fixes each original
+support by evaluating at each standard position. Thus the union belongs
+to L. The two-row order proves leastness. Every internally countable
+family at R is externally at most countable. Indeed all current subsets
+are available at R, so the ordinary collection of the standard finite
+cardinalities at any counting type is an available inductive field. This
+proves all required Countable Boolean Completeness instances.</p>
+<p>Finally suppose an R predicate of individuals necessarily contains
+each original individual separately. Its S row contains (a,h(a)) for
+every a in X and has some old finite support. Since |X| exceeds the
+continuum, two different a,b in X have h(a),h(b) of the same complete
+type over that support and the mandatory shape pins. A symmetry fixing
+those pins carries h(a) to h(b). The S row therefore contains (a,h(b)).
+This point is outside the entrance image, and its singleton is supported
+by the old parameter h(b). Delete just this point from the forecast. The
+resulting R predicate still necessarily contains every individual but is
+strictly smaller in the two-row order.</p>
+<p>A weakly rigid copy of the universal field would necessarily contain
+each such individual by weak persistence. Weak inextensibility would
+make it below every other such predicate, contradicting deletion.
+Equivalently the family of individual singleton predicates has no join.
+Its current name is available at R. Thus the same interpretation
+separates both conclusions without any extra set-theoretic
+hypothesis.</p>
+<p>In fact, the same failure occurs for the singletons of any
+uncountable set of individuals. In a least bound, the forecast over an
+ordinary tag a from that set can contain only (a,h(a)). Otherwise
+restrict just that fibre to (a,h(a)), using the old pin h(a). The finite
+support of a least bound would therefore fix all these h(a)
+individually. Only countably many elements can be fixed this way. Each
+element outside definable closure over the support has another
+realization of its type by countable saturation, and homogeneity moves
+it. Countable families have joins by the preceding argument.</p>
+</body></html>

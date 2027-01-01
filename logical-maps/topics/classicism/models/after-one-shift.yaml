@@ -1,0 +1,38 @@
+id: after-one-shift
+name: Shifts supported after the first row
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two changes to one-object shift models, 31 December
+    2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: limits-and-observations
+settings: {construction: Use the natural numbers under addition on an uncountable fixed individual domain. Impose
+    support conditions after the first row., case: after-one-shift}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      after-one-shift: {label: countable pins, text: Countable pins.}
+      after-one-shift-finite: {label: finite pins, text: Finite pins.}
+definition: '{{case}}'
+arguments:
+- holds: [no-contingency-signature-r, necessary-barcan-t, necessary-boolean-completeness-t, necessary-transversal-choice-r,
+    necessary-axiom-of-infinity-e, necessary-modal-dot-three]
+  fails: [barcan-relational]
+  writeup: proof-one-collapse-letter
+- when:
+    case: [after-one-shift]
+  holds: [necessary-countable-boolean-completeness-r]
+  fails: [boolean-completeness-r]
+  writeup: proof-one-collapse-letter
+- when:
+    case: [after-one-shift-finite]
+  fails: [countable-boolean-completeness-r]
+  writeup: proof-one-collapse-letter

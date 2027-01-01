@@ -10,6 +10,10 @@
 - **□Axiom of Infinity (type e).** Necessarily, there are not finitely many individuals.
 - **□Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
 - **.2.** The Geach axiom, or .2: whatever is possibly necessary is necessarily possible.
+- **Analytic Necessitism.** If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type $\sigma$.
+- **□5-necessities are ND-necessary.** Necessarily, whatever is 5-necessary is ND-necessary. In C this is the identity $\Box_5=\Box_{\ne}$.
+- **□Potential Infinity (type e).** Necessarily, for every natural number there could be at least that many individuals.
+- **□Potential Infinity (type t).** Necessarily, for every natural number there could be at least that many propositions.
 - **□Atomlessness.** Necessarily, every possible proposition has a possible proposition strictly below it.
 - **□Atoms are self-atoms.** Necessarily, at each relational type, every atom is a self-atom: necessarily, if it is instantiated, it is an atom.
 - **□Atoms are strong atoms.** Necessarily, at each relational type, every atom is a strong atom: it necessarily entails every entity of the type or its negation.
@@ -100,6 +104,10 @@ For a label $a$ let $p_a$ be the proposition whose value at every arrow is that 
 Let $X$ be the property that holds at every arrow, with value $1$, of the propositions whose value at the identity there is $1$, and has value $0$ of all others. All permutations of the labels fix it. It satisfies the S5 laws at every arrow: what is necessary has value $1$; value $1$ is preserved by modus ponens; and if the value of $p$ is not $0$, then $\neg p$ does not have $X$, and $X$ holds of the proposition that it does not, so $p$ entails $X\neg X\neg p$. Now let $b$ be the Boolean value that the first bit of the real of some label's class is one. Of the propositions with constant values $b$ and $\neg b$ one is true, and neither has $X$. So some truth is not 5-necessary.
 
 *Address: `star-return-plain-markers-cohen#cohen-testing-for-value-one`. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, for cohen-classes-on-priority-profiles; carried over by Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
+
+### Holds Analytic Necessitism, □5-necessities are ND-necessary, □Potential Infinity (type e), □Potential Infinity (type t).
+
+*Write-up: [proof-cohen-priority-parity](proof-cohen-priority-parity.html). By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2027-01-01.*
 
 ### Fails Countable Boolean Completeness (type t).
 

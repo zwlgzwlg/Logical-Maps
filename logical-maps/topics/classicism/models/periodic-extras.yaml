@@ -1,0 +1,21 @@
+id: periodic-extras
+name: Periodic line with extra exits
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, An entrance to the periodic line with extra exits,
+    31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: periods-and-hidden-blocks
+settings: {construction: 'Add direct exits to the periodic line, retaining the common reading of the supported
+    comparisons.'}
+arguments:
+- holds: [necessary-atoms-are-strong-atoms-r, barcan-r, necessary-strong-atomicity-t, necessary-boolean-completeness-r,
+    necessary-barcan-t]
+  fails: [necessary-atomicity-r]
+  writeup: proof-periodic-extras

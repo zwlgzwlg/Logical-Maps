@@ -1,0 +1,104 @@
+id: anonymous-no-loops
+name: Boolean exits
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Boolean exits with short ordinal bounds, 31 December
+    2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: boolean-exit-families
+settings: {construction: In the constructible universe give each nontrivial complete Boolean algebra below the
+    first limit of the finite beths a separate exit. Vary the source and the symmetry at the exits., case: anonymous-no-loops}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      anonymous-no-loops: {label: splitting atomic and atomless factors, text: Splitting atomic and atomless
+          factors.}
+      anonymous-one: {label: integer loops with unbounded finite sources, text: Integer loops with unbounded
+          finite sources.}
+      anonymous-paired: {label: paired copies with integer loops, text: Paired copies with integer loops.}
+      shift-fixed: {label: priorities with paired stack exits and the mixed filter, text: Priorities with paired
+          stack exits and the mixed filter.}
+      shift-plain: {label: priorities with trivial loops, text: Priorities with trivial loops.}
+      fixed-fixed: {label: one ordinary individual with fixed stack exits, text: One ordinary individual with
+          fixed stack exits.}
+definition: '{{case}}'
+arguments:
+- holds: [forcing-possibilism]
+  writeup: proof-anonymous-no-loops
+- when:
+    case: [anonymous-no-loops, anonymous-one, anonymous-paired]
+  holds: [necessary-rigid-comprehension-r, necessary-barcan-t]
+  fails: [non-contingency-of-ch, necessity-of-analysis]
+  writeup: proof-anonymous-no-loops
+- when:
+    case: [anonymous-no-loops, anonymous-paired, shift-fixed, shift-plain]
+  holds: [necessary-axiom-of-infinity-e]
+  writeup: proof-anonymous-no-loops
+- when:
+    case: [anonymous-no-loops, anonymous-one]
+  holds: [relational-choice-r]
+  fails: [necessary-relational-choice-r]
+  writeup: proof-anonymous-no-loops
+- when:
+    case: [anonymous-no-loops]
+  holds: [atoms-are-strong-atoms-r]
+  writeup: proof-anonymous-no-loops
+- when:
+    case: [anonymous-one, fixed-fixed]
+  holds: [necessary-potential-infinity-e, possible-infinity-e]
+  writeup: proof-anonymous-no-loops
+- when:
+    case: [anonymous-one, anonymous-paired]
+  holds: [necessary-axiom-of-infinity-t]
+  writeup: proof-anonymous-no-loops
+- when:
+    case: [anonymous-one]
+  holds: [infinity-e]
+  fails: [axiom-of-infinity-e, atoms-are-strong-atoms-r]
+  writeup: proof-anonymous-no-loops
+- when:
+    case: [shift-fixed, shift-plain]
+  holds: [finite-weak-inextensibility-r]
+  writeup: proof-anonymous-no-loops
+- when:
+    case: [shift-fixed, fixed-fixed]
+  holds: [necessary-finite-inextensibility-r, necessary-finite-weak-rigidity-r, necessary-intensional-choice-r]
+  fails: [necessary-axiom-of-infinity-t]
+  writeup: proof-anonymous-no-loops
+- when:
+    case: [shift-fixed]
+  holds: [transversal-r, atoms-are-self-atoms-t]
+  writeup: proof-anonymous-no-loops
+- when:
+    case: [fixed-fixed]
+  holds: [necessary-well-ordering-r, actuality]
+  fails: [infinity-e]
+  writeup: proof-anonymous-no-loops
+- when:
+    case: [anonymous-no-loops, shift-plain]
+  fails: [necessary-potential-infinity-t]
+  writeup: proof-anonymous-no-loops
+- when:
+    case: [anonymous-one, anonymous-paired, shift-fixed, fixed-fixed]
+  fails: [pure-b-r]
+  writeup: proof-anonymous-no-loops
+- when:
+    case: [anonymous-paired]
+  fails: [barcan-relational]
+  writeup: proof-anonymous-no-loops
+- when:
+    case: [anonymous-paired, shift-plain]
+  fails: [intensional-choice-r]
+  writeup: proof-anonymous-no-loops
+- when:
+    case: [anonymous-paired, shift-fixed]
+  fails: [relational-choice-r]
+  writeup: proof-anonymous-no-loops

@@ -427,3 +427,8 @@ arguments:
       Every later point sees another copy of the entire initial interpretation, with the same names.
     holds:
       - signature-b-r
+  - when: {construction: permutations}
+    holds: [necessary-boolean-completeness-t]
+    writeup: scalar-atom-joins-intensional-transversal
+    by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+    date: '2026-12-31'

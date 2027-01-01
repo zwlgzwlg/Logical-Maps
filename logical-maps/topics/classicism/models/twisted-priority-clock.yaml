@@ -1,0 +1,21 @@
+id: twisted-priority-clock
+name: Twisted priority clock
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Time-dependent permutations on the ordinal
+    priorities, 1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: priority-and-cancellation
+settings: {construction: Allow the permutation at an ordinal priority to depend on the time coordinate.}
+arguments:
+- holds: [necessary-atomicity-r, necessary-axiom-of-infinity-e, necessary-axiom-of-infinity-t, necessary-countable-boolean-completeness-t,
+    necessary-finite-weak-inextensibility-r, necessary-grz, necessary-intensional-choice-r, necessary-modal-dot-three,
+    no-contingency-signature-r]
+  fails: [relational-choice-r, transversal-r]
+  writeup: proof-twisted-priority-clock

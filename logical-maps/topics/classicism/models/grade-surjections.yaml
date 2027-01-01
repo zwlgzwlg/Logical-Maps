@@ -1,0 +1,49 @@
+id: grade-surjections
+name: Graded surjections
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Graded surjections and doublets, 31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: orbits-and-blocks
+settings: {construction: Keep infinitely many singleton blocks at each grade of the surjections. Vary the doublets
+    and the entrance., case: grade-surjections}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      grade-surjections: {label: without doublets, text: Without doublets.}
+      grade-surjections-with-doublets: {label: with doublets, text: With doublets.}
+      grade-entrance: {label: isolated entrance to the doublets, text: Isolated entrance to the doublets.}
+definition: '{{case}}'
+arguments:
+- holds: [necessary-barcan-r, necessary-mckinsey, necessary-axiom-of-infinity-e]
+  writeup: proof-grade-surjections
+- when:
+    case: [grade-surjections]
+  holds: [necessary-truths-are-nd-necessary]
+  fails: [grz]
+  writeup: proof-grade-surjections
+- when:
+    case: [grade-surjections, grade-surjections-with-doublets]
+  holds: [no-pure-contingency-r, necessary-atomlessness, necessary-boolean-completeness-r]
+  writeup: proof-grade-surjections
+- when:
+    case: [grade-surjections-with-doublets, grade-entrance]
+  holds: [necessary-truth-implies-two-hat-necessity, necessary-inextensible-comprehension-r]
+  writeup: proof-grade-surjections
+- when:
+    case: [grade-entrance]
+  holds: [necessary-axiom-of-infinity-t, well-ordering-r]
+  fails: [necessary-five-implies-nd-necessity]
+  writeup: proof-grade-surjections
+- when:
+    case: [grade-surjections-with-doublets]
+  fails: [five-implies-nd-necessity]
+  writeup: proof-grade-surjections

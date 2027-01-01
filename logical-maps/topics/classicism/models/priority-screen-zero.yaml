@@ -1,0 +1,21 @@
+id: priority-screen-zero
+name: Witness trees with an absorbing zero
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Witness trees with partial access to a terminal
+    group, 1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: witness-trees-and-markers
+settings: {construction: Use the absorbing zero of the bicyclic component. A path through it settles each
+    scalar.}
+arguments:
+- holds: [finite-weak-inextensibility-r, grz, irrecoverability, necessary-atomicity-r, necessary-axiom-of-infinity-t,
+    necessary-mckinsey, necessary-self-atoms-are-atoms-r, witnessed-possibility-r]
+  fails: [necessary-five-implies-nd-necessity, necessary-irrecoverability]
+  writeup: proof-priority-screen-zero-combined

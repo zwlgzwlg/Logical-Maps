@@ -17,6 +17,8 @@ const fixture = {
     id, name:'Model ' + id, satisfies:['a'], violates:['b'], status:'proved',
     ...(id === 'o' ? {} : {group:'alpha'}),
     certificate:{date:'2026-01-01', produced_by:'Fixture', lean:'none'},
+    ...(id === 'm' ? {lean:{verdicts:[{holds:'a', status:'verified',
+      lean_links:[{label:'proof', url:'https://example.org/proof'}]}]}} : {}),
     definition:'The construction for ' + id + '.',
     arguments:[{holds:['a'], by:'Fixture', text, conditions:[condition]},
                {fails:['b'], by:'Fixture', text:'Individual calculation for ' + id + '.'}]
@@ -70,6 +72,17 @@ try {
   deliver(w);
   assert.deepEqual(JSON.parse(w.eval('JSON.stringify(MODELS)')), fixture.models);
   assert.deepEqual(JSON.parse(w.eval('JSON.stringify(GROUPS)')), fixture.groups);
+
+  const popup = page();
+  assert.equal(popup.eval("byMid.get('m').lean"), undefined);
+  assert.match(popup.eval("certBadges(byMid.get('m'))"), /1 verdict/);
+  popup.select({type:'model-verdict', id:'m', principle:'b'});
+  assert.equal(requests(popup).length, 0, 'An unverified verdict needs no extra data');
+  popup.select({type:'model-verdict', id:'m', principle:'a'});
+  assert.equal(requests(popup).length, 1);
+  deliver(popup);
+  assert.ok(popup.document.querySelector('#pop a[href="https://example.org/proof"]'));
+  assert.match(popup.eval("certBadges(byMid.get('m'))"), /1 verdict/);
 
   const deep = page('#model/m');
   assert.equal(requests(deep).length, 1);

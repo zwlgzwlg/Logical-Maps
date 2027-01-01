@@ -1,0 +1,20 @@
+id: unpinned-entrance
+name: An unpinned entrance
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, An unpinned entrance, 31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: orbits-and-blocks
+settings: {construction: Start with a chain of three sites and its composite. Use natural numbers at the first
+    site and leave the entrance unpinned.}
+arguments:
+- holds: [atomicity-r, necessary-rigid-comprehension-r, necessary-axiom-of-infinity-e, necessary-barcan-t, necessary-modal-dot-three,
+    well-ordering-r]
+  fails: [necessary-atomicity-r, necessary-relational-choice-r]
+  writeup: proof-empty-pin

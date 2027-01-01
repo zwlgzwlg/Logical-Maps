@@ -1,0 +1,8 @@
+id: witness-trees-and-markers
+name: Realizing finite requests
+about: Use alternative entrances or levels to witness a finite list of requests about the signature. The supply
+  of witnesses and the behaviour at a return are separate choices.
+definition: '{{construction}}'
+arguments: []
+parameters:
+  construction: {text: 'Sites, moves and the evaluation point.'}

@@ -1,0 +1,488 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>A single tree with exact entrances and a return</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>A single tree with exact entrances and a return</h1></header><p>GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi. 31 December
+2026.</p>
+<p><strong>Claim.</strong> In C, Weak Rigid Comprehension, necessary
+Finite Inextensibility, necessary Actuality and necessary Infinity at
+both <span class="math inline">e,t</span> permit either of the
+following.</p>
+<ol type="1">
+<li>Every atom is strong, at all relational types, yet scalar Atomicity
+fails.</li>
+<li>Scalar Atomicity holds necessarily, yet relational Atomicity
+fails.</li>
+</ol>
+<p>Use the public <a href="return-forest.html">exact forest</a> with
+<strong>one</strong> tree. Every entrance returns by projection to the
+original root value. This makes direct images available at the root. At
+the first child a different feature matters. Its own subsequent
+entrances are compared only on large sets, so no infinite current field
+there can be inextensible. The root must respect this bound on
+return.</p>
+<h2 id="one-construction">One construction</h2>
+<p>Force over ZFC with countable partial binary functions on <span
+class="math inline">\omega_1\times\omega_1</span>, ordered by extension.
+This is atomless and countably closed. Fix a free ground ultrafilter
+<span class="math inline">U</span> on the naturals. It remains an
+ultrafilter since there are no new reals. In case 1 use the trivial
+symmetry group. In case 2 permute the first coordinate arbitrarily. Only
+<strong>root names</strong> are required to be invariant, up to forced
+equality. At positive stages use the full forcing extension. As usual,
+work with bounded names for each set-sized domain.</p>
+<p>Individuals are <span class="math inline">\omega_1</span> everywhere,
+unchanged. Use zero and top for the respective constants. At a relation
+type a row is a set of argument tuples at the indicated site. All rows
+refer only to types already built.</p>
+<ul>
+<li>At the ground root <span class="math inline">R</span> take one
+arbitrary current row and an invariant name for the whole sequence of
+rows at all finite numerical words <span class="math inline">w</span>,
+including the empty word. These are <strong>exact</strong> rows in the
+extension, at heights <span class="math inline">1+|w|</span>. Identify
+names by forced equality. A proposition thus has a current bit and one
+Boolean value per word.</li>
+<li>In the extension, a positive-height value consists of a current row,
+a parent value and a forecast. At height one the parent is a member of
+the <strong>checked ground root domain</strong>. At larger heights it is
+a value of the preceding height. A forecast gives a row at every
+nonempty numerical word at the corresponding additional height. Identify
+forecasts agreeing as whole rows on a broad tree. Such a tree contains
+the empty word, is prefix closed and retains <span
+class="math inline">U</span>-many children of each node.</li>
+</ul>
+<p>At each type this defines the ground root domain first, and then the
+extension domains in order of height. For <span
+class="math inline">x</span> at the root its entrance <span
+class="math inline">h_w x</span> has the row at <span
+class="math inline">w</span> and the class of the forecast supplied by
+all strict descendants of <span class="math inline">w</span>. Its parent
+is <span class="math inline">h_v x</span> for the immediate prefix <span
+class="math inline">v</span>, or <span class="math inline">x</span>
+itself when <span class="math inline">w</span> is empty. Write <span
+class="math inline">j</span> for the parent projection. At a positive
+point read the parent and all its observations, and descend by the
+chosen forecast, adding one layer per letter, always keeping the
+preceding value as parent. Descended values agree on a broad tree under
+any change of representatives, since the subtree at a retained node is
+broad. In particular returning from any immediate child restores its
+parent exactly.</p>
+<h2 id="why-c-holds">Why C holds</h2>
+<p>Use the exact-forest computation on this one tree. The parent
+coordinate at height one uses the ground term on the projected ground
+arguments, with the whole ground domain in a ground quantifier. In
+particular ground term functions are held fixed as check parameters in
+the extension. At positive heights use all extension tuples in current
+clauses, also when computing a root name.</p>
+<p>Explicitly, a root term has its ordinary ground current row and, for
+each <span class="math inline">w</span>, the name for the current clause
+on the parameters <span class="math inline">h_w x</span> in the
+extension. At a positive site use the current clause, the term on the
+parents for the parent component, and current clauses at the descendants
+for the forecast. These rules recurse on terms and, for the same term’s
+parent, on height. For an abstraction use each local bound tuple in the
+current clause, and for application take the corresponding slice. The
+output names are invariant by equivariance of forcing, since the free
+parameter names are invariant, the ground term functions are checked and
+the extension domains use all local values. Changing representatives
+preserves whole forecast rows on a common broad tree for the finitely
+many parameters, independently of the bound tuple.</p>
+<p>Commutation with <span class="math inline">j</span> follows by
+construction. Commutation with each exact <span
+class="math inline">h_w</span> holds by induction on word length for the
+parent component, and by using the actual descendant rows as forecast
+representatives for the other components. Further descent commutes on
+broad trees by the subtree rule. This gives substitution and beta, with
+eta by taking all slices. Current singleton tests exist everywhere.
+Classical current clauses validate H, and H-equivalent bodies agree at
+all local tuples, thus also in all exact and quotient data. This yields
+Logical Equivalence and C. In particular a root box tests the current
+bit and forced truth at every exact word. At positive height test the
+current bit, the parent box and the forecast on a broad tree. These
+tests are simply equality with top.</p>
+<h2 id="common-bounds">Common bounds</h2>
+<p>Given an arbitrary current root field <span
+class="math inline">D</span>, give its copy the exact rows <span
+class="math inline">h_w[D]</span> in the extension. The image of the
+ground set has an invariant name since each individual entrance has one.
+Each member persists by the definition of these rows. Any tester
+necessarily accepting each member covers them. Indeed the individual
+forced memberships for all ground members imply forced coverage of the
+entire image, even for a name whose preimage varies by condition. This
+is Weak Rigid Comprehension. A current-only bit witnesses Actuality at
+every height, including zero.</p>
+<p>At any positive height an inextensible field is weakly inextensible
+at <span class="math inline">U</span>-many immediate children. Each such
+child row projects onto at least the current field. Otherwise a tester
+full except for omitting a missed tuple at the parent’s current row
+necessarily accepts each child member but fails inclusion. If the
+current field is infinite, select at these children tuples with pairwise
+distinct projections. The parent tester full except for omitting those
+tuples at their respective immediate children necessarily accepts each
+fixed tuple, since at most one first letter must be discarded. Yet
+inclusion fails on a large set. Thus the field is finite. A root
+inextensible field is inextensible at the empty-word entrance by
+persistence. Its finite row must project onto the current root field by
+the same omitted-tuple test, now with a ground root tester full except
+for one current omission. Thus the root field too is finite. This proves
+necessary Finite Inextensibility.</p>
+<p>There are infinitely many propositions by the individual exact word
+bits and by keeping them as parents. Current powersets are unrestricted,
+so the Frege counts agree with ordinary finiteness throughout, by
+induction on the set of ordinary successor iterates.</p>
+<h2 id="atoms">Atoms</h2>
+<p>In case 1 any nonzero part of an exact word row can be split by
+cutting a condition forcing an occurrence into two incompatible nonzero
+parts. Thus only current singletons with empty word data are atoms. At
+any exact observation such a value has just this singleton in its bottom
+parent component. It is still an atom by the product order. Hence each
+root atom is strong. A single occupied word bit with empty current bit
+refutes scalar Atomicity.</p>
+<p>In case 2 every invariant bit at a word is decided by homogeneity,
+since two countable conditions can be moved apart. Thus the root scalar
+algebra is a full powerset. At positive heights the additional scalar
+layer is atomic by <a href="ultrafilter-stack.html#atomicity">the
+ultrafilter stack</a>. Indeed if a layer had no atom below it, the
+current bit would be empty and <span class="math inline">U</span>-many
+child layers would have no atom below them, since atoms on a large set
+assemble into an atom by ultrafilter dichotomy. Recursion would give an
+empty broad tree of rows, hence zero. The checked root factor stays
+atomic, so finite products give necessary scalar Atomicity.</p>
+<p>Let <span class="math inline">X_i</span> be the generic subsets of
+<span class="math inline">\omega_1</span>. At the root occupy just the
+empty word with the field of unary individual predicates whose current
+extension is one of the <span class="math inline">X_i</span>. The field
+has an invariant name and is forced nonempty. Every nonzero admitted
+part has invariant forced nonemptiness there. If no membership test at a
+ground ordinal splits this part, then at every ordinal it uniformly
+decides the corresponding bit of every member. Those decisions prescribe
+one ground subset of <span class="math inline">\omega_1</span>. But each
+coordinate is forced different from every given ground subset by
+deciding a fresh bit. Thus each nonzero part splits, refuting relational
+Atomicity.</p>
+</body></html>

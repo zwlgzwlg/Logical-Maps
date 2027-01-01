@@ -1,0 +1,19 @@
+id: one-flip-per-exit
+name: One flip per exit
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, One bit flip per exit, 1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: forcing-and-analysis
+settings: {construction: Use separate exit coordinates with a bit flip at each exit.}
+arguments:
+- holds: [necessary-axiom-of-infinity-e, necessary-axiom-of-infinity-t, necessary-barcan-t, necessary-boolean-completeness-r,
+    necessary-intensional-choice-r, necessary-rigid-comprehension-r, necessary-self-atomicity-r, no-contingency-signature-r]
+  fails: [barcan-relational, rigid-power-r]
+  writeup: proof-one-flip-per-exit

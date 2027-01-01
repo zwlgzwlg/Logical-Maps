@@ -428,3 +428,9 @@ arguments:
     writeup: signature-b-r-and-mckinsey-imply-no-contingency-signature-r
     text: >-
       The pure principles hold in the same reduct, while the constant equals a pure term, refuting Independence.
+  - when: {terms: mates}
+    holds: [necessary-axiom-of-infinity-t, necessary-potential-infinity-e, possible-infinity-e]
+    fails: [infinity-e]
+    writeup: proof-priority-forest
+    by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+    date: '2026-12-31'

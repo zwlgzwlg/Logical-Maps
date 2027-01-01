@@ -6,6 +6,7 @@
 
 - **Functional Choice.** Every serial binary relation admits a selecting operation. Its output type is relational, as required by the type system.
 - **□Inextensible Comprehension.** Necessarily, every relation, including a proposition, is coextensive with an inextensible one.
+- **□Rigid Power.** Necessarily, if a relation is rigid, so is the property of being a rigid relation that entails it.
 - **Analytic Necessitism.** If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type $\sigma$.
 - **Second-Order Analytic Necessitism.** If there could be a real number structure, there is a rigid one, necessarily a real number structure, together with represented powers of every arity up to $n$: rigid properties of rigid relations among the structure's numbers and reals that necessarily represent every relation on them. One sentence for each type $\sigma$ and each $n\ge1$.
 - **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
@@ -49,6 +50,10 @@ The finite object has one point and each object has a distinguished point. The a
 The split entrance permits arbitrary current functional selections, but at the infinite object every true finitely pinned proposition admits a fresh collapse.
 
 *Write-up: [bicyclic-stages-with-branching-entrances](bicyclic-stages-with-branching-entrances.html). Address: `a-pointed-singleton-with-an-infinite-retracting-extension#pointed`. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2026-12-25.*
+
+### Holds □Rigid Power.
+
+*Write-up: [proof-parts-under-all-maps](proof-parts-under-all-maps.html). By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2027-01-01.*
 
 ### Holds Analytic Necessitism, Second-Order Analytic Necessitism.
 

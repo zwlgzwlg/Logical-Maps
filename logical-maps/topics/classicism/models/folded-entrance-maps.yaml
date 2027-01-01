@@ -1,0 +1,46 @@
+id: folded-entrance-maps
+name: An entrance observing only heights
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, One entrance observing just the heights, 31 December
+    2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: witness-trees-and-markers
+settings: {construction: Restrict the information visible on entry to the heights. Vary the available maps.,
+  case: folded-entrance-maps}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      folded-entrance-maps: {label: all maps, text: All maps.}
+      folded-entrance-group: {label: Cantor group, text: Cantor group.}
+      folded-entrance-deletions: {label: deletions, text: Deletions.}
+definition: '{{case}}'
+arguments:
+- when:
+    case: [folded-entrance-maps, folded-entrance-group]
+  holds: [atomicity-t]
+  fails: [necessary-actuality]
+  writeup: proof-folded-entrance-maps
+- holds: [necessary-finite-inextensibility-r]
+  writeup: proof-folded-entrance-maps
+- when:
+    case: [folded-entrance-maps]
+  holds: [necessary-weakly-inextensible-comprehension-r]
+  writeup: proof-folded-entrance-maps
+- when:
+    case: [folded-entrance-group]
+  holds: [necessary-vicinity]
+  writeup: proof-folded-entrance-maps
+- when:
+    case: [folded-entrance-deletions]
+  holds: [necessary-truth-implies-two-hat-necessity, vicinity]
+  fails: [necessary-vicinity]
+  writeup: proof-folded-entrance-maps

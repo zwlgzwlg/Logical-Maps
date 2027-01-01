@@ -316,3 +316,13 @@ arguments:
       a coordinate on which it does not depend. At the site for a finite initial segment $F$ a root value
       depends only on the coordinates in $F$, so there are only finitely many propositions, and entering
       a site and returning leaves any given entity unchanged at almost all sites.
+  - when: {construction: constant-tail}
+    holds: [finite-weak-rigidity-r]
+    writeup: proof-last-return
+    by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+    date: '2027-01-01'
+  - when: {construction: translations}
+    holds: [finite-weak-rigidity-r]
+    writeup: proof-last-return
+    by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+    date: '2027-01-01'

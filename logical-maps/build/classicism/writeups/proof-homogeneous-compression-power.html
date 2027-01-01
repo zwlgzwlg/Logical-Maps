@@ -1,0 +1,1025 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Lifting all rigid subrelations at a homogeneous entrance</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Lifting all rigid subrelations at a homogeneous entrance</h1></header><p>GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi. 31 December
+2026.</p>
+<p>Both models have <strong>Rigid Comprehension</strong> and
+<strong>Rigid Power</strong> at the root, but <strong>Weakly Rigid
+Power</strong> fails there. The first also has necessary Boolean
+Completeness and necessary Rigid Power. The second has necessary
+Inextensible Comprehension. They share an entrance adapted from the <a
+href="symmetric-finite-compression-entrance.html">finite-compression
+construction</a>. One observation suffices to lift an entire rigid
+subrelation even without a uniform bound on the support sizes of its
+members. Work in ZFC. Constants of relational type receive top.</p>
+<h2 id="requirements-on-the-later-sites">Requirements on the later
+sites</h2>
+<p>Write N for a countably infinite set and M for its monoid of
+surjections. Later sites have individuals including N. Every arrow
+between them acts on N by a surjection, and every surjection occurs
+between every ordered pair of later sites. Call a tuple pinned in N if
+its transport depends only on the target and the map on a fixed finite
+subset of N. For a relation it suffices that its extension after each
+move be determined by those same data, since agreement survives
+postcomposition. Use symmetric profile semantics at the later sites,
+admitting every equivariant profile pinned in N. We require two further
+facts.</p>
+<ol type="1">
+<li>If a rigid relation Y at a later site has only tuples pinned in N as
+members at every move, it is pinned in N. Thus every endomorphism fixing
+a certain finite subset of N takes its current members into its current
+members, by persistence.</li>
+<li>At one later site there is a weakly rigid nonrigid part of the
+property with constant extension N.</li>
+</ol>
+<h2 id="countable-sets-with-an-action">Countable sets with an
+action</h2>
+<p>A context P is a nonempty countable M-set. Each point p has finite
+support T in the strong sense that fp depends only on f restricted to T.
+Use equivariant surjections d:Q→P satisfying</p>
+<p><span
+class="math display">d(q&#39;)=fp\quad\Longrightarrow\quad\exists q\
+(d(q)=p\land fq=q&#39;).</span></p>
+<p>Call these maps open. Require the map to the singleton to be open, so
+each f acts onto each context. These maps compose. Pullbacks have open
+onto projections by lifting on the other factor. For example N is a
+context.</p>
+<p>Here is the key construction for a fixed P, p and finite T supporting
+p. Use all countable contexts coded on subsets of the natural numbers.
+Index by all triples (Q,d,q) where d:Q→P is open and q lies over p. This
+is a set. We construct one countable open map R→P with a point r₀ over
+p. For each index there is a span of open surjections</p>
+<p><span class="math display">R \longleftarrow D \longrightarrow
+Q</span></p>
+<p>over P containing (r₀,q), with every pair (r₀,x) in the span
+satisfying x=vq for some v in M fixing T pointwise.</p>
+<p>A state r over b consists of a family of nonempty subsets <span
+class="math inline">S_i</span> of the respective fibres over b, with a
+<strong>single</strong> finite support for the whole family under direct
+image (and b). The action sends b to fb and <span
+class="math inline">S_i</span> to f[<span
+class="math inline">S_i</span>]. Start with all full-fibre states,
+supported on a support of b by openness. Include also r₀ with <span
+class="math inline">S_i</span> the orbit of q under the monoid fixing T.
+This family has support T. Indeed if f and g agree on T and v fixes T,
+choose u fixing T with gu agreeing with fv on a finite support of q.
+This is possible by surjectivity of g and extension of a finite
+prescription to a surjection. Thus fvq=guq. Reverse f and g for
+equality.</p>
+<p>Close under the action and under the following countably many
+inverse-image operations per state. For each map on a finite domain, fix
+one extension j in M that maps the complement bijectively onto the
+complement of the prescribed range. Given r over b’ and b with jb=b’,
+take the new state over b with components</p>
+<p><span class="math display">\{x:d(x)=b\land jx\in S_i(r)\}.</span></p>
+<p>These are nonempty and map onto <span
+class="math inline">S_i</span>(r) by openness. To see finite support,
+include a support of b, the domain of the prescription (including every
+nonsingleton fibre), and one j-preimage of each point of a support of r.
+Every surjection u fixing these points satisfies ju=vj for a surjection
+v fixing the support of r. Thus u maps each component forwards into
+itself. Forward stability under all such u gives strong support by the
+same finite matching argument as for r₀. Every orbit of a finitely
+supported state is countable, so the union over finite stages gives a
+countable R. Relabel it on natural numbers as usual, with the subsets
+<span class="math inline">S_i</span> used as external data.</p>
+<p>Take D to be the incident pairs (r,x) with x∈<span
+class="math inline">S_i</span>(r) for the given index. The projection to
+R is open and onto by the direct-image law. The projection to Q is onto
+by the full-fibre states. For openness suppose fx∈<span
+class="math inline">S_i</span>(r’) and put b=d(x). Choose a finite
+restriction of f including supports of x and b and one f-preimage of
+each point of a support of r’. For the chosen extension j of that
+restriction we have f=vj with v fixing that support of r’. Pull r’ back
+along j to b. This gives r with x∈<span
+class="math inline">S_i</span>(r) and fr=vr’=r’. The same construction
+omitting x proves openness of R→P. All the spaces used are therefore
+contexts, including D.</p>
+<h2 id="a-homogeneous-sequence">A homogeneous sequence</h2>
+<p>Use a countable collection of contexts and open arrows containing N
+and the singleton with terminal maps, closed under identities,
+composition and chosen pullbacks, and containing the preceding R→P for
+each P,p,T and the spans for every index whose d is in the collection.
+Build it by countably many successive adjunctions. Since R already
+accounted for every countable Q, even the arrows added later use this
+same R. Only the two projections of each chosen pullback are required.
+From now on every observation and thread request uses arrows of this
+countable collection.</p>
+<p>Build a sequence of contexts <span class="math inline">P_n</span>
+with open maps from later to earlier, denoted <span
+class="math inline">c_{kn}</span> for k≥n, starting at the singleton.
+Arrange that for each n and arrow d:Q→<span
+class="math inline">P_n</span> in the collection there is k≥n and an
+arrow a:<span class="math inline">P_k</span>→Q with da=<span
+class="math inline">c_{kn}</span>. Pull back d against the current last
+projection, attending to all countably many requests by dovetailing.</p>
+<p>Write <span class="math inline">\pi _n</span> for the formal
+projection from the sequence. An observation into Q is an arrow out of
+some stage into Q, identified up to agreement after going to a later
+stage. Sequences of compatible observations into the stages give
+endomorphisms by substitution. Use their invertible ones G as the root
+group. A thread h is a coherent choice of points <span
+class="math inline">p_n</span>. Require the following extra
+property.</p>
+<p>For <span class="math inline">d:Q\to P_n</span> and <span
+class="math inline">d(q)=p_n</span> there is an observation a into Q
+such that <span class="math inline">da=\pi_n</span> and <span
+class="math inline">a(h)=q</span>.</p>
+<p>Here evaluation is at the chosen stage point. Such threads exist
+through every prescribed point at every stage. Given a finite prefix
+ending at stage m≥n, pull back <span class="math inline">P_m</span> and
+Q over <span class="math inline">P_n</span>, lift the compatible pair of
+points to a further stage by the sequence property and surjectivity, and
+use that stage point. Dovetail these requests while extending the
+prefix. The same property holds with any observation replacing <span
+class="math inline">\pi _n</span> by first pulling back. For f∈M the
+pointwise image fh is again such a thread by openness of d.</p>
+<p>Write ag for substitution of the observations of g into a. Compose
+root arrows in travel order by applying their substitutions to
+observations in that order. The thread hg reads a as (ag)(h), where the
+root move g precedes entrance h. This preserves the thread property by
+invertibility. The action commutes with postcomposition by M by
+equivariance.</p>
+<p>We use two back-and-forth facts.</p>
+<ul>
+<li>Two observations into the same Q are carried to each other by an
+element of G. If they project to the same <span class="math inline">\pi
+_n</span>, this automorphism fixes <span class="math inline">\pi
+_n</span>.</li>
+<li>Two threads agreeing at stage n differ by an automorphism fixing
+<span class="math inline">\pi _n</span>.</li>
+</ul>
+<p>Indeed start with the two observations (with matching values in the
+pointed version). Factor the left observation through a stage on the
+left. Lift the right observation through that stage’s arrow to Q, using
+the observation form of the extension property for specified points, or
+the pullback and sequence property without points. Now use that left
+stage as the common target. Alternate sides, taking cofinally large
+stages. The resulting zigzag has consecutive composites equal to the
+projections between stages by the lifting equations. It gives inverse
+automorphisms and matches the threads in the pointed case.</p>
+<h2 id="the-interpretation">The interpretation</h2>
+<p>Take one new root A with endomorphisms G, all of them symmetries, and
+an entrance to each later site for every thread just constructed.
+Postcompose by acting on a thread with the surjection on N. There are no
+returns to A. Root individuals are observations into N, acted on by
+substitution and evaluated by a thread. Every thread maps these onto N
+by the extension property. Interpret individual constants by a fixed
+observation at the root and transport them along each history. The
+claims here are pure, and evaluation with the constants uses just the
+same term calculation with extra parameters.</p>
+<p>Use the specified later interpreting domains unchanged. At A take all
+relation profiles which are equivariant under postcomposition by target
+symmetries and pinned by a stage n. Pinning means that the extension at
+a root move g depends only on <span class="math inline">\pi _n</span> g,
+and at an entrance h only on the target and <span
+class="math inline">\pi _n</span>(h). As usual transport precomposes the
+profile. These requirements persist under root substitution by taking a
+later stage representing <span class="math inline">\pi _n</span> g, and
+on entrance by taking a finite numerical support of <span
+class="math inline">\pi _n</span>(h). In particular every entered tuple
+is pinned in N. Arrows agreeing on the indicated data give identical
+transports, by postcomposition. The same is true of individuals.</p>
+<p>These are the usual symmetric profile semantics. For clarity, target
+symmetries are automorphisms of current membership by equivariance, with
+inverse given by the inverse arrow. Interpret an abstract by the
+extension of its body at each arrow on transported parameters and
+arbitrary local arguments. This is equivariant by the automorphism
+property and pinned by the parameters, taking a common later stage at A.
+Sections have the same properties. This proves admission and commutation
+with transport by induction, hence substitution and both conversions.
+Equality is literal by the available singleton profiles. Necessity tests
+truth at all arrows by equality with top, and pointwise equality of
+extensions throughout gives literal equality, validating Logical
+Equivalence. This yields C.</p>
+<h2 id="rigid-comprehension">Rigid Comprehension</h2>
+<p>Every current field E invariant under the stabilizer of some <span
+class="math inline">\pi _n</span> has the exact image profile h↦h[E].
+Equivariance is automatic. On root moves the pin condition follows by
+taking a quotient of two group elements. On entrances it follows by the
+second back-and-forth fact. Indeed two threads agreeing at stage n
+differ by a root automorphism preserving E, so their images of E
+coincide. Exact images give rigidity, since after any prefix a test
+necessarily covering the present members covers every subsequent image.
+Each actual extension has the required invariance by its pin and
+symmetry, giving Rigid Comprehension. Therefore every weakly rigid field
+at A is this exact image, since weakly rigid coextensions are equal by
+mutual testing.</p>
+<h2 id="rigid-power">Rigid Power</h2>
+<p>Fix a rigid root relation F with actual field E and stage pin n. At
+any entrance h to B, suppose Y is rigid below hF. Every member of Y at
+every subsequent move comes from E, so is pinned in N. Use the first
+requirement on the later sites. Let p=<span class="math inline">\pi
+_n</span>(h) and choose T supporting p and pinning Y there. Apply the
+span construction over <span class="math inline">P_n</span> and choose
+an observation a into R over <span class="math inline">\pi _n</span>
+with a(h)=r₀ by the thread property.</p>
+<p>Consider this subset E’ of E. Include x just when for every entrance
+l to B with a(l)=r₀, the tuple lx belongs to Y currently at B. This
+subset is invariant under the stabilizer of a by precomposition, so has
+a rigid exact image X below F. Clearly h[E’] is contained in the present
+field of Y.</p>
+<p>For the reverse inclusion take y=hx in that field, x∈E, and a stage
+k≥n pinning x. Apply the span for Q=<span
+class="math inline">P_k</span>, d=<span
+class="math inline">c_{kn}</span> and q=<span class="math inline">\pi
+_k</span>(h). Lift a to an observation into D reading (r₀,q) at h. Its
+other projection b into <span class="math inline">P_k</span> is over
+<span class="math inline">\pi _n</span> with b(h)=q. By the first
+back-and-forth fact b=<span class="math inline">\pi _k</span> g for some
+g fixing <span class="math inline">\pi _n</span>. Thus gx∈E and hgx=hx.
+For any l as above we have</p>
+<p><span class="math display">\pi_k(lg)=b(l)=vq</span></p>
+<p>for some surjection v fixing T. Choose a later-site endomorphism w on
+B inducing v. Since <span class="math inline">\pi _k</span>(wh)=vq as
+well, lgx=whx by pinning. But wY=Y, so persistence gives membership
+there. Hence gx∈E’ as required.</p>
+<p>Both hX and Y are rigid and we just proved coextension, so hX=Y. At
+root automorphisms lifting follows by inversion. Consequently the
+property of rigid parts of F itself has exact images and is rigid. This
+proves Rigid Power at A.</p>
+<h2 id="the-separation">The separation</h2>
+<p>Take for F the rigid exact image of the whole individual field at A.
+At all later sites its extension is N. Every weakly rigid part at A
+necessarily passes the test of rigidity by Rigid Comprehension. The
+weakly rigid nonrigid part provided at the later site fails it, so the
+property of weakly rigid parts of F fails weak inextensibility.</p>
+<ul>
+<li>In the version with finite label sites below, use all the arrows
+specified there. They have Boolean Completeness and Rigid Power
+throughout. Boolean Completeness at A follows from Rigid Comprehension.
+Directly, if a field of relations has rigid exact copy H, the
+existential union over H is the join of the original field, since every
+upper bound still covers all its images at every move. Complements give
+meets.</li>
+<li>In the second version below there is just one later site, with a
+restriction on the images of finite labels. This has Inextensible
+Comprehension. At A Rigid Comprehension already gives it.</li>
+</ul>
+<p>No arrow returns to A, so adding the entrance preserves the
+interpretation at the later sites. We now verify the two requirements
+for each version.</p>
+<h2 id="finite-labels-and-necessary-rigid-power">Finite labels and
+necessary Rigid Power</h2>
+<p>This version combines the <a
+href="symmetric-finite-compression-entrance.html">finite-compression
+labels</a> with a modification of <a
+href="symmetric-recurrent-colours.html">recurrent finite colours</a>. It
+has Boolean Completeness and Rigid Power everywhere, the required
+reduction to pins in <span class="math inline">N</span>, and a weakly
+rigid nonrigid part of <span class="math inline">N</span>.</p>
+<h3 id="sites">Sites</h3>
+<p>Fix a countably infinite set <span class="math inline">N</span> and
+an infinite coinfinite <span class="math inline">C\subseteq N</span>.
+Each site has base <span class="math inline">N\sqcup Q</span>. Labels
+are <span class="math inline">q_D</span> of fibre <span
+class="math inline">D</span>, and top of fibre <span
+class="math inline">N</span>. Every site has top. At <span
+class="math inline">B</span> include <span
+class="math inline">q_C</span> and every <span
+class="math inline">q_D</span> for finite <span
+class="math inline">D\subseteq N</span>. Also include sites with
+<strong>any finite collection of finite labels</strong> and no <span
+class="math inline">q_C</span>, called finite sites. All bases still
+have infinitely many individuals.</p>
+<p>Between any sites use all arrows <span
+class="math inline">(f,g)</span> with <span class="math inline">f</span>
+surjective on <span class="math inline">N</span>, <span
+class="math inline">g</span> mapping labels to labels and fixing top,
+and <span class="math inline">f[R(q)]\subseteq R(gq)</span> for each
+source label of fibre <span class="math inline">R(q)</span>. These
+compose and every surjection occurs by sending all labels to top.
+Symmetries at <span class="math inline">B</span> are permutations
+preserving <span class="math inline">C</span>, acting naturally on
+finite labels. At finite sites take permutations fixing the finitely
+many fibre points pointwise and fixing all labels.</p>
+<p>Use symmetric ideally-full domains with finite pins. The extension at
+an arrow depends only on the target and the values on a finite pin, and
+postcomposition by a target symmetry translates the extension by that
+symmetry. Transport is by precomposition. It sends a pin to its image,
+and arrows agreeing on a pin with the same target give identical
+transports. Thus term formation with the union of parameter pins works
+on all local arguments by equivariance, as in the cited constructions.
+Write <span class="math inline">hF</span> for the transport and <span
+class="math inline">F_h</span> for the extension. The exact image
+profile of <span class="math inline">E</span> has extensions <span
+class="math inline">h[E]</span> and, if admitted, is rigid. Weakly rigid
+coextensions coincide by mutual testing.</p>
+<h3 id="boolean-completeness">Boolean Completeness</h3>
+<p>At <span class="math inline">B</span> enlarge a pin to include top
+and <span class="math inline">q_C</span>, all points of every pinned
+finite fibre, and all finite labels on subsets of its pinned points of
+<span class="math inline">N</span>. At finite sites include all labels
+and their finite fibre points. Call such pins closed. For an admitted
+family with current extension <span class="math inline">E</span> and
+closed pin <span class="math inline">P</span>, the join at <span
+class="math inline">h</span> is <span class="math display">\bigcup_{X\in
+E,\ t|P=h|P} X_t</span> using arrows <span class="math inline">t</span>
+to the target of <span class="math inline">h</span>. This prescription
+is pinned and symmetric, and clearly bounds every member. For a
+contribution <span class="math inline">X_t</span> and upper bound <span
+class="math inline">Z</span>, take closed pins of <span
+class="math inline">X,Z</span> enlarged by <span
+class="math inline">P</span>. Move the pin of <span
+class="math inline">X</span> off the pin of <span
+class="math inline">Z</span> outside <span class="math inline">P</span>
+by a symmetry <span class="math inline">s</span> fixing <span
+class="math inline">P</span>. This works first on the points of <span
+class="math inline">N</span> by infinite reserves and then on labels by
+closure. Now <span class="math inline">sX\in E</span>. An arrow <span
+class="math inline">w</span> can agree with <span
+class="math inline">h</span> on the pin of <span
+class="math inline">Z</span> and satisfy <span
+class="math inline">ws=t</span> on the pin of <span
+class="math inline">X</span>. The prescriptions agree on the
+intersection. Each prescribed finite label carries its full fibre
+prescription, and at <span class="math inline">B</span> all prescribed
+points in <span class="math inline">C</span> respect the common image of
+<span class="math inline">q_C</span>. Send remaining points in <span
+class="math inline">C</span> at <span class="math inline">B</span> to an
+arbitrary point of that nonempty fibre, complete surjectivity on the
+unrestricted points, and send all remaining labels to top. Thus <span
+class="math inline">X_t=(sX)_w\subseteq Z_w=Z_h</span>. This proves
+leastness at every site.</p>
+<h3 id="the-weakly-rigid-part">The weakly rigid part</h3>
+<p>At <span class="math inline">B</span> put <span
+class="math inline">U_h=R(hq_C)</span> in the individuals. It is weakly
+persistent by the arrow condition. For a tester necessarily covering
+each present member, close its pin, take any <span
+class="math inline">h</span> and <span class="math inline">y\in
+R(hq_C)</span>, and prescribe in addition that one fresh point of <span
+class="math inline">C</span> goes to <span class="math inline">y</span>.
+The extension argument just given works and the tester’s row is
+unchanged, proving weak inextensibility. But <span
+class="math inline">q_C</span> can move to a finite label of fibre <span
+class="math inline">\{a,b\}</span> with <span class="math inline">a\ne
+b</span>. Fixing that label while collapsing <span
+class="math inline">a,b</span> to <span class="math inline">a</span> is
+permitted. The union of their singleton predicates then misses <span
+class="math inline">b</span> in the transported fibre. This refutes
+rigidity. All rows of <span class="math inline">U</span> lie within the
+rigid exact image of <span class="math inline">N</span>.</p>
+<h3 id="exactness-and-descent">Exactness and descent</h3>
+<p>At a finite site, let <span class="math inline">P</span> contain all
+labels and their finite fibre points. If a tuple set <span
+class="math inline">E</span> is stable under endomorphisms fixing <span
+class="math inline">P</span>, its exact image is pinned by <span
+class="math inline">P</span>. Indeed given <span
+class="math inline">h,h&#39;</span> agreeing there and <span
+class="math inline">a\in E</span>, construct an endomorphism <span
+class="math inline">u</span> fixing <span class="math inline">P</span>
+with <span class="math inline">hu=h&#39;</span> on a finite pin of <span
+class="math inline">a</span>. Fix all labels and use <span
+class="math inline">h</span>-preimages on the remaining numerical
+points, extending to a surjection. Hence <span
+class="math inline">h&#39;a=h(ua)\in h[E]</span>, and reverse likewise.
+Symmetry holds for any exact image. Applying this to the current field
+of a weakly rigid relation with enlarged pin <span
+class="math inline">P</span> gives stability by weak persistence, and
+then exactness by weakly rigid uniqueness. If each member has a pin
+inside <span class="math inline">N</span>, the proof needs only <span
+class="math inline">h,h&#39;</span> agreeing on <span
+class="math inline">P\cap N</span>, since <span
+class="math inline">hu=h&#39;</span> need hold only on that member’s
+numerical pin. Thus the exact image is itself pinned inside <span
+class="math inline">N</span> in this case.</p>
+<p>For any pin at <span class="math inline">B</span> enlarge it to
+consist of a finite numerical set <span class="math inline">P_0</span>,
+top, <span class="math inline">q_C</span> and finitely many finite
+labels with fibres inside <span class="math inline">P_0</span>. Choose
+<span class="math inline">z\in C\setminus P_0</span>, put <span
+class="math inline">D=(C\cap P_0)\cup\{z\}</span>, and use the finite
+site with precisely the listed finite labels and <span
+class="math inline">q_D</span> in addition to top. The compression <span
+class="math inline">c</span> to it fixes <span
+class="math inline">P_0</span>, sends <span
+class="math inline">C\setminus P_0</span> to <span
+class="math inline">z</span>, and is onto using the remaining free
+points. Send <span class="math inline">q_C</span> to <span
+class="math inline">q_D</span>, fix the listed finite labels and send
+other labels to top. Return by <span class="math inline">r</span> acting
+identically on <span class="math inline">N</span>, sending <span
+class="math inline">q_D</span> to <span class="math inline">q_C</span>
+and fixing the other labels. Thus <span class="math inline">rc</span>
+fixes the enlarged pin at <span class="math inline">B</span>, and <span
+class="math inline">cr</span> fixes every finite-site label and every
+point of <span class="math inline">P_0\cup\{z\}</span>. We can also
+require <span class="math inline">c</span> to fix any prescribed finite
+reserve in <span class="math inline">N\setminus(C\cup P_0)</span>,
+retaining surjectivity.</p>
+<p>For rigid <span class="math inline">F</span> at <span
+class="math inline">B</span>, compress its pin. Then <span
+class="math inline">cF</span> is rigid and exact at the finite site, and
+<span class="math inline">F=r(cF)</span> is therefore exact. Moreover if
+every member at every arrow has a pin inside <span
+class="math inline">N</span>, then <span class="math inline">cF</span>
+is pinned inside <span class="math inline">N</span> by the finite-site
+result and so is <span class="math inline">F</span>. This is the
+requested descent. For a finite starting site the compression and return
+may simply be identities.</p>
+<h3 id="lifting-and-rigid-power">Lifting and Rigid Power</h3>
+<p>At <strong>any</strong> source take rigid <span
+class="math inline">F</span> and a finite pin <span
+class="math inline">P</span> containing a pin of <span
+class="math inline">F</span>. Given <span class="math inline">h</span>
+to any target and rigid <span class="math inline">Y\le hF</span>, we
+construct <span class="math inline">j</span> agreeing with <span
+class="math inline">h</span> on <span class="math inline">P</span> and
+rigid <span class="math inline">X\le F</span> with <span
+class="math inline">jX=Y</span>. First reduce the target to a finite
+site. Compress by <span class="math inline">d</span> and return by <span
+class="math inline">s</span> for a pin containing a pin of <span
+class="math inline">Y</span> and <span class="math inline">h[P]</span>.
+Solve for <span class="math inline">dh,dY</span> and postcompose the
+resulting arrow by <span class="math inline">s</span>. This restores
+<span class="math inline">Y</span> and the prescribed values.</p>
+<p>Now the target is finite. Enlarge the source pin and compress by
+<span class="math inline">c</span> with return <span
+class="math inline">r</span> as above. Write <span
+class="math inline">T=cF</span>, so <span
+class="math inline">rT=F</span>. At the finite source of <span
+class="math inline">r</span> take <span class="math inline">M</span>
+consisting of all its labels and the numerical points <span
+class="math inline">P_0\cup\{z\}</span> above, using simply an enlarged
+pin containing all labels and finite fibre points if the source was
+finite. Thus <span class="math inline">cr</span> fixes <span
+class="math inline">M</span> and <span class="math inline">c[P]\subseteq
+M</span>. At the target let <span class="math inline">L</span> pin <span
+class="math inline">Y</span> and contain all labels and finite fibre
+points.</p>
+<p>Extend <span class="math inline">(hr)|M</span> to an arrow <span
+class="math inline">v</span> as follows. Add to <span
+class="math inline">M</span> finitely many spare numerical points, one
+for each target numerical point of <span class="math inline">L</span>
+still missing from <span class="math inline">(hr)[M]</span>. Use the
+free reserve above, so <span class="math inline">cr</span> fixes this
+larger set <span class="math inline">M&#39;</span> as well. Send the
+added points to the missing points, then map the numerical complement of
+<span class="math inline">M&#39;</span> bijectively onto the numerical
+complement of <span class="math inline">v[M&#39;]</span>. These choices
+respect the label conditions since every finite source fibre was already
+inside <span class="math inline">M</span>. Thus <span
+class="math inline">vT=hF</span> and <span
+class="math inline">v[M&#39;]</span> contains all numerical points of
+<span class="math inline">L</span>.</p>
+<p>Set <span class="math inline">E=\{a\in T_1: va\in Y_1\}</span>.
+Exactness gives <span class="math inline">v[E]=Y_1</span>. For any
+endomorphism <span class="math inline">u</span> fixing <span
+class="math inline">M&#39;</span> we have <span
+class="math inline">vu=wv</span> for an endomorphism <span
+class="math inline">w</span> of the target fixing <span
+class="math inline">L</span>. Indeed all nonsingleton numerical fibres
+of <span class="math inline">v</span> lie inside <span
+class="math inline">M&#39;</span>, so <span
+class="math inline">vu</span> factors numerically through <span
+class="math inline">v</span> by a surjection fixing <span
+class="math inline">v[M&#39;]\cap N</span>. Take <span
+class="math inline">w</span> to fix every label, allowed since their
+finite fibre points are fixed. The equation on labels holds since <span
+class="math inline">u</span> fixes them all. Consequently <span
+class="math inline">E</span> is stable under <span
+class="math inline">u</span> by persistence of <span
+class="math inline">T,Y</span> and fixation of their pins.</p>
+<p>The finite-site lemma gives a rigid exact image <span
+class="math inline">X&#39;</span> of <span class="math inline">E</span>,
+<strong>pinned by <span class="math inline">M&#39;</span></strong>,
+below <span class="math inline">T</span>. Then <span
+class="math inline">vX&#39;=Y</span> by coextension and rigidity. In
+particular <span class="math inline">crX&#39;=X&#39;</span>, even though
+<span class="math inline">cr</span> need not be the identity on all
+numerical points. Take <span class="math inline">X=rX&#39;</span> and
+<span class="math inline">j=vc</span>. Then <span
+class="math inline">X\le F</span>, <span class="math inline">jX=Y</span>
+and <span class="math inline">j|P=h|P</span> as required.</p>
+<p>For a tester necessarily accepting each current rigid part of <span
+class="math inline">F</span>, include its pin in <span
+class="math inline">P</span>. The lifting shows the tester accepts each
+rigid part at every arrow, proving weak inextensibility of the rigid
+parts property. This argument applies again to every transport of <span
+class="math inline">F</span> since the lifting holds at every site. The
+property is persistent, so it is rigid. This proves Rigid Power
+throughout.</p>
+<h2 id="one-block-and-necessary-inextensible-comprehension">One block
+and necessary Inextensible Comprehension</h2>
+<p>Use the symmetric ideally-full semantics of <a
+href="symmetric-finite-compression-entrance.html">finite
+compression</a>. At <span class="math inline">B</span> the individuals
+are the disjoint union of a countably infinite <span
+class="math inline">N</span> and the labels</p>
+<p><span class="math display">q_C,\quad q_D\ (D\subseteq N\text{
+finite}),\quad q_\top</span></p>
+<p>with respective fibres <span class="math inline">C,D,N</span>, where
+<span class="math inline">C</span> and its complement in <span
+class="math inline">N</span> are both infinite. Write <span
+class="math inline">R</span> for the fibre function. An endomorphism
+<span class="math inline">h=(f,g)</span> acts by a surjection <span
+class="math inline">f</span> on <span class="math inline">N</span> and a
+label map <span class="math inline">g</span> fixing <span
+class="math inline">q_\top</span>. Impose</p>
+<p><span class="math display">f[R(q)]\subseteq R(gq),\qquad
+g(q_D)=q_\top\ \text{or}\ g(q_D)=q_E\text{ with }|E|\le |D|.</span></p>
+<p>These rules compose. Every surjection lifts by sending all labels to
+the top label. Symmetries are permutations of <span
+class="math inline">N</span> preserving <span
+class="math inline">C</span> setwise, acting naturally on labels. Use
+finite pins and all equivariant profiles admitting such pins. Thus <span
+class="math inline">X_{\pi h}=\pi[X_h]</span> for a symmetry <span
+class="math inline">\pi</span>, and agreement of arrows on a pin gives
+identical transports since agreement survives postcomposition. Tuples of
+any types, including the empty tuple, have finite pins by union.</p>
+<h3 id="inextensible-comprehension">Inextensible Comprehension</h3>
+<p>Close any finite pin <span class="math inline">P</span> by adding
+<span class="math inline">q_C,q_\top</span>, all points of the finite
+fibres mentioned, and <span class="math inline">q_D</span> for every
+subset <span class="math inline">D</span> of the resulting <span
+class="math inline">P_N=P\cap N</span>. For <span
+class="math inline">F</span> with closed pin <span
+class="math inline">P</span>, put <span
+class="math inline">A=F_1</span>. Call <span
+class="math inline">h</span> good when it agrees on <span
+class="math inline">P</span> with some symmetry <span
+class="math inline">\pi</span>. Take</p>
+<p><span class="math display">Y_h=\pi[A]\ \text{if good},\qquad
+Y_h=\varnothing\ \text{otherwise}.</span></p>
+<p>This is well defined since <span
+class="math inline">\pi[A]=F_h</span> on good arrows. It is equivariant,
+pinned by <span class="math inline">P</span> and currently coextensive
+with <span class="math inline">F</span>.</p>
+<p>If <span class="math inline">kh</span> is good then <span
+class="math inline">h</span> is good. Indeed both maps must fix <span
+class="math inline">q_C</span>, since neither a finite label nor the top
+label can ever go to <span class="math inline">q_C</span>. Thus both
+send <span class="math inline">C</span> into <span
+class="math inline">C</span>. The first map cannot take any outsider in
+<span class="math inline">P_N</span> into <span
+class="math inline">C</span>, since the composite preserves colour on
+<span class="math inline">P_N</span>. Also it is injective there. For
+every <span class="math inline">D\subseteq P_N</span> the label <span
+class="math inline">h(q_D)</span> must be finite and the size bound
+forces it to be <span class="math inline">q_{h[D]}</span>. Extend the
+finite colour-preserving injection to a symmetry.</p>
+<p>To see weak inextensibility at the identity, let <span
+class="math inline">Z</span> necessarily accept each member of <span
+class="math inline">A</span>. Take a closed pin <span
+class="math inline">T\supseteq P</span> for <span
+class="math inline">Z</span>. Fix good <span
+class="math inline">h</span> with witness <span
+class="math inline">\pi</span>, and <span class="math inline">a\in
+A</span> with closed pin <span class="math inline">M\supseteq P</span>.
+Choose a symmetry <span class="math inline">u</span> fixing <span
+class="math inline">P</span> pointwise and moving the extra points <span
+class="math inline">M_N\setminus P_N</span> off <span
+class="math inline">T_N</span>. Both colours have infinite reserves.
+Then <span class="math inline">u[M]\cap T=P</span> by closure, and <span
+class="math inline">ua\in A</span>.</p>
+<p>Amalgamate <span class="math inline">j=h</span> on <span
+class="math inline">T</span> and <span class="math inline">ju=\pi</span>
+on <span class="math inline">M</span>. The prescriptions agree on the
+overlap. They send points of <span class="math inline">C</span> into
+<span class="math inline">C</span>, and every prescribed finite label
+has its whole fibre prescribed on the same side, so the fibre and size
+rules hold. Assign the remaining points of <span
+class="math inline">C</span> into <span class="math inline">C</span>,
+use the remaining outsiders to ensure surjectivity, and send every
+unassigned label to <span class="math inline">q_\top</span>. Hence</p>
+<p><span class="math display">\pi a=j(ua)\in Z_j=Z_h.</span></p>
+<p>This proves <span class="math inline">Y\le Z</span>. A good shift of
+<span class="math inline">Y</span> is literally a symmetry translate of
+<span class="math inline">Y</span> by pinning, so is also weakly
+inextensible. A bad shift is identically empty by the composition
+observation. This proves Inextensible Comprehension at all types. The
+copies can lose members at bad shifts.</p>
+<h3 id="the-weakly-rigid-exception">The weakly rigid exception</h3>
+<p>Put <span class="math inline">(U_q)_h=R(hq)</span>. These are
+admitted with pin <span class="math inline">\{q\}</span> and <span
+class="math inline">hU_q=U_{hq}</span>. The field <span
+class="math inline">U_{q_C}</span> lies below the constant <span
+class="math inline">N</span> and is weakly persistent by fibre
+inclusion. For a tester <span class="math inline">Z</span> necessarily
+accepting all <span class="math inline">n\in C</span>, take its closed
+pin <span class="math inline">T</span>. For <span
+class="math inline">y\in R(hq_C)</span> choose <span
+class="math inline">n\in C\setminus T_N</span> and prescribe <span
+class="math inline">j=h</span> on <span class="math inline">T</span>,
+<span class="math inline">jn=y</span>. Elsewhere on <span
+class="math inline">C</span> retain <span class="math inline">h</span>,
+use unpinned outsiders to ensure surjectivity and send all unassigned
+labels to <span class="math inline">q_\top</span>. This is allowed since
+no pinned finite fibre contains <span class="math inline">n</span>. Thus
+<span class="math inline">y\in Z_j=Z_h</span>, proving weak
+inextensibility.</p>
+<p>Compress <span class="math inline">C</span> onto a pair <span
+class="math inline">\{a,b\}</span> and <span
+class="math inline">q_C</span> to its finite label, using outsiders for
+surjectivity and sending all other labels to <span
+class="math inline">q_\top</span>. The resulting field <span
+class="math inline">U_{q_{\{a,b\}}}</span> fails weak inextensibility.
+At the next arrow keep its label while collapsing <span
+class="math inline">a,b</span> to <span class="math inline">a</span> and
+filling onto from the remainder, all other labels going to <span
+class="math inline">q_\top</span>. The pair label is allowed to keep
+size two. The union of the two haecceities necessarily accepts both
+current members but has only one member there. Hence <span
+class="math inline">U_{q_C}</span> is nonrigid.</p>
+<h3 id="descent">Descent</h3>
+<p>Call a tuple old if it has a finite pin in <span
+class="math inline">N</span>. First, if weakly rigid <span
+class="math inline">T</span> has only old current members and a pin
+omitting <span class="math inline">q_C</span>, then <span
+class="math inline">T</span> is an exact image pinned in <span
+class="math inline">N</span>. Take <span class="math inline">S</span> to
+include the pinned points and the points of the pinned finite fibres.
+Every surjection fixing <span class="math inline">S</span> lifts fixing
+the pinned finite labels and sending all remaining labels to <span
+class="math inline">q_\top</span>. This uses no finite enlargement. Weak
+persistence gives closure of <span class="math inline">D=T_1</span>
+under these lifts. If <span class="math inline">h,h&#39;</span> agree on
+<span class="math inline">S</span> and <span class="math inline">a\in
+D</span> has old pin <span class="math inline">M</span>, choose such a
+lift <span class="math inline">v</span> with <span
+class="math inline">hv=h&#39;</span> on <span
+class="math inline">M</span> by taking preimages under <span
+class="math inline">h</span> for <span class="math inline">M\setminus
+S</span> and extending onto with unused points. Thus <span
+class="math inline">h&#39;a=h(va)\in h[D]</span>. Reversing the arrows
+gives equality. The exact image profile is equivariant, pinned by <span
+class="math inline">S</span> and rigid, hence equals <span
+class="math inline">T</span> by uniqueness of weakly rigid
+coextensions.</p>
+<p>Now let <span class="math inline">Y</span> be rigid with only old
+members at every arrow, and take a closed pin <span
+class="math inline">P</span>. Write <span
+class="math inline">A=Y_1</span>, choose <span class="math inline">z\in
+C\setminus P_N</span>, and set <span class="math inline">D=(C\cap
+P_N)\cup\{z\}</span>. Use two arrows.</p>
+<ul>
+<li><span class="math inline">c</span> fixes <span
+class="math inline">P_N</span>, maps the remaining points of <span
+class="math inline">C</span> to <span class="math inline">z</span>,
+fills onto using unpinned outsiders, fixes the pinned finite labels,
+sends <span class="math inline">q_C</span> to <span
+class="math inline">q_D</span> and all remaining labels to <span
+class="math inline">q_\top</span>.</li>
+<li><span class="math inline">h</span> is identity on <span
+class="math inline">N</span>, fixes the pinned finite labels and sends
+all remaining labels to <span class="math inline">q_\top</span>.</li>
+</ul>
+<p>Since <span class="math inline">z\notin P_N</span>, we have <span
+class="math inline">h(q_D)=q_\top</span>. Thus <span
+class="math inline">hc</span> and <span class="math inline">h</span>
+agree on <span class="math inline">P</span>, giving <span
+class="math inline">hY=h(cY)</span>. The rigid field <span
+class="math inline">cY</span> has pin <span
+class="math inline">c[P]</span> omitting <span
+class="math inline">q_C</span>, so by the previous paragraph it is
+pinned inside <span class="math inline">N</span>. Consequently <span
+class="math inline">hY=cY</span> and <span
+class="math inline">A\subseteq Y_h</span> by persistence and
+oldness.</p>
+<p>For the reverse inclusion use weak inextensibility of <span
+class="math inline">Y</span> with the tester</p>
+<p><span class="math display">Z_l=\bigcup_{j|P=l|P}j[A].</span></p>
+<p>It is pinned by <span class="math inline">P</span>, equivariant by
+postcomposition with symmetries, and necessarily accepts all of <span
+class="math inline">A</span>. At <span class="math inline">l=c</span>
+each such <span class="math inline">j</span> fixes <span
+class="math inline">P_N</span>, fixes the pinned finite labels and sends
+<span class="math inline">C</span> into <span
+class="math inline">D\subseteq C</span>. Change just its value on <span
+class="math inline">q_C</span> to <span class="math inline">q_C</span>.
+The resulting arrow fixes <span class="math inline">P</span> and acts
+identically to <span class="math inline">j</span> on each old tuple.
+Persistence therefore gives <span class="math inline">j[A]\subseteq
+A</span>. Hence <span class="math inline">Y_c\subseteq Z_c\subseteq
+A</span>.</p>
+<p>Thus <span class="math inline">Y</span> and <span
+class="math inline">cY</span> are coextensive and rigid, so identical.
+In particular <span class="math inline">Y</span> is pinned inside <span
+class="math inline">N</span> and is the exact image of its current
+extension. No finite label needs to return to the infinite block.</p>
+</body></html>

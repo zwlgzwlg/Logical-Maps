@@ -286,3 +286,17 @@ arguments:
       map, in the version with two levels preceded if need be by $r$, leads back to the site of evaluation
       (its copy), and no tree leaves it out. What has become of the constants there is what they denote
       now, so a closed sentence of Σ that is true now is true there. So it is necessarily possible.
+  - holds: [necessary-transversal-r]
+    writeup: possible-self-atom
+    by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+    date: '2026-12-31'
+  - when: {site: restricted}
+    holds: [necessary-truth-implies-two-hat-necessity]
+    writeup: proof-paired-reserve
+    by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+    date: '2026-12-31'
+  - when: {site: restricted}
+    holds: [necessary-atomlessness]
+    writeup: proof-splitting-matchings
+    by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+    date: '2027-01-01'

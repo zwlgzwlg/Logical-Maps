@@ -1,0 +1,18 @@
+id: cohen-words-infinite-individuals
+name: Cohen words with infinitely many individuals
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two uses of Cohen forecasts, 31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: forcing-and-analysis
+settings: {construction: 'Use free words in the Cohen construction, with an infinite individual domain.'}
+arguments:
+- holds: [no-pure-contingency-r, modal-well-ordering-r, necessary-rigid-comprehension-r, necessary-axiom-of-infinity-e]
+  fails: [atomicity-t]
+  writeup: proof-cohen-words-infinite-individuals

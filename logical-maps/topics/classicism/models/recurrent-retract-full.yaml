@@ -1,0 +1,58 @@
+id: recurrent-retract-full
+name: Two objects with a return
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Recurrence and the two Axioms of Infinity, 31 December
+    2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: split-returns-and-rigid-parts
+settings: {construction: Join two objects by arrows whose composite at the smaller object is the identity. Compare
+    full rows with rows converging under iteration of a loop., case: recurrent-retract-full}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      recurrent-retract-full: {label: full rows at the larger object, text: Full rows at the larger object.}
+      recurrent-retract-small: {label: full rows at the singleton, text: Full rows at the singleton.}
+      recurrent-retract-convergent: {label: convergence along powers of the loop, text: Convergence along powers
+          of the loop.}
+definition: '{{case}}'
+arguments:
+- when:
+    case: [recurrent-retract-full]
+  holds: [axiom-of-infinity-e]
+  fails: [necessary-axiom-of-infinity-e]
+  writeup: proof-recurrent-retract-full
+- when:
+    case: [recurrent-retract-full, recurrent-retract-small]
+  holds: [necessary-rigid-comprehension-r]
+  writeup: proof-recurrent-retract-full
+- when:
+    case: [recurrent-retract-full, recurrent-retract-convergent]
+  holds: [pure-b-r]
+  writeup: proof-recurrent-retract-full
+- holds: [necessary-atomicity-r, necessary-modal-dot-three]
+  writeup: proof-recurrent-retract-full
+- when:
+    case: [recurrent-retract-small]
+  holds: [functional-choice-r, necessary-axiom-of-infinity-t]
+  fails: [analytic-necessitism]
+  writeup: proof-recurrent-retract-full
+- when:
+    case: [recurrent-retract-convergent]
+  holds: [barcan-r, forcing-possibilism]
+  fails: [necessary-axiom-of-infinity-t, necessary-five-implies-nd-necessity]
+  writeup: proof-recurrent-retract-full
+- when: {case: recurrent-retract-convergent}
+  holds: [necessary-inextensible-comprehension-r]
+  fails: [necessary-barcan-t]
+  writeup: barcan-on-a-linear-cone-by-an-nd-guard
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2027-01-01'

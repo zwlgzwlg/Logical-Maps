@@ -1,0 +1,23 @@
+id: rational-gaps
+name: Rational intervals and the two-hat test
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources:
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Rational intervals and the two-hat test, 31 December 2026.
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+definition: >-
+  Use rational individuals at W and V with bounded partial injections on interval labels, allowing singular intervals at V. Combine the arrows with ultrafilter priorities and evaluate at W.
+arguments:
+- holds: [atomicity-t, necessary-finite-inextensibility-r, two-hat-implies-nd-necessity]
+  fails: [finite-weak-rigidity-r]
+  writeup: proof-rational-gaps
+- holds: [signature-b-r]
+  writeup: proof-line-and-loops
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2027-01-01'

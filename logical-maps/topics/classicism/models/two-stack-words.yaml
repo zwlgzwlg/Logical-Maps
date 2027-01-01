@@ -226,3 +226,8 @@ arguments:
       candidate validity can be tested separately for each type.
   when:
     construction: witnesses
+- when: {construction: fixed}
+  holds: [second-order-analytic-necessitism]
+  writeup: proof-isolated-two-stack-words
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-31'

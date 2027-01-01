@@ -1,0 +1,58 @@
+id: classical-one
+name: One old terminal and two universes
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Which direction do the subsets travel?, 31 December
+    2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: forcing-and-analysis
+settings: {construction: Retain one old terminal of the coalesced trees and interpret the remaining rows in the
+    two universes., case: classical-one}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      classical-one: {label: a collapse changing CH, text: A collapse changing CH.}
+      classical-one-same: {label: a closed extension preserving CH, text: A closed extension preserving CH.}
+      classical-real: {label: one new real, text: One new real.}
+      forced-rr: {label: reversed closed extension, text: Reversed closed extension.}
+definition: '{{case}}'
+arguments:
+- when:
+    case: [classical-one, classical-one-same]
+  holds: [necessary-countable-boolean-completeness-r, analytic-necessitism]
+  writeup: proof-classical-one
+- when:
+    case: [classical-one, classical-one-same, classical-real]
+  holds: [necessary-strong-atomicity-r, necessary-rigid-power-r]
+  writeup: proof-classical-one
+- holds: [necessary-axiom-of-infinity-e]
+  writeup: proof-classical-one
+- when:
+    case: [classical-one-same, classical-real, forced-rr]
+  holds: [non-contingency-of-ch]
+  writeup: proof-classical-one
+- when:
+    case: [classical-real]
+  holds: [necessary-boolean-completeness-t, necessity-of-arithmetic]
+  fails: [necessity-of-analysis]
+  writeup: proof-classical-one
+- when:
+    case: [forced-rr]
+  holds: [necessary-rigid-comprehension-r, necessary-rigid-rigidity-r, necessary-intensional-choice-r]
+  writeup: proof-classical-one
+- when:
+    case: [classical-one]
+  fails: [non-contingency-of-ch]
+  writeup: proof-classical-one
+- when:
+    case: [classical-one-same, forced-rr]
+  fails: [necessity-of-second-order-analysis]
+  writeup: proof-classical-one

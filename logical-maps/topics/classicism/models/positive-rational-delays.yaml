@@ -1,0 +1,38 @@
+id: positive-rational-delays
+name: Positive rational delays
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Halfway to every observation, 31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: limits-and-observations
+settings: {construction: Use positive rational times as delays. Vary the allowed permutations on the initial
+    block., case: positive-rational-delays}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      positive-rational-delays: {label: trivial group, text: Trivial group.}
+      positive-rational-delays-pinned: {label: finite permutations on the initial block, text: Finite permutations
+          on the initial block.}
+definition: '{{case}}'
+arguments:
+- when:
+    case: [positive-rational-delays]
+  holds: [necessary-strong-atomicity-r, necessary-boolean-completeness-t, necessary-intensional-choice-r]
+  writeup: proof-positive-rational-delays
+- holds: [necessary-weakly-rigid-power-r, necessary-modal-dot-three, necessary-relational-choice-r, converse-witnessed-possibility-r,
+    forcing-possibilism]
+  fails: [barcan-t]
+  writeup: proof-positive-rational-delays
+- when:
+    case: [positive-rational-delays-pinned]
+  holds: [necessary-strong-atomicity-t]
+  fails: [atomicity-r]
+  writeup: proof-positive-rational-delays

@@ -1,0 +1,43 @@
+id: depth-exits
+name: A line of binary partitions
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Partial singletons and binary partitions, 31 December
+    2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: periods-and-hidden-blocks
+settings: {construction: Use the rooted binary tree to partition the terminal rows by depth. Compare the root
+    with the middle site., case: depth-exits}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      depth-exits: {label: constant terminal rows from the root, text: Constant terminal rows from the root.}
+      depth-middle: {label: the middle site, text: The middle site.}
+definition: '{{case}}'
+arguments:
+- holds: [necessary-rigid-comprehension-r, necessary-intensional-choice-r]
+  writeup: intensional-choice-with-rigid-comprehension-lifts-necessary-atomicity
+- when:
+    case: [depth-exits]
+  holds: [necessary-self-atomicity-r, atomicity-r]
+  fails: [necessary-rigid-power-r]
+  writeup: intensional-choice-with-rigid-comprehension-lifts-necessary-atomicity
+- when:
+    case: [depth-middle]
+  holds: [necessary-rigid-rigidity-r, necessary-axiom-of-infinity-e, necessity-of-second-order-analysis]
+  fails: [rigid-power-r]
+  writeup: intensional-choice-with-rigid-comprehension-lifts-necessary-atomicity
+- when: {case: depth-exits}
+  holds: [modal-dot-three, necessary-actuality]
+  fails: [necessary-atomicity-t, necessary-modal-dot-three]
+  writeup: proof-common-terminal-observations
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2027-01-01'

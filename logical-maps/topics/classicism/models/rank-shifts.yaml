@@ -1,0 +1,36 @@
+id: rank-shifts
+name: Shifts on the ranked line
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, The rank of the endpoint, 31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: limits-and-observations
+settings: {construction: Let shifts act on the ranked line. Compare the endpoint with the site entering the shifts.,
+  case: rank-shifts}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      rank-shifts: {label: the endpoint model, text: The endpoint model.}
+      rank-entrance: {label: an entrance to the shifts, text: An entrance to the shifts.}
+definition: '{{case}}'
+arguments:
+- holds: [necessary-barcan-r, necessary-modal-dot-three]
+  writeup: proof-rank-shifts
+- when:
+    case: [rank-shifts]
+  holds: [necessary-atomlessness, no-pure-contingency-r]
+  fails: [five-implies-nd-necessity]
+  writeup: proof-rank-shifts
+- when:
+    case: [rank-entrance]
+  holds: [strong-actuality, necessary-axiom-of-infinity-t]
+  fails: [necessary-five-implies-nd-necessity]
+  writeup: proof-rank-shifts

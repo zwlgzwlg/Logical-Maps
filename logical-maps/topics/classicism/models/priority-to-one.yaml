@@ -1,0 +1,80 @@
+id: priority-to-one
+name: Varying individual domains
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Varying the size of the individual domain, 31 December
+    2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: boolean-exit-families
+settings: {construction: Keep the Boolean exits and vary the populations of the source and target sites., case: priority-to-one}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      priority-to-one: {label: priorities to a singleton, text: Priorities to a singleton.}
+      priority-to-priority: {label: priorities to priorities, text: Priorities to priorities.}
+      isolated-to-one: {label: isolated source to a singleton, text: Isolated source to a singleton.}
+      priorities-bounded: {label: bounded populations, text: Bounded populations.}
+      priorities-atomic: {label: atomic populations, text: Atomic populations.}
+      isolated-contraction: {label: isolated source with contraction, text: Isolated source with contraction.}
+definition: '{{case}}'
+arguments:
+- when:
+    case: [priority-to-one, priority-to-priority, isolated-to-one, priorities-bounded, isolated-contraction]
+  holds: [forcing-possibilism]
+  writeup: proof-priority-to-one
+- when:
+    case: [priority-to-one, isolated-to-one, isolated-contraction]
+  holds: [axiom-of-infinity-e]
+  writeup: proof-priority-to-one
+- when:
+    case: [priority-to-one, priority-to-priority, priorities-bounded]
+  holds: [necessary-finite-weak-inextensibility-r]
+  writeup: proof-priority-to-one
+- when:
+    case: [priority-to-one]
+  holds: [necessity-of-second-order-analysis, arithmetic-necessitism]
+  writeup: proof-priority-to-one
+- when:
+    case: [priority-to-priority]
+  holds: [necessary-axiom-of-infinity-e]
+  fails: [non-contingency-of-ch]
+  writeup: proof-priority-to-one
+- when:
+    case: [isolated-to-one, isolated-contraction]
+  holds: [necessary-rigid-comprehension-r, necessary-axiom-of-infinity-t]
+  writeup: proof-priority-to-one
+- when:
+    case: [priorities-bounded]
+  holds: [infinity-e]
+  fails: [potential-infinity-e]
+  writeup: proof-priority-to-one
+- when:
+    case: [priorities-atomic]
+  holds: [atomicity-r, finite-weak-inextensibility-r]
+  fails: [axiom-of-infinity-e]
+  writeup: proof-priority-to-one
+- when:
+    case: [priorities-atomic, isolated-contraction]
+  holds: [necessary-potential-infinity-e]
+  writeup: proof-priority-to-one
+- when:
+    case: [isolated-to-one]
+  fails: [necessary-potential-infinity-e]
+  writeup: proof-priority-to-one
+- when:
+    case: [isolated-contraction]
+  fails: [necessary-axiom-of-infinity-e]
+  writeup: proof-priority-to-one
+- when: {case: priority-to-one}
+  fails: [atoms-are-self-atoms-t]
+  writeup: proof-priority-clopen-hand-off
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2027-01-01'

@@ -1,0 +1,40 @@
+# A single homogeneous chain at the entrance
+
+GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi. 1 January 2027.
+
+**Theorem.** Even four propositions at the root, together with necessary Intensional Choice, necessary Countable Boolean Completeness at every relational type and necessary Vicinity, permit failure of necessary Transversal at individual argument type. The root itself even has full current extensions and a true atom.
+
+Start with [permutation reserves](proof-permutation-reserves.html). The change is to project only names pinned by a **single growing chain**. Each initial segment looks the same after every move, up to symmetry. Extending it once suffices to name witnesses. Countably many extensions still fit inside the chain.
+
+## The later object K
+
+Take individuals A partitioned into ℵ₁ classes of size ℵ₁. The symmetry group G consists of all permutations respecting this equivalence. Build a stock of indices, starting with the individuals. Repeatedly include all nodes consisting of an ordered finite or countable ordinal sequence of parents and the following data. Write D for the set of individuals displayed recursively by the parents, including all their payloads. Use
+
+* for each member of D, an ordered ω-list of fresh individuals in its class,
+* an ordered ω-list of fresh distinct classes disjoint from D, each supplied with an ordered ω-list of its individuals.
+
+All new individuals are outside D and distinct from each other. Include each legal node just once. Use all well-founded such nodes of countable rank. Every countable parent list therefore has nodes, as the displayed base is countable. Every fibre over a parent list has size ℵ₁ to the power ℵ₀. The action of G on these data is entrywise.
+
+Arrows W at K are **all** permutations of the indices preserving the individual sort and parent lists. They need not preserve classes or respect a payload at all, except that the image node must be legal over the image parents. They form a group including G. Compose on the left. A pin is a countable set of indices, enlarged when desired to contain every parent recursively. This enlargement remains countable. Any injective prescription on a parent-closed pin preserving sorts and parent lists extends to W. First extend on individuals, then complete bijections on corresponding fibres by induction on rank. Deleting countably many entries leaves those uncountable cardinalities unchanged.
+
+For relations, use tables F with one extension on the entire lower argument domain for each arrow s. Require dependence on s restricted to some pin and
+\[
+ F_{gs}=g[F_s]\qquad(g\in G).
+\]
+Propositions use the empty tuple. Evaluate at the identity and take transport by s to have row u given by the old row us. The action on individuals is the underlying permutation. A pin P transports to s[P]. Agreement on P gives equal **whole transports** by composing on the left. This proves the usual term calculation: compute a body in row s with the transported parameters and all local arguments. Their joint pin works, equivariance follows by change of variables under G, and composition gives substitution and both conversions. Singletons are present by transporting the tuple. Whole identity is equality of all rows. Thus theorem-equivalent bodies give equal abstracts, as required by C. Invertibility gives Vicinity with top and BF at K.
+
+**Choice.** Suppose F is necessarily inhabited, with pin P. Add one node c listing all of P as parents. For any s start with a member y of the row F at s. Its pin uses a countable base of individuals. Keeping the displayed base of s[P] fixed, move the other individuals of this base into the payload of sc by a symmetry. There is room for all new representatives of old classes and for all new classes. These countable prescriptions extend because the classes and their stock are uncountable. The moved tuple still belongs to the row, since any symmetry fixing s[P] preserves the row. It is fixed by every symmetry fixing s[P] and sc as indices, since such a symmetry fixes their displayed individuals. Choose one such member per G-orbit of restrictions to the enlarged pin, then translate it around that orbit. Stabilizer fixation makes the resulting singleton table well-defined. It witnesses Intensional Choice.
+
+**No Transversal.** Parent-closed pins intersect. If s and t agree on the intersection of two such pins L and N, give N one legal injective prescription respecting that agreement, with images off the intersection avoiding both s[L] and t[L]. Construct it in rank order, using uncountable fibres. Its union with either given restriction on L extends to an arrow. Compare successively on L, N, L.
+
+Suppose a transversal on predicates of individuals has pin P. Let D be its countable displayed base. Choose a class C disjoint from D. It is a current extension, by taking at s the class of s(a) for one fixed a in C. Its selected name Y is fixed by every symmetry fixing D pointwise and preserving C. Let L be a parent-closed pin of Y. Permuting within classes, fixing D, move all individuals displayed by L outside D to fresh positions outside its displayed base. For this g, both L and g[L] pin Y. An index in the intersection can display only members of D. Hence the intersection pins Y but is fixed by a symmetry exchanging C with a different class disjoint from D. This contradicts the extension of Y.
+
+## Restricting the projection
+
+Fix one individual a and form a chain indexed by the countable ordinals. At each stage add a node listing a and all earlier nodes in order as its parents. Call a K object visible if pinned by a and some countable initial segment of this chain. Use a itself as visible individual. Since every countable family of initial segments has countable union, a joint visible pin works even for countably many objects.
+
+On any such pin all restrictions of arrows lie in **one** G-orbit. Match the image of a first. At each node match its displayed fresh lists entry by entry. The old classes are already matched, the new ones are disjoint from everything earlier, and at a limit the partial map is still a countable isomorphism of equivalence structures. Extend the final partial map to G. Thus every visible proposition is constant. Also every necessarily inhabited visible relation has a visible choice table by the preceding choice argument, using the very next chain node.
+
+Prepend an isolated root R with one individual sent to a. There is one generating entrance to K and separate composites with all its arrows. A root relation is an arbitrary current extension together with one visible K relation, observed through the entrance and then transported. Use the given individual and top for signature constants at R. Term formation at the root uses ordinary current extensions and the corresponding K term on projected parameters. A common visible pin suffices for all such K terms even under quantification over the entire K domain. The equations and separation at both components give C. In particular, only the **parameters** at K are restricted.
+
+Root propositions have just two independent bits, so scalar Atomicity, Boolean Completeness at t and Vicinity hold. A current choice and a visible choice at K combine into one root choice. At both objects the ordinary finite successor iterates exhaust the Frege numbers: the field of these iterates is inductive and available, by fullness at R and by the invariant constant table at K (pure closed terms are fixed by shifts). Thus internally countable families are externally at most countable at either object. Their joins at K are rowwise unions by taking the union of the pins and preserving equivariance. At R use the current union and the K join of all projected members, which remains visible by the countable bound on chain segments. These are least upper bounds by the rowwise order. All the necessary claims follow, since K has no other destination and its pure sentences are fixed. Failure of Transversal at K is witnessed through the entrance.

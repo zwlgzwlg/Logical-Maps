@@ -1,0 +1,22 @@
+id: uniform-retraction-finite-exit
+name: A uniform retraction with a finite exit
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Returning to a point that sees only the kind
+    of observation, 1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: boolean-exit-families
+settings: {construction: Use the retraction with a finite exit and the single homogeneous exit in the second
+    proof.}
+arguments:
+- holds: [arithmetic-necessitism, axiom-of-infinity-e, boolean-completeness-r, finite-inextensibility-r,
+    necessary-actuality, transversal-choice-r]
+  fails: [axiom-of-infinity-t, necessity-of-analysis, necessity-of-second-order-analysis, non-contingency-of-ch,
+    possible-infinity-t, potential-infinity-t]
+  writeup: proof-uniform-retraction-finite-exit-combined

@@ -1,0 +1,21 @@
+id: homogeneous-reduced-power
+name: Homogeneous reduced power
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, A homogeneous reduced-power return, 1 January
+    2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: forcing-and-analysis
+settings: {construction: 'Use the homogeneous reduced power at the return, with the ordinary point as the
+    source.'}
+arguments:
+- holds: [atomicity-t, distinctness-necessary-r, finite-inextensibility-r, finite-weak-rigidity-r, functional-choice-r,
+    necessary-actuality, necessary-axiom-of-infinity-e, necessary-relational-choice-r]
+  fails: [atomicity-r]
+  writeup: proof-homogeneous-reduced-power

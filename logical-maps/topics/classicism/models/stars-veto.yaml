@@ -1,0 +1,19 @@
+id: stars-veto
+name: Cohen stars with one finite exit
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Finite bounds with split entrances and Cohen classes,
+    31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: exact-entrances-and-forests
+settings: {construction: Attach a finite exit to the Cohen stars.}
+arguments:
+- holds: [necessary-finite-weak-rigidity-r, arithmetic-necessitism, second-order-analytic-necessitism, axiom-of-infinity-e]
+  fails: [finite-inextensibility-r]
+  writeup: proof-split-entrances-cohen

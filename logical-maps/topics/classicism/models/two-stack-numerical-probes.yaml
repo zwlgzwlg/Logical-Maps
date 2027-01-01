@@ -1,0 +1,22 @@
+id: two-stack-numerical-probes
+name: Numerical coverage by probes on standard programs
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Numerical coverage by probes on standard programs,
+    31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: two-stack-realizability
+settings: {}
+definition: Enlarge the set of standard programs and close it under numerical dispatch. Probes test subsets
+  of this set and preserve the calculation with the two stack bottoms. Use a fixed individual and top for the
+  names.
+arguments:
+- holds: [arithmetic-necessitism, necessary-modalized-relational-choice-r, necessary-axiom-of-infinity-e, necessary-axiom-of-infinity-t]
+  fails: [transversal-r]
+  writeup: proof-two-stack-numerical-probes

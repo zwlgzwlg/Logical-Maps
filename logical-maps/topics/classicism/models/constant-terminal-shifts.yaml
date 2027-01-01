@@ -1,0 +1,34 @@
+id: constant-terminal-shifts
+name: Repeated terminal shifts
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Repeated rows under shifts, 31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: replicas-and-shared-exits
+settings: {construction: Take a line from the root to an intermediate site with exits indexed by Cantor space.
+    Vary the repetition required of terminal rows., case: constant-terminal-shifts}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      constant-terminal-shifts: {label: constant rows at each exit, text: Constant rows at each exit.}
+      supported-twin-limit: {label: a supported limit of twin rows, text: A supported limit of twin rows.}
+definition: '{{case}}'
+arguments:
+- when:
+    case: [constant-terminal-shifts]
+  holds: [necessary-rigid-comprehension-r, necessary-self-atoms-are-atoms-r, atomicity-r]
+  fails: [necessary-atomicity-t]
+  writeup: proof-constant-terminal-shifts
+- when:
+    case: [supported-twin-limit]
+  holds: [strong-atomicity-r, necessary-atoms-are-strong-atoms-r, necessary-boolean-completeness-r, necessary-intensional-choice-r]
+  fails: [necessary-self-atomicity-t]
+  writeup: proof-constant-terminal-shifts

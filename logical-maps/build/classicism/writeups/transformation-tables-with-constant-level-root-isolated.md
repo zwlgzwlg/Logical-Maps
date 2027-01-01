@@ -45,6 +45,10 @@
 - **¬ BF (type t).** If every proposition necessarily has a property, then necessarily every proposition has it.
 - **¬ □Atomicity.** Necessarily, every non-bottom entity of each relational type has an atom below it.
 - **¬ □Atomicity (type t).** Necessarily, every non-bottom proposition has an atom below it.
+- **¬ □Atoms are self-atoms.** Necessarily, at each relational type, every atom is a self-atom: necessarily, if it is instantiated, it is an atom.
+- **¬ □Atoms are self-atoms (type t).** Necessarily, every atom is a self-atom: necessarily, if it is true, it is an atom.
+- **¬ □Atoms are strong atoms.** Necessarily, at each relational type, every atom is a strong atom: it necessarily entails every entity of the type or its negation.
+- **¬ □Atoms are strong atoms (type t).** Necessarily, every atom is a strong atom.
 - **¬ □Vicinity.** Necessarily, there is a true proposition that entails the possibility of each true proposition.
 
 ## Definition
@@ -257,9 +261,9 @@ Let $F$ be the property. Then $\Box Fx$ is true for every proposition $x$ of the
 
 *General argument `arguments/untransported-proposition-barcan`. It requires that Some property of propositions at the evaluation object holds, at every world seen, of the images there of all the propositions of the evaluation object; and at some world seen it does not hold of every proposition of the object there. (The model need not be an action model.) Here: The property that holds at $o$, and at level 1 of $v$, of every proposition, and at level 0 of those whose value at a constant function and an integer is the same at the two levels. Once a constant function has been performed all later functions are constant and at level 0, so what has become of a proposition has the property. The proposition that the level is 1 lacks it. The property is unaffected by the symmetries. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 
-### Fails □Atomicity, □Atomicity (type t), □Vicinity.
+### Fails □Atomicity, □Atomicity (type t), □Atoms are self-atoms, □Atoms are self-atoms (type t), □Atoms are strong atoms, □Atoms are strong atoms (type t), □Vicinity.
 
-[[transformation-tables-with-constant-level]] is seen from this model: The entrance $i$ leads to the object $v$, which with its arrows and domains is [[transformation-tables-with-constant-level]]. So every pure sentence necessary here is true there. Not necessary here, since they or their necessitations fail there: [[atomicity-r]], [[atomicity-t]], [[vicinity]].
+[[transformation-tables-with-constant-level]] is seen from this model: The entrance $i$ leads to the object $v$, which with its arrows and domains is [[transformation-tables-with-constant-level]]. So every pure sentence necessary here is true there. Not necessary here, since they or their necessitations fail there: [[atomicity-r]], [[atomicity-t]], [[atoms-are-self-atoms-r]], [[atoms-are-self-atoms-t]], [[atoms-are-strong-atoms-r]], [[atoms-are-strong-atoms-t]], [[vicinity]].
 
 *Address: `transformation-tables-with-constant-level-root-isolated#sees-transformation-tables-with-constant-level`. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.*
 

@@ -1,0 +1,19 @@
+id: priority-new-block
+name: Priority new block
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, An elementary supply of choices before a field
+    without atoms, 1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: forcing-and-analysis
+settings: {construction: Insert an intermediate block of labels before the full terminal hierarchy.}
+arguments:
+- holds: [finite-weak-inextensibility-r, intensional-choice-r, necessary-atomicity-t, tame-rigidity-r]
+  fails: [necessary-atomicity-r]
+  writeup: proof-one-new-block

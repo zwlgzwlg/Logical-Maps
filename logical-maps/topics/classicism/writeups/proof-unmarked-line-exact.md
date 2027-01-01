@@ -1,0 +1,16 @@
+# An optional exact observation on the same line
+
+GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi. 1 January 2027.
+
+In the rational line of [the ordinary point calculation](proof-homogeneous-line-loops-combined.html), at each rational cut put one more observation \(V_t\) in the order
+\(H_t,V_t,R_t\). Keep (1) at ordinary rows, including its requirement on all the new rows strictly to the right. In detail, at \(R_a\) retain the old ordinary and germ rows, and add one arbitrary local extension set on the argument tuples at \(V_t\) for each \(t>a\), subject to (1) on the whole table. At \(V_t\) a relation is an arbitrary local extension set and an \(R_t\) continuation. Use one individual throughout. The \(H_t\) objects are still left germs of ordinary tables. Their representatives include the exact \(V_t\) row and the \(R_t\) continuation. Thus all three domains are defined from the lower argument domains.
+
+The term rule at \(V_t\) uses ordinary evaluation with all local tuples and the term on the continuations. It commutes with transport and order relabelling. Hence the common-cutoff argument for (1) applies also to the new rows, and the same germ calculation applies at \(H_t\). At \(V_t\) every current singleton is available. At the other points the singleton arguments are unchanged. The proof of C by agreement on all the rows therefore applies verbatim. Necessity at \(V_t\) tests the present and the \(R_t\) continuation.
+
+At an ordinary origin \(R_a\), BF still holds at every type. For an arbitrary target \(V_t\) value take its row and continuation and prepend empty rows, using cutoffs strictly before \(t\) at all earlier ordinary points. Weakly Inextensible Comprehension uses the original short ordinary interval copies with all added rows empty. The ordinary lifting proof for a tuple at \(s\) just relabels it back to \(a\) fixing the tail from a common cutoff after \(s\), so covers the enlarged tables as well.
+
+Finite Inextensibility at \(R_a\) is unchanged. For an inextensible \(F\), at each \(H_t\) above \(a\) the germ is weakly inextensible, and its current members must lift from every preceding ordinary row above \(a\) by testing just the \(H_t\) row. If the current members there were infinite, use the old successive intervals cofinal below \(t\), omitting lifts of a different member on the ordinary rows of each interval. Set all new tester rows full. Each germ has only one possible interval of failure, but the tester fails to bound \(F\) on every suffix. Thus the \(H_t\) field is finite. Its finite union of tuple singletons bounds \(F\) at the germ by weak inextensibility, so also at \(R_t\). Take \(t\) strictly inside the cutoff of \(F\) at \(a\). Relabelling gives the same finite size at \(R_a\). No Finite Inextensibility claim is made at \(V_t\).
+
+Let \(q\) hold just on ordinary rows. At \(R_a\), \(\Diamond_{\ne}q\) is two-hat necessary, with witness \(q\). For any proposed true ND witness \(u\), pick \(t>a\) so close that \(u\) still holds at \(R_t\). At \(V_t\) we have \(\Diamond u\). But the local truth supported only on this exact observation is impossible wherever \(q\) holds in its future. Thus \(\Diamond_{\ne}q\) fails at \(V_t\), ruling out that witness. This refutes two-hat to ND.
+
+Signature B persists by translations, since \(V_t\) also sees \(R_t\).

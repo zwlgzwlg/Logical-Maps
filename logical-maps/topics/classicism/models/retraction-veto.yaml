@@ -1,0 +1,35 @@
+id: retraction-veto
+name: Bare retraction
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Finite bounds with different terminal observations,
+    31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: exact-entrances-and-forests
+settings: {construction: Start from the two-kind retraction and add an exit. Vary the size of the exit., case: retraction-veto}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      retraction-veto: {label: finite exit, text: Finite exit.}
+      retraction-hyperfinite: {label: hyperfinite exit, text: Hyperfinite exit.}
+definition: '{{case}}'
+arguments:
+- holds: [finite-weak-rigidity-r, finite-inextensibility-r, arithmetic-necessitism, axiom-of-infinity-e]
+  writeup: proof-priority-stars
+- when:
+    case: [retraction-hyperfinite]
+  holds: [potential-infinity-t]
+  fails: [possible-infinity-t]
+  writeup: proof-priority-stars
+- when:
+    case: [retraction-veto]
+  fails: [potential-infinity-t]
+  writeup: proof-priority-stars

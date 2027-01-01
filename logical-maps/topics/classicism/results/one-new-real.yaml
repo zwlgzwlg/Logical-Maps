@@ -1,0 +1,17 @@
+id: one-new-real
+premises: [forcing-possibilism, necessary-countable-boolean-completeness-r, necessary-potential-infinity-e,
+  rigid-power-r]
+conclusion: 'false'
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Mathematical Possibilism adds a real, 1 January
+    2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+proof: Represent the Boolean algebra of the binary tree as a principal interval. The bits define a new subset
+  of the numbers and rule out the required rigid power. See the proof in the write-up.

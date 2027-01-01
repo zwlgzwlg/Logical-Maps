@@ -1,0 +1,22 @@
+id: cohen-descent-diffuse
+name: Cohen descent diffuse
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two middle rows in Cohen descent, 1 January
+    2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: priority-and-cancellation
+settings: {construction: Keep the two middle observations of Cohen descent and use diffuse names at the
+    entrance.}
+arguments:
+- holds: [modal-well-ordering-r, necessary-atoms-are-strong-atoms-r, necessary-axiom-of-infinity-e, necessary-barcan-r,
+    necessary-intensional-choice-r, necessary-self-atoms-are-strong-atoms-r, necessary-tame-rigidity-r,
+    rigid-comprehension-r]
+  fails: [necessary-actuality, necessary-weak-rigid-comprehension-r, rigid-power-r, self-atomicity-t]
+  writeup: proof-cohen-middle-rows

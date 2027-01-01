@@ -29,7 +29,13 @@ definition: >-
 # Its arguments signature-and-rigid-relations and continuum-and-power are, since 1 December 2026, the
 # group's shared arguments signature-and-rigid-relations, rigid-power-and-singleton and finite-continuum,
 # their texts unchanged.
-arguments: []
+arguments:
+- when: {forcing: finite}
+  holds: [forcing-possibilism]
+  fails: [atomicity-t]
+  writeup: proof-independent-rows
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2027-01-01'
 meets:
   finite-forcing: These are the conditions used.
   actual-world-isolated-everywhere: >-

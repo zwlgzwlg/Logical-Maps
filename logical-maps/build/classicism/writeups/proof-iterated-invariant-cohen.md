@@ -1,0 +1,33 @@
+# Homogeneous forcing with invariant future rows
+
+GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi. 31 December 2026.
+
+Use the map's *Homogeneous forcing with free words*, with a forcing step and a commuting ordinary step, and one restriction on its future names.
+
+## The change
+
+Use individuals ω with identity action. Use finite partial functions ω × ω → 2 to add an indexed sequence of Cohen reals. Start after one such extension. For every further forcing step allow every generic sequence over the then current universe. An ordinary step leaves the universe unchanged. Observations are indexed by pairs of nonnegative integers (n,k), the counts of forcing and ordinary steps, with an actual sequence of n successive generics. Counts add and generic sequences concatenate. Use the same countable collapse of a large regular H as in the reference construction, with room above all finite type and bounded name sets. Coordinate permutations of the first ω act on the forcing. The action is weakly homogeneous, since the finite sets of indices in two conditions can be displaced apart. Every positive finite product is isomorphic to this forcing.
+
+At a site with universe M, a relation on a lower tuple type consists of an M-sequence of rows, one per pair (n,k). That row is a name over the n-step product for a subset of the tuple domain computed in the **full** extension. As usual take bounded names modulo forced equality. Require that this class be invariant under the product of n independent groups of index permutations. At (0,0) this leaves every current extension available. The requirement concerns only the name of each row. Its future members are unrestricted objects of the destination model. The domain there is given by the same recursion on types, starting over its own universe.
+
+After (a,b) partially evaluate rows (a+n,b+k) at the first a filters. The residual is a sequence in the extension and has the required tail invariance. Here there is a point about new permutations. For the action it suffices everywhere to use the group of **finitely supported** permutations, which is unchanged by forcing and already weakly homogeneous. We use this group throughout. Partial evaluation of bounded names, renormalized modulo equality, composes. If two profiles differ, some condition in a finite product forces their extensions to differ. A generic through it reveals the difference on a local tuple. Current predicates separate entities already by current singletons.
+
+The ordinary abstraction proof in the reference construction now gives invariant rows. At (n,k) evaluate the matrix on every destination tuple, with parameter profiles partially evaluated at n. Each transported parameter, as an object modulo equality of rows, has an invariant name by the product law and invariance on rows n+j for all j. The domain recursion and satisfaction of a fixed matrix are uniform definitions over the extension. Thus the name for the whole defined extension is invariant. This applies to full quantification over the destination domains and to necessity, which is equality to top by separation. Application uses the same argument with a section. This verifies the extra condition in the C interpretation. Take fixed individual names zero and relational names top.
+
+## Positive signs
+
+All current extensions are available at all types, so ordinary choice in the current universe gives Transversal Choice there. Scalar rows are ground bits by homogeneity. A proposition is precisely a subset of the grid of pairs in the current universe, transported by shifting. A singleton remains a singleton or vanishes on every continuation. It is a strong atom even against new propositions. Every two positions have a common upper bound in the grid. Because the original scalar is independent of generic choices, a possible settled truth remains possible everywhere. This proves .2 at every site.
+
+The two-point set {(1,0),(0,1)} has the singleton origin as residual wherever true. It is a self-atom but splits. This last argument alone just uses the full additive grid without forcing.
+
+For a current set E of tuples put its exact direct image at every pair. It is invariant as a name, by the parameter argument applied on the checked set E. This gives a rigid copy since images compose and every later member comes from a current one. Any weakly rigid copy equals this one by applying the two weak inextensibility tests to the other copy's persistent membership. This also gives Tame Rigidity. For a current family of relations use the union of all their transported extensions at each length, again an invariant name. This is the least upper bound by evaluation on every tuple in every generic. All these signs hold necessarily.
+
+Every closed pure sentence has uniform parameter-free translation. The initial forcing decides it by homogeneity and the same decision holds after any positive finite number of steps by the product isomorphism. Thus Converse Witnessed Possibility holds, by existentially binding the constant positions. Both counting domains are infinite and have all current subsets, giving the usual Frege numbers. Arithmetic and the real structures are categorical internally because current relations are full, so the corresponding universal verdicts, including second-order analysis and CH, are fixed by the pure theory.
+
+## Why relational Atomicity fails
+
+At (1,0) take just the rigid unary predicates of individuals corresponding to the coordinate reals, with other rows empty. The name for this family is invariant. No invariant name can single out one member. Indeed strengthen a condition to decide its index i, then interchange i with an index outside the condition. The two conditions are compatible and distinct coordinates are forced different.
+
+If a nonzero invariant subfamily were an atom, it would decide membership of each fixed integer in the represented real. Otherwise intersect with that bit test and its complement to split it. As the subgroup is weakly homogeneous, the row is forced inhabited once it is possibly inhabited. The atom would therefore give an invariant singleton, just excluded. Filling the other rows instead with the singleton of the empty rigid predicate gives the failure of Intensional Choice by the same argument.
+
+For the additional negative signs, the images at (1,0) of all current scalars are old subsets of the grid. Accept only these at (1,0), all arguments elsewhere. This is invariant and violates scalar Barcan. The rigid subpredicates of the universal individual field acquire new members at (1,0), witnessed by a new real. Their property cannot be rigid, since rigid copies have exact images.

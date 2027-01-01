@@ -1,6 +1,6 @@
 id: necessary-atoms-are-self-atoms-t
 name: □Atoms are self-atoms (type t)
-category: more-boolean-structure
+category: bridges
 statement: 'Necessarily, every atom is a self-atom: necessarily, if it is true, it is an atom.'
 formal: $\Box\forall p\, .\,\operatorname{Atom}_t(p)\to\operatorname{SelfAtom}_t(p)$
 definitions: 'where $\operatorname{SelfAtom}_t(p):=\Diamond p\land\Box(p\to\operatorname{Atom}_t(p))$: a

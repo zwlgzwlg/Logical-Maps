@@ -1,0 +1,21 @@
+id: priority-screen-double
+name: Priority screen double
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Witness trees with partial access to a terminal
+    group, 1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: witness-trees-and-markers
+settings: {construction: Use finite trees of priority sites. A terminal is visible through the prescribed
+    values of the entry maps.}
+arguments:
+- holds: [axiom-of-infinity-t, necessary-atomicity-r, necessary-finite-weak-inextensibility-r, necessary-irrecoverability,
+    self-atoms-are-strong-atoms-r, witnessed-possibility-r]
+  fails: [necessary-self-atoms-are-atoms-r]
+  writeup: proof-hidden-terminal-witnesses

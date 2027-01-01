@@ -1,0 +1,22 @@
+id: cohen-forest-mates
+name: Cohen forest mates
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Exact forecasts over the Cohen classes, 1 January
+    2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: witness-trees-and-markers
+settings: {construction: 'Take a forest of ordinary observations over the Cohen classes, with the indicated
+    matching or choice of witnesses.'}
+arguments:
+- holds: [analytic-necessitism, barcan-r, necessary-atomlessness, necessary-axiom-of-infinity-e, necessary-axiom-of-infinity-t,
+    necessary-finite-rigidity-r, necessary-potential-infinity-e, necessary-potential-infinity-t, necessity-of-arithmetic,
+    pure-b-r, second-order-analytic-necessitism]
+  fails: [arithmetic-necessitism, finite-inextensibility-r]
+  writeup: proof-cohen-forest-static

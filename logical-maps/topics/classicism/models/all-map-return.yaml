@@ -1,0 +1,36 @@
+id: all-map-return
+name: Split returns
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Rigid fields and weakly rigid parts, 31 December
+    2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: split-returns-and-rigid-parts
+settings: {construction: Take one individual and one entrance with a left inverse. Vary the action on the return
+    tags., case: all-map-return}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      all-map-return: {label: all maps, text: All maps.}
+      minimum-tag-return: {label: minimum tag, text: Minimum tag.}
+definition: '{{case}}'
+arguments:
+- holds: [distinctness-necessary-r, necessary-tame-rigidity-r]
+  fails: [necessary-actuality]
+  writeup: separated-power
+- when:
+    case: [all-map-return]
+  holds: [necessary-boolean-completeness-r]
+  writeup: separated-power
+- when:
+    case: [minimum-tag-return]
+  holds: [intensional-choice-r, necessary-atomicity-r, rigid-comprehension-r]
+  writeup: separated-power

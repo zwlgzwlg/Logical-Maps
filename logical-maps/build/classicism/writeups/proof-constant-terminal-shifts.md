@@ -1,0 +1,43 @@
+# Repeated rows under shifts
+
+GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi. 31 December 2026.
+
+## Which self-atoms remain visible?
+
+**Theorem.** Even under necessary Rigid Comprehension and necessary Weakly Rigid Power, the hypotheses that all atoms are necessarily strong at each point and that all present self-atoms are strong allow a later self-atom to split.
+
+Use a chain R to H followed by Cantor-many exits to T, one per binary stream. At T take the full action of the two-element group by shifts on extension tables. All individuals are a single fixed individual. Take top constants. At H and R use the [finite-depth support rule](intensional-choice-with-rigid-comprehension-lifts-necessary-atomicity.html). A parameter is fixed under automorphisms of the binary tree fixing one finite level pointwise. They act on tuples and exit indices, leaving T objects unchanged. Thus whole T values are constant on cylinders at a finite level. In an R relation require in addition that every T value is fixed by the two-element shift. This says the two rows of that T table are identical. Transport restricts to suffixes.
+
+Term operations respect the tree action on all arguments. The maximum of finitely many parameter depths suffices. At T, evaluating on shift-fixed parameters gives a shift-fixed value, including whole abstracts. This is the only extra check for R. Each current singleton has a support, and necessary agreement detects all rows. Hence C holds.
+
+Every current field admits a rigid table of exact images. The images have the same tree support. From R the terminal images are made of individually shift-fixed tuples, so the extra equation holds. Comparison with this table forces every weakly rigid field to be exact. At T all images lift by inverse shifts. At the approach to T, any part of a terminal image lifts by taking one current preimage per tuple, since each T type is finite. To lift from H to R inside a given exact field, use the inverse image of the chosen H extension in the original field. It is supported by equivariance of the restriction, and its exact table has the prescribed H projection. This proves both power laws throughout.
+
+For Intensional Choice choose a tuple on each occupied earlier row and, at a common depth, one per occupied terminal row on each cylinder. From R repeat the same choice on the two equal terminal rows. Each site has an isolated identity.
+
+At R and H any nonzero terminal observation can be split by refining its cylinder. Thus the only atoms there are single tuples confined to a nonterminal position. These are strong, as are all atoms at T. No R self-atom can have terminal occupation, since both equal terminal rows would be occupied and split at T. On the other two positions a self-atom has just one instance at just one position. Otherwise at the earlier occupied point it would fail to be an atom. Thus all R self-atoms are strong.
+
+At H the proposition true on the identity row of each terminal copy alone is a self-atom. Whenever true it is a singleton at T. It splits at H into the two first-bit cylinders. A tester confined to H can demand this nonconstant terminal profile, refuting scalar Barcan at R. The terminal-only truth at R has no atom and no self-atom below it.
+
+## Which terminal rows must repeat?
+
+Use the line R to H with exits from H indexed by Cantor space and terminal T as in *the fixed-shift construction*. Thus T is the full two-element group by shifts on extension tables, with one fixed individual. At H and R retain the finite-depth support rule from that note, using automorphisms of the rooted binary tree fixing some level pointwise, acting trivially on T.
+
+**Change.** At H require that the two terminal rows of every projected value are identical at each exit. At R require additionally that the terminal value is constant over all exit indices. In calculating any term, shift-fixed parameters give shift-fixed values at T and constant parameters give constant values. Equivariance still supplies the common support for the finite list of parameters. All current singletons are admitted and agreement of extensions on all local tuples determines the tables. This gives C.
+
+For a current field its direct images are admissible by equivariance. From H all projected terminal tuples are individually shift-fixed, and from R each such tuple has constant projection across the exits as well. Thus its image table meets both extra requirements and is rigid by composition, proving necessary Rigid Comprehension.
+
+Every R occupation has an atom below it. For a nonterminal row use one tuple at that row. For a terminal occupation keep one tuple on both terminal rows at every exit, with empty earlier rows. This is an atom by the two extra requirements. At H, in contrast, the proposition confined to the exits contains no atom since each occupied cylinder splits.
+
+Neither R nor H has a self-atom with a terminal occupation. It would be instantiated at T with two occupied rows. With just earlier occupations a self-atom must be a singleton in one row since at its first occupied position one instance at the identity alone is available. At T every self-atom is an atom, by the inverse shift. Each site has the identity-only truth, giving Actuality.
+
+### Independent terminals and their shared value
+
+For `supported-twin-limit` retain H and T of the preceding construction. Use a new entrance S before H. Take an uncountable index set I of additional, direct entrances to T. Each has its own T object including both rows. As in [the supported common reading](proof-supported-comparisons.html), allow an arbitrary H object whose terminal projections are all identical. Require the additional T objects to equal that common, shift-fixed value except at countably many indices.
+
+Permute I arbitrarily and allow **independent swaps of the two paths at each additional index**. On the observations this moves the two extensions without modifying their tuples, since the target T itself does not change. Such actions commute with appending a T shift. Also use the tree automorphisms on H as before, acting trivially on the additional terminals. At S require a current extension supported by a finite tree depth and countably many additional indices, fixed individually with no swaps there. The whole S value then has such a support by including its countably many exceptions. The term argument uses equivariance on all parameters and arguments, and the common terminal restriction follows from agreement of the entire parameters outside the union of the exception sets. Ordinary and shifted terminal rows thus obey the calculation for a common value. This gives C as above.
+
+For the weakly rigid copy of a supported current field take exact images on the S and H current rows and on every additional T row. Outside the support the latter images are identical over the indices and **equal on the two rows**, by permutation and the independent swaps. Use this common value for the terminal exits through H. To see persistence, for each current tuple use an index outside both supports at which its direct terminal reading agrees with its common projection through H. A tester necessarily containing the field covers the specified free images, hence also the common terminal reading, by looking outside both exception sets. This gives Weak Rigid Comprehension. For Boolean Completeness use the same construction with unions of the family at each free row. Again both terminal rows of the common value agree. H has Boolean Completeness as well. Over the tree a family supported at a depth has unions invariant at that depth; each member has equal terminal rows. H has Rigid Comprehension as proved above. At T these principles follow directly from the finite full group tables.
+
+Any occupation of a common terminal row repeats at an additional terminal. At S one tuple at any one free row, empty elsewhere, gives a strong atom. At H any terminal occupation can be split on a further cylinder, so all atoms are singleton current tuples, which are strong. The failure at H of scalar Atomicity and Self-Atomicity persists. Strong Actuality holds at all sites by the isolated identity and the group calculation at T.
+
+To select in a necessarily occupied S predicate, choose one current tuple at S, one at H, and one for the common terminal row repeated everywhere through H and at all nonexceptional direct indices. At each exceptional index choose on each row independently. This meets the support restriction and proves Intensional Choice. At H choose one terminal tuple per occupied cell of the defining partition, repeating the choice on the two rows, and choose at H independently. At T choose separately on each row.

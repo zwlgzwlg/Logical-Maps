@@ -1,0 +1,8 @@
+id: exact-entrances-and-forests
+name: Trees with exact entrances and returns
+about: At an exact entrance one whole value is prescribed. Other observations can be compared on a large set,
+  and returns recover earlier data.
+definition: '{{construction}}'
+arguments: []
+parameters:
+  construction: {text: 'Sites, moves and the evaluation point.'}

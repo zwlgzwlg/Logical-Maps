@@ -1,0 +1,20 @@
+id: additional-limit-tail
+name: Additional limit tail
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, A second continuation defined by the tails
+    of the first, 1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: limits-and-observations
+settings: {construction: Form the second continuation from the tails of the first.}
+arguments:
+- holds: [boolean-completeness-r, modal-dot-three, necessary-atomicity-r, necessary-atoms-are-strong-atoms-r,
+    necessary-self-atomicity-r, self-atoms-are-atoms-r, strong-atomicity-t, weak-rigid-comprehension-r]
+  fails: [barcan-t, necessary-modal-dot-three, necessary-modal-dot-two, rigid-comprehension-r, tame-rigidity-r]
+  writeup: proof-additional-limit-tail

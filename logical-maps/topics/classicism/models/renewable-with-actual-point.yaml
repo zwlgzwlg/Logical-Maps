@@ -1,0 +1,20 @@
+id: renewable-with-actual-point
+name: Renewable with actual point
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Preserving joins when adding an actual point,
+    1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: witness-trees-and-markers
+settings: {construction: Use the extra entrance of the first calculation with the finite lists of the second.}
+arguments:
+- holds: [actuality, necessary-boolean-completeness-r, necessary-inextensible-comprehension-r, necessary-intensional-choice-r,
+    weak-rigid-comprehension-r]
+  fails: [necessary-transversal-r, relational-choice-r]
+  writeup: proof-renewable-with-actual-point-combined

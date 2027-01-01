@@ -1,0 +1,21 @@
+id: stone-thin-tail
+name: A Stone entrance with a restricted scalar tail
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, One shared continuation across a Stone space,
+    1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: split-returns-and-rigid-parts
+settings: {construction: 'Use a locally constant family of intermediate rows over a Stone space, with one
+    continuation shared by the family.'}
+arguments:
+- holds: [analytic-necessitism, arithmetic-necessitism, forcing-possibilism, modal-well-ordering-r, necessary-atoms-are-strong-atoms-r,
+    necessary-axiom-of-infinity-e, necessary-axiom-of-infinity-t, necessity-of-second-order-analysis, second-order-analytic-necessitism]
+  fails: [countable-boolean-completeness-t]
+  writeup: proof-stone-shared-tail

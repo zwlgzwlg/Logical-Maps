@@ -342,8 +342,24 @@ necessarily possible is possibly necessary.</li>
 formulation closes the formula schema using lambda abstraction.</li>
 <li><strong>□Finite Inextensibility.</strong> Necessarily, every
 inextensible relation, including a proposition, is finite.</li>
+<li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero
+is not a successor and successor is injective on numbers, the numbers at
+<span class="math inline">\sigma</span> form a rigid property. One
+sentence for each type <span class="math inline">\sigma</span>.</li>
+<li><strong>Axiom of Infinity (type t).</strong> There are not finitely
+many propositions. No finite cardinality holds of the universal
+property, so the domain of the type cannot be exhausted by finitely many
+steps from the empty property.</li>
+<li><strong>Infinity Schema (type t).</strong> There are arbitrarily
+many pairwise distinct entities of this fixed type; one sentence for
+each positive integer n.</li>
 <li><strong>Finite Inextensibility.</strong> Every inextensible
 relation, including a proposition, is finite.</li>
+<li><strong>Mathematical Possibilism.</strong> At each admitted carrier
+type, every complete Boolean algebra whose carrier contains no
+power-closed subcollection strictly larger than the inexact ordinal
+benchmark over individuals is relationally order-isomorphic to the
+propositions entailing some proposition.</li>
 <li><strong>¬ Necessity of Arithmetic.</strong> Every arithmetical
 sentence is either necessarily true or necessarily false, given that
 possibly zero is not a successor and successor is injective on numbers,
@@ -366,6 +382,13 @@ type <span class="math inline">\sigma</span>.</li>
 <li><strong>¬ □Atoms are self-atoms (type t).</strong> Necessarily,
 every atom is a self-atom: necessarily, if it is true, it is an
 atom.</li>
+<li><strong>¬ Analytic Necessitism.</strong> If there could be a real
+number structure, there is a rigid one that is necessarily a real number
+structure: rigid numbers and reals, necessarily distinct, with rigid
+successor and membership. One sentence for each type <span
+class="math inline">\sigma</span>.</li>
+<li><strong>¬ □Potential Infinity (type e).</strong> Necessarily, for
+every natural number there could be at least that many individuals.</li>
 <li><strong>¬ □Potential Infinity (type t).</strong> Necessarily, for
 every natural number there could be at least that many
 propositions.</li>
@@ -507,6 +530,136 @@ href="return-forest-with-exits.html">return-forest-with-exits</a>.
 Address: <code>return-forest-domains-arithmetic#exit-arithmetic</code>.
 By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi,
 2026-12-25.</em></p>
+<h3 id="fails-analytic-necessitism.">Fails Analytic Necessitism.</h3>
+<p>Let <span class="math inline">\sigma</span> be the type at which a
+real number structure is possible. The antecedent of Analytic
+Necessitism at <span class="math inline">\sigma</span> is true. Its
+consequent would give a real number structure whose property <span
+class="math inline">N</span> of being a number is rigid. By Finite
+Rigidity <span class="math inline">N</span> would be finite. But its
+successor relation is a bijection between <span
+class="math inline">N</span> and the property of being a number other
+than zero, and no finite property is in bijection with a subproperty
+that omits one of its instances
+(<a class="xref" data-xref="finite-subrelations-and-minimal-instances" data-default="1" href="../index.html#background/arithmetic/finite-subrelations-and-minimal-instances">Lemma
+(subrelations, injections and minimal instances of finite
+relations)</a>, part 2). So the instance at <span
+class="math inline">\sigma</span> fails. This is the reasoning of
+<a class="xref" data-xref="finite-rigidity-excludes-a-necessary-real-structure" data-default="1" href="finite-rigidity-excludes-a-necessary-real-structure.html">Analytic
+Necessitism ∧ Finite Rigidity ⇒ Second-Order Analytic Necessitism</a>,
+used here in a model where a real number structure is known to be
+possible.</p>
+<p><em>General argument
+<code>arguments/analytic-necessitism-finite-rigidity</code>. It requires
+that Finite Rigidity holds in the model, and at some object reachable
+from the evaluation point there is a real number structure at some type:
+as when, at that object, there are a countably infinite set <span
+class="math inline">A</span> of entities of one type <span
+class="math inline">\tau</span> and, for each subset of <span
+class="math inline">A</span>, an entity of type <span
+class="math inline">\tau t</span> with that subset as its actual
+extension, such that every set of tuples of these entities is an actual
+extension. For then the <span class="math inline">\{a\}</span> for <span
+class="math inline">a\in A</span> serve as numbers, in the order of some
+enumeration, and all the subsets as reals. What is true at that object
+is possible at the evaluation point. Here: The preceding propositions
+code every subset of the natural numbers at type <span
+class="math inline">t</span>. All current extensions are available.
+Finite Rigidity follows from Finite Inextensibility at the root or, with
+unpaired labels, from necessary Finite Rigidity. By GPT-6.3 Astra
+(OpenAI), prompted by Daniel Kodsi; this formulation, Claude Opus 5.6
+(Anthropic), prompted by Cian Dorr, 2026-12-26.</em></p>
+<h3
+id="holds-arithmetic-necessitism.-fails-potential-infinity-type-e-potential-infinity-type-t.">Holds
+Arithmetic Necessitism. Fails □Potential Infinity (type e), □Potential
+Infinity (type t).</h3>
+<p>Arithmetic Necessitism holds, but vacuously, and at every type <span
+class="math inline">\sigma</span>. Let <span
+class="math inline">v</span> be the reachable object at which every type
+has finitely many entities. If <span
+class="math inline">I^*_\sigma</span> were true at <span
+class="math inline">v</span>, the operation <span
+class="math inline">\operatorname{Suc}_\sigma</span> would be one-to-one
+on the finite cardinalities at <span class="math inline">\sigma</span>,
+which it maps into themselves, and <span class="math inline">\mathbf
+0_\sigma</span> would not be one of its values; so there would be
+infinitely many finite cardinalities, different entities of the finite
+type <span class="math inline">(\sigma t)t</span> at <span
+class="math inline">v</span>. So <span
+class="math inline">I^*_\sigma</span> is false at <span
+class="math inline">v</span>, and <span class="math inline">\Box
+I^*_\sigma</span>, the antecedent of the instance at <span
+class="math inline">\sigma</span>, is false at the evaluation point.
+Potential Infinity at <span class="math inline">\sigma</span> is
+equivalent to <span class="math inline">I^*_\sigma</span> in C
+(<a class="xref" data-xref="potential-infinity-forms" data-default="1" href="../index.html#background/arithmetic/potential-infinity-forms">Lemma
+(the forms of Potential Infinity)</a>), so it is false at <span
+class="math inline">v</span> as well, and its necessitation is false at
+types <span class="math inline">e</span> and <span
+class="math inline">t</span>.</p>
+<p><em>General argument
+<code>arguments/arithmetic-necessitism-finite-types-somewhere</code>. It
+requires that At some object reachable from the evaluation point every
+type has finitely many entities: as when the object is an extensionalist
+sink with finitely many individuals, or when it and every object
+reachable from it have finitely many individuals and finitely many
+arrows out. What is true at that object is possible at the evaluation
+point. Here: The exit <span class="math inline">L</span> has one
+individual and just two arrows, so every type is finite. By Claude Opus
+5.6 (Anthropic), prompted by Cian Dorr, 2026-12-26.</em></p>
+<h3 id="holds-axiom-of-infinity-type-t-infinity-schema-type-t.">Holds
+Axiom of Infinity (type t), Infinity Schema (type t).</h3>
+<p>The Infinity schema at type <span class="math inline">t</span> holds,
+since for each <span class="math inline">n</span> there are <span
+class="math inline">n</span> different propositions at the evaluation
+object and identity is literal there. For the Axiom, let <span
+class="math inline">\Phi</span> be the entity of type <span
+class="math inline">(tt)t</span> whose actual extension is the set of
+properties with finite actual extension. The domains contain what closed
+terms with parameters define, so there is an entity <span
+class="math inline">W:=\lambda Y\, .\,\forall X\, .\,YX\to\Phi X</span>,
+true of exactly the properties of properties that hold only of
+properties with finite actual extension. <span
+class="math inline">W</span> holds of <span class="math inline">\mathbf
+0_t</span>. If <span class="math inline">W</span> holds of <span
+class="math inline">Y</span> and <span
+class="math inline">\operatorname{Suc}_tY</span> holds of <span
+class="math inline">X</span>, then for some <span
+class="math inline">y</span> that has <span class="math inline">X</span>
+the property <span class="math inline">\lambda u\, .\,Xu\land u\ne
+y</span> has <span class="math inline">Y</span>, so its actual extension
+is finite; identity being literal, that of <span
+class="math inline">X</span> has just one member more; so <span
+class="math inline">W</span> holds of <span
+class="math inline">\operatorname{Suc}_tY</span>. Hence <span
+class="math inline">W</span> holds of every finite cardinality, and none
+holds of <span class="math inline">\lambda u\, .\,\top</span>, whose
+actual extension is infinite. Only the evaluation object is considered,
+so it does not matter how necessity is evaluated.</p>
+<p><em>General argument
+<code>arguments/axiom-of-infinity-infinitely-many-actual-propositions</code>.
+It requires that For <span class="math inline">\sigma=e</span> and <span
+class="math inline">\sigma=t</span>, identity at type <span
+class="math inline">\sigma</span> is literal at the evaluation object,
+and some entity of type <span class="math inline">(\sigma t)t</span>
+there has as its actual extension exactly the entities of type <span
+class="math inline">\sigma t</span> there whose actual extensions are
+finite: as when every set of tuples is an actual extension at the
+evaluation object, or every set of tuples with a support of the kind the
+model requires, finiteness being preserved by every symmetry. This is
+finite-extension-properties-everywhere at the evaluation object alone,
+and it does not matter whether the model is literally an action model.
+Here: No symmetry is imposed, so every set of tuples is an actual
+extension at the evaluation object, and identity is literal there. In
+both versions with exits repeat the chosen extension at all root words
+and use empty exit components. It requires that There are infinitely
+many propositions at the evaluation world. Here: For each set <span
+class="math inline">A</span> of natural numbers there is the proposition
+true after a path from the root just when the last loop on it with a
+natural number as its label has its label in <span
+class="math inline">A</span>, and false at positive heights and on any
+extra exits. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr,
+2026-12-26.</em></p>
 <h3 id="fails-potential-infinity-type-t.">Fails □Potential Infinity
 (type t).</h3>
 <p>As for individuals (the argument
@@ -699,6 +852,104 @@ additional components of a root entity unchanged, and both testers are
 top there. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi; this
 formulation, Claude Opus 5.6 (Anthropic), prompted by Cian Dorr,
 2026-12-26.</em></p>
+<h3 id="holds-mathematical-possibilism.">Holds Mathematical
+Possibilism.</h3>
+<p>It is shown that the algebras that are small in the sense of the
+principle are finite, and that every finite one is represented.</p>
+<p><em>The benchmark.</em> The ordinal benchmark <span
+class="math inline">H</span> is the least property, at its type, that
+has the ordinal zero and is closed under successor and under limits of
+rigid subcollections. Let <span class="math inline">z_0,z_1,z_2</span>
+be the closed terms saying of a relation and a property of individuals
+that the relation well-orders the property and that the property has at
+least <span class="math inline">0</span>, at least <span
+class="math inline">1</span> and at least <span
+class="math inline">2</span> instances. Necessarily there is just one
+individual, so <span class="math inline">z_2</span> is necessarily
+empty. Then <span class="math inline">z_0</span> is the ordinal zero,
+the successor of <span class="math inline">z_0</span> is <span
+class="math inline">z_1</span>, that of <span
+class="math inline">z_1</span> is <span class="math inline">z_2</span>,
+and that of <span class="math inline">z_2</span> is <span
+class="math inline">z_2</span>, by Intensionality. Let <span
+class="math inline">Y</span> be a rigid property all of whose instances
+are among <span class="math inline">z_0,z_1,z_2</span>. By persistence
+and inextensibility <span class="math inline">Y</span> is necessarily
+coextensive with the finite disjunction <span
+class="math inline">\lambda z\, .\,z=z_i\lor\dots</span> over those that
+are its instances. Necessarily <span class="math inline">z_0</span>
+includes <span class="math inline">z_1</span>, which includes <span
+class="math inline">z_2</span>, so the limit of <span
+class="math inline">Y</span>, which requires a well-ordered property to
+satisfy every instance of <span class="math inline">Y</span>, is
+necessarily coextensive with the last <span
+class="math inline">z_i</span> on the list, or with <span
+class="math inline">z_0</span> if the list is empty. So being one of
+<span class="math inline">z_0,z_1,z_2</span> is a property with zero and
+the closure conditions, and <span class="math inline">H</span> has at
+most three instances.</p>
+<p><em>Small algebras are finite.</em> Let <span
+class="math inline">B</span> carry a complete Boolean algebra and have
+an infinite actual extension, and let <span class="math inline">Y</span>
+be the countably infinite part of it that the condition supplies; choice
+is used only here, and in finding such a part. All relations among
+members of <span class="math inline">Y</span> are actual extensions, and
+finitely many entities can always be paired off by a term with
+parameters. So <span class="math inline">H&lt;Y</span>. If <span
+class="math inline">A\subseteq Y</span> has <span
+class="math inline">A&lt;Y</span> then <span
+class="math inline">A</span> is finite, as an infinite subset of <span
+class="math inline">Y</span> is in bijection with <span
+class="math inline">Y</span> by an actual extension. Its finitely many
+subcollections are coded one to one by the members of a finite <span
+class="math inline">C\subseteq Y</span>, and <span
+class="math inline">C&lt;Y</span>. So <span class="math inline">Y</span>
+is power-closed and larger than <span class="math inline">H</span>, and
+<span class="math inline">B</span> is not small.</p>
+<p><em>Finite algebras are represented.</em> A finite complete Boolean
+algebra is the algebra of subsets of its <span
+class="math inline">k</span> atoms. Let <span
+class="math inline">a_1,\dots,a_k</span> be different propositional
+atoms and <span class="math inline">p</span> their disjunction, or <span
+class="math inline">\bot</span> if <span class="math inline">k=0</span>.
+A proposition <span class="math inline">q</span> that entails <span
+class="math inline">p</span> is the disjunction of the <span
+class="math inline">q\land a_i</span>, each of which is <span
+class="math inline">\bot</span> or <span class="math inline">a_i</span>;
+and different sets of the <span class="math inline">a_i</span> have
+different disjunctions, since <span class="math inline">a_i\land
+a_j=\bot</span> for <span class="math inline">i\ne j</span>. So the
+propositions entailing <span class="math inline">p</span>, ordered by
+entailment, are isomorphic to the algebra. The isomorphism relates
+finitely many pairs, so a term with parameters defines it. Hence
+Mathematical Possibilism holds. Necessity enters only through theorems
+of C and the number of individuals, so the model need not be literally
+an action model.</p>
+<p><em>Write-up: <a
+href="mathematical-possibilism-in-full-action-models.html">mathematical-possibilism-in-full-action-models</a>.
+General argument
+<code>arguments/mathematical-possibilism-small-algebras-finite</code>.
+It requires that There is exactly one individual, at every world. Here:
+There is one individual at every stage, and in the version with
+arithmetic exits also in the further models. It requires that At the
+evaluation object identity is literal, and every infinite actual
+extension of a property, of any type, has a countably infinite part
+<span class="math inline">Y</span> such that every subset of <span
+class="math inline">Y</span> and every set of tuples of members of <span
+class="math inline">Y</span> is an actual extension: as when every set
+of tuples is an actual extension there, or every set of tuples with a
+countable support, countable unions of supports being supports. Here:
+Every set of tuples is an actual extension at the root. It requires that
+There are infinitely many propositional atoms at the evaluation object:
+propositions <span class="math inline">p</span> other than <span
+class="math inline">\bot</span> that are entailed by no proposition
+except <span class="math inline">p</span> and <span
+class="math inline">\bot</span>. Here: Use the singleton of the identity
+in one of the numbered <span class="math inline">L</span> components and
+bottom elsewhere. This is admitted since only one component differs from
+bottom. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi; this
+formulation, Claude Opus 5.6 (Anthropic), prompted by Cian Dorr,
+2026-12-26.</em></p>
 <h3
 id="fails-axiom-of-infinity-type-e-infinity-schema-type-e-possible-infinity-type-e.">Fails
 Axiom of Infinity (type e), Infinity Schema (type e), Possible Infinity
@@ -802,6 +1053,9 @@ prompted by Daniel Kodsi, 24 December 2026.</li>
 <li><strong>Astra via Kodsi, 25 Dec</strong> — GPT-6.3 Astra (OpenAI),
 prompted by Daniel Kodsi, countable joins and return forests with exits,
 25 December 2026.</li>
+<li><strong>Codex via Kodsi, 30 Dec</strong> — OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, applications to the two exit versions, 30
+December 2026.</li>
 </ul>
 <p class="cert">
 Record: <code>topics/classicism/models/return-forest.yaml</code>

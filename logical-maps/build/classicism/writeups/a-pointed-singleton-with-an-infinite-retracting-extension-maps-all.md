@@ -8,6 +8,7 @@
 - **□Boolean Completeness.** Necessarily, every property of entities of a relational type has a greatest lower bound in that type.
 - **Second-Order Analytic Necessitism.** If there could be a real number structure, there is a rigid one, necessarily a real number structure, together with represented powers of every arity up to $n$: rigid properties of rigid relations among the structure's numbers and reals that necessarily represent every relation on them. One sentence for each type $\sigma$ and each $n\ge1$.
 - **B for pure sentences.** The B instance for every closed sentence in the pure language.
+- **□Rigid Power.** Necessarily, if a relation is rigid, so is the property of being a rigid relation that entails it.
 - **BF.** The Barcan Formula at every type. The predicate formulation closes the formula schema using lambda abstraction.
 - **Analytic Necessitism.** If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type $\sigma$.
 - **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
@@ -52,6 +53,10 @@ The finite object has two points, and the arrows are all maps between the two se
 The construction verifies Atomlessness, □Boolean Completeness, Second-Order Analytic Necessitism, B for pure sentences. It refutes □Axiom of Infinity (type t).
 
 *Write-up: [symmetric-maps-to-a-doubleton](symmetric-maps-to-a-doubleton.html). Address: `a-pointed-singleton-with-an-infinite-retracting-extension-maps-all#all`. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2026-12-25.*
+
+### Holds □Rigid Power.
+
+*Write-up: [proof-parts-under-all-maps](proof-parts-under-all-maps.html). By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2027-01-01.*
 
 ### Holds BF.
 

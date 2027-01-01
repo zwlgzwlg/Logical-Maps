@@ -1,0 +1,7 @@
+id: limits-and-observations
+name: Lines with limit observations
+about: The evaluation point and the conditions on limiting rows govern the possible identifications of values.
+definition: '{{construction}}'
+arguments: []
+parameters:
+  construction: {text: 'Sites, moves and the evaluation point.'}

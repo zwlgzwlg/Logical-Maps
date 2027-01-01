@@ -298,3 +298,7 @@ arguments:
       at all priorities from some countable ordinal on, and at the identity. Make it false at one limit
       ordinal beyond that point. The result is admitted, is still an upper bound, and is strictly below
       the first. So there is no least upper bound.
+  - holds: [two-hat-implies-nd-necessity]
+    writeup: proof-two-hats-at-maximalist-exits
+    by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+    date: '2027-01-01'

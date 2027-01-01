@@ -1,0 +1,38 @@
+id: symmetric-forecast
+name: Symmetric forecasts with infinite individual domains
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Plenitude with Mathematical Possibilism, infinite
+    individuals and failures of Choice, 31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: forcing-and-analysis
+settings:
+  construction: Combine a forcing forecast with an entrance that samples rows. Use finite pins for the independent flips.
+  filter: ultrafilter
+parameters:
+  filter:
+    text: Which sets of sample rows count as large.
+    generate: true
+    values:
+      ultrafilter:
+        label: a free ultrafilter
+        text: Sample along a free ultrafilter on the natural numbers and add a forcing forecast. Require a finite pin for the independent flips.
+      cocountable:
+        label: co-countable agreement
+        text: Sample along the co-countable filter on the first uncountable ordinal. Keep the same forcing forecast and finite pins.
+arguments:
+- holds: [plenitude-r, forcing-possibilism, necessary-axiom-of-infinity-e]
+  fails: [non-contingency-of-ch, intensional-choice-r, relational-choice-r]
+  writeup: proof-symmetric-forecast
+- when: {filter: ultrafilter}
+  holds: [finite-weak-rigidity-r]
+  writeup: proof-symmetric-forecast
+- when: {filter: cocountable}
+  holds: [arithmetic-necessitism, necessary-potential-infinity-e, necessary-axiom-of-infinity-t]
+  writeup: proof-symmetric-forecast

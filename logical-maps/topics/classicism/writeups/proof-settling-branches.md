@@ -1,0 +1,40 @@
+# Stabilizing trees
+
+GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi. 1 January 2027.
+
+This varies the [grafting construction](ultrafilter-trees-with-grafting.html). The proof uses just one algebra of tables. It does not require an iterated ultrapower presentation.
+
+**Result.** Necessary Barcan at all types and necessary Infinity at both base types are compatible with failure of Arithmetic Necessitism, even with either of these additions.
+
+* Logical Necessity and necessary Irrecoverability.
+* No Contingency for the signature and both Analytic Necessitisms .
+
+The variant with one individual and ordinary truth values gives Mathematical Possibilism in place of individual Infinity. For this last question the unrestricted model already suffices.
+
+## Tables
+
+Take words in branching letters indexed by natural numbers and optionally any set of deterministic letters. A broad tree contains the empty word, is prefix closed, and at each node contains every deterministic child and almost all branching children for a fixed free ultrafilter on the naturals. Use whole-row agreement on some broad tree. A scalar row is a bit. As individuals take a separate copy of the scalar domain, with the identical rule of shifts, or one individual if indicated. This keeps the ordinary simple types. At higher types a row is the characteristic function of a relation on the already constructed argument domains.
+
+Impose one restriction. **On each infinite path, some prefix starts a cone throughout which the whole row is constant.** The bound can depend on the path. Thus the nodes where the remaining table is nonconstant form a well-founded tree. Any finite list of tables settles simultaneously in this sense. Every residual obtained by prefixing a word still qualifies.
+
+Use the same interpretation as in the grafting construction. In a row evaluate the body of an abstract on the residual parameters and all local arguments. Once the parameter tables are constant on a cone, their residuals are the same objects throughout the cone. The computed extension is therefore constant there, even with quantifiers or modal operators. This verifies admission. If representatives agree on a broad tree then at every node in it they have equal residual classes, by taking the tree above that node. A common broad tree for the finitely many parameters consequently gives the same whole extensions on that tree. This proves independence of representatives. Concatenation of prefixes gives the section rule and hence substitution and conversions. Whole-table comparison of the abstracts of H-equivalent bodies gives Logical Equivalence. Identity is literal, using arbitrary current singletons. A box tests equality with top, hence truth on a broad tree. Pure closed sentences have the same truth at every word.
+
+**Barcan.** Suppose no broad tree consists solely of full rows of a given predicate. Its first nonfull rows form an antichain meeting every broad tree. Choose one missing argument in each of these rows. Paste representatives on those disjoint cones and use a fixed default elsewhere. The resulting table settles on each path. If it meets a graft, use the graft's own bound. If it avoids all grafts, pass to a cone where the original predicate is constant. There it must be full, and the entire cone has no graft. This last check matters for an infinite antichain. The pasted argument fails the test somewhere possible, since each broad tree includes a first nonfull row. The same proof covers individuals by our choice of domain. Purity gives the boxed laws.
+
+**Numbers.** Distinct finite depths give distinct propositions by their indicator tables. The current numeral orbit is an admitted inductive predicate, so all current numbers are standard. Each ordinary finite count is correct by finite induction with singleton removal. Thus both infinite base domains satisfy Infinity, necessarily by purity. At counting type t, use a tester on objects of type (tt)t. It accepts everything except that immediately after branching letter i it rejects just numeral i. It settles after two steps. Each current number passes necessarily, since it is a fixed numeral and one branching child can be omitted. But no broad tree avoids rejection of a number. Hence the numbers are not weakly inextensible despite the necessary Peano guard.
+
+## Ordinary truth values
+
+For each scalar p consider the assertion that p holds and, once lost, cannot be regained. If p is true but no such point is possible, the negation of this assertion holds throughout a broad tree. At any node there with p true the residual must have a possible loss followed by a possible recovery. Both can be sought inside that very tree, since each of its tails at a node is broad. Repeating yields an infinite path with infinitely many changes, a contradiction. This gives the stronger no-recovery condition and therefore Irrecoverability. Purity again gives necessity.
+
+For every existentially realizable pure instance with a list of distinct signature constants take a separate deterministic first letter. Prescribe the witnessing assignments on the corresponding cones for those constants, with defaults elsewhere. This is allowed for individuals too. Each path enters at most one prescribed cone and settles there. Every deterministic first letter must be visited in the broad-tree test, giving Witnessed Possibility. Its converse follows because a possible named instance at a word gives an assignment at the origin. Together they give Logical Necessity.
+
+With a singleton individual and no deterministic letters use the usual [one-individual argument](proof-recurrent-retract-full.html). The ordinal benchmark has only the three thresholds, since any rigid field of them has the exact transported finite extension and the thresholds are pure. Full current extensions make every infinite carrier contain a countably infinite power-closed part. The small complete algebras are therefore finite. The propositions supported at single depths are atoms by the finite iterates of the ultrafilter, so any finite number gives the desired interval. These arguments apply verbatim to the old unrestricted branching-only setting, which already has BF, Converse Witnessed Possibility and the numerical counterexample.
+
+## Boolean rows
+
+Use branching letters alone, and replace bits by the regular opens and group action of [the cube calculation](proof-cube-with-isolated-points.html). Require one countable support per table. The individuals are again a copy of the scalars, with the induced action on them. All operations are equivariant. Each current supported predicate can be put in the empty row, with zeros elsewhere. Identity remains crisp, and the abstract rule takes the current Boolean value on every bound tuple. Barcan works with row failure meaning a value strictly below one on some argument. The grafts need only countably many supports since the word set is countable. Boxes test whole equality to top and are crisp.
+
+Use fixed bottom individuals and top relations as names. Each closed signature value is invariant under the bit group, hence zero or one, and the same on every row. For the numerical verification the standard numeral test is invariant, and the finite count of each specified crisp finite set has value one. A fixed crisp k-element set has just its usual numeral among the standard numerals by the finite counting recursion. Distinct numeral terms are thus distinct literally. An infinite crisp field cannot have a fixed standard finite size on any positive part, by using one more distinct member. The omitted numeral tester above has empty support. The same contradictions are therefore of Boolean value one.
+
+The conditional flip in the cube calculation rules out real structures at every type. It uses only supported current comprehension, equivariance and crisp identity, all available also on this individual domain. Hence both Analytic Necessitisms hold vacuously. The two-valued consequence follows by the Boolean soundness and first-order completeness argument there.

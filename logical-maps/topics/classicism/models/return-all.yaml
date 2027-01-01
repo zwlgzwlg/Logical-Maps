@@ -1,0 +1,47 @@
+id: return-all
+name: Priorities before returns
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Returning without recovering parameters, 31 December
+    2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: boolean-exit-families
+settings: {construction: Give each site a move to every site that forgets the path. Precede the returns by ordinal
+    priorities., case: return-all}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      return-all: {label: countably many individuals and a stack, text: Countably many individuals and a stack.}
+      return-one: {label: one initial individual and a stack, text: One initial individual and a stack.}
+      return-drop: {label: contraction at the last site, text: Contraction at the last site.}
+definition: '{{case}}'
+arguments:
+- holds: [forcing-possibilism, finite-weak-inextensibility-r, pure-b-r]
+  fails: [necessary-axiom-of-infinity-t]
+  writeup: proof-return-all
+- when:
+    case: [return-all]
+  holds: [necessary-axiom-of-infinity-e]
+  writeup: proof-return-all
+- when:
+    case: [return-all, return-one]
+  holds: [necessary-finite-weak-rigidity-r, necessary-finite-inextensibility-r]
+  writeup: proof-return-all
+- when:
+    case: [return-one]
+  holds: [possible-infinity-e]
+  fails: [infinity-e]
+  writeup: proof-return-all
+- when:
+    case: [return-drop]
+  holds: [axiom-of-infinity-e]
+  fails: [necessary-axiom-of-infinity-e, necessary-finite-rigidity-r]
+  writeup: proof-return-all

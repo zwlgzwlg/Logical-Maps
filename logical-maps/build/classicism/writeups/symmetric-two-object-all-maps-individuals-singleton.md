@@ -6,6 +6,7 @@
 
 - **BF.** The Barcan Formula at every type. The predicate formulation closes the formula schema using lambda abstraction.
 - **□Boolean Completeness (type t).** Necessarily, every property of propositions has a greatest lower bound.
+- **□Rigid Power.** Necessarily, if a relation is rigid, so is the property of being a rigid relation that entails it.
 - **Axiom of Infinity (type t).** There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 - **Boolean Completeness.** Every property of entities of a relational type has a greatest lower bound in that type.
 - **Analytic Necessitism.** If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type $\sigma$.
@@ -76,6 +77,10 @@ A proposition at $W_0$ pinned down by $S$ is, by symmetry, a set of patterns of 
 The singleton exit is the sole atom. The cylinder of any endomap with a fixed finite restriction splits on a fresh equality of images. Mathematical Possibilism would require arbitrarily many propositional atoms by representing the finite power algebras.
 
 *Write-up: [finite-scalar-atoms-exclude-mathematical-possibilism](finite-scalar-atoms-exclude-mathematical-possibilism.html). Address: `symmetric-two-object-all-maps-individuals-singleton#finite-scalar-atom-obstruction`. By OpenAI Codex (GPT-6.2 Astra), prompted by Daniel Kodsi, 2026-11-27.*
+
+### Holds □Rigid Power.
+
+*Write-up: [proof-parts-under-all-maps](proof-parts-under-all-maps.html). By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2027-01-01.*
 
 ### Holds Axiom of Infinity (type t).
 

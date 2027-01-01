@@ -93,4 +93,30 @@ filter.querySelector('button').click();
 assert.equal(filter.hidden,true,'Show all clears the filter');
 assert.equal(d.querySelectorAll('#results tr[data-id]').length,7);
 assert.deepEqual(errors.map(String),[]);
+// As in pack_history, the last index is reserved for missing premises and consistency.
+{const {w,d,errors}=page({...base,history,chunks:{'history-selection':'test.js'}});
+  showChanges(d);
+  const filter=d.getElementById('history-filter');
+  assert.ok(filter.hidden, 'contributions count work on the whole map');
+  d.querySelector('[data-history-measure="share"]').click();
+  assert.ok(!filter.hidden);
+  filter.open=true; filter.dispatchEvent(new w.Event('toggle'));
+  const day={ids:['b','a'],rows:new w.Uint8Array([
+    2,0,2,0, 3,1,3,1,  // two conclusions, only b settled
+    1,0,2,0, 5,5,5,4,  // a entails b, consistency also settled (in Lean)
+    0,0,1,0, 4,0,4,0   // a, b consistency open
+  ])};
+  const counts=()=>Object.values(w.selectedHistory(day));
+  assert.deepEqual(counts(),[5,3,2,5,3,2]);
+  assert.ok(!d.querySelector('script[src="test.js"]'), 'unfiltered chart needs no selection download');
+  filter.querySelector('[value="b"]').click();
+  assert.deepEqual(counts(),[2,1,1,2,1,1]);
+  assert.ok(filter.querySelector('.history-category').indeterminate);
+  filter.querySelector('[data-pick="none"]').click();
+  assert.deepEqual(counts(),[0,0,0,0,0,0]);
+  filter.querySelector('.history-category').click();
+  assert.deepEqual(counts(),[5,3,2,5,3,2]);
+  assert.equal(d.querySelectorAll('script[src="test.js"]').length,1);
+  assert.deepEqual(errors.map(String),[]);
+}
 console.log('PASS: Progress over time is always open, shows contributions by day by default (counting a shared argument once and revisions not at all), switches to the four question views with a history, dashes this build, and filters the Changes list by a day.');

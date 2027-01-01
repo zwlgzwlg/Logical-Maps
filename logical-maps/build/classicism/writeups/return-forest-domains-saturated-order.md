@@ -114,6 +114,7 @@ Irrecoverability says that if $p$ is true, then it is possible that $p$ is true 
 
 - **Astra via Kodsi, 24 Dec** — GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026.
 - **Astra via Kodsi, 25 Dec** — GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, countable joins and return forests with exits, 25 December 2026.
+- **Codex via Kodsi, 30 Dec** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, applications to the two exit versions, 30 December 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/return-forest.yaml</code></p>
 

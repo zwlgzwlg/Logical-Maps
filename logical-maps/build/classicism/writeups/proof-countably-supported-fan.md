@@ -1,0 +1,19 @@
+# Scalar atoms with Plenitude and Mathematical Possibilism
+
+GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi. 31 December 2026.
+
+Use the common return in [the switching fan](separated-power.html). One individual throughout. Countably many root readings R_n, linked by identity. The ordinary arrows V to T are indexed by D = I × {0,1} with I uncountable. Use independent swaps of each pair as a group G. Require countable support **only at the root**. There is no convergence condition at V.
+
+    R   ((E_n)_n, B, C)
+    V   (B, (C_d)_{d∈D}, x)
+    T   (C, x).
+
+The entries E, B, C are extensions on the local tuple domains and x is an entire root object of that type. Every site can return to each R_n by projecting to x. The entrance to T sends x to (C,x), and to V sends x to (B,(C)_d,x). From V to T at d take (C_d,x). Allow all composites. Act on extensions by direct image, on return objects by their root action, and reindex the middle array by the swaps. Admit root tables fixed by every swap product trivial on some countable set of coordinates. At V and T take all displayed tables. These definitions proceed by type, root before the other sites. They are closed under the action by commutativity.
+
+Terms use the current clauses on each row with all local bound tuples, and their evaluation on the returned parameters as the return tag. Root computation on B,C uses the two entrances. These commute with G, as do returns, and the d transition commutes up to reindexing. Thus term evaluation is equivariant by induction, including quantification by bijectivity, and the union of the supports of root parameters suffices. Sections satisfy the same condition. An entrance followed by any d gives exactly the T entrance, and each return after entrance restores the root parameters. Hence these calculations commute with transport and validate substitution and conversion. Every table difference is witnessed on some continuation and tuple. This verifies Logical Equivalence with literal identity, as for the full fan. Top and the sole individual suffice for constants.
+
+At the designated root reading let f be a single-valued total relation with relational output, viewed as a function. It is equivariant for the stabilizer of one countable support S, because its graph is. At each root reading give the operation at a the corresponding extension of f(a). At V, on an input y, use the B extension of f(jy), where j is return. At T use its C extension. The domains and maps are the same at each reading, and S supports this whole table. Substituting a at the root gives exactly f(a) on all rows by the return equations. This proves Plenitude.
+
+Root propositions form the powerset of the countably many readings and two further positions. At T add a current bit, and at V add a current bit and the powerset of D. Thus scalar Atomicity holds throughout. The one-individual benchmark is finite as in [the retract calculation](proof-recurrent-retract-full.html). Any infinite root field contains a countably infinite subfield with every current graph on it admitted, since the union of the pins of a sequence of elements is countable. Thus the subfield is power-closed and small complete algebras are finite. Use the interval below finitely many root bits to represent any such algebra. This proves Mathematical Possibilism.
+
+At type tt take the root table empty except in B, where it accepts the V scalars with empty current bit, bottom return and exactly one bit chosen in each pair of D. This is invariant. Any nonempty subtable has a countable support. A swap at an unpinned coordinate preserves that subtable, so both choices occur there. Selecting one of the two choices adds just that coordinate to the support and splits the subtable. Consequently there is no atom below this nonzero property.

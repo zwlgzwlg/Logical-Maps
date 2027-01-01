@@ -38,6 +38,38 @@ function selected(ids) {
   if (ids.length > 1) assert.deepEqual([...pop.querySelectorAll('[data-remove-selection]')].map(b => b.dataset.removeSelection), ids);
 }
 try {
+  // A two-finger gesture can start on a label. The midpoint stays
+  // anchored and lifting either finger leaves a pan, never a click.
+  const camera = () => JSON.parse(w.eval('JSON.stringify(view)'));
+  function contact(type, id, x, target = graph) {
+    const event = new w.MouseEvent(type, {bubbles: true, button: 0, clientX: x, clientY: 20});
+    Object.defineProperty(event, 'pointerId', {value: id});
+    target.dispatchEvent(event);
+  }
+  for (const first of [1, 2]) {
+    const start = camera();
+    contact('pointerdown', 1, 20, label('a'));
+    contact('pointerdown', 2, 60, label('b'));
+    contact('pointermove', 2, 100);
+    const zoomed = camera();
+    assert.equal(zoomed.k, start.k * 2);
+    assert.ok(Math.abs(zoomed.tx - (2 * start.tx - 20)) < 1e-6);
+    contact('pointerup', first, 0);
+    contact('pointermove', 3 - first, first === 1 ? 110 : 30);
+    assert.equal(camera().tx, zoomed.tx + 10);
+    contact('pointerup', 3 - first, 0);
+    assert.equal(w.eval('state.focus'), null);
+    d.getElementById('fit').click();
+  }
+  for (const end of ['pointercancel', 'lostpointercapture']) {
+    const start = camera();
+    contact('pointerdown', 3, 20, label('a'));
+    contact(end, 3, 20);
+    contact('pointermove', 3, 80);
+    contact('pointerup', 3, 80);
+    assert.deepEqual(camera(), start);
+    assert.equal(w.eval('state.focus'), null);
+  }
   pointer(label('a'));
   assert.equal(pop.parentElement.id, 'graph-details');
   assert.equal(w.getComputedStyle(pop).position, 'static', 'Details participate in the page layout');

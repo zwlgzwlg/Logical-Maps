@@ -1,0 +1,20 @@
+id: homogeneous-line-loops
+name: Loops on the homogeneous line
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, The homogeneous line and two other recurrent
+    settings, 1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: limits-and-observations
+settings: {construction: Use the ordinary point of the rational line with a group of loops on entrance.}
+arguments:
+- holds: [barcan-r, countable-boolean-completeness-r, necessary-axiom-of-infinity-e, necessary-axiom-of-infinity-t,
+    necessary-finite-inextensibility-r, necessary-modal-dot-three, signature-b-r, two-hat-implies-nd-necessity]
+  fails: [atomicity-t, finite-weak-rigidity-r, vicinity, weakly-inextensible-comprehension-r]
+  writeup: proof-homogeneous-line-loops-combined

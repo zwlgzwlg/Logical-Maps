@@ -1,0 +1,41 @@
+id: split-entrances-cohen
+name: Split entrances with Cohen classes
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Finite bounds with split entrances and Cohen classes,
+    31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: exact-entrances-and-forests
+settings: {construction: Use split entrances and classify rows by the Cohen classes visible at the entrance.,
+  case: split-entrances-cohen}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      split-entrances-cohen: {label: no terminal exit, text: No terminal exit.}
+      split-entrances-veto: {label: one finite exit, text: One finite exit.}
+definition: '{{case}}'
+arguments:
+- when:
+    case: [split-entrances-cohen]
+  holds: [no-contingency-signature-r, necessary-axiom-of-infinity-e, necessary-modal-dot-three]
+  writeup: proof-split-entrances-cohen
+- holds: [necessary-finite-inextensibility-r, second-order-analytic-necessitism]
+  fails: [finite-weak-rigidity-r]
+  writeup: proof-split-entrances-cohen
+- when:
+    case: [split-entrances-veto]
+  holds: [arithmetic-necessitism, axiom-of-infinity-e]
+  writeup: proof-split-entrances-cohen
+- when: {case: split-entrances-cohen}
+  holds: [necessary-atomlessness]
+  writeup: proof-split-entrances-cohen-extension
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2027-01-01'

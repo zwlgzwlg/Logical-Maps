@@ -106,3 +106,8 @@ arguments:
     site, of infinitely many properties that have different extensions there and all have $a$ as return coordinate,
     with the haecceity of $a$ as the return coordinate of $F$. Every move away from the site begins with the return, after which $F$ holds of just $a$, which is what each of its
     instances has become. So $F$ is rigid, and it is infinite.
+- when: {stages: two, loops: none, terminals: none, names: zero-top, columns: none}
+  holds: [finite-weak-rigidity-r, necessary-rigid-power-r, necessary-tame-rigidity-r, necessity-of-arithmetic]
+  writeup: proof-reverse-cohen-entrances
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-31'

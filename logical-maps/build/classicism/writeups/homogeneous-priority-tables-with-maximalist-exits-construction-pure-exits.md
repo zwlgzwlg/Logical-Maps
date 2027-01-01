@@ -6,6 +6,7 @@
 
 - **Possibility+ (pure).** The strengthened Possibility Maximalism schema for pure C-consistent formulas whose only free variables are the displayed individual variables; include the empty tuple.
 - **Finite Weak Inextensibility.** Every weakly inextensible relation, including a proposition, is finite.
+- **Two-hat necessities are ND-necessary.** Whatever is two-hat necessary is ND-necessary: the distinctness-preserving modality agrees with its hat.
 - **¬ Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
 - **¬ Relational Choice.** Every serial binary relation has a functional subrelation.
 - **¬ Atoms are self-atoms (type t).** Every atom is a self-atom: necessarily, if it is true, it is an atom.
@@ -63,6 +64,10 @@ The ultrafilter makes a single ordinary row an atom, using just one group bit wh
 A transversal would supply an order-invariant name at a fresh base. Move a priority fixing the name into its delay interval. This forces invariance under the flip that moves the named set. Testing both group bits gives an S5 operator that rejects a current truth.
 
 *Write-up: [homogeneous-priority-tables-with-maximalist-exits](homogeneous-priority-tables-with-maximalist-exits.html). Address: `homogeneous-priority-tables-with-maximalist-exits-construction-pure-exits#labels`. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2026-12-25.*
+
+### Holds Two-hat necessities are ND-necessary.
+
+*Write-up: [proof-two-hats-at-maximalist-exits](proof-two-hats-at-maximalist-exits.html). By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2027-01-01.*
 
 ### Holds Finite Weak Inextensibility.
 

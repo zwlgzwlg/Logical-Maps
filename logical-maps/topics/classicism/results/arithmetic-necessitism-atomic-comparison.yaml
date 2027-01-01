@@ -1,0 +1,16 @@
+id: arithmetic-necessitism-atomic-comparison
+premises: [atomicity-r, distinctness-necessary-r, arithmetic-necessitism]
+conclusion: necessity-of-second-order-analysis
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Compare at the atoms without forming any joins,
+    1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+proof: First choose the scalar atoms, then read the real code at the chosen atom. This removes the need
+  for a countable join. See the proof in the write-up.

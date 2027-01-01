@@ -1,0 +1,32 @@
+id: secured-limit
+name: Paired copies of the limit arrow with an extra observer
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Rigid parts and the pair-switching fan, 31 December
+    2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: replicas-and-shared-exits
+settings: {construction: Duplicate the limit arrow in pairs. Add a site observing the limit rows.}
+arguments:
+- holds: [necessary-rigid-power-r, necessary-barcan-r, necessary-strong-atomicity-r, necessary-intensional-choice-r,
+    tame-rigidity-r, necessary-transversal-choice-r]
+  fails: [weakly-rigid-power-r]
+  writeup: proof-secured-limit
+  revisions:
+  - date: '2027-01-01'
+    by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+    note: >-
+      Bound exceptions by the size of the union of the tagged tuple domains at S
+      and use strictly more paired indices. Some S types are uncountable.
+      This permits simultaneous lifting of a rigid part without changing the verdicts.
+- holds: [necessity-of-second-order-analysis]
+  fails: [necessary-tame-rigidity-r]
+  writeup: proof-paired-arrow-analysis
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2027-01-01'

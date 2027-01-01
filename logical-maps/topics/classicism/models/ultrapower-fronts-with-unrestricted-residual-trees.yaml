@@ -161,3 +161,7 @@ arguments:
       first, $p$ is true at the second; where the second does, $q$ is true at the first. One of these
       cases occurs at a set of paths that is not negligible, and either contradicts what was supposed.
       By Łoś's theorem the same holds at every front.
+  - holds: [forcing-possibilism]
+    writeup: proof-settling-branches
+    by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+    date: '2027-01-01'

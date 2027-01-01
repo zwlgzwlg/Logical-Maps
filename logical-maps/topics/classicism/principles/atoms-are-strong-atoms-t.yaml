@@ -1,6 +1,6 @@
 id: atoms-are-strong-atoms-t
 name: Atoms are strong atoms (type t)
-category: more-boolean-structure
+category: bridges
 statement: Every atom is a strong atom.
 formal: $\forall p\, .\,\operatorname{Atom}_t(p)\to\operatorname{SAtom}_t(p)$
 definitions: 'where $\operatorname{SAtom}_t(W):=\Diamond_t

@@ -1,0 +1,19 @@
+id: independent-finite-groups
+name: Independent interpretations on finite groups
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Witnessing above finite scalar observations, 31
+    December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: witness-trees-and-markers
+settings: {construction: Interpret the names independently in the finite groups of the witness construction.}
+arguments:
+- holds: [infinity-t, converse-witnessed-possibility-r, independence-signature-r]
+  fails: [axiom-of-infinity-t]
+  writeup: proof-restricted-entrance-potential

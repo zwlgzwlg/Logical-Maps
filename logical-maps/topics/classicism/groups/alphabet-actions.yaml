@@ -1,0 +1,8 @@
+id: alphabet-actions
+name: Words and relabellings
+about: Terms transport by shifting a table of rows. Restrictions on the alphabet or on the paths can change which
+  parts of a rigid field are available.
+definition: '{{construction}}'
+arguments: []
+parameters:
+  construction: {text: 'Sites, moves and the evaluation point.'}

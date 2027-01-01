@@ -1,0 +1,15 @@
+id: barcan-pure-b-witness
+premises: [barcan-t, pure-b-r, witnessed-possibility-r]
+conclusion: axiom-of-infinity-t
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two constant markers, 31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+proof: Use the two constant markers and scalar Barcan. Pure B permits the required return. See the common proof
+  in [[barcan-one-witness-no-finite-visit]].

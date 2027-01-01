@@ -1,0 +1,22 @@
+id: priority-screen-arithmetic
+name: Witness trees with two finite groups
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two settings for five witness trees, 1 January
+    2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: witness-trees-and-markers
+settings: {construction: Use the arithmetic observations on a priority tree with finite groups at the ends.}
+arguments:
+- holds: [arithmetic-necessitism, atomicity-t, axiom-of-infinity-e, axiom-of-infinity-t, finite-rigidity-r,
+    finite-weak-inextensibility-r, grz, necessary-irrecoverability, necessary-self-atoms-are-atoms-r, necessary-self-atoms-are-strong-atoms-r,
+    necessity-of-analysis, necessity-of-second-order-analysis, relational-choice-r, transversal-r, witnessed-possibility-r]
+  fails: [atoms-are-self-atoms-t, converse-witnessed-possibility-r, necessary-axiom-of-infinity-t, necessary-potential-infinity-t,
+    necessity-of-arithmetic, pure-b-r]
+  writeup: proof-witness-exit-groups

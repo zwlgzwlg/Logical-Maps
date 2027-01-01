@@ -6,6 +6,7 @@
 
 - **B for pure sentences.** The B instance for every closed sentence in the pure language.
 - **Possibly Witnessed Possibility.** For pure formulas P with free variables among a finite tuple x and distinct matching constants c, a possible witness to P entails that P at those constants is possible. Equivalently, P necessary at the constants is necessary universally.
+- **□Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
 - **¬ Necessity of Arithmetic.** Every arithmetical sentence is either necessarily true or necessarily false, given that possibly zero is not a successor and successor is injective on numbers, where the numbers are the finite cardinalities of properties of a type $\sigma$. One sentence for each type $\sigma$ and each arithmetical sentence at $\sigma$.
 - **¬ Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 - **¬ Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
@@ -33,6 +34,10 @@ From any world one can return to either world. At each world the propositions tr
 A pure sentence, or condition, is possible at either world if it holds of some entities at either. If it holds of some entities at the negative world, the constants are what these entities are after the shift by the word assigned to the condition; if at the positive world, after going there and shifting by such a word.
 
 *Write-up: [recurrent-arithmetic-with-shifts](recurrent-arithmetic-with-shifts.html). Address: `recurrent-arithmetic-with-shifts-construction-words#disjoint-prefixes`. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2026-12-26.*
+
+### Holds □Axiom of Infinity (type t).
+
+*Write-up: [proof-singleton-recurrent](proof-singleton-recurrent.html). By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2026-12-31.*
 
 ### Fails Axiom of Infinity (type e), Infinity Schema (type e), Possible Infinity (type e).
 

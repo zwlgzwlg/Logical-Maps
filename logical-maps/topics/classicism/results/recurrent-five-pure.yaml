@@ -1,0 +1,15 @@
+id: recurrent-five-pure
+premises: [possibly-witnessed-possibility-r, pure-b-r, self-atoms-are-atoms-t]
+conclusion: necessary-axiom-of-infinity-t
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two complementary self-atoms cannot see arbitrarily
+    many propositions, 1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+proof: Pure B makes the required possibility recur. Apply the complementary atom bound. See [[recurrent-five-ordinary]].

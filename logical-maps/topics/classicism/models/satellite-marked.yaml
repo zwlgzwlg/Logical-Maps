@@ -1,0 +1,22 @@
+id: satellite-marked
+name: Satellite marked
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two finiteness tests for compulsory return,
+    1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: priority-and-cancellation
+settings: {construction: At each priority take an observation followed by a compulsory return.}
+arguments:
+- holds: [analytic-necessitism, distinctness-necessary-r, finite-inextensibility-r, finite-weak-rigidity-r,
+    forcing-possibilism, necessary-axiom-of-infinity-e, necessary-axiom-of-infinity-t, necessary-potential-infinity-e,
+    necessary-potential-infinity-t, necessity-of-arithmetic, pure-b-r, second-order-analytic-necessitism]
+  fails: [actuality, arithmetic-necessitism, atoms-are-self-atoms-t, barcan-t, converse-witnessed-possibility-r,
+    countable-boolean-completeness-t, plenitude-r, relational-choice-r, transversal-choice-r]
+  writeup: proof-satellite-marked

@@ -1,0 +1,17 @@
+id: cohen-from-local-potential-and-another-scale
+premises: [forcing-possibilism, potential-infinity-e, necessary-countable-boolean-completeness-r, necessary-potential-infinity-t,
+  rigid-power-r]
+conclusion: 'false'
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two choices of number field in the Cohen argument,
+    1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+proof: Use the individual numbers at the source and the propositional numbers for the later coding argument.
+  See the proof in the write-up.

@@ -1,0 +1,20 @@
+id: hyperfinite-fork-witness-tree
+name: Hyperfinite fork witness tree
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two uses of witness trees, 1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: witness-trees-and-markers
+settings: {construction: Use the finite-list witness construction along the selected tree of priorities.}
+arguments:
+- holds: [necessary-atomicity-r, necessary-atoms-are-self-atoms-r, necessary-axiom-of-infinity-e, necessary-grz,
+    necessary-potential-infinity-e, necessary-self-atomicity-r, necessity-of-arithmetic, necessity-of-second-order-analysis,
+    potential-infinity-t, witnessed-possibility-r]
+  fails: [axiom-of-infinity-t, necessary-potential-infinity-t, possible-infinity-t]
+  writeup: proof-hyperfinite-fork-witness-tree

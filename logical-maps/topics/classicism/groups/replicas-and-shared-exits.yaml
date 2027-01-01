@@ -1,0 +1,8 @@
+id: replicas-and-shared-exits
+name: Replicas and shared exits
+about: Several paths observe one terminal structure. The conditions on their rows determine whether a family
+  can be lifted as a whole.
+definition: '{{construction}}'
+arguments: []
+parameters:
+  construction: {text: 'Sites, moves and the evaluation point.'}

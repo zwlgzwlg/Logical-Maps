@@ -1,0 +1,16 @@
+id: irrecoverability-finite-rigidity-actuality
+premises: [finite-rigidity-r, irrecoverability, weakly-inextensible-comprehension-r]
+conclusion: actuality
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Irrecoverability and a weak copy of the truths,
+    1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+proof: At the point supplied by Irrecoverability, either loss and recovery gives Vicinity or the interval
+  below the guard is rigid and finite. See the proof in the write-up.

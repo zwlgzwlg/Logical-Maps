@@ -1,0 +1,235 @@
+id: replicated-leaves
+name: Replicated leaves
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-30'
+sources:
+- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, lifting rigid subrelations through replicated leaves, 30 December 2026.
+- GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, replicas over two further cones, 30 December 2026.
+source_names:
+- Codex via Kodsi, 30 Dec
+- Astra via Kodsi, 30 Dec
+references: []
+group: fans-with-a-limit-arrow
+sigma_scope: any Σ
+purpose: >-
+  Replicate one arrow with all its continuations. Lifting a rigid family can
+  require discarding more exceptions than lifting any of its members.
+  Compare [[ultralimit-fork]], [[limit-fan]] and [[replicated-entrances-to-graded-permutations]].
+settings:
+  fan:
+    text: >-
+      Start with a cone at $s$ and arrows $g_c:s\to t_c$. Add a root $o$ with
+      $h:o\to s$ and separate replicas $d_{c,i}:o\to t_c$, retaining all
+      continuations. Evaluate at $o$ unless a stage is prepended.
+      There is one individual throughout and
+      relational constants denote top.
+
+
+      Use profiles of extensions with restriction along arrows. At $o$ allow any
+      current extension, any value $A$ at $h$ and values at $d_{c,i}$ agreeing with
+      $g_c A$ for large sets of $i$ separately for each $c$. Agreement is of whole
+      values. Thus finitely many parameters agree simultaneously on a large set,
+      giving identical abstracts there even on new arguments. Use full profiles
+      in the original cone unless specified otherwise.
+  copies: countable
+parameters:
+  copies:
+    text: The original cone and the filter on the copies.
+    generate: true
+    values:
+      countable:
+        label: ultrafilter
+        text: >-
+          Use branches $s<w_c<t_c$ with terminal $t_c$ and $g_c$ the composite.
+          Take $c,i\in\mathbb N$ and a free ultrafilter on the indices $i$.
+      large:
+        label: Cantor family
+        text: >-
+          Use branches $s<w_c<t_c$ with terminal $t_c$ and $g_c$ the composite.
+          Take $c$ in Cantor space. At $s$ require the rows at $t_c$ to be locally
+          constant in $c$. This survives abstraction by common neighbourhoods.
+          Use $\kappa^+$ replicas per branch with at most $\kappa$ exceptions,
+          for an infinite $\kappa$ bounding all type domains in the original cone.
+      merge:
+        label: coalescing paths
+        text: >-
+          Use $s\to z\rightrightarrows t$ with the two composites equal to
+          a single $g$, and $t$ terminal. Take a free ultrafilter on $\mathbb N$.
+      earlier:
+        label: coalescing paths, one stage earlier
+        text: >-
+          Use $s\to z\rightrightarrows t$ with both composites equal to $g$,
+          $t$ terminal and a free ultrafilter on $\mathbb N$. As in [[limit-fan]],
+          prepend a stage $a$ with one arrow to $o$ and all its continuations.
+          Evaluate at $a$. Allow any current extension and any $o$ value constant
+          across replicas. This equality too survives abstraction.
+      entrance:
+        label: central entrance
+        text: >-
+          Use [[central-entrance]] with its entrance $h_1$ as the single $g$.
+          Use $\kappa^+$ replicas with at most $\kappa$ exceptions, for an infinite
+          $\kappa$ bounding all type domains in that model.
+definition: '{{copies}}'
+meets:
+  one-individual: There is one individual throughout.
+  extensionally-full: Only rows away from the identity are constrained.
+  finite-types-somewhere:
+    when: {copies: [countable, large, merge, earlier]}
+    text: Each terminal has one individual and only its identity.
+  infinitely-many-propositions:
+    when: {copies: [countable, large, merge, entrance]}
+    text: Each replica has a singleton proposition.
+  infinitely-many-propositional-atoms:
+    when: {copies: [countable, large, merge, entrance]}
+    text: The replica singletons are atoms.
+  countable-parts-of-infinite-extensions: The root admits all current extensions.
+arguments:
+- id: lifting
+  by: GPT-6.3 Astra and Codex (GPT-6) (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-30'
+  when: {copies: [countable, large, merge, entrance]}
+  holds: [strong-atomicity-r]
+  text: >-
+    An occupied row through $g_c h$ has occupied replicas. Thus every nonzero
+    relation at $o$ contains a singleton tuple on one free row. It is a strong
+    atom since from any intermediate arrow at most one continuation gives that
+    row, using right cancellation on the central entrance target.
+- id: rows
+  by: GPT-6.3 Astra and Codex (GPT-6) (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-30'
+  holds: [necessary-self-atomicity-r, modal-well-ordering-r]
+  choice: uses
+  text: >-
+    At $o$ every nonzero profile contains a singleton on a free row, since an
+    occupied limit has occupied replicas. In the finite cones
+    single rows give self-atoms since instantiation leaves just the tuple at the
+    identity. For Cantor space one may have to keep the tuple on a clopen patch of
+    terminals, again a self-atom. The central entrance already has strong atomicity
+    throughout. At the optional earlier stage $a$ all terminal rows count as one coordinate, instantiated
+    only at terminals. Repeat one well-order per type per object on all rows with that target.
+
+
+    Rigidity is equivalent to exact images of the current field. Test weak
+    inextensibility by deleting a tuple at $h$ or one replica, then use rigidity
+    there. The same test works on immediate children in the branches, and on
+    every row of the full cones. For the central entrance use its exactness lemma.
+    Conversely direct images compose.
+- id: projection
+  when: {copies: [countable, large, entrance]}
+  by: GPT-6.3 Astra and Codex (GPT-6) (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-30'
+  holds: [barcan-r]
+  text: >-
+    Projection at $h$ is onto by copying, and at each replica by one exception.
+    This includes replica continuations by right cancellation on full profiles.
+    A test necessarily accepting every current value is therefore full on these
+    rows and hence through each $g_c h$ by agreement. On the branches one may
+    prescribe any value at $w_c$ by extending its terminal row constantly.
+- id: branches
+  when: {copies: [countable, large]}
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-12-30'
+  holds: [necessary-barcan-r]
+  text: In the branches every immediate projection is onto.
+- id: limits
+  when: {copies: [countable, merge, earlier]}
+  by: GPT-6.3 Astra and Codex (GPT-6) (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-30'
+  choice: uses
+  holds: [necessary-boolean-completeness-r, necessary-atomicity-r, necessary-weak-rigid-comprehension-r]
+  text: >-
+    Terminal domains are finite at each type. Take unions on the free rows and
+    recompute the ultralimits at $g_c h$. Monotonicity gives leastness.
+    For Weak Rigid Comprehension take direct images on the free rows and recompute.
+    Each tuple's image persists by agreement. Any necessary test of the members
+    contains the free rows and hence the limits. Later profiles are full.
+    At the optional $a$ take unions and direct images on the free coordinates, counting
+    all terminal rows as one.
+- id: moving-exception
+  when: {copies: countable}
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-12-30'
+  choice: uses
+  fails: [rigid-power-r]
+  text: >-
+    Let $x_n$ be true just at $w_n,d_{0,n}$ and $z$ just at $t_0$ and all $d_{0,i}$.
+    The exact property of $\{x_n:n\in\mathbb N\}\cup\{z\}$ is admitted, since its
+    images at $t_0$ and each $d_{0,i}$ contain both truth values. At $s$ keep only the
+    images of the $x_n$ and take their exact property. A rigid lift below the original
+    must keep precisely the $x_n$, as the images at $s$ are distinct. This would give
+    both values at each $d_{0,i}$ but only false at $t_0$. Thus the rigid power lacks
+    exact images.
+- id: bounded-exceptions
+  when: {copies: [large, merge, earlier, entrance]}
+  by: GPT-6.3 Astra and Codex (GPT-6) (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-30'
+  choice: uses
+  holds: [necessary-rigid-power-r]
+  text: >-
+    To lift a rigid part of a transported rigid relation choose one preimage
+    per member of its field. Take the exact profile of the selection. Within full
+    cones this always works. In the central entrance every subset of a rigid field
+    inherits its settling bound, as proved there. In the Cantor family a lift
+    to $s$ from further down is finite, so local constancy holds by finite
+    intersection of neighbourhoods.
+
+
+    At $o$ the selected tuples agree through $g_c h$ and on the replicas
+    simultaneously on a large set. There are finitely many for coalescing paths
+    and at most $\kappa$ otherwise. Their exact profiles at $h$ and the replicas
+    are admitted by the same arguments. In the one remaining case, an infinite
+    lift from $s$ in the Cantor family, its profile at $h$ is the prescribed part
+    itself. At the optional $a$ each tuple agrees on all replicas, hence so does every
+    selection, even after transport to $o$. Hence the rigid power has exact
+    images throughout.
+- id: clopen
+  when: {copies: large}
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-12-30'
+  fails: [necessary-atomicity-t]
+  text: >-
+    At $s$ the proposition true just at the $t_c$ has no atom below it,
+    since every nonempty clopen set splits.
+- id: fork
+  when: {copies: [merge, earlier]}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-30'
+  fails: [necessary-strong-atomicity-t, barcan-t]
+  text: >-
+    The scalar singleton of $g$ at $s$ splits at $z$ into the two parallel
+    arrows. Reject at the $z$ row just the scalar true only on the first arrow.
+    Accept everything elsewhere. All scalars from the evaluation point necessarily pass
+    since their two bits agree.
+- id: settling
+  when: {copies: entrance}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-30'
+  holds: [necessary-strong-atomicity-r, necessary-axiom-of-infinity-t]
+  fails: [necessary-barcan-t]
+  text: >-
+    The old cone has strong atoms throughout but BF fails at its entrance.
+    Supplied scalars settle while an alternating target scalar need not.
+    Infinitely many scalar singletons and arbitrary current extensions give
+    the usual inductive set of Frege numerals at each object.
+- id: earlier
+  when: {copies: earlier}
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2026-12-30'
+  holds: [rigid-comprehension-r, weakly-rigid-power-r, necessary-inextensible-comprehension-r,
+    necessary-vanishing-actuality]
+  fails: [strong-atomicity-t, necessary-tame-rigidity-r]
+  text: >-
+    Current-only rows give Inextensible Comprehension and Vanishing Actuality.
+    The common terminal bit is an atom at $a$ but splits at $o$. Every field at
+    $a$ has an exact profile by agreement, as does every subset of its image anywhere.
+    Thus even weakly rigid parts of its transports are exact by uniqueness of weakly
+    rigid coextension. The same lifting proof gives Weakly Rigid Power.
+
+
+    At $o$ take the weakly rigid copy of the set of scalar replica singletons.
+    At $h$ it contains only bottom, but at $gh$ it contains both bits by the
+    ultralimit. So at $h$ it fails weak inextensibility against the singleton of bottom.

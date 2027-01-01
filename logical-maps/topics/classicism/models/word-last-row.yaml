@@ -1,0 +1,21 @@
+id: word-last-row
+name: Free words with a last active row
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, A missing pair of individuals, 1 January 2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: Σ with exactly two individual names and one propositional name
+group: witness-trees-and-markers
+settings: {construction: Use two individual names and one propositional name. The return words realize individual
+    requests but omit a joint assignment.}
+arguments:
+- holds: [analytic-necessitism, barcan-t, necessary-axiom-of-infinity-t, necessary-irrecoverability, necessary-potential-infinity-e,
+    necessary-self-atoms-are-atoms-r, necessity-of-second-order-analysis, second-order-analytic-necessitism,
+    witnessed-possibility-r]
+  fails: [converse-witnessed-possibility-r, possibly-witnessed-possibility-r]
+  writeup: proof-missing-pair

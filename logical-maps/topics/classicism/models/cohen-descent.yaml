@@ -1,0 +1,43 @@
+id: cohen-descent
+name: Descent to ground extensions
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Returning to ground extensions, 31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: forcing-and-analysis
+settings: {construction: Select names before forcing and compare their extensions with sets chosen after forcing.,
+  case: cohen-descent}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      cohen-descent: {label: unrestricted names, text: Unrestricted names.}
+      symmetric-descent: {label: invariant names, text: Invariant names.}
+definition: '{{case}}'
+arguments:
+- when:
+    case: [cohen-descent]
+  holds: [necessary-barcan-r, modal-well-ordering-r]
+  fails: [rigid-power-r]
+  writeup: proof-cohen-descent
+- holds: [necessary-axiom-of-infinity-e, necessary-actuality, rigid-comprehension-r]
+  fails: [necessary-countable-boolean-completeness-r]
+  writeup: proof-cohen-descent
+- when:
+    case: [symmetric-descent]
+  holds: [necessary-atoms-are-strong-atoms-r, necessary-barcan-t, necessary-modal-dot-three, well-ordering-r]
+  fails: [necessary-relational-choice-r]
+  writeup: proof-cohen-descent
+- when: {case: cohen-descent}
+  holds: [necessary-self-atomicity-r, necessary-tame-rigidity-r]
+  fails: [necessary-weak-rigid-comprehension-r]
+  writeup: proof-cohen-middle-rows
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2027-01-01'

@@ -208,3 +208,24 @@ arguments:
       hold of $z_r$. The arrow $(0,k)$ takes $z_s$ to $\bot$ if $k\le s$ and to $z_s$ itself if $k>s$;
       so it never takes one of these propositions to $z_r$ when $k\le r$, and $X$ necessarily holds of
       each of them. But at $(0,r)$ $Y$ holds of $z_r$ and $X$ does not. So $Y$ is not weakly inextensible.
+
+  - id: lifting-rigid-subrels
+    when: {grades: discrete}
+    by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+    date: '2026-12-30'
+    choice: free
+    holds: [necessary-rigid-power-r]
+    text: >-
+      A rigid relation has exactly the direct images of its current field at every grade.
+      Below $\Omega$ test weak inextensibility by prescribing just the image at that grade
+      and everything elsewhere. At $\Omega$ do this twice at grade $\omega$, using rigidity
+      after the first shift. Conversely exact images compose, so suffice for rigidity.
+
+
+      Let $E$ be the current field of a rigid relation. To lift a rigid subrelation with field
+      $D\subseteq h[E]$ after grade $h$, take $A=E\cap h^{-1}[D]$. Its exact profile is admitted.
+      For finite $h$ the finite rows from $h$ on are the finite rows of the given subrelation.
+      For infinite $h$, $n+h=h$ for finite $n$, so $n[A]=n[E]\cap h^{-1}[D]$ stabilizes.
+      On the second tail $(\omega+n)[A]\subseteq(\omega+n)[E]=\Omega[E]$ eventually.
+      Applying $\Omega$ fixes this set and gives $\Omega[A]$. Thus both tails work.
+      Since $h[A]=D$, the power has exact images too. There is only one site.

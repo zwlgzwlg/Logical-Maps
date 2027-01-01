@@ -1,0 +1,453 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Rigid parts and the pair-switching fan</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Rigid parts and the pair-switching fan</h1></header><p>GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi. 31 December
+2026.</p>
+<h2 id="two-additional-observations-about-existing-settings">Two
+additional observations about existing settings</h2>
+<p>Add necessary Tame Rigidity to the original <a
+href="pair-switching-fan.html">pair-switching fan</a>, without Stone
+sinks. Every strict target is extensional and every relation there
+rigid. Thus weak rigidity now is already necessary weak rigidity, and
+the same implication holds at the targets. The original failure of Rigid
+Rigidity uses the even numbers at the distinguished exit.</p>
+<p>Evaluate <a
+href="intensional-choice-with-rigid-comprehension-lifts-necessary-atomicity.html">depth-exits</a>
+at its middle H. Keep its natural-number individuals, full extensional
+T, all binary paths from H to T and the finite depth support rule at H.
+That proof gives necessary Rigid Comprehension, Boolean Completeness,
+Intensional Choice, Self-Atomicity and Actuality but failure of Rigid
+Power at H. The invariant field of ordinary Frege iterates and finite
+graphs give necessary Infinity at e.</p>
+<p>At each type every terminal object has a lift fixed by every tree
+automorphism. Use the individual itself, or the table with empty current
+extension and that object as constant terminal value. This gives Barcan.
+For an arbitrary terminal relation take the current field of the tuples
+of these lifts of its members. The entire field is invariant. Its exact
+table is rigid and gives the specified relation on every path.
+Conversely each rigid object projects to a rigid object. Thus the
+property of rigidity itself has exact images at all exits, giving Rigid
+Rigidity. These two positive signs hold necessarily.</p>
+<p>At H take any real structure in any type. Its defining data have one
+common finite support depth. The subgroup fixing this level pointwise
+therefore fixes every ordinary numeral of the structure separately. The
+set of those numerals is an admitted induction test since it has the
+same support, so exhausts the number field. Every subset of those
+numbers is admitted for the same reason. The real clauses now give one
+real for each such subset and only one, so the same subgroup fixes every
+real separately. Every relation of finite arity on the structure has
+that common support too. Consequently its full second-order analytical
+theory is the ordinary one. T has the same conclusion by fullness. This
+proves Necessity of Second-Order Analysis, regardless of the types where
+structures exist.</p>
+<h2 id="tame-rigidity-on-entry-to-a-non-tame-fan">Tame Rigidity on entry
+to a non-tame fan</h2>
+<p>Use the single-individual fan S → V → T with a countably infinite
+sequence of direct exits S → T. At S require the sequence of terminal
+extensions to agree eventually with the composite ∞ through V. Otherwise
+rows are free. V and T have full tables. Use top and the unique
+individual as names. This is the basic limit calculation from <a
+href="proof-linked-ultra.html">the tower</a>, here with eventual rather
+than ultrafilter agreement.</p>
+<p>Prepend B → S and use the <a
+href="proof-collapsed-cantor.html">paired copies argument</a> just at ∞.
+Add a full site W with one exit b to T. Choose an infinite cardinal μ
+bounding the sizes of all finite tuple domains at S. This is possible
+since S has already been constructed and the tuple types form a set.
+Take more than μ indices. For each index j take arrows uⱼ and sⱼ from B
+to W. After uⱼ identify the b composite with ∞ through S. After sⱼ use a
+separate T arrow, different at every j. Require the
+<strong>whole</strong> W values along uⱼ and sⱼ to coincide outside a
+set of at most μ indices. Otherwise at B use an arbitrary current
+extension and the indicated S and W values with the required
+identifications.</p>
+<p>Terms preserve both comparisons by taking the union of the finitely
+many exception sets, finite at S and of size at most μ for the pairs,
+including on all fresh bound arguments. The common composites evaluate
+on identical entered parameters. Restriction is transport, current
+singleton tests are available and all rows test equality. This gives
+C.</p>
+<p>Every S value lifts by using identical W values with the specified
+terminal entry. Any W value lifts by taking it throughout and using
+constant terminal values along S. At S any V value or any terminal value
+lifts as well. Thus necessary Barcan holds. All current extensions are
+unrestricted at every stage, giving Transversal Choice. Singletons on
+any one row except the common ∞ row are admitted. An occupation at ∞
+repeats at a direct exit. These singletons are strong since after any
+fixed prefix there is at most one continuation to their row. This proves
+necessary Strong Atomicity and includes Strong Actuality. For
+Intensional Choice select one tuple per occupied row, agreeing on the
+eventually equal rows and the common composite. All these positive signs
+hold throughout.</p>
+<p>Let F be weakly rigid at B with current members E. At every
+independently isolable row the extension is exactly the direct image of
+E, by weak persistence and omission of a single unwanted tuple. For some
+j outside the exception set of F the extensions at uⱼ and sⱼ are
+identical. Transport their common tuple set along b. On the sⱼ side this
+is the direct image of E at the separate terminal row, hence exactly the
+extension there. By whole-value agreement that extension is the
+extension at ∞. But on the uⱼ side the direct image of E by the
+composite is exactly the image at ∞. Thus the latter row too is exact.
+Composition gives rigidity, proving Tame Rigidity at B.</p>
+<p>At S the current field of propositions true on just one direct exit
+each has a weakly rigid copy. Use that field now, just the bottom
+proposition at V, both bits at each direct exit and both at ∞. Every
+original member persists. Any test necessarily accepting every member
+covers all rows except perhaps ∞ by exactness, hence also ∞ by the
+eventual comparison. At V the same relation fails weak inextensibility
+since bottom alone does not generate both terminal bits. This refutes
+necessary Tame Rigidity.</p>
+<p>At B there is no weakly rigid copy of the set of propositions true
+just on one even direct exit through S. Exactness on those numbered rows
+would give both bits alternately with just falsity, contrary to eventual
+agreement.</p>
+<p><strong>Necessary Rigid Power.</strong> At V, W and T the types are
+finite. Every rigid relation at S has exact images by single omissions
+on free rows and the computation from V at ∞. The same is immediate at
+V, W and T. Any later rigid part of a rigid relation at S lifts by
+choosing one preimage per tuple inside the original field. There are
+only finitely many choices. Their exact table is the finite union of
+tuple haecceities. The same argument handles V, W and T.</p>
+<p>At B use the same argument for a specified rigid part at S, choosing
+one preimage in the original field per tuple of that part, at most μ
+choices. Their exact table is admitted. On the S branch it gives
+precisely the specified part at S and its prescribed images thereafter,
+so the numbered comparison is respected. The union of the exceptions of
+all chosen tuples has size at most μ·μ = μ. Outside it the two W
+transports agree for every chosen tuple, so the paired comparison holds
+for the entire table. For a later part requested at any other proper
+target use the finite argument. Thus the rigid parts property has exact
+images along all moves and is rigid.</p>
+<p><strong>Failure of Weakly Rigid Power.</strong> The universal field
+of propositions is rigid throughout by Barcan. If its weakly rigid parts
+predicate were weakly rigid at B, it would have exact image at S. Every
+current weakly rigid part is rigid by Tame Rigidity at B and remains
+rigid there. Yet the preceding field of single direct exits at S is
+weakly rigid and not rigid. Finally, Inextensible Comprehension holds
+throughout by taking a table empty on all proper rows.</p>
+</body></html>

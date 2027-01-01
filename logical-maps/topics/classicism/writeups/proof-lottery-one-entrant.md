@@ -1,0 +1,14 @@
+# Varying the population in the agreement case
+
+GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi. 1 January 2027.
+
+Take [the lottery with agreement](proof-short-orders-lottery.html), ordinary root with trivial G, omitting the auxiliary component, as in the last paragraph. Use precisely its homogeneous final collapse and the infinite population J with finite supports at the terminal. Neither case below uses a large cardinal.
+
+* **lottery-one-entrant.** Use a single individual at the root, entering as the designated a. Thus actual Infinity at e fails. Potential Infinity at e holds necessarily. In the terminal every standard finite size occurs and the natural numeral orbit is admitted. At the root every standard numeral has a possible instance witnessed at the terminal, and the orbit of the numerals is an available inductive property. There are therefore no additional root numbers to check. In particular a single individual at the root is compatible with the inexact ordinal benchmark containing arbitrarily many finite thresholds.
+* **lottery-short-exit.** Add one further exit to the first setting. This is an ordinary singleton-population extensional point with no proper moves. Give every root relation an additional arbitrary independent entry at this point, computing operations there on the entered parameters. Potential Infinity at e still holds at the root from the first exit. It fails at the singleton exit.
+
+In both cases all current extension graphs are available. The current operation uses the new population and ignores the extra entry. The old terminal calculation uses the designated a as before. Forced equality of names and the last-step invariance condition are unchanged. A rigid copy uses its direct images at each exit and a join or meet is calculated separately on the rows as in §2 of the source. The new exit admits all such images and arbitrary meets. Thus necessary Rigid Comprehension and necessary Boolean Completeness at all relational types still hold. All exits are extensional, so a scalar atom is an atom whenever true, including when true at the root itself.
+
+For MP the field bounding H in §4 has only finitely many possible current extensional tests, still only the finite thresholds and the impossible threshold on the first terminal component, and at most finitely many additional tests at the singleton exit. Rigid limits use exact images on both components. The same upper bound and same product interval therefore work. The first exit alone still refutes necessary Infinity at t.
+
+The actual and first terminal second-order analysis readings are still the full ones of the two universes in §5. Restricting the root population does not change this fact about any structures that exist there, by the unrestricted current graphs. The new terminal has finite domains at all types and contributes no real structure. Necessity of Second-Order Analysis and Non-contingency of CH follow as before.

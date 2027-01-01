@@ -7,6 +7,12 @@
 - **Second-Order Analytic Necessitism.** If there could be a real number structure, there is a rigid one, necessarily a real number structure, together with represented powers of every arity up to $n$: rigid properties of rigid relations among the structure's numbers and reals that necessarily represent every relation on them. One sentence for each type $\sigma$ and each $n\ge1$.
 - **Analytic Necessitism.** If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type $\sigma$.
 - **ND.** Distinct things of any type are necessarily distinct.
+- **Finite Inextensibility.** Every inextensible relation, including a proposition, is finite.
+- **Finite Weak Rigidity.** Every weakly rigid relation, including a proposition, is finite.
+- **□Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
+- **□Potential Infinity (type t).** Necessarily, for every natural number there could be at least that many propositions.
+- **Necessity of Arithmetic.** Every arithmetical sentence is either necessarily true or necessarily false, given that possibly zero is not a successor and successor is injective on numbers, where the numbers are the finite cardinalities of properties of a type $\sigma$. One sentence for each type $\sigma$ and each arithmetical sentence at $\sigma$.
+- **B for pure sentences.** The B instance for every closed sentence in the pure language.
 - **□.3.** Necessarily, of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
 - **□Atomlessness.** Necessarily, every possible proposition has a possible proposition strictly below it.
 - **□Atoms are self-atoms.** Necessarily, at each relational type, every atom is a self-atom: necessarily, if it is instantiated, it is an atom.
@@ -14,6 +20,9 @@
 - **□Self-atoms are atoms.** Necessarily, at each relational type, every self-atom is an atom.
 - **□Self-atoms are strong atoms.** Necessarily, at each relational type, every self-atom is a strong atom: it necessarily entails every entity of the type or its negation.
 - **¬ Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
+- **¬ BF (type t).** If every proposition necessarily has a property, then necessarily every proposition has it.
+- **¬ Converse Witnessed Possibility.** The converse of Witnessed Possibility, with precisely the same formula, type and constant side conditions.
+- **¬ Transversal Choice.** Every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.
 - **¬ Countable Boolean Completeness (type t).** Every countable property of propositions has a least upper bound, where a property is countable relative to a type $\sigma$ when it injects into the finite cardinalities of properties of type $\sigma$; one instance for each $\sigma$.
 - **¬ Intensional Choice.** If a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.
 - **¬ Self-Atomicity (type t).** Every possible proposition is entailed by a self-atom: a possible proposition that necessarily, if true, is an atom, that is, one that entails that it is the actual world.
@@ -58,6 +67,10 @@ The ordinary numerals at $t$ form the entire number field, but a tester can omit
 Distinct objects stay distinct at every entrance since the return restores them.
 
 *Write-up: [cohen-classes-on-priority-profiles](cohen-classes-on-priority-profiles.html). Address: `cohen-classes-on-priority-profiles-construction-satellite#return-remembers`. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 24 December 2026.*
+
+### Holds Finite Inextensibility, Finite Weak Rigidity, □Axiom of Infinity (type t), □Potential Infinity (type t), Necessity of Arithmetic, B for pure sentences. Fails BF (type t), Converse Witnessed Possibility, Transversal Choice.
+
+*Write-up: [proof-satellite-marked](proof-satellite-marked.html). By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2027-01-01.*
 
 ### Fails Countable Boolean Completeness (type t).
 
@@ -121,6 +134,7 @@ Suppose $S$ is a functional subrelation of $U$ at the evaluation object. Take th
 - **OpenAI via Kodsi, 24 Dec** — GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two exits with no possible real structure, 24 December 2026.
 - **Astra via Kodsi, 25 Dec** — GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Cofinite entrances, canonical arithmetic and absent continua, 25 December 2026.
 - **Astra via Kodsi, 25 Dec** — GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Cohen classes, choice and arithmetic rigidity, 25 December 2026.
+- **Astra via Kodsi, 31 Dec** — GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Two applications of Cohen classes on priority profiles, 31 December 2026.
 
 <p class='cert'>Record: <code>topics/classicism/models/cohen-classes-on-priority-profiles.yaml</code></p>
 

@@ -1,0 +1,25 @@
+id: supported-paired-entrance
+name: A supported root before the ordinary paired stages
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Keeping supports at a new root, 31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: orbits-and-blocks
+settings: {construction: Take the ordinary paired stages and impose support at the preceding root.}
+arguments:
+- holds: [necessary-boolean-completeness-r, necessary-intensional-choice-r, necessary-tame-rigidity-r, necessary-barcan-r,
+    strong-actuality]
+  fails: [necessary-actuality]
+  writeup: proof-supported-paired-entrance
+  revisions:
+  - date: '2027-01-01'
+    by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+    note: >-
+      Derive persistence of the join of singleton predicates from leastness
+      separately from the proof of weak inextensibility.

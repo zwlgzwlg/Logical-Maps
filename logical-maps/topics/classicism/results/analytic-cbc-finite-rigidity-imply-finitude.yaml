@@ -1,0 +1,15 @@
+id: analytic-cbc-finite-rigidity-imply-finitude
+premises: [analytic-necessitism, countable-boolean-completeness-r, finite-rigidity-r]
+conclusion: finitude-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, A guard for the numerical codes, 31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+proof: Use the present Peano condition as a guard for coding reals. The resulting rigid number field cannot be
+  infinite under Finite Rigidity. See the write-up for the argument.

@@ -1,0 +1,36 @@
+id: coalesced-pair-exits
+name: Coalesced paths
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Choices that disappear when the paths separate,
+    31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: replicas-and-shared-exits
+settings: {construction: Use the four-site diagram in which two paths agree after composition. Vary the exit
+    rows., case: coalesced-pair-exits}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      coalesced-pair-exits: {label: paired exits, text: Paired exits.}
+      coalesced-replicas: {label: replicated exits, text: Replicated exits.}
+definition: '{{case}}'
+arguments:
+- holds: [intensional-choice-r, forcing-possibilism]
+  fails: [necessary-intensional-choice-r]
+  writeup: proof-coalesced-pair-exits
+- when:
+    case: [coalesced-pair-exits]
+  holds: [necessary-rigid-comprehension-r, necessary-self-atomicity-r, necessary-atomicity-r]
+  writeup: proof-coalesced-pair-exits
+- when:
+    case: [coalesced-replicas]
+  holds: [necessary-weak-rigid-comprehension-r, necessary-strong-atomicity-r]
+  writeup: proof-coalesced-pair-exits

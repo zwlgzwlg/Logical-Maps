@@ -1,0 +1,21 @@
+id: rolling-pins
+name: One new label at every step
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, A new label at every step, 31 December 2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: orbits-and-blocks
+settings: {construction: Start with uncountably many individuals and add one label at each step of the natural-number
+    chain.}
+arguments:
+- holds: [no-contingency-signature-r, necessary-barcan-t, necessary-intensional-choice-r, necessary-boolean-completeness-r,
+    necessary-rigid-power-r, necessary-strong-actuality, necessary-axiom-of-infinity-e, necessary-axiom-of-infinity-t,
+    necessary-modal-dot-three]
+  fails: [tame-rigidity-r, relational-choice-r]
+  writeup: proof-rolling-pins

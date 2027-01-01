@@ -1,0 +1,618 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>A finite-algebra argument for Mathematical Possibilism with Barcan</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>A finite-algebra argument for Mathematical Possibilism with Barcan</h1></header><p>GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi. 1 January 2027.</p>
+<p><strong>Theorem.</strong> Mathematical Possibilism holds at a point
+of a constant-domain S5 model of C with infinitely many individuals,
+necessarily ND, necessarily Barcan at every type and necessarily
+Intensional Choice. In fact every complete Boolean algebra there is
+represented, with no size proviso.</p>
+<p>Use the <a
+href="symmetric-cohen-hierarchies-with-an-arithmetic-exit.html">symmetric
+Cohen hierarchy</a>, just the first level. Adjoin countably many
+isolated scalar atoms in the very same domain. Thus truth values are
+<span class="math display">B=\mathrm{RO}(2^J)\times\mathcal
+P(\omega)</span> for uncountable J. Use the flips and conditional flips
+of the cube calculation, acting trivially on the second factor.
+Individuals are the ordinary natural numbers with trivial action.
+Relational domains consist of all countably supported B-valued functions
+on the entire literal tuple domain, including the empty tuple for
+propositions. The action is simultaneous on arguments and values. Every
+degree has countable support, since a maximal antichain of cylinders
+inside a regular open is countable and has that regular open as join. B
+is ccc by the same finite-set delta-system argument and countability of
+the added atoms.</p>
+<p>Evaluate on these fixed domains, with Boolean operations, joins for
+quantifiers, and necessity the crisp test for top. All substitutions and
+abstracts are equivariant by induction, hence supported over their
+parameters. Whole identity is crisp. It agrees with necessary pointwise
+equivalence, and current singleton predicates exist at every type. This
+is the ordinary C verification of the cited hierarchy. For two-valued
+semantics take a countable elementary restriction of the evaluation
+structure and all ultrafilters meeting its existential witness
+requirements, as in that proof. These points separate the degrees and
+see one another with unchanged objects. Use a designated point
+containing the first-factor unit. Finite signatures suffice by
+compactness, or give all names fixed defaults.</p>
+<p>ND and Barcan hold necessarily by these constant domains. Both base
+types are infinite, with standard finite counts since ordinary numeral
+iterates form a supported inductive field. For Intensional Choice, under
+a necessarily occupied field choose a maximal disjoint family of
+positive pieces each lying under the value at some tuple. This is
+countable and covers top. Retain at each selected tuple the join of the
+pieces assigned to it. Supports of the tuples and pieces together are
+countable. This gives a necessarily singleton subfield.</p>
+<h2 id="completeness-at-the-designated-point">Completeness at the
+designated point</h2>
+<p>Use the current partial order, joins and meets of the map. In
+particular the code of a supremum is unique <strong>as an
+element</strong> by antisymmetry.</p>
+<p>Suppose a nonzero first-factor degree u makes some fixed carrier and
+order a complete Boolean algebra of infinite size. We can equivalently
+take u disjoint from the join of the degrees on which a finite list
+enumerates the carrier. The latter formulation avoids any assumption
+about an internal enumeration. Below u obtain countably many pairwise
+disjoint nonzero algebra elements, using Boolean distributions over the
+literal labels. More explicitly, start with the full interval. An
+infinite interval below b can be split into two nonzero disjoint parts,
+at least one of which still has an infinite interval. Otherwise the two
+finite lists would give a finite list below b by the product
+decomposition. Retain one infinite side and record the other as the next
+output. Each choice can be made on a countable maximal antichain under
+the current condition. Repeating this refinement at each finite step
+gives a distribution Lₙ(x) of degree u in total for the nth output,
+carried by only countably many labels. For m different from n, on Lₙ(x)
+∧ Lₘ(y) the two labels denote disjoint nonzero algebra elements. No
+infinite intersection of conditions is made.</p>
+<p>Take a countable support for the presentation, u, and all labels and
+pieces used. Choose distinct bits dₙ outside it. The property <span
+class="math display">X(x)=\bigvee_n\bigl(L_n(x)\wedge d_n\bigr)</span>
+with zero isolated component is admitted. Below u it codes a subfamily
+of the carrier. Any supremum of X has the nth output below it exactly on
+bit dₙ. When the bit is off, the complement of that output is an upper
+bound by pairwise disjointness.</p>
+<p>By completeness one literal label y is a supremum on some nonempty
+cylinder p below u. Pick an output bit dₘ unmentioned by p. Flip it
+conditional on a new bit d outside p, the chosen support and all output
+bits. The symmetry g fixes p and the entire presentation. Hence gy is
+the supremum of gX on p. On the half with d false the two subfamilies
+agree, so the labels are equal there. Crisp equality gives gy = y
+outright. On the other half the two suprema must disagree about bounding
+the mth output, impossible.</p>
+<p>Thus the degree of completeness on the first factor is covered by the
+degrees of finite enumerations. On each such piece refine to decide a
+finite list of distinct elements and its order. A finite Boolean algebra
+with k atoms is the interval under the union of k isolated atoms of B.
+The corresponding finite graph on literal elements is admitted, using
+the empty union for the trivial algebra. Taking the join over witnesses
+gives Mathematical Possibilism on the entire first factor,
+simultaneously at every required carrier type. The argument does not
+assert that Mathematical Possibilism holds at the isolated points.</p>
+<h2 id="split-entrances-on-the-ordinary-cantor-cube">Split entrances on
+the ordinary Cantor cube</h2>
+<p>GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi. 1 January 2027.</p>
+<p>Use the conditional flip of <a
+href="symmetric-cohen-hierarchies-with-an-arithmetic-exit.html">Symmetric
+Cohen hierarchies</a> with the words of <a
+href="proof-split-entrances-cohen.html">split entrances</a>. This
+replaces the entire labelled partition argument, including the <a
+href="proof-independent-labelled-arithmetic.html">two twin
+refinements</a>. Everything is built in ordinary sets. Cofinite
+agreement suffices.</p>
+<h3 id="the-common-boolean-calculation">The common Boolean
+calculation</h3>
+<p>Take the regular open algebra of <span
+class="math inline">2^J</span>, <span class="math inline">J</span>
+uncountable, with basic cylinders fixing finitely many bits. Write <span
+class="math inline">d_i</span> for bit <span
+class="math inline">i</span>. Use the group generated by single flips
+and flips of one bit conditional on another being one. A countable set
+supports an object if every group element fixing the specified bits as
+Boolean values fixes the object. Translates of supported objects are
+supported since each translated bit depends on finitely many
+coordinates. Every invariant Boolean value is zero or one, as the
+translates of any cylinder cover the cube. A bit outside a support
+splits every nonzero Boolean value with that support by the single
+flip.</p>
+<p>At each relational type allow Boolean rows on the already formed
+argument tuples, with a single countable support for the record. Act by
+<span class="math inline">(gF)(gz)=g(F(z))</span> in each row.
+Individuals, site indices and arrows are fixed. Read quantifiers by
+joins and meets over the entire local sort. All supported current
+predicates are available, in particular singleton tests. Hence identity
+of whole objects is crisp.</p>
+<p><strong>No real structure at any type.</strong> Suppose the five
+parameters satisfy the laws on some positive degree. Let <span
+class="math inline">T_n(z)</span> be the Boolean value that <span
+class="math inline">z</span> is reached in <span
+class="math inline">n</span> successor steps from the proposed zero. The
+tables have the same support as the parameters. On this degree they are
+supported on numbers, cover degree one relatively for each <span
+class="math inline">n</span> on taking the join over <span
+class="math inline">z</span>, and are disjoint at each <span
+class="math inline">z</span> for distinct <span
+class="math inline">n</span>, by finite induction alone.</p>
+<p>Choose distinct fresh coordinates <span
+class="math inline">i_n</span> off this support. The property <span
+class="math display">Y(z)=\bigvee_n\big(T_n(z)\wedge d_{i_n}\big)</span>
+is admitted. By fullness some one real label <span
+class="math inline">x</span> represents it on a nonempty cylinder <span
+class="math inline">q</span> below the given degree. Indeed some witness
+value meets the degree. Choose <span class="math inline">i_m</span>
+unmentioned by <span class="math inline">q</span> and an additional
+fresh bit <span class="math inline">j</span> outside the support, the
+cylinder and the list. Flip <span class="math inline">i_m</span> only if
+<span class="math inline">j</span> is one. This symmetry <span
+class="math inline">g</span> fixes <span class="math inline">q</span>
+and the presentation, hence <span class="math inline">gx</span>
+represents <span class="math inline">gY</span> on <span
+class="math inline">q</span>.</p>
+<p>On the half with <span class="math inline">j=0</span> the properties
+agree, so membership restriction and extensionality give
+<strong>literal</strong> <span class="math inline">gx=x</span> by crisp
+identity. On the half with <span class="math inline">j=1</span> they
+disagree at the <span class="math inline">m</span>th successor, as the
+pieces <span class="math inline">T_m(z)</span> cover this half and all
+other iterates are disjoint there. The same label cannot represent both.
+This proof needs neither an exhaustion argument for the numbers nor a
+choice of labels for their iterates.</p>
+<h3 id="the-rows">The rows</h3>
+<p>Use individuals <span class="math inline">\omega</span>, zero and
+relational top for names, and no exit at first. In chronological order
+impose <span class="math display">aj=1,\qquad ah_i=a,\qquad h_i
+j=j,\qquad h_i h_n=h_n.</span> The rows are <span
+class="math inline">j^m a^k</span> and <span class="math inline">j^m h_i
+a^k</span>. Indeed, appending <span class="math inline">a</span>
+increments <span class="math inline">k</span>, and appending <span
+class="math inline">j</span> cancels one <span
+class="math inline">a</span> or, if <span
+class="math inline">k=0</span>, removes any index and increments <span
+class="math inline">m</span>. Appending <span
+class="math inline">h_i</span> does nothing if <span
+class="math inline">k&gt;0</span> and otherwise sets the index to <span
+class="math inline">i</span>. These transitions obey the equations and
+distinguish all the displayed forms starting at the identity.</p>
+<p>Take arbitrary supported tables modulo equality of whole rows on
+every unindexed word and, for each <span class="math inline">m</span>,
+at all but finitely many <span class="math inline">i</span>
+simultaneously for all <span class="math inline">k</span>. Shift
+representatives by prefixing a word. Equivalent representatives give
+equal shifted classes on that same set of good rows. Indeed a suffix
+either keeps the present index, removes it, or installs its own index at
+a level determined by the prefix and the number of leading <span
+class="math inline">j</span>’s in the suffix. In the last case only
+finitely many suffix indices must be discarded at each suffix level.</p>
+<p>Read at the identity. Application takes sections at the shifted
+arguments. An abstract takes in each row the current Boolean value of
+its body on shifted parameters and <strong>all</strong> local bound
+tuples. Use remaining places for relational codomains. The parameter
+supports suffice by equivariance, also at joins. The preceding
+comparison for finitely many parameters ensures identical output rows
+before any bound tuples are chosen. Concatenation commutes with the
+computation on representatives, giving substitution and both
+conversions. Boolean soundness gives the H laws. Bodies equivalent in H
+agree under every assignment, including at the shifted parameters, so
+their abstracts agree as records. This proves C. Box tests identity to
+top, requiring Boolean one on the specified rows. Each closed signature
+sentence has an invariant value, the same in every row, giving No
+Contingency and hence Converse Witnessed Possibility. The no-real
+calculation gives both Analytic Necessitisms vacuously.</p>
+<p>For clarity, a two-valued reading follows by the ordinary first-order
+completeness theorem on the many-sorted term presentation. Include the
+term operations on environments, their universal substitution and
+conversion identities, the current truth predicate with its logical and
+quantifier clauses, and the C schema with its H theoremhood side
+condition. These and the claimed signed sentences all have Boolean value
+one. Any finite derivation of contradiction in that first-order theory
+would preserve value one by the Boolean truth clauses, which is
+impossible. This step is after the calculations on whole records. It
+makes no assumption that an arbitrary ultrafilter preserves joins.</p>
+<h3 id="checks-on-the-signs">Checks on the signs</h3>
+<p><strong>Counting.</strong> The crisp field of the ordinary Frege
+iterates is supported and inductive. Conversely every inductive
+predicate contains each iterate to its induction degree. The finite
+deletion recursion counts exactly the indicated finite sizes, on each
+Boolean part. In particular finitely many potentially occupied tuples
+give a finite field by deciding the finitely many entries, while an
+infinite crisp field is infinite. This gives necessary Infinity at <span
+class="math inline">e</span>.</p>
+<p><strong>Finite Inextensibility.</strong> If <span
+class="math inline">F</span> is inextensible even on a nonzero part,
+this boxed test holds outright. Its shift <span
+class="math inline">G</span> at <span class="math inline">a</span> is
+weakly inextensible to degree one. Every tuple <span
+class="math inline">x</span> with positive current <span
+class="math inline">F</span> entry is <span
+class="math inline">jy</span> for some <span
+class="math inline">y</span> with positive current <span
+class="math inline">G</span> entry, writing <span
+class="math inline">jy</span> for the shift of <span
+class="math inline">y</span> at <span class="math inline">j</span>.
+Otherwise a tester omitting just <span class="math inline">x</span> on
+row <span class="math inline">j</span>, full elsewhere, necessarily
+accepts each potential member of <span class="math inline">G</span> but
+misses its row there since <span class="math inline">aj=1</span>.</p>
+<p>If infinitely many such <span class="math inline">x</span> exist,
+choose distinct <span class="math inline">x_n</span>. On row <span
+class="math inline">h_n</span> omit the whole <span
+class="math inline">j</span>-fibre of <span
+class="math inline">x_n</span>, full elsewhere. The tester has countable
+support. Each tuple <span class="math inline">y</span> necessarily
+passes since <span class="math inline">h_n j=j</span> leaves at most one
+exceptional index for it. Yet the <span class="math inline">G</span> row
+at every <span class="math inline">h_n</span> is its current row by
+<span class="math inline">ah_n=a</span>. The omission therefore removes
+a positive entry in every one of those rows, contradicting weak
+inextensibility. Thus Finite Inextensibility holds, and holds
+necessarily by closed sentence settlement.</p>
+<p><strong>Failure of Finite Weak Rigidity.</strong> Take the scalar
+<span class="math inline">p_i</span> confined to <span
+class="math inline">a^i</span> with value one there. Give a field the
+crisp images of this list at each word using these representatives. This
+gives weak persistence. Once an index or leading <span
+class="math inline">j</span> occurs in a normal form, no continuation
+reaches a pure power of <span class="math inline">a</span>, so all
+images there equal bottom. A tester necessarily accepting each <span
+class="math inline">p_i</span> covers every unindexed row, and the
+cofinite comparisons for <span class="math inline">p_0</span> alone
+suffice on all indexed rows. This proves weak inextensibility of the
+infinite field. The same field also refutes Finite Weak
+Inextensibility.</p>
+<p><strong>No atoms, at every relational type.</strong> For a
+representative <span class="math inline">F</span> each occupation value
+<span class="math inline">o_w=\bigvee_z F(w,z)</span> has the same
+support as <span class="math inline">F</span>, since the action permutes
+all tuples and fixes each word. A single fresh bit splits every positive
+<span class="math inline">o_w</span>. Meeting the whole table with
+either sign of the bit therefore preserves exactly the occupied rows.
+Neither part of a nonzero object vanishes in the quotient. This gives
+necessary Atomlessness and all atom-to-self-atom implications vacuously.
+It works for arbitrarily many rows with this action.</p>
+<p><strong>Necessary .3.</strong> Order the levels as unindexed <span
+class="math inline">m</span>, indexed <span
+class="math inline">m</span>, unindexed <span
+class="math inline">m+1</span>, and so on. A failure of <span
+class="math inline">\Box(\Box p\to q)</span> requires a level with <span
+class="math inline">p</span> settled and <span
+class="math inline">q</span> of value below one at some row, and at an
+indexed level this must occur for infinitely many indices, each at some
+<span class="math inline">k</span>. If both directions fail, take the
+earlier of two such levels. From a witnessing row cancel its trailing
+<span class="math inline">a</span>’s by <span
+class="math inline">j</span>’s. Further <span
+class="math inline">j</span>’s reach any higher <span
+class="math inline">m</span>. For an unindexed target one can now reach
+its row by <span class="math inline">a</span>’s. For an indexed target,
+even at the same indexed level, one can set the desired index by <span
+class="math inline">h_i</span> and append any number of <span
+class="math inline">a</span>’s. Settlement at the first row guarantees
+value one for the first proposition on the target rows, except at most
+finitely many indices uniformly in the suffix length. This contradicts a
+witness in the other direction. The argument gives .3 and hence its
+necessity.</p>
+</body></html>

@@ -1,0 +1,42 @@
+id: profinite-infinite
+name: A regular orbit and coset orbits
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2026-12-31'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, When can choices be made simultaneously?, 31 December
+    2026.']
+source_names: ['Astra via Kodsi, 31 Dec']
+references: []
+sigma_scope: any Σ
+group: orbits-and-blocks
+settings: {construction: Combine a regular orbit with coset orbits and vary the fixed individuals or worlds.,
+  case: profinite-infinite}
+parameters:
+  case:
+    text: Choice of construction or evaluation point.
+    generate: true
+    values:
+      profinite-infinite: {label: infinitely many fixed individuals, text: Infinitely many fixed individuals.}
+      countably-fixed-free: {label: countably many fixed worlds, text: Countably many fixed worlds.}
+definition: '{{case}}'
+arguments:
+- when:
+    case: [profinite-infinite]
+  holds: [necessary-well-ordering-r, necessary-axiom-of-infinity-e, atomlessness, converse-witnessed-possibility-r]
+  fails: [intensional-choice-r]
+  writeup: proof-profinite-infinite
+- holds: [necessary-distinctness-necessary-r]
+  writeup: proof-profinite-infinite
+- when:
+    case: [countably-fixed-free]
+  holds: [forcing-possibilism, necessary-intensional-choice-r, transversal-choice-r, necessary-countable-boolean-completeness-r]
+  fails: [modalized-relational-choice-r]
+  writeup: proof-profinite-infinite
+- when: {case: profinite-infinite}
+  holds: [necessary-countable-boolean-completeness-r]
+  writeup: proof-profinite-infinite-extension
+  by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  date: '2027-01-01'

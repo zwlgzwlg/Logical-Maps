@@ -340,9 +340,21 @@ independent checks of the order and exit variants, 25 December 2026.
 formulation closes the formula schema using lambda abstraction.</li>
 <li><strong>Finite Inextensibility.</strong> Every inextensible
 relation, including a proposition, is finite.</li>
+<li><strong>Axiom of Infinity (type t).</strong> There are not finitely
+many propositions. No finite cardinality holds of the universal
+property, so the domain of the type cannot be exhausted by finitely many
+steps from the empty property.</li>
+<li><strong>Infinity Schema (type t).</strong> There are arbitrarily
+many pairwise distinct entities of this fixed type; one sentence for
+each positive integer n.</li>
 <li><strong>¬ □Rigid Power.</strong> Necessarily, if a relation is
 rigid, so is the property of being a rigid relation that entails
 it.</li>
+<li><strong>¬ Analytic Necessitism.</strong> If there could be a real
+number structure, there is a rigid one that is necessarily a real number
+structure: rigid numbers and reals, necessarily distinct, with rigid
+successor and membership. One sentence for each type <span
+class="math inline">\sigma</span>.</li>
 <li><strong>¬ □Countable Boolean Completeness (type t).</strong>
 Necessarily, every countable property of propositions has a least upper
 bound, with countability relative to a type <span
@@ -441,6 +453,98 @@ only forest tests.</p>
 href="return-forest-with-henkin-exits.html">return-forest-with-henkin-exits</a>.
 Address: <code>return-forest-domains-new-parts#exit-new-parts</code>. By
 GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2026-12-25.</em></p>
+<h3 id="fails-analytic-necessitism.">Fails Analytic Necessitism.</h3>
+<p>Let <span class="math inline">\sigma</span> be the type at which a
+real number structure is possible. The antecedent of Analytic
+Necessitism at <span class="math inline">\sigma</span> is true. Its
+consequent would give a real number structure whose property <span
+class="math inline">N</span> of being a number is rigid. By Finite
+Rigidity <span class="math inline">N</span> would be finite. But its
+successor relation is a bijection between <span
+class="math inline">N</span> and the property of being a number other
+than zero, and no finite property is in bijection with a subproperty
+that omits one of its instances
+(<a class="xref" data-xref="finite-subrelations-and-minimal-instances" data-default="1" href="../index.html#background/arithmetic/finite-subrelations-and-minimal-instances">Lemma
+(subrelations, injections and minimal instances of finite
+relations)</a>, part 2). So the instance at <span
+class="math inline">\sigma</span> fails. This is the reasoning of
+<a class="xref" data-xref="finite-rigidity-excludes-a-necessary-real-structure" data-default="1" href="finite-rigidity-excludes-a-necessary-real-structure.html">Analytic
+Necessitism ∧ Finite Rigidity ⇒ Second-Order Analytic Necessitism</a>,
+used here in a model where a real number structure is known to be
+possible.</p>
+<p><em>General argument
+<code>arguments/analytic-necessitism-finite-rigidity</code>. It requires
+that Finite Rigidity holds in the model, and at some object reachable
+from the evaluation point there is a real number structure at some type:
+as when, at that object, there are a countably infinite set <span
+class="math inline">A</span> of entities of one type <span
+class="math inline">\tau</span> and, for each subset of <span
+class="math inline">A</span>, an entity of type <span
+class="math inline">\tau t</span> with that subset as its actual
+extension, such that every set of tuples of these entities is an actual
+extension. For then the <span class="math inline">\{a\}</span> for <span
+class="math inline">a\in A</span> serve as numbers, in the order of some
+enumeration, and all the subsets as reals. What is true at that object
+is possible at the evaluation point. Here: The preceding propositions
+code every subset of the natural numbers at type <span
+class="math inline">t</span>. All current extensions are available.
+Finite Rigidity follows from Finite Inextensibility at the root or, with
+unpaired labels, from necessary Finite Rigidity. By GPT-6.3 Astra
+(OpenAI), prompted by Daniel Kodsi; this formulation, Claude Opus 5.6
+(Anthropic), prompted by Cian Dorr, 2026-12-26.</em></p>
+<h3 id="holds-axiom-of-infinity-type-t-infinity-schema-type-t.">Holds
+Axiom of Infinity (type t), Infinity Schema (type t).</h3>
+<p>The Infinity schema at type <span class="math inline">t</span> holds,
+since for each <span class="math inline">n</span> there are <span
+class="math inline">n</span> different propositions at the evaluation
+object and identity is literal there. For the Axiom, let <span
+class="math inline">\Phi</span> be the entity of type <span
+class="math inline">(tt)t</span> whose actual extension is the set of
+properties with finite actual extension. The domains contain what closed
+terms with parameters define, so there is an entity <span
+class="math inline">W:=\lambda Y\, .\,\forall X\, .\,YX\to\Phi X</span>,
+true of exactly the properties of properties that hold only of
+properties with finite actual extension. <span
+class="math inline">W</span> holds of <span class="math inline">\mathbf
+0_t</span>. If <span class="math inline">W</span> holds of <span
+class="math inline">Y</span> and <span
+class="math inline">\operatorname{Suc}_tY</span> holds of <span
+class="math inline">X</span>, then for some <span
+class="math inline">y</span> that has <span class="math inline">X</span>
+the property <span class="math inline">\lambda u\, .\,Xu\land u\ne
+y</span> has <span class="math inline">Y</span>, so its actual extension
+is finite; identity being literal, that of <span
+class="math inline">X</span> has just one member more; so <span
+class="math inline">W</span> holds of <span
+class="math inline">\operatorname{Suc}_tY</span>. Hence <span
+class="math inline">W</span> holds of every finite cardinality, and none
+holds of <span class="math inline">\lambda u\, .\,\top</span>, whose
+actual extension is infinite. Only the evaluation object is considered,
+so it does not matter how necessity is evaluated.</p>
+<p><em>General argument
+<code>arguments/axiom-of-infinity-infinitely-many-actual-propositions</code>.
+It requires that For <span class="math inline">\sigma=e</span> and <span
+class="math inline">\sigma=t</span>, identity at type <span
+class="math inline">\sigma</span> is literal at the evaluation object,
+and some entity of type <span class="math inline">(\sigma t)t</span>
+there has as its actual extension exactly the entities of type <span
+class="math inline">\sigma t</span> there whose actual extensions are
+finite: as when every set of tuples is an actual extension at the
+evaluation object, or every set of tuples with a support of the kind the
+model requires, finiteness being preserved by every symmetry. This is
+finite-extension-properties-everywhere at the evaluation object alone,
+and it does not matter whether the model is literally an action model.
+Here: No symmetry is imposed, so every set of tuples is an actual
+extension at the evaluation object, and identity is literal there. In
+both versions with exits repeat the chosen extension at all root words
+and use empty exit components. It requires that There are infinitely
+many propositions at the evaluation world. Here: For each set <span
+class="math inline">A</span> of natural numbers there is the proposition
+true after a path from the root just when the last loop on it with a
+natural number as its label has its label in <span
+class="math inline">A</span>, and false at positive heights and on any
+extra exits. By Claude Opus 5.6 (Anthropic), prompted by Cian Dorr,
+2026-12-26.</em></p>
 <h3 id="fails-countable-boolean-completeness-type-t.">Fails □Countable
 Boolean Completeness (type t).</h3>
 <p>At the object given by the condition, Countable Boolean Completeness
@@ -630,6 +734,9 @@ prompted by Daniel Kodsi, 24 December 2026.</li>
 <li><strong>Astra via Kodsi, 25 Dec</strong> — GPT-6.3 Astra (OpenAI),
 prompted by Daniel Kodsi, countable joins and return forests with exits,
 25 December 2026.</li>
+<li><strong>Codex via Kodsi, 30 Dec</strong> — OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, applications to the two exit versions, 30
+December 2026.</li>
 </ul>
 <p class="cert">
 Record: <code>topics/classicism/models/return-forest.yaml</code>

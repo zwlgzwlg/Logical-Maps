@@ -8,6 +8,7 @@
 - **□Boolean Completeness.** Necessarily, every property of entities of a relational type has a greatest lower bound in that type.
 - **ND.** Distinct things of any type are necessarily distinct.
 - **□Atoms are strong atoms.** Necessarily, at each relational type, every atom is a strong atom: it necessarily entails every entity of the type or its negation.
+- **□Rigid Power.** Necessarily, if a relation is rigid, so is the property of being a rigid relation that entails it.
 - **Analytic Necessitism.** If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type $\sigma$.
 - **Second-Order Analytic Necessitism.** If there could be a real number structure, there is a rigid one, necessarily a real number structure, together with represented powers of every arity up to $n$: rigid properties of rigid relations among the structure's numbers and reals that necessarily represent every relation on them. One sentence for each type $\sigma$ and each $n\ge1$.
 - **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
@@ -60,6 +61,10 @@ Copy the induced graph on two sets of images back into the source, fixing the co
 The extension property preserves any distinguishing extension and splits every old entrance into two patterns. The remaining extensions of the atoms stay singletons when they survive. Adjacency to the marked vertex codes the missing point even with only one individual.
 
 *Write-up: [random-graph-embeddings-with-marker](random-graph-embeddings-with-marker.html). Address: `counted-random-graph-returns-construction-auxiliary#vertex-codes`. By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2026-12-25.*
+
+### Holds □Rigid Power.
+
+*Write-up: [proof-counted-random-graph-returns](proof-counted-random-graph-returns.html). By GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, 2026-12-31.*
 
 ### Holds Analytic Necessitism, Second-Order Analytic Necessitism.
 

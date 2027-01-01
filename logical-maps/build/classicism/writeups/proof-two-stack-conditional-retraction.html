@@ -1,0 +1,519 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>A two-stack retraction with a condition at each entrance</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>A two-stack retraction with a condition at each entrance</h1></header><p>GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi. 31 December
+2026.</p>
+<p>At the root we get necessary Modalized Relational Choice, both
+Analytic Necessitisms, Finite Weak Rigidity and necessary individual
+Infinity, with failure of Arithmetic Necessitism. Finite Weak Rigidity
+gives Rigid Power by the map’s internally finite bound lemma.</p>
+<p>Use the ticket machine from <a
+href="two-stack-arithmetic.html">two-stack arithmetic</a>, without its
+final projection. Keep the tokens and testers. Section numbers refer to
+<a href="realizability-two-stack-bottoms.html">the underlying
+construction</a>. We write B for §6’s auxiliary box, J for the inductive
+Church field, P for the ground sort of sets of tests (sets of stacks),
+and T for the corresponding truth predicate. Use every auxiliary model M
+with <strong>no guard</strong>. The notation below refers to interpreted
+ground sorts in M. By §2 every formula gives a test value, also
+uniformly with parameters. Necessitation for uniform validities,
+retaining hypotheses implying their own B-necessity, is used
+throughout.</p>
+<h2 id="the-filter">The filter</h2>
+<p>Write L D(n,q) to say that for all sufficiently large n in J, for all
+sufficiently strong currently true tests q, D(n,q) holds. More
+explicitly the inner quantifier is</p>
+<pre><code>∃p (T(p) ∧ ∀q ((T(q) ∧ B(T(q) → T(p))) → D(n,q))).</code></pre>
+<p>This is a proper filter quantifier by conjunction of tests and
+reflexivity. J has ordinary induction for all auxiliary formulas and its
+usual discrete order, equivalently the order transported from either
+numerical axis as in the ticket proof. The composite L is a proper
+filter quantifier too. A bound for q can depend on n. We never commute L
+with B.</p>
+<h2 id="the-two-readings">The two readings</h2>
+<p>Use root R and satellite S. Individuals at both are D(ω) with literal
+equality. They do not shift. For a relation type, including t, let U and
+V be the respective products of lower raw sorts. Use the raw ground
+sorts</p>
+<pre><code>R : P^U × (P^V)^(ω × P)
+S : P^V × R.</code></pre>
+<p>Read truth at the first table. An entrance h_i at i=(n,q) takes the
+i-th satellite table of a root value together with the whole original
+root value as tag. Return r takes the tag. Thus r h_i is identity on raw
+values.</p>
+<p>Let C_R and C_S compare current tables by agreement on all pairs of
+related local argument tuples. Define at this type, in the indicated
+order,</p>
+<pre><code>C&#39;_S(u,v) = B C_S(u,v),
+E_R(a,b) = B(C_R(a,b) ∧ L C&#39;_S(h_i a,h_i b)),
+E_S(u,v) = C&#39;_S(u,v) ∧ E_R(ru,rv).</code></pre>
+<p>Here C’_S is just an abbreviation using only the already formed lower
+comparisons. Each E is symmetric, transitive and equivalent to its own
+B-necessity. At each sort use self-related values modulo E. Constant
+empty or full tables throughout give defaults. From E_R(a,b) we have B L
+E_S(h_i a,h_i b) by 4, the filter laws and the raw return identity. This
+holds simultaneously on a finite tuple. In particular the shifted
+parameters are admissible on that filter. <strong>No</strong> fixed
+column must act on the quotient.</p>
+<h2 id="terms">Terms</h2>
+<p>Use the ordinary current clauses of §7 at the two readings, identity
+testing E, quantification over all local admissible representatives and
+formula tables supplied by §2. Constants use zero and top. Application
+takes sections. At the root’s column i take the section in the
+corresponding satellite table at the entered argument. At the satellite
+take as tag the root application on tags. For abstraction compute both
+current tables of the body on fresh arguments. For a root column take
+the satellite calculation on entered free parameters and all fresh
+satellite arguments. For a satellite tag take the entire root
+abstraction on the returned free parameters. These rules use the two
+computations on proper subterms, followed by the root output and then
+the satellite tag, so there is no circular definition. They are ground
+functions including at malformed arguments, using the same formulas
+there.</p>
+<p>Here are the checks of C. Raw term calculation commutes with return
+and entrance by these rules and r h_i = id. The table at an entrance is
+exactly that local calculation and its tag is the root calculation. For
+related parameters the current results agree on fresh related arguments
+by induction, using specialization for application. At the root the same
+argument holds for the satellite calculation on L-many columns since the
+shifted parameters are related there. Under B the root hypotheses
+persist, giving the needed satellite B-agreement on each column where
+entered parameters are related. More explicitly, for a root abstract,
+use B L of satellite relatedness of parameters, and the valid
+implication from those satellite comparisons to B-agreement of the
+abstract’s current rows on fresh related inputs by the body induction.
+For a root section use also B L of satellite comparison of the functions
+being applied. These give E_R of the results. At S the tag comparison
+follows by the root calculation and the local comparison by the B rule.
+Boolean clauses, identity and quantifiers preserve relatedness by their
+local definitions. Substitution and beta follow by the section
+calculation and commutation on the two moves. Eta recovers each original
+row on all its arguments. Thus the classical H clauses and conversions
+hold. An H-equivalence on these interpretations holds on all fresh
+arguments in every M. The same argument with related parameters and
+fresh tuples gives E of the two abstracts, hence Logical
+Equivalence.</p>
+<p>For a scalar the root necessity test is B of current truth together
+with L of B-truth of the satellite entries, both conjuncts inside the
+outer B. At S it is B of current truth and root necessity of the tag. In
+particular a closed sentence uniformly true at both readings is
+necessary.</p>
+<h2 id="naming-and-choice">Naming and Choice</h2>
+<p>Any invariant definable current extension at either reading has a
+name by §7 saturation, with default other tables. The saturation on
+local arguments gives a valid row even at parameters where the original
+formula is not invariant. All comparisons have the single-box form of
+§8. Thus canonical representatives exist at both readings. The proof
+excluding real structures in two-stack arithmetic now applies separately
+at both readings, since it needs just current naming and canonical
+representatives. Consequently the denials are necessary.</p>
+<p>Use §§4–5 and 8–9 to choose membership in an inhabited local
+predicate by its canonical representative, uniformly on the two raw
+sorts. Build a root membership selector with this root row and the
+satellite membership selector at <strong>every</strong> column. Build a
+satellite selector with that satellite row and the constructed root
+selector as tag. They are admissible, and their current membership laws
+hold uniformly at both readings, so the laws hold necessarily as well.
+Applying the selector to sections of a relation and intersecting with
+that relation gives Relational Choice and Modalized Relational Choice at
+both readings, hence necessarily. The ordinary successor on D(ω) has its
+graph named at both readings and is injective missing zero. Thus
+individual Infinity and its Peano guard hold necessarily by §12.</p>
+<h2 id="no-infinite-weakly-rigid-bound-at-r">No infinite weakly rigid
+bound at R</h2>
+<p>Work at R with a weakly persistent F having nonfinite current tuple
+field. We construct a witness against weak inextensibility. The empty
+tuple case is automatically finite.</p>
+<p>Choose a definable sequence of distinct current members x_k of F
+indexed by J, distinct modulo E_R. To recall the details, match J with
+the Frege numbers at e by the least paired closure of <a
+href="two-stack-frege-numbers.html">the numerical proof</a>, §4. At
+every numerical length an injective tuple list from F exists by
+adjunction of an unused member. Otherwise a finite list exhausts F and
+counts it by tuple adjunction. By current Relational Choice on the
+literal numbers select one such list graph at every length. Enumerate
+their entries by numerical pairing, skip blanks and keep first
+occurrences. There are unboundedly many first occurrences by injectivity
+at arbitrarily large lengths. This yields the claimed sequence by
+numerical recursion. All these are local graphs. Only definability with
+parameters in M is needed.</p>
+<p>For n in J let k(n) be the largest k ≤ n such that for all
+sufficiently strong true q there exists a satellite tuple y with</p>
+<pre><code>E_S(y,y),    E_R(ry,x_k),    F[n,q](y).</code></pre>
+<p>The last test reads the indicated satellite row of F. Leave k(n)
+undefined if there is no such k. Every fixed k qualifies for all
+sufficiently large n. Indeed a representative a of x_k satisfies □Fa by
+weak persistence. On L-many columns its entrance is admissible and
+passes that row, and returns to a. Hence k(n) is eventually defined and
+eventually exceeds each fixed bound.</p>
+<p>Let D(n,x) be the auxiliary predicate that x represents x_{k(n)}. Use
+a fixed formula in the given parameters for the whole calculation.
+Stipulate D empty unless F is admissible, weakly persistent and
+nonfinite, the sequence defines distinct F-members on all of J, and k(n)
+is defined. Each is a current auxiliary formula. In particular the
+definition of k(n) uses only F and the sequence, independently of the
+tester to be constructed. Saturate D under root tuple agreement. Thus
+its extension is invariant at every assignment. In the present
+calculation each fixed tuple x eventually fails D(n,x).</p>
+<p>Take a root tester Y with full current row. At column n,q let its
+satellite row reject y precisely when</p>
+<pre><code>T(q) ∧ D(n,ry).</code></pre>
+<p>These are raw tables by §2, valid since related satellite arguments
+have related return tags. The column calculation uses the source
+parameters held as auxiliary parameters in the defining formula. It does
+not require the sequence to be transported or to retain any given
+value.</p>
+<p>For any present admissible tuple a we claim □Ya. To check the outer
+B, perform the calculation in every auxiliary reading with arbitrary
+supplied parameters and admissible a. If the data fail the stated
+conditions D is empty. Otherwise the preceding eventual escape argument
+applies at that reading. No persistence of nonfiniteness or of the
+selected lists is needed. Thus for each late n, ¬D(n,a) holds there.
+Take p the tests of exactly this last formula, with parameters. For
+every true q refining p we have</p>
+<pre><code>B(T(q) → ¬D(n,a)).</code></pre>
+<p>Since r h_i a = a this gives B-truth of Y’s satellite row on the
+entered tuple. This proves the required L statement on each such reading
+and hence the outer B by uniform validity under persistent
+admissibility. Current truth of Y is automatic. The inner B is essential
+here. Bare current distinctness of the list would not give that box.</p>
+<p>On the other hand, here for every sufficiently large n and every
+sufficiently strong true q the defining witness y for k(n) belongs to
+the satellite row of F and fails that of Y. On L-many columns the
+shifted parameters are admissible too. Thus even current satellite
+inclusion fails on L-many columns. The set of such columns therefore
+cannot be avoided by L. Reflexivity of B, both inside and outside L,
+refutes root necessary inclusion F ≤ Y. This proves Finite Weak Rigidity
+at R.</p>
+<p>Finally the field of Frege numbers at e is infinite by its Peano
+successor. If Arithmetic Necessitism held it would be rigid,
+contradicting the bound just proved. For Rigid Power apply
+<a class="xref" data-xref="internally-finite-rigid-power" href="../index.html#background/rigidity/internally-finite-rigid-power">the
+finite bound lemma</a> to each rigid F. No bound at the satellite is
+assumed.</p>
+</body></html>

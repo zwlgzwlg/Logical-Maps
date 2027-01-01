@@ -1,0 +1,24 @@
+id: cohen-forest-witness-finite
+name: Witness assignments on a finite Cohen forest
+certificate:
+  source_id: misc
+  produced_by: GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi
+  recorded_by: GPT-6 (OpenAI), prompted by Daniel Kodsi
+  checked_by: []
+  date: '2027-01-01'
+sources: ['GPT-6.3 Astra (OpenAI), prompted by Daniel Kodsi, Exact forecasts over the Cohen classes, 1 January
+    2027.']
+source_names: ['Astra via Kodsi, 1 Jan']
+references: []
+sigma_scope: any Σ
+group: witness-trees-and-markers
+settings: {construction: 'Take a forest of ordinary observations over the Cohen classes, with the indicated
+    matching or choice of witnesses.'}
+arguments:
+- holds: [analytic-necessitism, arithmetic-necessitism, atoms-are-self-atoms-t, axiom-of-infinity-e, axiom-of-infinity-t,
+    barcan-relational, forcing-possibilism, necessary-finite-inextensibility-r, necessity-of-arithmetic,
+    potential-infinity-e, potential-infinity-t, second-order-analytic-necessitism, witnessed-possibility-r]
+  fails: [converse-witnessed-possibility-r, distinctness-necessary-t, finite-weak-rigidity-r, irrecoverability,
+    necessary-axiom-of-infinity-t, necessary-barcan-t, necessary-potential-infinity-e, necessary-potential-infinity-t,
+    pure-b-r, two-hat-implies-nd-necessity]
+  writeup: proof-cohen-forest-witness-finite-combined

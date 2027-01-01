@@ -1,6 +1,6 @@
 id: self-atoms-are-atoms-t
 name: Self-atoms are atoms (type t)
-category: more-boolean-structure
+category: bridges
 statement: Every self-atom is an atom.
 formal: $\forall p\, .\,\operatorname{SelfAtom}_t(p)\to\operatorname{Atom}_t(p)$
 definitions: 'where $\operatorname{SelfAtom}_t(p):=\Diamond p\land\Box(p\to\operatorname{Atom}_t(p))$: a
