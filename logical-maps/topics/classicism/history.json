@@ -521,6 +521,45 @@
    "core_settled": 47376,
    "lean_settled": 761501,
    "core_lean_settled": 41724
+  },
+  {
+   "date": "2026-12-29",
+   "commit": "7dc83e24",
+   "principles": 177,
+   "results": 823,
+   "models": 1222,
+   "questions": 1106331,
+   "settled": 1105976,
+   "core_questions": 47378,
+   "core_settled": 47376,
+   "lean_settled": 761501,
+   "core_lean_settled": 41724
+  },
+  {
+   "date": "2026-12-30",
+   "commit": "3ba20efe",
+   "principles": 177,
+   "results": 823,
+   "models": 1222,
+   "questions": 1106331,
+   "settled": 1105976,
+   "core_questions": 47378,
+   "core_settled": 47376,
+   "lean_settled": 761501,
+   "core_lean_settled": 41724
+  },
+  {
+   "date": "2026-12-31",
+   "commit": "7deefd82",
+   "principles": 177,
+   "results": 823,
+   "models": 1222,
+   "questions": 1106331,
+   "settled": 1105976,
+   "core_questions": 47378,
+   "core_settled": 47376,
+   "lean_settled": 761501,
+   "core_lean_settled": 41724
   }
  ]
 }
